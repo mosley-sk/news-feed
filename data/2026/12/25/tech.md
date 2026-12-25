@@ -1,4 +1,4 @@
-# tech — 2026-12-25 (Tokyo) — 67 items
+# tech — 2026-12-25 (Tokyo) — 72 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-24 | Meta Has Created a Circular Dead Internet of AI Advertising Hell | https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/
@@ -12,6 +12,7 @@
 - news | Hacker News (200+ points) | 2026-12-23 | Open-source AI backers are organizing for a Washington fight | https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
 - news | Hacker News (200+ points) | 2026-12-24 | Samsung moves SmartThings API access behind paywall | https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942
 - news | Hacker News (200+ points) | 2026-12-24 | New technology can diagnose four deadly diseases in an hour with little blood | https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/
+- news | Hacker News (200+ points) | 2026-12-24 | Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti | https://mackgrenfell.com/berlin-wall
 - news | Hacker News (200+ points) | 2026-12-24 | Dutch court orders Meta to halt sales of smart glasses in the Netherlands | https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/
 - news | Hacker News (200+ points) | 2026-12-24 | Sale of Meta glasses banned in the Netherlands | https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden
 - news | Hacker News (200+ points) | 2026-12-24 | Jensen Huang says Nvidia will now be a frontier AI model company | https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
@@ -20,10 +21,13 @@
 - news | Hacker News (200+ points) | 2026-12-24 | OpenAI has banned composing music in Codex | https://www.reddit.com/r/codex/s/Tgrc4tzo4a
 - news | Hacker News (200+ points) | 2026-12-24 | An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs | https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/
 - news | Hacker News (200+ points) | 2026-12-24 | Tell HN: Merry Christmas | https://news.ycombinator.com/item?id=51039205
+- news | Hacker News (200+ points) | 2026-12-24 | The CIA Station in Mexico: The Last JFK Assassination Records Secrets | https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records
+- news | Hacker News (200+ points) | 2026-12-24 | Backdoor in upstream anacron since Dec 2025 | https://www.openwall.com/lists/oss-security/2026/12/24/12
 - news | Hacker News (200+ points) | 2026-12-24 | OpenAI Codex now refuses to compose original music via MIDI, notation, and code | https://github.com/openai/codex/issues/70477
 - news | IEEE Spectrum | 2026-12-24 | Humanoid Robots Take a Step Back From Legs | https://spectrum.ieee.org/wheeled-humanoid-robot
 - news | IEEE Spectrum | 2026-12-24 | IEEE Commemorates 150 Years of the Telephone | https://spectrum.ieee.org/ieee-150-years-telephone
 - news | MIT Technology Review | 2026-12-24 | AI is giving people an extreme case of future shock | https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+- blog | Simon Willison | 2026-12-24 | Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) | https://simonwillison.net/2026/Dec/24/dbshare-town/
 - news | TechCrunch | 2026-12-24 | Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks | https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
 - news | TechCrunch | 2026-12-24 | Popular to-do app Things now works with ChatGPT and Claude | https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
 - news | TechCrunch | 2026-12-24 | Roblox to pay $75M to settle Texas child safety lawsuit | https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
@@ -43,6 +47,7 @@
 - news | Techmeme | 2026-12-24 | Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times) | https://www.techmeme.com/261224/p23#a261224p23
 - news | Techmeme | 2026-12-24 | SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop) | https://www.techmeme.com/261224/p24#a261224p24
 - news | Techmeme | 2026-12-24 | METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra) | https://www.techmeme.com/261224/p25#a261224p25
+- news | Techmeme | 2026-12-25 | Filing: Meta staff discussed how AI answers could hurt sites used for training; one said "we're benefitting from their content without sharing the benefits($$)" (Dominic Preston/The Verge) | https://www.techmeme.com/261224/p26#a261224p26
 - news | The Register | 2026-12-24 | Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries | https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675
 - news | The Register | 2026-12-24 | The rules of the internet are made by people who show up. You should show up | https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200
 - news | The Register | 2026-12-24 | Solaris gets closer to a final sunset as Oracle ends support for all but one version | https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873

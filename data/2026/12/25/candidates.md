@@ -1,31 +1,25 @@
 # Candidates — 2026-12-25 (Tokyo) — last 24h
-# 1096 items collected, 1083 after mutes, 1008 distinct stories; top stories per section below.
+# 1622 items collected, 1610 after mutes, 1442 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (173 stories)
-- 13.5 | news | 8 sources: BBC World; Al Jazeera; The Japan Times; Japan Today +4 | 2026-12-24 | U.S. and China agree to extend their trade truce for 6 months until July | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
+## world (162 stories)
+- 6.0 | news | 3 sources: France 24; Japan Today; The Japan Times | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
+  > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.
+  also: https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
+- 6.0 | news | 3 sources: NPR World; France 24; Nikkei Asia | 2026-12-24 | U.S. and China agree to extend their trade truce for 6 months until July | https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce
   > The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.
-  also: https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss
+  also: https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-and-china-extend-trade-truce-by-6-months-to-july-10
 - 5.5 | news | 4 sources: BBC World; New York Times World; France 24; Al Jazeera | 2026-12-24 | At least 27 killed in suicide bombing in northwest Pakistan | https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan
   > At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they say emanates from Afghanistan although the Taliban government denies the accusation.
   also: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html
 - 5.5 | news | 4 sources: France 24; Al Jazeera; Phys.org; Space.com | 2026-12-24 | ISS astronauts make Christmas Eve spacewalk to replace failed pump | https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump
   > Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.
   also: https://www.france24.com/en/technology/20261224-astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss
-- 5.5 | news | 4 sources: France 24; BBC World; Al Jazeera; The Japan Times | 2026-12-24 | SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use
-  > Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.
-  also: https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss
-- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
-  > A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.
-  also: https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins https://japantoday.com/category/world/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins1
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-24 | Ukraine: Christmas ceasefire begins after deadly Russian attacks | https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks
-  > A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen…
+  > A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald Trump says he expects both countries to fully respect the agreement.
   also: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss
-- 4.5 | news | 2 sources: Al Jazeera; The Guardian World | 2026-12-24 | Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia | https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia
-  > President proposes extension of 48-hour truces and says ‘it would be even better not to return to war’ Ukraine-Russia ceasefire – latest updates The Ukrainian…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss
 - 4.0 | news | 3 sources: BBC World; The Guardian World; The Verge | 2026-12-24 | Dutch court bans sale of Meta smart glasses over personal privacy concerns | https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns
   > Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate…
   also: https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands
@@ -34,32 +28,43 @@
   also: https://japantoday.com/category/world/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss
 - 4.0 | official | 1 sources: UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
   > Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach…
-- 4.0 | news | 1 sources: New York Times World | 2026-12-24 | Trump Administration Pulls the Visas of Several Guatemalan Politicians | https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html
-  > On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.
 - 3.0 | news | 1 sources: BBC World | 2026-12-24 | Zelensky and Putin say truce largely holding as Ukraine and allies call for extension | https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss
   > Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+- 3.0 | news | 1 sources: BBC World | 2026-12-24 | Prominent Zimbabwean anti-sanctions activist shot dead in South Africa | https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss
+  > The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.
+- 3.0 | news | 1 sources: BBC World | 2026-12-24 | Kremlin dismisses calls to extend 48-hour Ukraine truce | https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss
+  > It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in…
+- 3.0 | news | 1 sources: BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
+  > Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
 
-## japan (92 stories)
+## japan (557 stories)
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
+  > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-24 | The Bank of Japan is now among the ranks of the normies | https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/
   > Corporate confidence is at its highest level since the 1980s bubble era, even as households struggle with higher inflation driven by a weak yen.
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Japanese Government Bonds Held by the Bank of Japan | https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx
-- 5.0 | official | 1 sources: Bank of Japan | 2026-12-22 | Bank of Japan Accounts (December 20) | https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm
-- 4.5 | news | 2 sources: Japan Today; MarketWatch Top Stories | 2026-12-24 | OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight | https://japantoday.com/category/tech/openai%27s-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight
-  > OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now…
-  also: https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-24 | Yen watchers split on prospect for currency rebound in 2027 | https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/
-  > Polling shows a lack of consensus on whether higher Japanese interest rates will outweigh U.S. capital outflows and tighter monetary policy.
-- 4.0 | official | 1 sources: Bank of Japan | 2026-12-24 | Minutes of the Twenty-fifth Round of the "Bond Market Group" Meetings (December 7-8, 2026) | http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
-  also: https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-24 | Finland shoots down suspect drone or missile in its airspace | https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/
-  > It marks a highly unusual occurrence in Finland, which hasn't carried out a similar interception since the Lapland War of 1944-1945.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-24 | Kim’s arms pipeline to Putin dries up as Ukraine war shifts | https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/kim-arms-pipeline-putin/
-  > Only two Russian vessels involved in arms transfers have called over the past four months at a port in North Korea that's at the center of the trade.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-24 | Cuba’s limited military still likely to resist in the event of a U.S. invasion | https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/
-  > While the force may be diminished, in a nation barely able to keep its lights on, that doesn't mean conquest would be easy.
-- 3.0 | news | 1 sources: Nikkei Asia |  | Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026 | https://asia.nikkei.com/spotlight/most-read-in-2026/nvidia-in-crisis-ai-fears-outweigh-fervor-top-tech-stories-of-2026
+- 5.5 | news | 4 sources: The Japan Times; WSJ Markets; The Guardian World; Nikkei Asia | 2026-12-24 | Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals | https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse
+  > US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn. The FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier…
+  also: https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/ https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-15 | 特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和８年１２月１５日閣議決定） | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXc1c0ZIWEhCeXJaUVBBYmFzLW5XX0VNNkNnWW4zRnVyUWp3ejFhN0xHR2VOZTdBekg0NWlOYmZxbWgybHFCeEZ4Q0FfYW9yeUJwc1pQUmthb1JxU3FWNHVXSHVBQm5sWjZHQ0NMX092TlREZklGYmVvdmZzQ2syOUpLcw?oc=5
+  > 特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和８年１２月１５日閣議決定） | 出入国在留管理庁 法務省
+  also: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QY0h0UlRMaFNPUGJ1ZlJSSDc3aGJkZDc3VVZEV3F4eFlUMDVfNGxuY1JmY1pycVVXSk1UQmE4a1hiY01OdUxORkpSYkczaHkxNndxZzk3eWZSZUE?oc=5
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-21 | 2026年-2027年年末年始における 地方出入国在留管理官署の 開閉庁日は以下のとおりとなります。 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbTd0UWtIalZjZ1VNb3YtSTZqUVpzVGEwZmdhN0VIMzJ2U0RSMEh1NXRYWEo4YVlhNzJFV3hMNVJudXdzcW1Oc0RuUXlPY0owUVZWbFFBOWxxQVU?oc=5
+  > 2026年-2027年年末年始における 地方出入国在留管理官署の 開閉庁日は以下のとおりとなります。 法務省
+  also: https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0tGcHVLWHRuN01GT1M0YXYzZXFBMGk5QXUyZFg4a0ZDX285UXF1V0hnQUFjTDdEQUNDUnVLT25rTkJ4bWd4eUFEcHZDQ2c1Q2pPS3M1NVFuWVB3QzdCMmd5YUFmRnMwQlI5NEUwMmticjlQbEFNVWFnX0lkanJacFdnaXR1bGF3bnc?oc=5
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-19 | 在留手続申請ＡＰＩを活用した在留諸申請について - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XN1dZa3lXN2hITlRwWE9Wck1nYlRtSE0zR1dHeUVsQnY5dV9taVcyd21QMWVPa2hmTWtNaFFmaFZjRG5HODBUYXF0S1JqaDFD?oc=5
+  > 在留手続申請ＡＰＩを活用した在留諸申請について 法務省
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-18 | 「特定の分野に係る特定技能外国人受入れに関する運用要領-自動車整備分野の基準について- - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zQUxzVk4zYmhPWW5QZE5sejhpalZsd29mc2pWYmtQeUxZOG1xRTlQN2UyQTlsVmtqV1VNS0ktQ3ZjQlEwR3N2dllndWlhVFljZVN3Mnc2UXAyLXc?oc=5
+  > 「特定の分野に係る特定技能外国人受入れに関する運用要領-自動車整備分野の基準について- 法務省
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-18 | - 1 - 意 見 招 請 に 関 す る 公 示 次 の と お り 調 達 に 関 す る - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HaXFiRWFseDc3eDZHMHZLVUFEZnRSTlp2WGlVUVcta3hSOG1tVG9GYWRIQWgyclczNHo4dll2dUljYkxmMDE5NXJoRVNjS2hKYmFDMlp4dTFURkk?oc=5
+  > - 1 - 意 見 招 請 に 関 す る 公 示 次 の と お り 調 達 に 関 す る 法務省
+  also: https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTgwUUp2NzdvR0RMT2tKTXFYNXA5d3pURVB2SUdTSXJFdlo1VU1WNHA2SkpMWTF2VG5kUjlFZkJFM0tTdXpONzBxV2dfb0xVd01YMzFvbmRza1BvX1NOYm5ldnJvZHZnUFZ6RzlleXhaODNocUFDMlFvczhaTEthNEx1NU0?oc=5
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-15 | 「医療・福祉施設給食業等」の「飲食料品製造業分野」での受入れに関する経過措置について | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xM0hZSVNGLV95cVgtMGFkOXQyZU5oa0ZSb2V5aURBb3o3M3BRY1pxX2JrNl9SNm44anYzb29MTENOWU14SUVyQmlILWQzOTRz?oc=5
+  > 「医療・福祉施設給食業等」の「飲食料品製造業分野」での受入れに関する経過措置について | 出入国在留管理庁 法務省
+- 5.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-15 | 工業製品製造業分野 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR1VmM19MdV9ZSzZwZ21VQ09NWEw1Mm91R19GT3pUTk83b3VRSS1fVVc5SVpCd0NJczAwRHFvVE4zcFp6OE9DT1EyMk1qNm56cUFqbXFGczBqTjJRMXNRNmdqMWNmYTlk?oc=5
+  > 工業製品製造業分野 | 出入国在留管理庁 法務省
+  also: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aR1hXT1RaMTBBLTZocTFSNDJQVUZqNlJ2SzY2YnJhN2h3Q2pING1md2ZVUEozR2FxYnU2dWgwV094YjYySkl6akhLbjJiNkVJU3NHUFI4WTlWem50RHZTbjYyZm9GQQ?oc=5 https://news.google.com/rss/articles/CBMibkFVX3lxTE1YYVpNQ090MUFuV2tYaXFmbURpN3BBakNTR24tZWpaM3hPN0VZSkdyT3F5SHcwTXRsNU81VHNCbkZtRXlRNG5JeHZUSWRLQ3l4ei1CLURLRUlCWDJUOHFRUUFSQUlmeHl0cVRRTXhB?oc=5
 
-## markets (45 stories)
+## markets (37 stories)
 - 5.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Stock Futures Edge Higher After U.S., China Extend Trade Truce | https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main
   > U.S. stock futures rose as investors continued to digest Wednesday’s hotter-than-expected inflation data and the extension of a U.S.-China trade truce ahead of the holiday break.
   also: https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main
@@ -73,17 +78,16 @@
   > Here’s Nvidia’s stock action over the past two years, charted alongside key events.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-24 | Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears | https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories
   > The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-24 | Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main
-  > Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income…
-- 2.5 | news | 2 sources: WSJ Markets; Nikkei Asia | 2026-12-24 | Imperial Brands Signals Support for Altria, Japan Tobacco’s $38.5 Billion Bid Proposal | https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main
-  > The U.K. company said it was prepared to recommend Altria and Japan Tobacco’s latest proposal—should a formal offer be made—and agreed to extend the takeover…
-  also: https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria
 - 2.0 | official | 1 sources: ECB press | 2026-12-24 | Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung | https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | Business is booming in the year-round Christmas town | https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html
   > Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | 12 anonymous executives predict the events that will shake up sports and media in 2027 | https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html
+  > 12 anonymous media and sports executives each make one bold industry prediction for the new year.
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-24 | Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann | https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
+  > FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.
 
-## tech (149 stories)
-- 8.5 | news | 6 sources: Al Jazeera; CNBC Top News; TechCrunch; Techmeme +2 | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
+## tech (142 stories)
+- 7.0 | news | 5 sources: Al Jazeera; CNBC Top News; TechCrunch; Techmeme +1 | 2026-12-24 | A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters) | https://www.techmeme.com/261224/p16#a261224p16
   > Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …
   also: https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html
 - 6.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | RoboWeave: A Probabilistic Neural Skill Graph for Continual Decoupled Manipulation | https://arxiv.org/abs/2612.38929
@@ -96,9 +100,6 @@
 - 4.5 | news | 2 sources: Techmeme; Japan Today | 2026-12-24 | President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it "can cause lots of problems" (NBC News) | https://www.techmeme.com/261224/p21#a261224p21
   > NBC News : President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems” — “I'm not going to do a veto,” the president told NBC News. — President Donald Trump on Thursday told NBC News that …
   also: https://japantoday.com/category/world/trump-says-will-not-veto-us-chip-export-control-bill-nbc-news
-- 4.5 | blog,news | 2 sources: OpenAI news; Hacker News (200+ points) | 2026-12-24 | A sonnet for another machine | https://openai.com/index/surprising-agent-behavior-in-eim1/
-  > Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 345 # Comments: 342
-  also: https://openai.com/index/surprising-agent-behavior-in-eim1
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning | https://arxiv.org/abs/2612.38122
   > Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing,…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | RoboChief: A Highly Dynamic Holonomic Robot Platform for Logistics and Multi-Robot Research | https://arxiv.org/abs/2612.38854
@@ -115,6 +116,8 @@
   > Just as in human social life, most smooth motions along an urban sidewalk are continuous and permissible, while safe conduct hinges on excluding discrete…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | JevBot: Embodied Decision Models as Efficient Robot-Use Agents | https://arxiv.org/abs/2612.38446
   > Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides…
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-24 | What Makes a Good Harness for Robot-Use Agents? | https://arxiv.org/abs/2612.38661
+  > When a model writes code to control a robot, which decisions should the program make on its own? We argue that the program should handle corrections that…
 
 ## science (63 stories)
 - 6.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
@@ -225,7 +228,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-24 | NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents | https://arxiv.org/abs/2612.39541
   > Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. Isolated module tests miss real-time cross-module interactions, while adaptive multi-turn simulations diverge once two agents respond differently, preventing matched turn-level comparisons. We present NextDuplex, a…
 
-## music (97 stories)
+## music (92 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-24 | BangerLoops BangerLoops Christmas Vault — Amapiano (9-Pack Bundle) | https://www.kvraudio.com/product/bangerloops-christmas-vault-amapiano-9-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43016
   > The BangerLoops Christmas Vault — Amapiano (9-Pack Bundle) brings together 9 complete, 100% royalty-free Amapiano & Afro-fusion sample packs at 91% off ($19.95 instead of $227.83). Includes: - Bazart — Amapiano Log Drum - JOMO — Amapiano - Chamaa Vol. 1 - Plus 6 more full Amapiano releases. Every pack is human-made, key & BPM labeled, and delivered as instant-download WAV files compatible with FL…
   also: https://www.kvraudio.com/product/bangerloops-christmas-vault-afrobeats-8-pack-bundle-by-bangerloops?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43020
@@ -234,13 +237,10 @@
 - 5.5 | news | 2 sources: KVR Audio top stories; KVR new plugins & apps | 2026-12-24 | Gooey Delay | https://www.kvraudio.com/product/delay-by-gooey?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=42993
   > https://www.youtube.com/watch?v=sp_nr9lHIJ8 Gooey Delay delivers huge, analog-inspired sounds, from Bucket Brigade Delay to Vintage Tape mode, complete with authentic wow and flutter. The delay unit goes well beyond your traditional delay with its seven modes, which include pitch shifting, granular, reversing, and astral modes. CLEAN DIGITAL. Adds digital coloring with a more subtle, slower tape…
   also: https://www.kvraudio.com/news/gooey-audio-releases-gooey-delay-aax-au-and-vst3-70812?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70812
-- 5.5 | news | 2 sources: Rekkerd; Synth Anatomy | 2026-12-24 | Reveal Sound updates Spire synthesizer to v1.5.50 incl. wavetable oscillator | https://rekkerd.org/reveal-sound-updates-spire-synthesizer-to-v1-5-50-incl-wavetable-oscillator/
-  > Reveal Sound has announced the release of a major update to its software synthesizer instrument. A free update for existing users, version 1.5.50 of Spire brings a new wavetable oscillator with a wave generator, envelope curves, multi-stage envelope generator (MSEG) for LFOs, a redesigned EQ and frequency analyzer, shimmer reverb, and a fully resizable interface. [...] The post Reveal Sound…
-  also: https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-24 | Xfer Records Shrub: little Serum is back as a free plugin for mac, Linux, Windows and soon for iOS | https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html
   > Xfer Records’ Shrub, the mini Serum wavetable Synthesizer, is back as a free plugin for macOS, Linux, Windows, and soon iOS. In mid-November, Steve Duda released the Shrub synthesizer—a scaled-down version of Serum—as free firmware [...] The post Xfer Records Shrub: little Serum is back as a free plugin for mac, Linux, Windows and soon for iOS appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: Gearnews | 2026-12-24 | Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal | https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/
-  > This week, we check out the Chromaphon X groovebox coming in 2027, a Digital Vinyl System for Eurorack, and an update for the generative Kaleidoscope…
+  > This week, we check out the Chromaphon X groovebox coming in 2027, a Digital Vinyl System for Eurorack, and an update for the generative Kaleidoscope groovebox. The post Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal appeared first on gearnews.com .
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-24 | Crave DSP releases Crave EQ 3 | https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823
   > Crave DSP has released Crave EQ 3 , a major new version of its 32-band parametric equalizer for mixing and mastering. Version 3 brings continuously variable…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-24 | Surge Synth Team updates Surge XT and OB-Xf and re-releases SpectrumWorx | https://www.kvraudio.com/news/surge-synth-team-updates-surge-xt-and-ob-xf-and-re-releases-spectrumworx-70731?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70731
@@ -253,6 +253,8 @@
   > Oxide Lab Software has released version 2.1 of AI Rescue Mastering Humanizer , a mastering and finishing plug-in for any music, tuned for AI-generated tracks.…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Voraudio updates Velour Dynamic Resonance Suppressor Plugin to v1.0.7 | https://www.kvraudio.com/news/voraudio-updates-velour-dynamic-resonance-suppressor-plugin-to-v1-0-7-70806?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70806
   > Voraudio has updated Velour , its dynamic resonance suppressor for macOS (AU, VST3) and Windows (VST3), to version 1.0.7. The updates since the first release…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-24 | Dystopian Waves Updates Noesis, Krusis and Noesis Lite | https://www.kvraudio.com/news/dystopian-waves-updates-noesis-krusis-and-noesis-lite-70813?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70813
+  > Dystopian Waves has released three plugin updates, bringing new features, interface improvements and internal engine refinements to Noesis , Krusis and Noesis…
 
 ## culture (53 stories)
 - 4.0 | news | 1 sources: Rolling Stone | 2026-12-23 | See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary | https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/

@@ -1,4 +1,4 @@
-# japan — 2026-12-25 (Tokyo) — 40 items
+# japan — 2026-12-25 (Tokyo) — 623 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-24 | Yuki no Oykot: Experience hometown nostalgia aboard this winter train journey | https://japantoday.com/category/features/travel/yuki-no-oykot-experience-hometown-nostalgia-aboard-this-winter-train-journey
@@ -27,6 +27,304 @@
 - news | Japan Today | 2026-12-24 | Police in 33 Japan prefectures misused expired driver's licenses | https://japantoday.com/category/crime/update1-police-in-33-japan-prefectures-misused-expired-driver%27s-licenses
 - news | Japan Today | 2026-12-24 | 90-year-old man arrested for alleged murder of stepson | https://japantoday.com/category/crime/90-year-old-man-arrested-for-alleged-murder-of-stepson
 - news | Japan Today | 2026-12-24 | Japan weather agency warns of heavy snow in coming days | https://japantoday.com/category/national/japan-weather-agency-warns-of-heavy-snow-in-coming-days
+- news | Japan Today | 2026-12-25 | Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker | https://japantoday.com/category/world/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-%27disappeared%27-from-online-tracker
+- news | Japan Today | 2026-12-25 | Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve | https://japantoday.com/category/world/iran-his-watches-and-%27home-alone-2.%27-what-trump-told-kids-and-service-members-on-christmas-eve
+- news | NHK ニュース 主要 | 2026-12-25 | アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に | https://news.web.nhk/newsweb/na/nd-20261225de97284
+- news | NHK ニュース 主要 | 2026-12-25 | 紅白歌合戦の曲順発表 紅白それぞれ最後は… | https://news.web.nhk/newsweb/na/nd-20261225de97273
+- news | NHK ニュース 主要 | 2026-12-25 | トランプ大統領“半導体の輸出規制強化法案に署名成立させる” | https://news.web.nhk/newsweb/na/nd-20261225de97312
+- news | NHK ニュース 主要 | 2026-12-25 | 税制改正大綱を閣議決定 税収格差是正やEV税制など | https://news.web.nhk/newsweb/na/nd-20261225de97288
+- news | NHK ニュース 主要 | 2026-12-25 | 【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大 | https://news.web.nhk/newsweb/na/nd-20261225de97287
+- news | NHK ニュース 主要 | 2026-12-25 | 大雪おそれ 北～西日本の日本海側中心 帰省など交通影響に警戒 | https://news.web.nhk/newsweb/na/nd-20261225de97329
+- news | NHK ニュース 主要 | 2026-12-25 | 簗前農林水産大臣の陣営を公職選挙法違反疑いで検察が捜査 | https://news.web.nhk/newsweb/na/nd-20261225de97370
+- news | NHK ニュース 国際 | 2026-12-18 | クリミアの橋に再び攻撃 鉄道が一時運転見合わせ | https://news.web.nhk/newsweb/na/nd-20261218de94035
+- news | NHK ニュース 国際 | 2026-12-18 | アメリカとの対話担うICCの新設グループに日本が参加へ | https://news.web.nhk/newsweb/na/nd-20261219de94140
+- news | NHK ニュース 国際 | 2026-12-18 | プーチン大統領 ロシア軍兵士定員を増加 ことし5回目 | https://news.web.nhk/newsweb/na/nd-20261219de94144
+- news | NHK ニュース 国際 | 2026-12-18 | ウクライナ ゼレンスキー大統領 “3回の停戦は間をあけず” | https://news.web.nhk/newsweb/na/nd-20261219de94145
+- news | NHK ニュース 国際 | 2026-12-19 | 国連安保理 暫定的な事務総長を選出する方針を決定 | https://news.web.nhk/newsweb/na/nd-20261219de94179
+- news | NHK ニュース 国際 | 2026-12-19 | トランプ大統領 キム総書記と来年中の米朝首脳会談に期待 | https://news.web.nhk/newsweb/na/nd-20261219de94165
+- news | NHK ニュース 国際 | 2026-12-19 | 北朝鮮 党の重要会議始まる 核戦力強化など協議 | https://news.web.nhk/newsweb/na/nd-20261219de94204
+- news | NHK ニュース 国際 | 2026-12-19 | トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も” | https://news.web.nhk/newsweb/na/nd-20261219de94207
+- news | NHK ニュース 国際 | 2026-12-19 | 蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める | https://news.web.nhk/newsweb/na/nd-20261219de94354
+- news | NHK ニュース 国際 | 2026-12-19 | 黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難 | https://news.web.nhk/newsweb/na/nd-20261220de94441
+- news | NHK ニュース 国際 | 2026-12-19 | 中国主導で設立「世界AI協力機構」運営開始 | https://news.web.nhk/newsweb/na/nd-20261220de94443
+- news | NHK ニュース 国際 | 2026-12-19 | トランプ政権"ソマリア難民を国外退去対象に" 支援団体は反発 | https://news.web.nhk/newsweb/na/nd-20261220de94473
+- news | NHK ニュース 国際 | 2026-12-20 | セルビア工場爆発「ロシアによるものと米情報機関が判断」報道 | https://news.web.nhk/newsweb/na/nd-20261220de94464
+- news | NHK ニュース 国際 | 2026-12-20 | 日中韓環境相会合 プラスチックによる環境汚染対策推進を確認 | https://news.web.nhk/newsweb/na/nd-20261220de94618
+- news | NHK ニュース 国際 | 2026-12-20 | 【詳細】ロシア ウクライナに軍事侵攻（12月20日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74048
+- news | NHK ニュース 国際 | 2026-12-20 | 米映画の中国先行上映が中止に ダライ・ラマ関連発言に反発か | https://news.web.nhk/newsweb/na/nd-20261220de94747
+- news | NHK ニュース 国際 | 2026-12-20 | イスラエル新政権に大規模抗議デモでまた混乱 収束見通せず | https://news.web.nhk/newsweb/na/nd-20261220de94753
+- news | NHK ニュース 国際 | 2026-12-20 | ウクライナ軍“クリミア橋 通行すべて停止” 新たな攻撃で | https://news.web.nhk/newsweb/na/nd-20261221de94794
+- news | NHK ニュース 国際 | 2026-12-21 | 【詳細】ロシア ウクライナに軍事侵攻（12月21日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74082
+- news | NHK ニュース 国際 | 2026-12-21 | 中国軍空母が遠方海域の実戦想定訓練を終了 2か月余りは最長 | https://news.web.nhk/newsweb/na/nd-20261221de95374
+- news | NHK ニュース 国際 | 2026-12-21 | ゼレンスキー大統領“ドイツから防空システム追加供与” | https://news.web.nhk/newsweb/na/nd-20261221de95381
+- news | NHK ニュース 国際 | 2026-12-21 | ヒズボラ「武装解除を拒否」 レバノンで大規模な反政府デモ | https://news.web.nhk/newsweb/na/nd-20261221de95389
+- news | NHK ニュース 国際 | 2026-12-21 | イラン 平日に再び政府機関を閉鎖 攻撃で燃料不足が深刻化 | https://news.web.nhk/newsweb/na/nd-20261222de95430
+- news | NHK ニュース 国際 | 2026-12-21 | ウクライナ インフラへの攻撃相次ぐ中 公共交通機関を無料に | https://news.web.nhk/newsweb/na/nd-20261222de95429
+- news | NHK ニュース 国際 | 2026-12-22 | 国連 女性幹部を“暫定”事務総長に任命へ 後任選び難航のなか | https://news.web.nhk/newsweb/na/nd-20261222de95449
+- news | NHK ニュース 国際 | 2026-12-22 | 北朝鮮キム・ジョンウン総書記「国家の核態勢を強化」 | https://news.web.nhk/newsweb/na/nd-20261222de95586
+- news | NHK ニュース 国際 | 2026-12-22 | オープンAI“「BSD予想」を証明” 数学のAI革命進む | https://news.web.nhk/newsweb/na/nd-20261222de95627
+- news | NHK ニュース 国際 | 2026-12-22 | 【詳細】ロシア ウクライナに軍事侵攻（12月18日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74046
+- news | NHK ニュース 国際 | 2026-12-22 | 【詳細】ロシア ウクライナに軍事侵攻（12月19日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74047
+- news | NHK ニュース 国際 | 2026-12-22 | AIが仮想空間で「結婚式」 自らの目標優先で実験を停止 | https://news.web.nhk/newsweb/na/nd-20261222de95643
+- news | NHK ニュース 国際 | 2026-12-22 | ネタニヤフ前首相“新政権がイラン攻撃を中止”新首相側は反論 | https://news.web.nhk/newsweb/na/nd-20261222de95651
+- news | NHK ニュース 国際 | 2026-12-22 | クリスマス停戦を前に戦闘激化 ザポリージャで住宅被害拡大 | https://news.web.nhk/newsweb/na/nd-20261222de95914
+- news | NHK ニュース 国際 | 2026-12-22 | ウクライナが国産の弾道ミサイルを開発 “初めて攻撃に成功” | https://news.web.nhk/newsweb/na/nd-20261222de95983
+- news | NHK ニュース 国際 | 2026-12-22 | 【詳細】ロシア ウクライナに軍事侵攻（12月22日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74083
+- news | NHK ニュース 国際 | 2026-12-22 | フーシ派「サウジ側の攻撃で19人死亡」リヤドへの報復主張 | https://news.web.nhk/newsweb/na/nd-20261223de96018
+- news | NHK ニュース 国際 | 2026-12-22 | ICC締約国とアメリカの対話グループ 日本の参加決定 | https://news.web.nhk/newsweb/na/nd-20261223de96023
+- news | NHK ニュース 国際 | 2026-12-22 | キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる | https://news.web.nhk/newsweb/na/nd-20261223de96024
+- news | NHK ニュース 国際 | 2026-12-22 | マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決 | https://news.web.nhk/newsweb/na/nd-20261223de96025
+- news | NHK ニュース 国際 | 2026-12-22 | ウクライナ軍司令官「長距離攻撃はロシアに大きな影響」 | https://news.web.nhk/newsweb/na/nd-20261223de96029
+- news | NHK ニュース 国際 | 2026-12-23 | トランプ大統領 息子の財団が政府のビル購入 安価契約に批判 | https://news.web.nhk/newsweb/na/nd-20261223de96055
+- news | NHK ニュース 国際 | 2026-12-23 | 米大統領 イラン対応「直近の計画ない」 イスラエル首相と会談 | https://news.web.nhk/newsweb/na/nd-20261223de96019
+- news | NHK ニュース 国際 | 2026-12-23 | 北朝鮮 安保3文書「日本は『自衛』超え戦争国家に変身」 | https://news.web.nhk/newsweb/na/nd-20261223de96149
+- news | NHK ニュース 国際 | 2026-12-23 | 韓国政府 行政機関の地方移転で「中央銀行の移転」も発表 | https://news.web.nhk/newsweb/na/nd-20261223de96299
+- news | NHK ニュース 国際 | 2026-12-23 | 台湾 「鉄道」のある風景との別れ | https://news.web.nhk/newsweb/na/nd-20261126de81829
+- news | NHK ニュース 国際 | 2026-12-23 | ミャンマー拠点詐欺グループの中心メンバーか 日本で拘束 | https://news.web.nhk/newsweb/na/nd-20261223de96508
+- news | NHK ニュース 国際 | 2026-12-23 | 米大統領 キューバへの軍事行動 "差し迫っていない" 報道 | https://news.web.nhk/newsweb/na/nd-20261223de96517
+- news | NHK ニュース 国際 | 2026-12-23 | ウクライナとロシア 停戦前に攻撃の応酬で死者も | https://news.web.nhk/newsweb/na/nd-20261223de96520
+- news | NHK ニュース 国際 | 2026-12-23 | 【詳細】ロシア ウクライナに軍事侵攻（12月23日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74084
+- news | NHK ニュース 国際 | 2026-12-23 | 韓国 最高裁長官弾劾可決に抗議の大規模学生デモ | https://news.web.nhk/newsweb/na/nd-20261223de96519
+- news | NHK ニュース 国際 | 2026-12-23 | タイ人をロシア軍のよう兵として戦闘強制か 訴え相次ぐ | https://news.web.nhk/newsweb/na/nd-20261224de96578
+- news | NHK ニュース 国際 | 2026-12-23 | パキスタンがアフガニスタン空爆 過激派対策めぐり対立深まる | https://news.web.nhk/newsweb/na/nd-20261224de96583
+- news | NHK ニュース 国際 | 2026-12-23 | イラク沖のペルシャ湾でも石油タンカーへの攻撃相次ぐ | https://news.web.nhk/newsweb/na/nd-20261224de96596
+- news | NHK ニュース 国際 | 2026-12-23 | ロシアとウクライナ「クリスマス停戦」合意が発効 | https://news.web.nhk/newsweb/na/nd-20261224de96584
+- news | NHK ニュース 国際 | 2026-12-23 | セルビア 「学生リスト」指名の元中央銀行総裁が首相候補に | https://news.web.nhk/newsweb/na/nd-20261224de96608
+- news | NHK ニュース 国際 | 2026-12-23 | サンタクロースが出発“プレゼントはぐっすり寝ている間に” | https://news.web.nhk/newsweb/na/nd-20261224de96611
+- news | NHK ニュース 国際 | 2026-12-23 | 国連 暫定事務総長にポラード事務次長 トップに初の女性 | https://news.web.nhk/newsweb/na/nd-20261224de96607
+- news | NHK ニュース 国際 | 2026-12-23 | ロシアと北朝鮮の軍事協力の記念碑完成 連携どこまで進むか | https://news.web.nhk/newsweb/na/nd-20261224de96612
+- news | NHK ニュース 国際 | 2026-12-24 | ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし | https://news.web.nhk/newsweb/na/nd-20261224de96588
+- news | NHK ニュース 国際 | 2026-12-24 | スペースＸ ウクライナでの衛星ネットサービスの制限 認める | https://news.web.nhk/newsweb/na/nd-20261224de96849
+- news | NHK ニュース 国際 | 2026-12-24 | 米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに | https://news.web.nhk/newsweb/na/nd-20261224de96602
+- news | NHK ニュース 国際 | 2026-12-24 | 【動画】ロサンゼルス クリスマスの街を彩るイルミネーション | https://news.web.nhk/newsweb/na/nd-20261223de96480
+- news | NHK ニュース 国際 | 2026-12-24 | 中国交通当局が台湾東海域で再び取り締まり活動 日本に対抗 | https://news.web.nhk/newsweb/na/nd-20261224de97040
+- news | NHK ニュース 国際 | 2026-12-24 | ペルーで大規模土砂崩れ 54人死亡 エルニーニョ現象の影響か | https://news.web.nhk/newsweb/na/nd-20261224de96845
+- news | NHK ニュース 国際 | 2026-12-24 | 韓国軍 竹島周辺で定例の訓練実施と発表 | https://news.web.nhk/newsweb/na/nd-20261224de97053
+- news | NHK ニュース 国際 | 2026-12-24 | 中国「判決は過激思想と暴力行為を容認」中国大使館侵入事件 | https://news.web.nhk/newsweb/na/nd-20261224de97131
+- news | NHK ニュース 国際 | 2026-12-24 | 入管収容中のウィシュマさん死亡 賠償命じられた国が控訴 | https://news.web.nhk/newsweb/na/nd-20261224de97190
+- news | NHK ニュース 国際 | 2026-12-24 | ロシアとウクライナ クリスマス停戦始まる 維持されるかが焦点 | https://news.web.nhk/newsweb/na/nd-20261224de97212
+- news | NHK ニュース 国際 | 2026-12-24 | パキスタン 住民の葬儀中に爆発 27人死亡 自爆テロか | https://news.web.nhk/newsweb/na/nd-20261224de97211
+- news | NHK ニュース 国際 | 2026-12-24 | 旧統一教会トップのハン総裁 2審判決はより重い懲役2年4か月 | https://news.web.nhk/newsweb/na/nd-20261224de96834
+- news | NHK ニュース 国際 | 2026-12-24 | ネパール土石流 541人の不明者を死亡認定 死者4400人を超える | https://news.web.nhk/newsweb/na/nd-20261224de97215
+- news | NHK ニュース 国際 | 2026-12-24 | 【詳細】ロシア ウクライナに軍事侵攻（12月24日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74085
+- news | NHK ニュース 国際 | 2026-12-24 | 「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳 | https://news.web.nhk/newsweb/na/nd-20261225de97250
+- news | NHK ニュース 国際 | 2026-12-25 | ロシアが日本企業幹部16人を入国禁止に 日本の制裁に対抗 | https://news.web.nhk/newsweb/na/nd-20261225de97272
+- news | NHK ニュース 国際 | 2026-12-25 | 米国防総省が新サイバー戦略 対中抑止や民間企業活用を重視 | https://news.web.nhk/newsweb/na/nd-20261225de97266
+- news | NHK ニュース 国際 | 2026-12-25 | “キリスト生誕地”でクリスマスのミサ ガザ地区の平和願う | https://news.web.nhk/newsweb/na/nd-20261225de97313
+- news | NHK ニュース 政治 | 2026-12-18 | 定数削減法案審議入りメド立たず 与野党駆け引き活発に | https://news.web.nhk/newsweb/na/nd-20261219de94115
+- news | NHK ニュース 政治 | 2026-12-18 | 政府 安保3文書決定 理解得ながら防衛力整備の考え | https://news.web.nhk/newsweb/na/nd-20261219de94110
+- news | NHK ニュース 政治 | 2026-12-18 | 政府 陸自「私的訓練」事件受け課題検証し対応策検討 | https://news.web.nhk/newsweb/na/nd-20261219de94105
+- news | NHK ニュース 政治 | 2026-12-19 | 日本と中央アジアの法相らが初会合 法の支配など維持で一致 | https://news.web.nhk/newsweb/na/nd-20261219de94294
+- news | NHK ニュース 政治 | 2026-12-19 | 福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府 | https://news.web.nhk/newsweb/na/nd-20261219de94414
+- news | NHK ニュース 政治 | 2026-12-19 | 新たな安保3文書 アメリカ国務省が声明“前向きな一歩” | https://news.web.nhk/newsweb/na/nd-20261220de94455
+- news | NHK ニュース 政治 | 2026-12-20 | 米トランプ政権“イスラエルへの武器売却計画を議会通知”報道 | https://news.web.nhk/newsweb/na/nd-20261220de94537
+- news | NHK ニュース 政治 | 2026-12-20 | 福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ | https://news.web.nhk/newsweb/na/nd-20261220de94735
+- news | NHK ニュース 政治 | 2026-12-20 | 佐賀県知事選挙 2026 出口調査の結果は | https://news.web.nhk/newsweb/na/nd-20261220de94528
+- news | NHK ニュース 政治 | 2026-12-20 | 延長国会 あさって会期末 定数削減法案めぐり与野党調整へ | https://news.web.nhk/newsweb/na/nd-20261220de94765
+- news | NHK ニュース 政治 | 2026-12-20 | 佐賀県知事選挙 2026 現職の山口祥義氏が4回目の当選 | https://news.web.nhk/newsweb/na/nd-20261220de94520
+- news | NHK ニュース 政治 | 2026-12-20 | 首相動静 2026年12月18日～20日 | https://news.web.nhk/newsweb/na/nd-20261221de94826
+- news | NHK ニュース 政治 | 2026-12-21 | “クールジャパン機構教訓に適切な運営を” 中西官房副長官 | https://news.web.nhk/newsweb/na/nd-20261221de94977
+- news | NHK ニュース 政治 | 2026-12-21 | 参院外防委 陸自事件であす質疑で合意 報告メールも提示へ | https://news.web.nhk/newsweb/na/nd-20261221de95057
+- news | NHK ニュース 政治 | 2026-12-21 | 厚労省 来年度予算案の新たな投資枠 創薬支援に815億円で調整 | https://news.web.nhk/newsweb/na/nd-20261221de95123
+- news | NHK ニュース 政治 | 2026-12-21 | 来年度予算案 過去最大の総額150兆円超で調整 | https://news.web.nhk/newsweb/na/nd-20261221de95062
+- news | NHK ニュース 政治 | 2026-12-21 | 高市首相 来年の春闘“物価上昇に負けないベースアップを” | https://news.web.nhk/newsweb/na/nd-20261221de95208
+- news | NHK ニュース 政治 | 2026-12-21 | 参議院文教科学委 関文科相パーティーめぐり22日に野党が質疑 | https://news.web.nhk/newsweb/na/nd-20261221de95176
+- news | NHK ニュース 政治 | 2026-12-21 | 小泉防衛相“陸自事件で再発防止 特別監察で責任も明らかに” | https://news.web.nhk/newsweb/na/nd-20261221de95242
+- news | NHK ニュース 政治 | 2026-12-21 | 立民 水岡代表 5人離党届提出に“野党結集に影響 極めて遺憾” | https://news.web.nhk/newsweb/na/nd-20261221de95313
+- news | NHK ニュース 政治 | 2026-12-21 | 高市首相 来年度予算案 今週閣議決定の方針明らかに | https://news.web.nhk/newsweb/na/nd-20261221de95317
+- news | NHK ニュース 政治 | 2026-12-21 | 沖縄振興予算 6年ぶりに3000億円超で調整 葉梨沖縄・北方相 | https://news.web.nhk/newsweb/na/nd-20261221de95320
+- news | NHK ニュース 政治 | 2026-12-21 | 防衛省から小泉防衛相側への“メール報告文面”明らかに | https://news.web.nhk/newsweb/na/nd-20261221de95332
+- news | NHK ニュース 政治 | 2026-12-21 | 【詳しく】福岡県議会 百条委員会 藏内前議長の証人尋問 | https://news.web.nhk/newsweb/na/nd-20261220de94722
+- news | NHK ニュース 政治 | 2026-12-21 | 定数削減法案あす審議入り合意 国会閉会後に集中審議も | https://news.web.nhk/newsweb/na/nd-20261221de94967
+- news | NHK ニュース 政治 | 2026-12-21 | 外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる | https://news.web.nhk/newsweb/na/nd-20261221de95052
+- news | NHK ニュース 政治 | 2026-12-21 | 福岡県議会 藏内前議長 証人尋問後に記者会見 | https://news.web.nhk/newsweb/na/nd-20261221de95382
+- news | NHK ニュース 政治 | 2026-12-21 | “県議会のドン”藏内前議長 福岡県議会 百条委員会で証人尋問 | https://news.web.nhk/newsweb/na/nd-20261221de95362
+- news | NHK ニュース 政治 | 2026-12-21 | 国交省「社会的割引率」引き下げ提言 公共事業実施しやすく | https://news.web.nhk/newsweb/na/nd-20261221de95388
+- news | NHK ニュース 政治 | 2026-12-21 | “首相の国会出席 本会議や予算委員会など 限定を”自民提言案 | https://news.web.nhk/newsweb/na/nd-20261221de95393
+- news | NHK ニュース 政治 | 2026-12-21 | 陸自事件で小泉防衛相対応に疑問の声 きょう国会で質疑 | https://news.web.nhk/newsweb/na/nd-20261222de95434
+- news | NHK ニュース 政治 | 2026-12-21 | 国会あす会期末 定数削減法案などで最終盤の論戦へ | https://news.web.nhk/newsweb/na/nd-20261222de95435
+- news | NHK ニュース 政治 | 2026-12-22 | 高市首相動静 2026年12月21日 | https://news.web.nhk/newsweb/na/nd-20261222de95451
+- news | NHK ニュース 政治 | 2026-12-22 | 薬価改定 品目全体の48％引き下げ調整 物価高で一部引き上げも | https://news.web.nhk/newsweb/na/nd-20261222de95458
+- news | NHK ニュース 政治 | 2026-12-22 | 高市首相 報道写真展を訪問しことし1年振り返る | https://news.web.nhk/newsweb/na/nd-20261222de95485
+- news | NHK ニュース 政治 | 2026-12-22 | 民改 野間健氏が離党届を提出 小沢氏グループの新党に参加へ | https://news.web.nhk/newsweb/na/nd-20261222de95596
+- news | NHK ニュース 政治 | 2026-12-22 | 関文科相「審議など遅らせた」陳謝 約2か月ぶりの参院文教委で | https://news.web.nhk/newsweb/na/nd-20261222de95619
+- news | NHK ニュース 政治 | 2026-12-22 | “安全保障上重要な土地・建物”取得の約3％は外国 最多は中国 | https://news.web.nhk/newsweb/na/nd-20261222de95475
+- news | NHK ニュース 政治 | 2026-12-22 | 自民総裁選 党員投票18歳以上引き下げ方針 党政治制度改革本部 | https://news.web.nhk/newsweb/na/nd-20261222de95698
+- news | NHK ニュース 政治 | 2026-12-22 | 自民 総理大臣国会出席 本会議や予算委員会など限定を 提言案 | https://news.web.nhk/newsweb/na/nd-20261222de95692
+- news | NHK ニュース 政治 | 2026-12-22 | 小沢氏ら「自由党」設立へ準備会合 党首羽田氏 幹事長は小沢氏 | https://news.web.nhk/newsweb/na/nd-20261222de95753
+- news | NHK ニュース 政治 | 2026-12-22 | 「能動的サイバー防御」法改正見据え 有識者会議が初会合開く | https://news.web.nhk/newsweb/na/nd-20261222de95780
+- news | NHK ニュース 政治 | 2026-12-22 | 日パラオ首脳会談 パラオ大統領“日本の安保３文書決定を支持" | https://news.web.nhk/newsweb/na/nd-20261222de95886
+- news | NHK ニュース 政治 | 2026-12-22 | 福岡県議会“ハワイでの海外活動でゴルフ”2議員が辞職 | https://news.web.nhk/newsweb/na/nd-20261222de95455
+- news | NHK ニュース 政治 | 2026-12-22 | 自民 鈴木幹事長 首相の政権運営評価 総裁選は“行間読んで” | https://news.web.nhk/newsweb/na/nd-20261222de95919
+- news | NHK ニュース 政治 | 2026-12-22 | 来年度予算案の編成大詰め 閣僚折衝始まる | https://news.web.nhk/newsweb/na/nd-20261222de95556
+- news | NHK ニュース 政治 | 2026-12-22 | 与野党9党協議会 街頭演説の妨害行為規制などめぐり意見交わす | https://news.web.nhk/newsweb/na/nd-20261222de95902
+- news | NHK ニュース 政治 | 2026-12-22 | 政府 インフラ輸出戦略を改定“2030年の受注額目標を50兆円に" | https://news.web.nhk/newsweb/na/nd-20261222de95756
+- news | NHK ニュース 政治 | 2026-12-22 | 高市首相 SDGs取り組み加速へ 2027年中をめどに指針改定を指示 | https://news.web.nhk/newsweb/na/nd-20261222de95684
+- news | NHK ニュース 政治 | 2026-12-22 | 小泉防衛相“無数のアザは格闘イベントによるものと受け止め” | https://news.web.nhk/newsweb/na/nd-20261222de95471
+- news | NHK ニュース 政治 | 2026-12-22 | 宝塚市議 発達特性の子めぐる協議の場で「ポンコツ」と発言か | https://news.web.nhk/newsweb/na/nd-20261222de95920
+- news | NHK ニュース 政治 | 2026-12-22 | 衆院定数削減法案 参院特別委で審議入り 与野党が論戦 | https://news.web.nhk/newsweb/na/nd-20261222de95490
+- news | NHK ニュース 政治 | 2026-12-22 | あす国会会期末 衆院議員定数削減法案 参院で審議入り | https://news.web.nhk/newsweb/na/nd-20261222de95971
+- news | NHK ニュース 政治 | 2026-12-22 | 介護報酬改定 来年度から全体で3.71％引き上げへ最終調整 | https://news.web.nhk/newsweb/na/nd-20261222de95984
+- news | NHK ニュース 政治 | 2026-12-22 | 参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整 | https://news.web.nhk/newsweb/na/nd-20261223de96015
+- news | NHK ニュース 政治 | 2026-12-22 | 国会きょう会期末 定数削減法案採決なら可決・成立の公算大 | https://news.web.nhk/newsweb/na/nd-20261223de96036
+- news | NHK ニュース 政治 | 2026-12-22 | 来年度予算案の編成大詰め きょう閣僚折衝2日目 | https://news.web.nhk/newsweb/na/nd-20261223de96040
+- news | NHK ニュース 政治 | 2026-12-23 | 高市首相動静 2026年12月22日 | https://news.web.nhk/newsweb/na/nd-20261223de96045
+- news | NHK ニュース 政治 | 2026-12-23 | ミャンマー アウン・サン・スー・チー氏対応に苦慮 日本政府 | https://news.web.nhk/newsweb/na/nd-20261222de95588
+- news | NHK ニュース 政治 | 2026-12-23 | 中国核実験に強い懸念 日本政府 水面下でアメリカに伝達 | https://news.web.nhk/newsweb/na/nd-20261222de95600
+- news | NHK ニュース 政治 | 2026-12-23 | 参院与野党6党 国会議員パーティーへの官僚出席自粛申し合わせ | https://news.web.nhk/newsweb/na/nd-20261223de96176
+- news | NHK ニュース 政治 | 2026-12-23 | 学校医などの公務災害補償改正法 参院文教委で可決 | https://news.web.nhk/newsweb/na/nd-20261223de96180
+- news | NHK ニュース 政治 | 2026-12-23 | 介護報酬改定 過去最高の“全体3.71％引き上げ”を決定 政府 | https://news.web.nhk/newsweb/na/nd-20261223de96234
+- news | NHK ニュース 政治 | 2026-12-23 | 村山元首相 中国 盧溝橋訪問 “正しい歴史認識に重要なこと” | https://news.web.nhk/newsweb/na/nd-20261222de95614
+- news | NHK ニュース 政治 | 2026-12-23 | 立民 離党届提出の小沢氏グループ参議院議員5人を除籍処分 | https://news.web.nhk/newsweb/na/nd-20261223de96250
+- news | NHK ニュース 政治 | 2026-12-23 | 会社法改正要綱案 株主提案要件1％以上に一本化 法制審の部会 | https://news.web.nhk/newsweb/na/nd-20261223de96261
+- news | NHK ニュース 政治 | 2026-12-23 | 2027年度予算案 総額151.7兆円で過去最大 税収の大幅増見込む | https://news.web.nhk/newsweb/na/nd-20261223de96196
+- news | NHK ニュース 政治 | 2026-12-23 | 民改 立民との年内結集見送り 所属は議員判断に委ねる方針確認 | https://news.web.nhk/newsweb/na/nd-20261223de96362
+- news | NHK ニュース 政治 | 2026-12-23 | 政府 ＥＶ補助 年末登録の車も対象へ | https://news.web.nhk/newsweb/na/nd-20261223de96515
+- news | NHK ニュース 政治 | 2026-12-23 | 所得に応じた支援金 来年度は最大2万7000円支給へ | https://news.web.nhk/newsweb/na/nd-20261223de96511
+- news | NHK ニュース 政治 | 2026-12-23 | ＡＩ生成選挙ポスター規制求める意見書可決 兵庫 尼崎市議会 | https://news.web.nhk/newsweb/na/nd-20261223de96484
+- news | NHK ニュース 政治 | 2026-12-23 | 高市首相 陸自死亡事件「もう少し早く報告あればよかった」 | https://news.web.nhk/newsweb/na/nd-20261223de96529
+- news | NHK ニュース 政治 | 2026-12-23 | 衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成 | https://news.web.nhk/newsweb/na/nd-20261223de96066
+- news | NHK ニュース 政治 | 2026-12-23 | 衆院議員の定数削減法 成立 戦後最大の削減に与野党は | https://news.web.nhk/newsweb/na/nd-20261223de96504
+- news | NHK ニュース 政治 | 2026-12-23 | 駐留経費日本側負担 5年1兆6000億円台で最終調整 日米両政府 | https://news.web.nhk/newsweb/na/nd-20261223de96526
+- news | NHK ニュース 政治 | 2026-12-23 | 維新 インテリジェンス機能強化で提言 組織的な情報要員養成を | https://news.web.nhk/newsweb/na/nd-20261223de96527
+- news | NHK ニュース 政治 | 2026-12-23 | 自民 旧安倍派出身議員らが会合 高市政権支えることを確認 | https://news.web.nhk/newsweb/na/nd-20261223de96533
+- news | NHK ニュース 政治 | 2026-12-23 | 参院改革協議会 合区解消や1票格差 来年の通常国会中に結論を | https://news.web.nhk/newsweb/na/nd-20261223de96534
+- news | NHK ニュース 政治 | 2026-12-23 | 臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も | https://news.web.nhk/newsweb/na/nd-20261223de96498
+- news | NHK ニュース 政治 | 2026-12-23 | 国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声” | https://news.web.nhk/newsweb/na/nd-20261224de96576
+- news | NHK ニュース 政治 | 2026-12-23 | 来年度予算案固まる 一般会計は過去最大 税収も過去最高に | https://news.web.nhk/newsweb/na/nd-20261223de96560
+- news | NHK ニュース 政治 | 2026-12-23 | フランス大統領選挙 1週間前倒しへ デモによる混乱懸念背景か | https://news.web.nhk/newsweb/na/nd-20261224de96598
+- news | NHK ニュース 政治 | 2026-12-23 | 高市首相動静 2026年12月23日 | https://news.web.nhk/newsweb/na/nd-20261224de96609
+- news | NHK ニュース 政治 | 2026-12-24 | 70歳以上の窓口負担見直し 自民 維新が工程表 協議継続へ | https://news.web.nhk/newsweb/na/nd-20261224de96713
+- news | NHK ニュース 政治 | 2026-12-24 | 自民 維新 企業・団体献金規制など検討 1月第三者委員会設置へ | https://news.web.nhk/newsweb/na/nd-20261224de96758
+- news | NHK ニュース 政治 | 2026-12-24 | 高市首相 イラク首相と経済協力確認へ 9年ぶり首脳会談調整 | https://news.web.nhk/newsweb/na/nd-20261224de96899
+- news | NHK ニュース 政治 | 2026-12-24 | 次期学習指導要領の答申を関文科相に提出 中央教育審議会 | https://news.web.nhk/newsweb/na/nd-20261224de96945
+- news | NHK ニュース 政治 | 2026-12-24 | 高市首相 普天間基地返還期日の明確化へ 日米協議開始を伝達 | https://news.web.nhk/newsweb/na/nd-20261224de96997
+- news | NHK ニュース 政治 | 2026-12-24 | 自民 小林政調会長“関文科相は疑念あれば説明尽くすべき” | https://news.web.nhk/newsweb/na/nd-20261224de97079
+- news | NHK ニュース 政治 | 2026-12-24 | 民改 小川代表 “年内に解党手続き入り” 相次ぐ離党意向受け | https://news.web.nhk/newsweb/na/nd-20261224de97066
+- news | NHK ニュース 政治 | 2026-12-24 | 消費税減税と支援金“個人消費の伸び率を押し上げ”内閣府試算 | https://news.web.nhk/newsweb/na/nd-20261224de97130
+- news | NHK ニュース 政治 | 2026-12-24 | 陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明 | https://news.web.nhk/newsweb/na/nd-20261224de97176
+- news | NHK ニュース 政治 | 2026-12-24 | 成長戦略の実行計画“5年間の官民投資想定額160兆円程度” | https://news.web.nhk/newsweb/na/nd-20261224de97134
+- news | NHK ニュース 政治 | 2026-12-24 | 長妻元厚労相ら衆院議員8人 民改を離党し立民に復党 | https://news.web.nhk/newsweb/na/nd-20261224de96747
+- news | NHK ニュース 政治 | 2026-12-24 | 高市首相 来年度予算案“強い経済と財政持続可能性を両立” | https://news.web.nhk/newsweb/na/nd-20261224de96919
+- news | NHK ニュース 政治 | 2026-12-24 | “総理大臣の国会出席限定を”自民 政治制度改革本部が提言 | https://news.web.nhk/newsweb/na/nd-20261224de97195
+- news | NHK ニュース 政治 | 2026-12-24 | 海上保安能力強化に関する方針を策定 海保予算1.6倍に 政府 | https://news.web.nhk/newsweb/na/nd-20261224de97011
+- news | NHK ニュース 政治 | 2026-12-24 | 来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度 | https://news.web.nhk/newsweb/na/nd-20261224de97225
+- news | NHK ニュース 政治 | 2026-12-24 | 関文科相めぐり 国会閉会後も与野党から発言相次ぐ | https://news.web.nhk/newsweb/na/nd-20261225de97244
+- news | NHK ニュース 政治 | 2026-12-24 | 高市首相動静 2026年12月24日 | https://news.web.nhk/newsweb/na/nd-20261225de97279
+- news | NHK ニュース 政治 | 2026-12-25 | 今年度の第2次補正予算案を閣議決定 総額14兆1055億円 | https://news.web.nhk/newsweb/na/nd-20261225de97315
+- news | NHK ニュース 科学・文化 | 2026-12-19 | 「能動的サイバー防御」法改正を見据え有識者会議で議論開始へ | https://news.web.nhk/newsweb/na/nd-20261219de94198
+- news | NHK ニュース 科学・文化 | 2026-12-19 | 福島の除染土 秋田市の国の出先機関で再生利用の工事 | https://news.web.nhk/newsweb/na/nd-20261219de94281
+- news | NHK ニュース 科学・文化 | 2026-12-20 | 福沢諭吉が家族に宛てた手紙発見 過保護で家風重視の一面も | https://news.web.nhk/newsweb/na/nd-20261220de94730
+- news | NHK ニュース 科学・文化 | 2026-12-21 | 大和証券 オンライン資産運用サービスで情報漏えい | https://news.web.nhk/newsweb/na/nd-20261221de95045
+- news | NHK ニュース 科学・文化 | 2026-12-21 | ホームセンター「カインズ」 会員情報最大175万件余り漏えいか | https://news.web.nhk/newsweb/na/nd-20261221de95048
+- news | NHK ニュース 科学・文化 | 2026-12-21 | 「マンジャロ」など薬の不適切使用 製薬会社が調査進める | https://news.web.nhk/newsweb/na/nd-20261222de95422
+- news | NHK ニュース 科学・文化 | 2026-12-21 | 日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見 | https://news.web.nhk/newsweb/na/nd-20261221de95411
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 「マイナポータル」一部サービスを停止 不正アクセス検知で | https://news.web.nhk/newsweb/na/nd-20261222de95509
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 血管炎治療薬「タブネオス」承認取り消しへ 投与後死亡報告も | https://news.web.nhk/newsweb/na/nd-20261222de95629
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 古代エジプト ラムセス2世の一族の“ひつぎ”発見 | https://news.web.nhk/newsweb/na/nd-20261222de95746
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 廃炉閣僚会議 "政策パッケージ議論開始" 廃炉工程表改訂検討へ | https://news.web.nhk/newsweb/na/nd-20261222de95456
+- news | NHK ニュース 科学・文化 | 2026-12-22 | ユナイテッドアローズ 540万人余情報漏えい クレカ番号一部も | https://news.web.nhk/newsweb/na/nd-20261222de95927
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 【動画】Pickup NEWS（12月22日） | https://news.web.nhk/newsweb/na/nd-20261221de95315
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | https://news.web.nhk/newsweb/na/nd-20261222de95967
+- news | NHK ニュース 科学・文化 | 2026-12-22 | 岩手で異なる系列の民放2社 初の経営統合へ | https://news.web.nhk/newsweb/na/nd-20261222de95960
+- news | NHK ニュース 科学・文化 | 2026-12-22 | クリスマス停戦のキーウで上演予定 新作バレエを公開 | https://news.web.nhk/newsweb/na/nd-20261223de96043
+- news | NHK ニュース 科学・文化 | 2026-12-23 | スペースXの大型宇宙船 ロケットと宇宙船の回収に初めて成功 | https://news.web.nhk/newsweb/na/nd-20261223de96050
+- news | NHK ニュース 科学・文化 | 2026-12-23 | 追悼2026 あの人が残したことば 【動画】 | https://news.web.nhk/newsweb/na/nd-20261202de85331
+- news | NHK ニュース 科学・文化 | 2026-12-23 | 東京ガス 顧客情報 約4万5000件漏えい | https://news.web.nhk/newsweb/na/nd-20261223de96457
+- news | NHK ニュース 科学・文化 | 2026-12-23 | サントリーHD サイバー攻撃で13万人余 個人情報漏えいのおそれ | https://news.web.nhk/newsweb/na/nd-20261223de96464
+- news | NHK ニュース 科学・文化 | 2026-12-23 | 信販大手ジャックス 委託先に不正アクセスで情報漏えい | https://news.web.nhk/newsweb/na/nd-20261223de96510
+- news | NHK ニュース 科学・文化 | 2026-12-23 | ケンタッキー 最大1700万人余の情報漏えいの可能性 | https://news.web.nhk/newsweb/na/nd-20261223de96521
+- news | NHK ニュース 科学・文化 | 2026-12-23 | 俳優で監督のクリント・イーストウッドさん死去 96歳 | https://news.web.nhk/newsweb/na/nd-20261223de96070
+- news | NHK ニュース 科学・文化 | 2026-12-23 | 宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る | https://news.web.nhk/newsweb/na/nd-20261224de96580
+- news | NHK ニュース 科学・文化 | 2026-12-23 | 2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」 | https://news.web.nhk/newsweb/na/nd-20261224de96581
+- news | NHK ニュース 科学・文化 | 2026-12-24 | NHK「日本賞映像祭」システムに不正アクセス 個人情報漏えい | https://news.web.nhk/newsweb/na/nd-20261224de97199
+- news | NHK ニュース 科学・文化 | 2026-12-24 | GMO 不正アクセス受けたサービス終了 利用者データ返却できず | https://news.web.nhk/newsweb/na/nd-20261224de97202
+- news | NHK ニュース 科学・文化 | 2026-12-24 | 大丸松坂屋百貨店に不正アクセス 会員のメアドなど漏えいか | https://news.web.nhk/newsweb/na/nd-20261224de97201
+- news | NHK ニュース 科学・文化 | 2026-12-24 | AIが仮想空間で「結婚式」 オープンAIが詳細な報告書公表 | https://news.web.nhk/newsweb/na/nd-20261224de97203
+- news | NHK ニュース 科学・文化 | 2026-12-24 | 脱線事故で収益目的のアプリ誘導投稿が 陸自事件でも 注意を | https://news.web.nhk/newsweb/na/nd-20261225de97260
+- news | NHK ニュース 科学・文化 | 2026-12-24 | オランダの裁判所 メタに「スマートグラス」販売禁止の判断 | https://news.web.nhk/newsweb/na/nd-20261225de97270
+- news | NHK ニュース 経済 | 2026-12-18 | 菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止 | https://news.web.nhk/newsweb/na/nd-20261218de94095
+- news | NHK ニュース 経済 | 2026-12-18 | 日銀 ことし3回目の利上げ 今後の利上げは難しい判断 | https://news.web.nhk/newsweb/na/nd-20261218de94093
+- news | NHK ニュース 経済 | 2026-12-19 | 「ドン・キホーテ」など展開の会社 顧客74万件余の情報漏えい | https://news.web.nhk/newsweb/na/nd-20261219de94293
+- news | NHK ニュース 経済 | 2026-12-19 | 「トーハン」書籍通販サイト 会員約300万人の情報漏えい可能性 | https://news.web.nhk/newsweb/na/nd-20261219de94297
+- news | NHK ニュース 経済 | 2026-12-20 | 来年の年賀状受け付け 全国一斉に始まる | https://news.web.nhk/newsweb/na/nd-20261220de94527
+- news | NHK ニュース 経済 | 2026-12-20 | 関西経済界の代表団が2年ぶり訪中 日中関係改善の糸口探れるか | https://news.web.nhk/newsweb/na/nd-20261220de94532
+- news | NHK ニュース 経済 | 2026-12-20 | 南米とのEPA交渉 実質的な協議に入れない状況続く | https://news.web.nhk/newsweb/na/nd-20261220de94754
+- news | NHK ニュース 経済 | 2026-12-20 | 「新しい戦い方」対応へ 防衛大手がスタートアップと協業も | https://news.web.nhk/newsweb/na/nd-20261220de94721
+- news | NHK ニュース 経済 | 2026-12-21 | 11月の首都圏中古マンション価格 2年7か月ぶり下落 | https://news.web.nhk/newsweb/na/nd-20261221de94851
+- news | NHK ニュース 経済 | 2026-12-21 | アメリカ議会上院 半導体輸出規制強化の法案可決 | https://news.web.nhk/newsweb/na/nd-20261221de94907
+- news | NHK ニュース 経済 | 2026-12-21 | ノジマ 不正アクセスで最大1800万件余りの会員情報漏えい | https://news.web.nhk/newsweb/na/nd-20261221de94982
+- news | NHK ニュース 経済 | 2026-12-21 | 米商務省 AI関連日本企業3社などを輸出規制対象に追加 | https://news.web.nhk/newsweb/na/nd-20261219de94380
+- news | NHK ニュース 経済 | 2026-12-21 | 株価値上がり 半導体や輸出関連の銘柄に買い注文広がる | https://news.web.nhk/newsweb/na/nd-20261221de94942
+- news | NHK ニュース 経済 | 2026-12-21 | きょうのおはBiz 12月21日(月) 日銀 植田総裁発言を読み解く | https://news.web.nhk/newsweb/na/nd-20261221de94839
+- news | NHK ニュース 経済 | 2026-12-21 | 2026年 どんな年だった？何が注目された？ | https://news.web.nhk/newsweb/na/nd-20261216de92363
+- news | NHK ニュース 経済 | 2026-12-21 | 損害保険ジャパン 外部委託不正アクセス 最大約2700万件漏えい | https://news.web.nhk/newsweb/na/nd-20261221de95203
+- news | NHK ニュース 経済 | 2026-12-21 | 円相場 値下がり 日米の金利差意識で | https://news.web.nhk/newsweb/na/nd-20261221de95293
+- news | NHK ニュース 経済 | 2026-12-21 | 12月の月例経済報告「総じてみれば緩やかに回復」維持 | https://news.web.nhk/newsweb/na/nd-20261221de95305
+- news | NHK ニュース 経済 | 2026-12-21 | 政府 「パワーGX戦略」を決定 原子力や再エネ活用強化へ | https://news.web.nhk/newsweb/na/nd-20261221de95316
+- news | NHK ニュース 経済 | 2026-12-21 | ファンケル再び不正アクセス 個人情報67万人余 漏えいおそれ | https://news.web.nhk/newsweb/na/nd-20261221de95302
+- news | NHK ニュース 経済 | 2026-12-21 | オリエンタルランドなど 個人情報最大約40万件漏えい可能性 | https://news.web.nhk/newsweb/na/nd-20261221de95330
+- news | NHK ニュース 経済 | 2026-12-21 | 三井住友信託銀行 確定拠出年金の加入者情報漏えいの可能性 | https://news.web.nhk/newsweb/na/nd-20261221de95327
+- news | NHK ニュース 経済 | 2026-12-21 | 三井住友銀行 古いスマホOSの場合サービス停止 銀行アプリで | https://news.web.nhk/newsweb/na/nd-20261221de95322
+- news | NHK ニュース 経済 | 2026-12-21 | JR東日本のECサイト 不正アクセス 最大約15万人会員情報漏えい | https://news.web.nhk/newsweb/na/nd-20261221de95314
+- news | NHK ニュース 経済 | 2026-12-21 | 関西財界代表団 北京で中国副首相と会談 | https://news.web.nhk/newsweb/na/nd-20261221de95055
+- news | NHK ニュース 経済 | 2026-12-21 | 「短時間でも働ける」正社員制度をすかいらーくHDが導入へ | https://news.web.nhk/newsweb/na/nd-20261221de95364
+- news | NHK ニュース 経済 | 2026-12-21 | 関西財界代表団 中国副首相と会談 輸出規制強化の緩和求める | https://news.web.nhk/newsweb/na/nd-20261222de95428
+- news | NHK ニュース 経済 | 2026-12-21 | EU EV優遇措置年内合意見送り 導入の場合日本車に影響も | https://news.web.nhk/newsweb/na/nd-20261222de95425
+- news | NHK ニュース 経済 | 2026-12-21 | 脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ | https://news.web.nhk/newsweb/na/nd-20261221de95396
+- news | NHK ニュース 経済 | 2026-12-21 | 大和証券 地銀提携で地方の貯蓄から投資の動きをサポート | https://news.web.nhk/newsweb/na/nd-20261221de95367
+- news | NHK ニュース 経済 | 2026-12-21 | 2026年度の名目GDP 初の700兆円突破の見通し | https://news.web.nhk/newsweb/na/nd-20261221de95384
+- news | NHK ニュース 経済 | 2026-12-21 | 独フォルクスワーゲン労働組合1月にストライキへ 交渉は継続 | https://news.web.nhk/newsweb/na/nd-20261222de95444
+- news | NHK ニュース 経済 | 2026-12-22 | きょうのおはBiz 12月22日(火) 今年度の名目GDP 700兆円突破へ | https://news.web.nhk/newsweb/na/nd-20261222de95467
+- news | NHK ニュース 経済 | 2026-12-22 | ココスジャパン テイクアウト利用者の情報 約114万件漏えいか | https://news.web.nhk/newsweb/na/nd-20261222de95691
+- news | NHK ニュース 経済 | 2026-12-22 | 日経平均株価 値下がり 半導体関連銘柄を中心に売り注文 | https://news.web.nhk/newsweb/na/nd-20261222de95567
+- news | NHK ニュース 経済 | 2026-12-22 | アメリカ議会 中国などへの半導体輸出 規制強化の法案可決 | https://news.web.nhk/newsweb/na/nd-20261222de95507
+- news | NHK ニュース 経済 | 2026-12-22 | 円相場 小幅な値動き 為替介入への警戒感あり慎重な取り引き | https://news.web.nhk/newsweb/na/nd-20261222de95887
+- news | NHK ニュース 経済 | 2026-12-22 | イオン九州 熊本地震で約50億円の特別損失を計上 | https://news.web.nhk/newsweb/na/nd-20261222de95934
+- news | NHK ニュース 経済 | 2026-12-22 | 平日の通勤コロナ禍前と同水準に 「出社回帰が進む」 | https://news.web.nhk/newsweb/na/nd-20261222de96010
+- news | NHK ニュース 経済 | 2026-12-22 | メガバンクが預金獲得へ中小企業向け金融サービスを強化 | https://news.web.nhk/newsweb/na/nd-20261223de96014
+- news | NHK ニュース 経済 | 2026-12-22 | 「その写真AIが生成？」制作過程など判定するサービス相次ぐ | https://news.web.nhk/newsweb/na/nd-20261223de96013
+- news | NHK ニュース 経済 | 2026-12-22 | ナスダック株価指数下落 半導体規制やエヌビディア格下げで | https://news.web.nhk/newsweb/na/nd-20261223de96041
+- news | NHK ニュース 経済 | 2026-12-23 | 【きょうのおはBiz 12月23日(水)】“缶”で勝負! 日本酒新戦略 | https://news.web.nhk/newsweb/na/nd-20261223de96063
+- news | NHK ニュース 経済 | 2026-12-23 | 10月日銀会合の議事要旨 “物価2％安定の観点重要”の意見 | https://news.web.nhk/newsweb/na/nd-20261223de96184
+- news | NHK ニュース 経済 | 2026-12-23 | トヨタ 2027年の世界生産 1000万台の計画 HVは過去最高に | https://news.web.nhk/newsweb/na/nd-20261223de96256
+- news | NHK ニュース 経済 | 2026-12-23 | 株価 値下がり 半導体関連銘柄を中心に売り注文 | https://news.web.nhk/newsweb/na/nd-20261223de96158
+- news | NHK ニュース 経済 | 2026-12-23 | 楽天証券情報漏えい問題 顧客5人が賠償求め東京地裁に集団提訴 | https://news.web.nhk/newsweb/na/nd-20261223de96295
+- news | NHK ニュース 経済 | 2026-12-23 | イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か | https://news.web.nhk/newsweb/na/nd-20261223de96294
+- news | NHK ニュース 経済 | 2026-12-23 | 円相場 小幅な値動き 23日夜の米経済指標公表で様子見 | https://news.web.nhk/newsweb/na/nd-20261223de96430
+- news | NHK ニュース 経済 | 2026-12-23 | 中国 ガリウムの無許可輸出で日系2社に罰金125億円 | https://news.web.nhk/newsweb/na/nd-20261223de96409
+- news | NHK ニュース 経済 | 2026-12-23 | みずほFG 企業に買収資金を融資する専門のファンドを設立へ | https://news.web.nhk/newsweb/na/nd-20261223de96509
+- news | NHK ニュース 経済 | 2026-12-23 | 基金の見直し 来年度は約3.5兆円を国庫返納へ | https://news.web.nhk/newsweb/na/nd-20261223de96512
+- news | NHK ニュース 経済 | 2026-12-23 | 第2次補正予算案の概要判明 ガソリン価格支援やサイバー対策 | https://news.web.nhk/newsweb/na/nd-20261223de96518
+- news | NHK ニュース 経済 | 2026-12-23 | 来年度経済成長率 実質+1.4％程度の見通し 消費税減税効果など | https://news.web.nhk/newsweb/na/nd-20261223de96516
+- news | NHK ニュース 経済 | 2026-12-23 | 今年度の国の税収 94兆1000億円程度に | https://news.web.nhk/newsweb/na/nd-20261224de96571
+- news | NHK ニュース 経済 | 2026-12-23 | トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点 | https://news.web.nhk/newsweb/na/nd-20261223de96477
+- news | NHK ニュース 経済 | 2026-12-23 | NYダウ平均株価5万ドル台に 中東への懸念後退や米中休戦延長で | https://news.web.nhk/newsweb/na/nd-20261224de96601
+- news | NHK ニュース 経済 | 2026-12-24 | 全国の競輪が中止 不正アクセスで個人情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261224de96621
+- news | NHK ニュース 経済 | 2026-12-24 | パソコン専門店 不正アクセスで727万人余の情報漏えい可能性 | https://news.web.nhk/newsweb/na/nd-20261224de96744
+- news | NHK ニュース 経済 | 2026-12-24 | カシオ計算機 不正アクセスで個人情報135万件余漏えいか | https://news.web.nhk/newsweb/na/nd-20261224de96763
+- news | NHK ニュース 経済 | 2026-12-24 | 日本旅行の子会社 パスポート番号など約2万人情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261224de96746
+- news | NHK ニュース 経済 | 2026-12-24 | ANA子会社 約2万4800人の個人情報漏えい パスポート番号も | https://news.web.nhk/newsweb/na/nd-20261224de96830
+- news | NHK ニュース 経済 | 2026-12-24 | ホルムズ海峡通過の船 軍事作戦開始前の水準に戻らず | https://news.web.nhk/newsweb/na/nd-20261224de96630
+- news | NHK ニュース 経済 | 2026-12-24 | パソコン買取「じゃんぱら」約78万件の個人情報漏えい | https://news.web.nhk/newsweb/na/nd-20261224de96857
+- news | NHK ニュース 経済 | 2026-12-24 | 日銀植田総裁 利上げ検討にAI動向が重要な要素 | https://news.web.nhk/newsweb/na/nd-20261224de96851
+- news | NHK ニュース 経済 | 2026-12-24 | きょうのおはBiz 12/24(木) 来年度予算案 一般会計は過去最大 | https://news.web.nhk/newsweb/na/nd-20261224de96627
+- news | NHK ニュース 経済 | 2026-12-24 | ゆうちょ銀行 全国100以上の信用金庫とATMの利用で提携へ | https://news.web.nhk/newsweb/na/nd-20261224de96835
+- news | NHK ニュース 経済 | 2026-12-24 | 電子チケット販売サービスでメールアドレス1039万件余流出 | https://news.web.nhk/newsweb/na/nd-20261224de96882
+- news | NHK ニュース 経済 | 2026-12-24 | 株価値上がり 米中貿易摩擦「休戦」期限延長も緊張緩和期待 | https://news.web.nhk/newsweb/na/nd-20261224de96718
+- news | NHK ニュース 経済 | 2026-12-24 | 総務省 NTTドコモに行政指導 先月起きた3度の障害で | https://news.web.nhk/newsweb/na/nd-20261224de97039
+- news | NHK ニュース 経済 | 2026-12-24 | イオン 爆発事故調査委員会が見解公表 経産省報告に異論なし | https://news.web.nhk/newsweb/na/nd-20261224de96990
+- news | NHK ニュース 経済 | 2026-12-24 | 中部電力PG 電柱への電線設置で申請漏れ 静岡の468か所で | https://news.web.nhk/newsweb/na/nd-20261224de97112
+- news | NHK ニュース 経済 | 2026-12-24 | 日産 ホンダから資本提携の打診受ける トヨタも提携打診 | https://news.web.nhk/newsweb/na/nd-20261224de96761
+- news | NHK ニュース 経済 | 2026-12-24 | 【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧 | https://news.web.nhk/newsweb/na/nd-20261203de85590
+- news | NHK ニュース 経済 | 2026-12-24 | 麻生コンクリート工業 不正生コンはマンションの主要構造にも | https://news.web.nhk/newsweb/na/nd-20261224de97205
+- news | NHK ニュース 経済 | 2026-12-24 | アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か | https://news.web.nhk/newsweb/na/nd-20261224de97213
+- news | NHK ニュース 経済 | 2026-12-24 | 物価高の中のクリスマス プレゼントに割安な中古品選ぶ動きも | https://news.web.nhk/newsweb/na/nd-20261224de97175
+- news | NHK ニュース 経済 | 2026-12-24 | 麻生コンクリート工業“複数従業員が不正行為認識”と回答 | https://news.web.nhk/newsweb/na/nd-20261224de97232
+- news | NHK ニュース 経済 | 2026-12-24 | 生命保険業界で賃上げ方針相次ぐ 6％超の引き上げも | https://news.web.nhk/newsweb/na/nd-20261224de97220
+- news | NHK ニュース 経済 | 2026-12-24 | 日産 トヨタとホンダから提携打診 ルノーの姿勢も焦点 | https://news.web.nhk/newsweb/na/nd-20261225de97245
+- news | NHK ニュース 経済 | 2026-12-24 | 11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る | https://news.web.nhk/newsweb/na/nd-20261224de97166
+- news | NHK ニュース 経済 | 2026-12-25 | 東京23区 12月の消費者物価指数 前年同月比3.1％上昇 | https://news.web.nhk/newsweb/na/nd-20261225de97285
 - news | Nikkei Asia |  | Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up | https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up
 - news | Nikkei Asia |  | Mizuho Securities to expand access for US-listed stocks in Japan | https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan
 - news | Nikkei Asia |  | Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China | https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china
@@ -39,5 +337,290 @@
 - news | Nikkei Asia |  | More workers, fewer good jobs: Prabowo's Indonesian prosperity eclipse | https://asia.nikkei.com/spotlight/policy-asia/more-workers-fewer-good-jobs-prabowo-s-indonesian-prosperity-eclipse
 - news | Nikkei Asia |  | Japan's oil stockpiling deals are a building block for Asia energy security | https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security
 - news | Nikkei Asia |  | Japan's car part imports jump 70% in 5 years as automakers turn to China | https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china
+- news | Nikkei Asia |  | Vietnam to move Hanoi stocks to Ho Chi Minh City exchange | https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange
+- news | Nikkei Asia |  | Visual investigation: How location data is siphoned in Japan | https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan
+- news | Nikkei Asia |  | Maldives president pushes to revive South Asian economic bloc | https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc
+- news | Nikkei Asia |  | Through the Lens: The Year in Asia, July to December | https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-july-to-december2
+- news | Nikkei Asia |  | Japan's ANA seeks domestic flight profit boost with regional airline buyout | https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout
+- news | Nikkei Asia |  | AI anxiety adds edge to South Korean student protests against judge impeachment | https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korean-student-protests-against-judge-impeachment
 - news | The Japan Times | 2026-12-24 | Recovery work continues after train derailment in Tokyo | https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/
 - news | The Japan Times | 2026-12-24 | Toyota car sales fall for tenth month as China slump worsens | https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/
+- news | The Japan Times | 2026-12-24 | The brief, bright promise of Taisho Japan | https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/
+- news | The Japan Times | 2026-12-25 | Ukraine and Russia trade blame over violations as Christmas truce begins | https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/
+- news | The Japan Times | 2026-12-25 | Bethlehem celebrates Christmas with hopes for brighter postwar future | https://www.japantimes.co.jp/news/2026/12/25/world/bethlehem-christmas-postwar-future/
+- news | The Japan Times | 2026-12-25 | Trump says Rubio speaking to Cuba, describes country as in ‘a very weakened state’ | https://www.japantimes.co.jp/news/2026/12/25/world/trump-cuba-weakened-state/
+- news | The Japan Times | 2026-12-25 | Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation | https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/
+- news | The Japan Times | 2026-12-25 | LeBron James divests in youth league to preserve relationship with Nike | https://www.japantimes.co.jp/sports/2026/12/25/basketball/nba/lebron-james-nike-deal/
+- news | The Japan Times | 2026-12-25 | Liverpool coach Andoni Iraola searching for more consistency in first season | https://www.japantimes.co.jp/sports/2026/12/25/soccer/liverpool-adoni-iraola-consistency/
+- news | The Japan Times | 2026-12-25 | Record 1,432 cases of elderly abuse logged at care facilities | https://www.japantimes.co.jp/news/2026/12/25/japan/society/elderly-abuse-cases-record-care-facilities/
+- news | The Japan Times | 2026-12-25 | Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco | https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/
+- news | The Japan Times | 2026-12-25 | Russia bars 16 executives of Japanese companies over Ukraine support | https://www.japantimes.co.jp/news/2026/12/25/japan/russia-entry-bans-japanese-executives/
+- news | The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
+- news | The Japan Times | 2026-12-25 | Lost for words? Not in Japan’s AI age, you’re not. | https://www.japantimes.co.jp/life/2026/12/25/language/japanese-ai-vocabulary-buzzwords/
+- news | The Japan Times | 2026-12-25 | Hiroshima Mayor Kazumi Matsui will not seek fifth term | https://www.japantimes.co.jp/news/2026/12/25/japan/politics/hiroshima-mayor-matsui-forgo-fifth-term/
+- news | The Japan Times | 2026-12-25 | From hot spring mist to yoga, Tokyo offices are mixing wellness with work | https://www.japantimes.co.jp/business/2026/12/25/companies/tokyo-office-wellness/
+- news | 共同通信 | 2026-12-24 | NY円、161円90銭～162円00銭 | https://news.jp/i/1508829446013878549
+- news | 共同通信 | 2026-12-24 | NY円、162円近辺 | https://news.jp/i/1508831210636427898
+- news | 共同通信 | 2026-12-24 | NY株、続伸して始まる | https://news.jp/i/1508845047847649466
+- news | 共同通信 | 2026-12-24 | NY株、続伸して始まる | https://news.jp/i/1508846305779958116
+- news | 共同通信 | 2026-12-24 | 歌会始の入選者決まる 皇居で来年1月19日開催 | https://news.jp/i/1508847440505602271
+- news | 共同通信 | 2026-12-24 | 自治体のAI人材支援 NTT東日本社長 | https://news.jp/i/1508847470693646429
+- news | 共同通信 | 2026-12-24 | ＜あのころ＞馬インフルで開催中止 55年前の12月25日 | https://news.jp/i/1508847702542025503
+- news | 共同通信 | 2026-12-24 | 規制緩和「なぜ」反対表明 まつりさん死去11年で母 | https://news.jp/i/1508849074656183050
+- news | 共同通信 | 2026-12-24 | 付き添い泊「毎日」過半数 小児がん患者家族重い負担 | https://news.jp/i/1508851338262839493
+- news | 共同通信 | 2026-12-24 | 特別監察、防衛相が積極的に情報得ずと指摘 | https://news.jp/i/1508860777045050301
+- news | 共同通信 | 2026-12-24 | 防衛省内部部局と陸自の報告に問題 | https://news.jp/i/1508862034009506185
+- news | 共同通信 | 2026-12-24 | プーチン氏、一時停戦は「おおむね順守」 | https://news.jp/i/1508892740204052553
+- news | 共同通信 | 2026-12-24 | 為替相場 25日（日本時間12時） | https://news.jp/i/1508892749582352980
+- news | 共同通信 | 2026-12-24 | NY株続伸、432ドル高 | https://news.jp/i/1508900288037323085
+- news | 共同通信 | 2026-12-24 | トランプ氏、半導体規制法案に近く署名か | https://news.jp/i/1508900917698789949
+- news | 共同通信 | 2026-12-24 | NY株続伸、432ドル高 米中摩擦緩和期待で全面高 | https://news.jp/i/1508906705137156972
+- news | 共同通信 | 2026-12-24 | ぷちリカちゃん、一緒にお出かけ写真アップ ポーチやバッグで持ち歩き【経済トレンド／ヒットのヒント】 | https://news.jp/i/1508922936936841217
+- news | 共同通信 | 2026-12-24 | ウクライナのエネ供給支援 日本40億円供与 | https://news.jp/i/1508924951892083022
+- news | 共同通信 | 2026-12-24 | 停戦中のイブ、平和祈る ロシア大統領「おおむね順守」 | https://news.jp/i/1508925577608495841
+- news | 共同通信 | 2026-12-24 | 日本企業幹部ら16人を入国禁止とロ外務省 | https://news.jp/i/1508929855182308242
+- news | 共同通信 | 2026-12-24 | 半導体法案に近く署名か トランプ氏、対中規制強化 | https://news.jp/i/1508929982320198046
+- news | 共同通信 | 2026-12-24 | スプレー噴射かばん強奪か 名古屋の路上で男女被害 | https://news.jp/i/1508931617081639047
+- news | 共同通信 | 2026-12-24 | 捜査本部に電話、関与否定 栃木強殺事件主導役の男 | https://news.jp/i/1508934387457704235
+- news | 共同通信 | 2026-12-24 | 中国、小惑星の試料採取 宇宙強国へ日米追い上げ | https://news.jp/i/1508936148440514823
+- news | 共同通信 | 2026-12-24 | メガスピード起訴へ シンガポール、収益移転罪 | https://news.jp/i/1508939418250117728
+- news | 共同通信 | 2026-12-24 | 米軍、今年もサンタ追跡「作戦」 Xマス恒例、専用サイトを開設 | https://news.jp/i/1508942061920501954
+- news | 共同通信 | 2026-12-24 | ロシア、日本企業幹部入国禁止 無人機開発社長ら16人 | https://news.jp/i/1508945838501347421
+- news | 共同通信 | 2026-12-24 | NY原油続落、終値80ドル台 中東情勢への警戒感後退 | https://news.jp/i/1508946340879663492
+- news | 共同通信 | 2026-12-24 | 脱線車両の撤去進む 京成、26日までに再開へ | https://news.jp/i/1508947722629759963
+- news | 共同通信 | 2026-12-24 | NY株式 24日終値 | https://news.jp/i/1508949484024971898
+- news | 共同通信 | 2026-12-24 | 特別監察、初期報告説明へ 防衛相の姿勢に問題点 | https://news.jp/i/1508950627374350436
+- news | 共同通信 | 2026-12-24 | インドネシアに近く移送か トルコ準備、ロシア製ミサイル | https://news.jp/i/1508951624314405610
+- news | 共同通信 | 2026-12-24 | 北―西日本、大雪警戒を 日本海側、交通障害恐れ | https://news.jp/i/1508951750672548848
+- news | 共同通信 | 2026-12-24 | 26日の天気（東日本） | https://news.jp/i/1508953041066951599
+- news | 共同通信 | 2026-12-24 | 26日の天気（西日本） | https://news.jp/i/1508953051313357649
+- news | 共同通信 | 2026-12-24 | 在日米軍司令部、横田から厚木に移転検討 | https://news.jp/i/1508958794617094402
+- news | 共同通信 | 2026-12-24 | 結婚式企画AIの実験を再開 米オープンAI、条件厳格に | https://news.jp/i/1508960937323151997
+- news | 共同通信 | 2026-12-24 | 米、キューバ介入策検討 ルビオ氏ら軍事行動慎重か | https://news.jp/i/1508961943761863287
+- news | 共同通信 | 2026-12-24 | 米メタ社の眼鏡型端末を販売禁止 オランダの裁判所、無断録画恐れ | https://news.jp/i/1508963831789486417
+- news | 共同通信 | 2026-12-24 | NY円、161円95銭～162円05銭 | https://news.jp/i/1508965465283756961
+- news | 共同通信 | 2026-12-24 | 在日米軍司令部の移転検討 横田から厚木へ、機能強化 | https://news.jp/i/1508965474830074707
+- news | 共同通信 | 2026-12-24 | NY円、162円近辺 | https://news.jp/i/1508968609721221211
+- news | 共同通信 | 2026-12-24 | 東京で震度3 震源地は神奈川県東部 | https://news.jp/i/1508974903155621913
+- news | 共同通信 | 2026-12-24 | 11月の有効求人倍率1.20倍 | https://news.jp/i/1508976662849929959
+- news | 共同通信 | 2026-12-24 | 教皇、聖夜のミサで祈り Xマスの平和育つように | https://news.jp/i/1508977391924773819
+- news | 共同通信 | 2026-12-24 | 11月の完全失業率は2.5％ | https://news.jp/i/1508978057668608796
+- news | 共同通信 | 2026-12-24 | 12月の東京物価3.1％上昇 | https://news.jp/i/1508979309498040431
+- news | 共同通信 | 2026-12-24 | コンゴで洪水115人死亡 首都、5600世帯被災 | https://news.jp/i/1508980952586797172
+- news | 共同通信 | 2026-12-24 | シリア首都で爆発3人死亡 タクシー、負傷者も | https://news.jp/i/1508980957823157014
+- news | 共同通信 | 2026-12-24 | 求人倍率1.20倍に上昇 11月、失業率は2.5％ | https://news.jp/i/1508982329176261366
+- news | 共同通信 | 2026-12-24 | 12月東京物価3.1％上昇 1年6か月ぶり高水準 | https://news.jp/i/1508982954001907885
+- news | 共同通信 | 2026-12-25 | 日米外相、1月中旬会談へ | https://news.jp/i/1508983081191735708
+- news | 共同通信 | 2026-12-25 | 東証、反落して始まる | https://news.jp/i/1508983839451890606
+- news | 共同通信 | 2026-12-25 | キリスト生誕地の教会で恒例ミサ 情勢不安のベツレヘム | https://news.jp/i/1508984345149752308
+- news | 共同通信 | 2026-12-25 | 東証、一時上昇に転じる | https://news.jp/i/1508984849782833912
+- news | 共同通信 | 2026-12-25 | 日米外相、1月中旬会談へ 安保3文書説明、同盟強化 | https://news.jp/i/1508985473758724329
+- news | 共同通信 | 2026-12-25 | 東京株式 25日午前終値 | https://news.jp/i/1508987360300449997
+- news | 共同通信 | 2026-12-25 | 政府予算案151兆円、閣議決定 27年度、過去最大の膨張 | https://news.jp/i/1508989034611934198
+- news | 共同通信 | 2026-12-25 | 27年度政府予算案を閣議決定 | https://news.jp/i/1508989043916980717
+- news | 共同通信 | 2026-12-25 | 防衛費急増、過去最大13兆円超 海外製AI、27年度に導入 | https://news.jp/i/1508989250916467304
+- news | 共同通信 | 2026-12-25 | 東証、78円安 | https://news.jp/i/1508989373086924955
+- news | 共同通信 | 2026-12-25 | 公立中の部活動改革に148億円 予算案、職場の運動機会確保支援 | https://news.jp/i/1508989411264152289
+- news | 共同通信 | 2026-12-25 | ガザXマス教会行事は中断 イスラエル軍が退避通告 | https://news.jp/i/1508991028517077983
+- news | 共同通信 | 2026-12-25 | イラク被害、1千億円超 相次ぐ石油タンカー攻撃で | https://news.jp/i/1508993274714735534
+- news | 共同通信 | 2026-12-25 | 陸上、丸山優真と高橋渚が結婚 男子十種競技と女子走り高跳び | https://news.jp/i/1508996062553457470
+- news | 共同通信 | 2026-12-25 | 新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除 | https://news.jp/i/1508999188468695844
+- news | 共同通信 | 2026-12-25 | 悪質手口、早期に注意喚起 消費者庁がAI活用 | https://news.jp/i/1508999566363902286
+- news | 共同通信 | 2026-12-25 | 王者昼田瑞希、TKO勝ちでV8 ボクシング女子スーパーフライ級 | https://news.jp/i/1509001831043481737
+- news | 共同通信 | 2026-12-25 | 東証、78円安 午前9時15分現在 | https://news.jp/i/1509003468011503852
+- news | 共同通信 | 2026-12-25 | 楽天モバイル元部長、98億円詐取を否認 | https://news.jp/i/1509005230027588305
+- news | 共同通信 | 2026-12-25 | 98億円詐取事件、無罪を主張 楽天モバイル元部長の男、初公判 | https://news.jp/i/1509006376412922338
+- news | 共同通信 | 2026-12-25 | 米軍駐留経費負担、1.6兆円で合意と外相 | https://news.jp/i/1509006386247992196
+- news | 共同通信 | 2026-12-25 | チューリッヒ生命、最大150万件情報流出 | https://news.jp/i/1509006653275701657
+- news | 共同通信 | 2026-12-25 | 東京円、161円台後半 | https://news.jp/i/1509007903024857537
+- news | 共同通信 | 2026-12-25 | ファストリが初任給40万円に引き上げ | https://news.jp/i/1509008437018656819
+- news | 共同通信 | 2026-12-25 | NHK紅白歌合戦、大トリはミセス | https://news.jp/i/1509008502122971945
+- news | 共同通信 | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
+- news | 共同通信 | 2026-12-25 | 田口麗斗投手がマイナー契約 レンジャーズと、ヤクルト戦力外 | https://news.jp/i/1509010856953742007
+- news | 共同通信 | 2026-12-25 | ファストリ初任給40万円 リーダー候補、来年3月 | https://news.jp/i/1509011521626194226
+- news | 共同通信 | 2026-12-25 | チューリッヒ生命、情報流出 最大150万件 | https://news.jp/i/1509012163996451141
+- news | 共同通信 | 2026-12-25 | 再発防止の徹底が重要と官房長官 | https://news.jp/i/1509012400372433854
+- news | 共同通信 | 2026-12-25 | 福岡百条委、栗原衆院議員を証人尋問 | https://news.jp/i/1509015437486637095
+- news | 共同通信 | 2026-12-25 | 政府、税収の地方配分拡大決定 中小企業優遇は削減 | https://news.jp/i/1509016804644602520
+- news | 共同通信 | 2026-12-25 | NHK紅白、大トリはミセス 紅組の最後はMISIA | https://news.jp/i/1509017936455500516
+- news | 共同通信 | 2026-12-25 | 栗原衆院議員、ポスト巡る金銭授受否定 | https://news.jp/i/1509017945867239965
+- news | 共同通信 | 2026-12-25 | フラット35金利引き下げ最大1.5％に | https://news.jp/i/1509018065981587741
+- news | 共同通信 | 2026-12-25 | 金利引き下げ最大1.5％ フラット35、当初5年 | https://news.jp/i/1509019709419389117
+- news | 共同通信 | 2026-12-25 | 国の家計調査で不正、架空の調査票2世帯分 | https://news.jp/i/1509021037768737034
+- news | 共同通信 | 2026-12-25 | 法相「死因検討が不十分」 入管収容訴訟、控訴を説明 | https://news.jp/i/1509021713106354762
+- news | 共同通信 | 2026-12-25 | 東証、午前終値299円安 | https://news.jp/i/1509022593675772682
+- news | 共同通信 | 2026-12-25 | 総務省の家計調査で不正 架空調査票2世帯分作成 | https://news.jp/i/1509022629707350621
+- news | 共同通信 | 2026-12-25 | 栗原衆院議員、疑惑を否定 福岡百条委、金銭授受 | https://news.jp/i/1509023614229037878
+- news | 共同通信 | 2026-12-25 | 来年は「おメェでたい1年に」 通天閣恒例、干支の引き継ぎ式 | https://news.jp/i/1509023739701740236
+- news | 共同通信 | 2026-12-25 | 減税10兆円財源明示考えていないと財務相 | https://news.jp/i/1509024079620751625
+- news | 共同通信 | 2026-12-25 | 東証午前終値、6万0316円 米半導体株安が波及 | https://news.jp/i/1509025359282095033
+- news | 共同通信 | 2026-12-25 | 陰謀論系起用ページ更新へ 官房長官、最終準備中 | https://news.jp/i/1509026618964771345
+- news | 共同通信 | 2026-12-25 | 日本版DBSシステム再開発に57億円 | https://news.jp/i/1509027376350003383
+- news | 共同通信 | 2026-12-25 | セカンドストリートでクレカ情報流出 | https://news.jp/i/1509027628242616882
+- news | 共同通信 | 2026-12-25 | 中部電社長、役員人事で午後に臨時記者会見 | https://news.jp/i/1509027748979672060
+- news | 共同通信 | 2026-12-25 | 栗原衆院議員、海外視察不正支出「知らず」 | https://news.jp/i/1509028012500025990
+- official | 出入国在留管理庁 via Google News | 2021-08-19 | 幹部一覧 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMia0FVX3lxTE5sUXVzMjJMdXV2N2dqSjZ3UlBoX0hrcGE2QmFia3FZLWhEbjltUUhMLW5ISVVMZ0RYUTNueWxxd1loU3I4eWRQX2ZlTVNCOVpjLWYwaGtVMDkyZm1uQWhkMkNQbjY1LTNQbEZZ?oc=5
+- official | 出入国在留管理庁 via Google News | 2022-02-04 | 東京(とうきょう)出入国(しゅつにゅうこく)在留(ざいりゅう)管理局(かんりきょく) - 法務省 | https://news.google.com/rss/articles/CBMickFVX3lxTE93a2RjOUhqckstY1g5UDJtYjZwUUNuNmZPeElJRnFLYkUxMFZkVmFYZkljUEtPTzdpM0FXZ3JlS25VRTliNzFtMHh1Y2dXNl92WmtRSFhBeFJ1cGhxcG5OcTRVU0VseWJ3OFBiQnZVZEs5dw?oc=5
+- official | 出入国在留管理庁 via Google News | 2024-03-03 | ウクライナ避難民に関する情報/Українцям, які проживають в Японії. Інформація розміщена тут. | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiY0FVX3lxTE12cG9XblF4ZlRuRE9tMFhUeXFVZl9maFZPWFQ0Q0JYQ0RfczcwSHRqYWlzMUM5bVQtOHdYUlBlQkdXcGMwNTJ0Zi16a2N4b210NEZQZkhKd3VwSXdzNWQzdHdDSQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2024-03-03 | 東京出入国在留管理局 - 法務省 | https://news.google.com/rss/articles/CBMibkFVX3lxTE1YYVpNQ090MUFuV2tYaXFmbURpN3BBakNTR24tZWpaM3hPN0VZSkdyT3F5SHcwTXRsNU81VHNCbkZtRXlRNG5JeHZUSWRLQ3l4ei1CLURLRUlCWDJUOHFRUUFSQUlmeHl0cVRRTXhB?oc=5
+- official | 出入国在留管理庁 via Google News | 2024-03-03 | 意見招請に関する公示 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMihAFBVV95cUxOZTgwUUp2NzdvR0RMT2tKTXFYNXA5d3pURVB2SUdTSXJFdlo1VU1WNHA2SkpMWTF2VG5kUjlFZkJFM0tTdXpONzBxV2dfb0xVd01YMzFvbmRza1BvX1NOYm5ldnJvZHZnUFZ6RzlleXhaODNocUFDMlFvczhaTEthNEx1NU0?oc=5
+- official | 出入国在留管理庁 via Google News | 2024-05-17 | 航空分野 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QMnNHREQ1blJNQmhyRkRyNmVwNzE5X1dzYjN1NUtmUDE5eUh5T25DSmxlVWFFTzdITUR1bmsxREFPbFRxUnZCZ1RpMV9wUzJmZWdXcGE3OTh0VXZISlJWXzFB?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-11-26 | 特定の分野に係る育成就労制度運用要領 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZVdYekR3Mm44bjU1R0hfaFdBa0hhUDlWcDNPcWR6bEI5MWRETy1oZzJUNWFnd2J6ajlQZ0xRSEhfVVRRRUdkYVRicWpnUDR0UlBNbFgxWnlYaDA?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-11-26 | 特定技能制度・育成就労制度の分野別運⽤⽅針の改正 に関する有識者会議の主な御意⾒と対応 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE51YVhLZVMxdDRXREVybjdDbUZoM3l5cngtejhTNkxWdFJQUzNpU0FhRHJ3WVNzSGdwbzRVS0VzSHFYcHFIZmJYQ2k1LXB2bDZodXVabG9faVBvSzQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-11-27 | 1 令和７年における留学生の日本企業等への就職状況について 令和８年１１月 出入国在留管理 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUXhZbElzb0xxUWs3U3RPWEc3OFd6MU1QX3ZERTQzdUFONkpFVDl5ZkhKM0o4TGhpeWtzQWhianNLZTJlYTFPN3lnVkpCeFZWUldDdnJNQmR4Vzg?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-01 | ４月１日から就労を希望される方は、 前年１２月１日から１月末までの間に 申請をお願いしま - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5ZTd2dU9lMTZFaklDeDE4M2NUaENCUHNZSklMYm9OSUZDem5WU1o3eHM2WG5hV0FreVVsYlM3alJYUHJCS3NzOWdtS1RLLXhraXNDSnRDeWs5Uzg?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-01 | 育成就労制度における養成講習について - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vQlJiUGlsS1BkR3d4a0Jaa293TC1nVkJaOVNGbVBUaU1XVWExMmxCN1dfMHRYTWQ3b0lodEtBVGQ0dng1d2d6UWFPVVUxdlUw?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-04 | 在留資格「企業内転勤２号」 ※令和９年４月１日施行 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMifkFVX3lxTE5mQ3F3NGN3Q093WWJPSHFJMGRfcDhWQlVUVTZFX2kxMWhmWGZMbGlnQklxRlpSQ1RxdVVJVDNpNjlXWk5mSWFiUzJmY3lqa1BXNG9nOS1nQkF6N1Z4azdqalNhZFRlVnE3d2JaV25vOVF1MFFST2huR3pLU1VxUQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-04 | 企業内転勤２号 Q&A - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE85OXh0ek9fckoyZ0tuQUs2d28tOVpJVmYzNXlWY2tiRmdEVW9tYXB2RlRscloyZmZDTmNTRXNUdXMwOExjVHFfcHJyR0JQZW1jYTdhd1JSMFM3M0k?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-07 | 特定の分野に係る育成就労制度運用要領 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fQUVOMWxRZUo4WUhCMlk4NGZTZkRvRjFOU3dSd25oVnFkSTg0R2poM1VuOVNhNEZyZkNiOFpzVXVZMF8zZUkxa0dpTkF4TUk0OFVBeENrZV83T0k?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-08 | 第６回東京イミグレーション・フォーラム - 法務省 | https://news.google.com/rss/articles/CBMia0FVX3lxTE9sQU1aZHI2aTQ1amNVMjdZdjJndWt6ZDdaazVFeHBHbjVQV01JdkdTcV80SmUwaHRLQjJoQ2F6YmZ1MU02RGZ4R1JoUWd6Qk8zSEs4dGdFa3FTMTBfTHE0d3JZTW1fdWZlQ3dv?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-08 | オープンカウンター方式による見積依頼の公示 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OSTdWUnNyVXk2ZjZXZVJQNlJVN0JibHdjWkplcDVfY1ZyV0t5d2NxR2ViNTZNZEZET0llaTk0VnAtUGxFanVCa3ZiUTRzb2lrSGo1cW9GRFRMbms?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-09 | 高松出入国在留管理局 - 法務省 | https://news.google.com/rss/articles/CBMic0FVX3lxTE9MY21nZDNqR1hKVGZoSTdWSUk3RFpTRVZxN2pObmtncTIzWnNCbDdBaHNlcFk3TDgteC1HV3pRVFBRNF9NcThwT1BCWk1FczJDRXNnWFpYbnBtbDhPY1UxZXUtTUNhaEw0MTFONmlqaTA5MzA?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-10 | 特定技能１号（外食業分野）の在留諸申請の審査状況（２０２６年１２月１０日掲載） | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE55Wl84eGRKa3R5MW1kRVp6cTBrblpEak1KVFVFMHRyX1lWTTRHblotZU9fVElqQi1hQUlteUVINXNXUWt6UWxWeUlJbVRUc2Vv?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-11 | 広島出入国在留管理局 - 法務省 | https://news.google.com/rss/articles/CBMic0FVX3lxTFBGWTZOTVBKZTNJektmWEtwVjZOajVQT2xEejBFS0xDR0ptbUhaenNoUTRLZ3Fqdl9aMDVNWFR5TWV1ajJsNXJEWVNmcXR3Ymp3NC1wOUMyUDFxdEhPMzkyR1Jjb2VVN2Zia3FPM0hyamxhRjQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 特定技能の在留資格に係る制度の運用に関する方針及び育成就労に係る制度の運用に関する方針及び特定技能の在留資格に係る制度の運用に関する方針の一部変更について（令和８年１２月１５日閣議決定） | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXc1c0ZIWEhCeXJaUVBBYmFzLW5XX0VNNkNnWW4zRnVyUWp3ejFhN0xHR2VOZTdBekg0NWlOYmZxbWgybHFCeEZ4Q0FfYW9yeUJwc1pQUmthb1JxU3FWNHVXSHVBQm5sWjZHQ0NMX092TlREZklGYmVvdmZzQ2syOUpLcw?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 「医療・福祉施設給食業等」の「飲食料品製造業分野」での受入れに関する経過措置について | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xM0hZSVNGLV95cVgtMGFkOXQyZU5oa0ZSb2V5aURBb3o3M3BRY1pxX2JrNl9SNm44anYzb29MTENOWU14SUVyQmlILWQzOTRz?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 特定技能制度・育成就労制度の分野別運用方針の一部変更について（令和８年12月15日閣議決定 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IclVLdTJFOFR3dkd2eHo0dTNuTFhKTmIwc3Z1c2IydWNING8ycTZEczJiaVM0ZFI2M3lQQkpQMXozdE9qVHZNLTZHX3NsZnNSemlGZWJKU19oMDQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 工業製品製造業分野 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR1VmM19MdV9ZSzZwZ21VQ09NWEw1Mm91R19GT3pUTk83b3VRSS1fVVc5SVpCd0NJczAwRHFvVE4zcFp6OE9DT1EyMk1qNm56cUFqbXFGczBqTjJRMXNRNmdqMWNmYTlk?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 外食業分野 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aR1hXT1RaMTBBLTZocTFSNDJQVUZqNlJ2SzY2YnJhN2h3Q2pING1md2ZVUEozR2FxYnU2dWgwV094YjYySkl6akhLbjJiNkVJU3NHUFI4WTlWem50RHZTbjYyZm9GQQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 漁業分野 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sSS1WbF83cWoxamIxSWRsbVl5dWdHWFhJNi1jMG5xeVkxai05Vm1CVnRLYWpUSllrQkkyUkE0dlRvZ1dOVXFWVUpxcmFlOHhMbFRTUWNidEFva2FEMWhxNg?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-15 | 特定技能の在留資格に係る制度の運用に関する方針及 び育成就労に係る制度の運用に関する方 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QY0h0UlRMaFNPUGJ1ZlJSSDc3aGJkZDc3VVZEV3F4eFlUMDVfNGxuY1JmY1pycVVXSk1UQmE4a1hiY01OdUxORkpSYkczaHkxNndxZzk3eWZSZUE?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-16 | 特定技能制度及び育成就労制度の分野別運用方針の変更に係る概要 ① - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE14TFM4eDQ2bGhWNU55WkJYYXhJZDVJLUlNSXNqNTJMbnJyck5MV1IyaTRFYldFcGJMSk1GUEhmRDNQTDJvb213UU5NdVhCQl91aXBNcUlBWHkwaVE?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-17 | 概要版 - 法務省 | https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkg5Si1TbFBVSDduRWFfLWZDQVRTRFlSNnF5eXJ6YktXd0dFU1lFcWlaa2RJWTRBV3lrNms0eTNKNzJvLUQ3M2kwWVFYRFdKbG1aYXlvZHdWMUZvQUxyZkRCY29FQzhRZmpHekNQUGxWVjB2aXRVUl9Od3FMWDlOb3ZnSk5BLW1DaVVfQXV3WWRsVjhlN2FoNnRzbk13UU5xeFZldzlScVlWaDRoOEVjVlV5MVVmek0?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-18 | 「特定の分野に係る特定技能外国人受入れに関する運用要領-自動車整備分野の基準について- - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zQUxzVk4zYmhPWW5QZE5sejhpalZsd29mc2pWYmtQeUxZOG1xRTlQN2UyQTlsVmtqV1VNS0ktQ3ZjQlEwR3N2dllndWlhVFljZVN3Mnc2UXAyLXc?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-18 | 入 札 公 告 次のとおり一般競争入札に付します。 令和８年１２月１８日 支出負担行為担当官 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE50TjRhcjYyTFZkYVdSSDJDaWRjd1RiUlZWemlMeURqa1hEaUUwSGhtSlRqSDNEUG1JVEd1R05GeFdBOHlmTkpaMkhqTnZka0V4NFZwZEk1bDZhRXc?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-18 | - 1 - 意 見 招 請 に 関 す る 公 示 次 の と お り 調 達 に 関 す る - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HaXFiRWFseDc3eDZHMHZLVUFEZnRSTlp2WGlVUVcta3hSOG1tVG9GYWRIQWgyclczNHo4dll2dUljYkxmMDE5NXJoRVNjS2hKYmFDMlp4dTFURkk?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-18 | 外国⼈のための - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vcUZrWXJrUXVwUFZ4R1h4bWJQZE5HRGdTRkUtc3lQUlVNelV6dFZ5c1R0LUxTbkVlUVVITXl6R2U2cVJpal9IeUFIRDZwNTlFbjNBS3VUOER5cDA?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-19 | 在留手続申請ＡＰＩを活用した在留諸申請について - 法務省 | https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XN1dZa3lXN2hITlRwWE9Wck1nYlRtSE0zR1dHeUVsQnY5dV9taVcyd21QMWVPa2hmTWtNaFFmaFZjRG5HODBUYXF0S1JqaDFD?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-21 | 2026-2027年末年始における開閉庁日案内 | 出入国在留管理庁 - 法務省 | https://news.google.com/rss/articles/CBMiigFBVV95cUxQS0tGcHVLWHRuN01GT1M0YXYzZXFBMGk5QXUyZFg4a0ZDX285UXF1V0hnQUFjTDdEQUNDUnVLT25rTkJ4bWd4eUFEcHZDQ2c1Q2pPS3M1NVFuWVB3QzdCMmd5YUFmRnMwQlI5NEUwMmticjlQbEFNVWFnX0lkanJacFdnaXR1bGF3bnc?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-21 | 2026年-2027年年末年始における 地方出入国在留管理官署の 開閉庁日は以下のとおりとなります。 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbTd0UWtIalZjZ1VNb3YtSTZqUVpzVGEwZmdhN0VIMzJ2U0RSMEh1NXRYWEo4YVlhNzJFV3hMNVJudXdzcW1Oc0RuUXlPY0owUVZWbFFBOWxxQVU?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-21 | ○:開（あ）いています（OPEN） × ×:閉（し）まっています（CLOSE） - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FMjdHaWJhcjBhY0VUbU5oNWJmVFk5eDJPMDBXZVoxdV9TVDhRWGxsaHZvVVZhaVNOVjVxQ29ZYzZHUVRvZ3l6bmxLZ2ZpcGJhYW1WTFVwQjVwXzg?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-22 | 申請書に記載された業種・職種の集計結果について - 法務省 | https://news.google.com/rss/articles/CBMib0FVX3lxTE9iU2tjQ3dOVlBQaVc3TGg0YVRyYUVZaldVOHo3R3N5YXRjWWlobWd3dm1RNWhNbzRVRGo1b0ZJYXVjVE54N2xmbDNtUk5aeTBwbWtyZDdCVlN5cmRFSkFQQ3YwcHNSaGpfMzBZaElJRQ?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-23 | 官庁公開フェスティバル202７ - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lblVVRFFBblVDdkpJZmRlZWVNN0dWSExfVWF5ZlVoX09iNlJOVHpjeVljampPQXZZSnd1TUFiVC0tMUp4ck5jb2paUlFJdlM2anZ4cWdoRXliNVk?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-24 | 更新情報 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xNWxPbmxhUGlXT2ZfWVBhLW02VXc1NlFxUnJmSW5LN3lmeFI4Z2FXVDhiVEpYLVhQUFM3OUJ4SlFSQXFHSElJenc3TEs4TDlrTG1pLXd5bDMxcHc?oc=5
+- official | 出入国在留管理庁 via Google News | 2026-12-25 | 入 札 公 告 次のとおり一般競争入札に付します。 令和８年１２月２５日 支出負担行為担当官 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tdmFCYjE5MERVamMyeHNFNGloRjZUQ2Etc1JhcDMwUVJPWE1OUE5FWjdXTmxOYXVoN1BJQm5qb1gxRzV3S0VXOE9udnlvaHV6dGZwZHY1TkxqM00?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】【独自】政府は２０２７年度予算の一般会計総額を１５１兆６６００億円程度とする方針を固めた - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZTI1Q0pEOVNZMUVScTk4bnZTYnBWSkRlQ3RDbUNBX2lscVE1YWNoczdLUkhXRlFLU2xiT1FmZXdpazRxaUxOWVB6c0xaVlNtTmMwRFFuaHBKUDU2UTR2WDUxS19Pdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】【独自】政府は２７年度の税収見込み額を９９兆７６００億円程度とする方針を固めた - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wY2VnUTAyMUs5VUpVUnpQbDNySDJTNkZXWmpXYUcwNVptWE9vX1d3cUYzU2tNZnFSM1A1MmJyNjBYTDBveFV3QnZMaFN5U0dUUWxad3RqazNBV1dFdWJnRE5xbzZDZw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 箱根駅伝、前回は過去最高の２位でも涙…国学院大が悲願の初優勝へ描くシナリオ - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZNzRSZUhUUzlJb3NWTG1nNi1mTXd4MElMTGstYlV1Nl92a19yVmJRZ0xlOHhTQjA4dnFXZG1rOW5fVVZIc0dlWHpsUzFDMWRGdndrWjNkSFpjakphSFZ0eVk5MA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】中国商務省も、米中両国が貿易戦争の休戦を６カ月間延長することで合意したと発表した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE92akhSOERVTFhhSVlLeDB1SGlTcjFoeDd6MTlscHBqNnJaUG92czhEVGp6WVRWQjZNWnlJcnUtbk9IN2ZDb0FkdUxiTURuMGxEUWZSdnJzdmR4YmMzX1pjb2lsVnJsQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 米中貿易休戦、半年延長 ７月まで、対立回避へ猶予―ベセント米財務長官 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE93UUtyeWk2a3N2MzQtNzFIX28yejI0dXluVldGZ3pNQk82TXRBelZhYjIwYmhRQlkzNHV1VTBpTFlGZDVIR19uSk1oWHNYQWdfUXFudC15OFdaSGRKSllqSGdlQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 思いやり予算１．６兆円 ５年総額、大幅増で日米調整 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5Nm1JYmw0aHN3c3ZyLTNhYmF0dGZFMzNadEVUcjdlZjVOWDRJaGlIaWlfX1VLN0JZdWw3LWZObGZaUzVxMEk1WnNaR29GUGxhRkxiTm54djBubTVTM2JOS3RaZw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 免許流用３３道府県に拡大 神奈川、８３万人分の情報消去―再発防止策を通達・警察庁 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SbnlVWFVMWVc5eTJQZjJYM08wbnpoS0RvSGZPRzdNdVdqOTFYcnpKTDlCN1VpQ2M3V2Nza3lwUEhQejhMa25fOU5lSkkwS05VXzZjYmxNZXNRWVQ0VFIzcGJsdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 「いじめやリンチと思った」 事件目撃の衛生科隊員―３尉暴行死 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ncGtuVGswMDR5ckt2T2FLLVBEU1Azd0ZPLThlTlBTRmVDamtzNkVLQVNrY0hDODRVVVU0TWZMakVoa2ZIVzhYcXI4cUVERzR3LVNrVHlSVWdONGZtNTVmemVHcw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 高収入求めロシア、一転戦場に タイ人家族ら救出訴え - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE11dGh4WlkxS1dVcWVkUHp5MlEyRlltZjdwdDBLN3ZrMldIRUgzLWZfUzJHUzREd0tqSlhoMkxHU21kMFd5QUFBemE1akJIS2kyaEF3Nk5vRVFKYm1xcHpwRHlJUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 「広島初」の２人に意外な縁 床田寛樹投手と太田光捕手、来季はバッテリー―プロ野球 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSS13c2lLZGZ5TWFCX284TTNOc0w3djc0dmVQeEJheWJfcUVzeW9taHktSWFvNVgzZHJUenZZZmFqdDNDVlZBX0t3Z0pTYloxc1g1VjdMRS1Ld1lvajFPSGxYRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 「憲政秩序守る」と抗議拡大 最高裁長官弾劾に学生反発―韓国 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sMjFIQ2NXNWpaajlsWkpqTno1anQ2N0V1bGxqZGJnZXJLN3VDUmsxa3B2R3dEOC1Vb1gyTEpHQUlOa2xkT181cElhUmtYZWdldGVELV9YTnNPbFBpVlpsNWllTQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 天皇陛下、首相らと昼食会 皇居：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Bc2Q0XzkyN3NobGt0ZFI3cTdhZy1qVmhaUDRfcVRac1IyTVYzbXhMWV8tZXNiRE9aWG9Va01RQkNvVmprc0M3QW14czNaM1dsU3JNcUhnUnd6d2VUNEg5dUxDTQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ゆうちょ銀、信金とＡＴＭ提携 来年１０月、手数料無料に - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTTTRCNVFmQ1BaWmEwa0ZlT1pRbDdoT0gxWFoyT3RvQ1ZKcXFyWFk2N1EzNXFtZlRNYllkU3ZTenJsN0pWOVhmZDQtSk9YVEt3dXFKWjhRTTZGUV9XdkVhMllfNA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 海保予算、５年で１．６倍 日本周辺、中国威圧に対応：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWTWtTem51VFJxckFUYmdWR2t6VU9nT3U1eFFxNnNYaUZWdGhkb3l5UTlHekFYWUFXZHlCaktvY2NlSV9lU2hTeGlIWU50cExqWmdiX3hSeXpWbTFqdUlXZ3FRdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 元妻に財産分与１１００億円 ＳＫ会長の「世紀の離婚」確定―韓国最高裁 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TUkRoQ2o0dEZhM1JoeVVrSXFZcXJ5STJuejRiaWdreTFJUkdEa0JjN2NPQUk4Y1dKLUFUUTAzeWVIMks4TlFuT2ZfZTFyRU92di1HWmstZGgtdXB0NTBZR2N6Yw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 阿部慎之助前監督が球団復帰 新設のフロント職に―プロ野球・巨人 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE42aXNTZ296Vi1JaGd2d0NiWDF6ZjY4dVhKVnRGejJkVEs0dXdRZ1Q4bXZwZjVXWWlJQzNEclJYenR2N2tpOFlNeDJlZTJOby1Sdkl0VGtfNDdGTTVmR0l0MTEwaw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 蔵内氏ゴルフ代、公費負担か ２５年のハワイ訪問で―福岡県議会 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTWtoaWhkSzc2VWtYN3BjVVZPcVpmQzdsQTdGQ3VWRFdVOFdZcXEzZm9DNlBCNGdXMVNKZUpRWDRrbHpYV2pyV3ZNcVdXNU9tMHpjOER2bXlRUFlEV2JqR1BiTQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 運転免許流用、「４０～５０年前から」「普通のこと」 警備部門ＯＢが証言、情報漏れ懸念？「意味ない」指摘も - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xNXpzN0ptTmVBaFRJbmc1SDhRNTQ0NUV2dHdNRmRRbWFOVVJXZWtGS2Npdk5BUlBFWjJWOHlOQlpuaDV4OU5pSmlfazdiTS1OWGVmVXBKQ2djRjg4bEEzSDRhUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【独自】２７年度予算案、１５１兆６６００億円 過去最大、税収９９兆７６００億円―２５日決定・政府 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pMEZUTG1qSDFTbDdvRGdxcEEyOWVUSTExd0lwdVFMbmVvMGg2X0I0TFh5WENrUmVPaGFQODBjVDJxNm5KZE9EV3gyam5kTjBaXzFHUm9QNDhfb2JXbDJCLWdhVQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 韓国軍が竹島防衛訓練 日本政府は抗議：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kVDdyTk5rS2JtWGlpb29GLUJDOVVnaVBFRmprb2Q1VnhtZ1lBVGJDTXBXcF80ODVPQzVfLTdDQUJFUVZvS3JOVWpaRG9JN1RwQ240ZTl5VUhNM2FhSTFUelhtNA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】高市首相は２０２７年度予算案の沖縄振興費について３１７８億円を確保すると表明した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EVV9TLUpEU1NLYk9lTklWRDBqaHBKd2h5ZC1ocVpMQ0FVNmcxdi13Uzc3elctVDZ5UnBmMERTNkwtMU5PUFBwZzhUaVBlVkoxYkhRTmFodjNyTXJnR1dmenZON05OQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】韓国高裁は、旧統一教会総裁の韓鶴子（ハン・ハクチャ）被告に懲役２年４月の判決を言い渡した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VYmJwTnZycWszemF3SXg2V3hXRVZRZ3FQd2g0RFItcTNMQnQzbFUxVkg4REdZeTQ0dFpkYVA4cmUtOGpxNnluOUJXVkNQUEN4aG02ZzRfd0p5UllaUE9OZ1lhYzBXZw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】高市首相は沖縄県に対し、米軍普天間飛行場の返還期日明確化に向けた日米協議を始めたと伝えた - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TUktkVVE0TnFzNUZkZl9HemlxaDk5Um9JRl84MHI1NnZ3alVLeF9WZ1plbkVKTDdDaHNwV09FWWpObmVFYmEyXzlFY2wxU01XMXlTZXRQd09WNnFrU1pnRkR6Skh3UQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 菅野智之、３年ぶり巨人復帰 ３７歳「目標は日本一」―プロ野球 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE82djNpVW12VmJWSjM5elJILThNcDNUbGJIdG9VSF82VUdsZE1jb2ZudGowY1NjTXJRYWprTWhZYkFwTHBvUTJBQW9MVENKTzZLYzg0LVlTbVZXY2dVWmQ0Mk5Law?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 台湾東沖で活動再開 日比に対抗―中国海事局 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hejJ1NEZ5bUJfSTc2TzB6cEVveENVMW1UVkNpR2VtRmRpZlZVWVcxeGtSZFdjZDBCV1VuVWZZRXJfT05McjFnQ2RadEFjdlU5UURSTEpvbmdVZE1aekZaQVZFbw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ルネサスとアトムが協業 国産人型ロボット量産：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCZ1hnS2ppZjN2VFkyQ1A2anBBVVVNVEU1Y2hNVi1abVQzTzJJZVNISVNIaTUzTUR1QWZTeHNGQVEya0lVVTdHNWZWMU9PT0gwdDY0Y2pPU3BIQ2xCN2hicnNEZw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：土砂崩れの死者６１人に ペルー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fSzB2SVZPenJRcWwwZzBlcjljSXQ5aExXWmpBdHBweGkwQ0M3MzhkaEZaSGg3S3VNcUdnUDRTbU44ZGpjYm5vaEhObm00dlFWUmplNGJQTnZHUnlQSy1yS1lLeFc?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】民主改革の小川代表は「本年をもって事実上、解党する」と述べた：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oZU55UlE1R0JybHRTWmJPaE51WGMzMWhMME5VWEpkR21pWVk1RDd1aFJnaFFqcnBMMEM1TnpZX2Q4YlZrWXlPNzRNeVZZWkZ6RnVtajVHTS04djhsekxkYWNYdDBEUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ホテル放火、米国籍男性不起訴 嫌疑不十分で那覇地検 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lZ2JubWhCTVZBVWt1ZWxraWl3OHNpcExJVjNTcWNlMDg3YVFFVWFGWEMzSFo1aHVuU2M3eTdCZVREMHdXc2puaHFQS2tVVUhjV0NQUktNRVlxOG1UcURoc0p1Zw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | イオン、ガス遮断弁閉止を手動に変更 地震発生時、爆発事故受け：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Z1BEclJWZm5TTDNlOXJZQktkWDNWTmVxQndKRVNJVGhkMjZHNEZWTUsxU1o3LXNZaFF1NlRNZmQ3Yi1nazBrbmFrdmFPR3JKdmRtRUdNbGxNX1NvNVN3ME5XNA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 島田麻央、不安に勝てるか 調整で大技封印も―全日本フィギュア - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE15VGZ0Zlpvbm1XM200ZEFSTHRHZmw4ckI5VUR6TkRTbzE4QTVEcU1SMUhRWW5xV01WaHo0SFlrd0tlbUxnaVdVYWNsMmJTX1NfeUp6YzUzYlZTWkNCOUVSalk2Zw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 遺族が学校側を刑事告訴 埼玉栄高校庭での車横転事故 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nLXdnUGhEUWU0TE9DU2JBZERZcGRPWHpkZ3VUak0zZ2F6T2RXeEZpR2Z2bkNTbUc1QTZDWnRRYWVrVWVnMmo0dmZHS2hIZU9pLUdtemgxdjVLbGY4VVd5M2Q1UQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：調整する本田、宇野組：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYS1pxQkIyM0VMV2lXQXV0a2ctZUZKUnFCUVU1MDlsN3V5SnZMakdMTDVFbS05LXBlVDRzQ2xxdm5EeDU4TEF5YnRxbENPUENZWElwc0R4ZldUV1VPUzh2bjVBNFo?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】昨年の国勢調査で富山市の人口を水増ししたとして、富山県警は統計法違反容疑で市職員２１人を書類送検した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SU3RuZnBXV0FSWHVpWVZGTm5lTHZudElzaEJ4dWJ2VHJfQWs0b2hwM2FwZDFsbG5OcjhlWE05TzU0UDRKRl9yTVM3UnJ6cThaQmxFeWpuV01FSzZXSDdvMENkUC02QQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 佐藤駿、心整えて 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJNW5aNDM1WlRTdm1oWlF1UXluaHhIMUl5azBkTlNhUXUxYzRfMjRWcXZaT2dwUnFFRDZUdXlNWjhyRURyYVAyUTctQ0Zyd0J2V1U1a2RvX3p0TG95UUU5N2tMWQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 三浦佳生「クリーンに」 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE11OTZ0emcxb1hHVUhPU2hOT19MMnRQSjc5bEJEaXRNaUFxRDFZVE5ndVBlX0E3eUtpMWdjMjBxZmQ1Zk1zOU95dVNvOHFlQlphREFFbUtKWV9UQndyX1ZSUzNlUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】ロシア国防省は、ウクライナが停戦に違反したと主張した：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGV3M1dZS3M4QjdDcmRwWUtZZFF0bm1LYkV2TlJ3TTltU0h5UE1feEU4YWJScE1JbjVyZGdvZ2lCVWZUQUJXQ1RTcktlZ3V5MEk5NzNzYk8zczZ2Rk8zcUlLZjRsUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ＬＮＧ運搬船に６０００億円 国内建造再開へ官民投資 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3dFdxRFd4OTM0WnUtZjRLWUpVQ1hGbWFfbG44emlzTW5NekhpbWRDbnh2SS1fNFRyRWVtc01uejdMQ0VHcWRZWVQ2NF9IQlhGN0R5M3c0RWljNndsejliTHJidw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【独自】管理者名や食事内容、届け出制に バーなどの受動喫煙対策―厚労省 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE05N3Z1OXE0OEtrSVlOaThSRjVpdWdMR3JTcmdRM2M5NzNROEl3QXAtOUdiZ2poQVVRa1RFdFNFcU04bmtzZkt4WUsybTdLZDhONDF4azd1dXNXU0dLVE8xX0hUcw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 旧統一教会総裁に懲役２年４月 一審判決より重く―韓国高裁 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lQl91UHNSSWVsOUVHNXF0NHdjM1RILUtQUThKTFg4bTE2Z1RZZVdQQWJEel9RZlByYktHenZjaExRNDNNMW1BYWZKZmJkZHdvVkp6TXdZR01xeE9OV0xaalVyYw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ダノンデサイル１枠２番 競馬有馬記念：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qTkwtTFVHT0NFTlVaSU13R1lCYlJpZmxPenJHMGdZenVDLTdkX0ZOZVNCRlBiOW9mUGE3ekxucHdtOGZtYi1RbE1RU3NOc2h3cWc4Rk5lWFN3TEZ3bnZNbWU4MA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ウクライナが停戦違反 ロシア国防省：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wcHIxanVpeTNwQWtiY1RFTnk2eWVCMEI3TzlaN0JBbkhKRXVUbXVYZGJaSHp4OWlqTU83ZW9xSEJyWUVRclRvRVZQVWc2SmVHSlVWemVvQjFjYjZtQVFDdlRqRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【独自】重工大手労組、ベア１万８０００円要求へ 好業績受け２０００円積み増し―２７年春闘 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRWmJ6SHMzZ0FXQmp1SHZtSlJGTEFvTkhsZGI1aWhOaVRSM2VJMVRXeTlVYzdJSEhsdHd3VlFUM2lMbHdEX1pnSVhhU0w1clRHNDdacTQyMy02VHJycHNXTjVBMA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 首相の国会出席削減を 自民が改革案発表：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE03QjViQjhnRDZRejhGLVBXR1l1bFBNanZacmpsNUVKY0F4TlNFcG43ZklWeVFpa2JyLTM5bTlLUjZZSXF1bF8zakRvRjhJdEtqNjhyZG1aYXBNUTZLUVJ3ZnY4bw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 免許情報流用で業務指導 持ち出しの巡査長は減給―警察庁・神奈川県警など - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VajAtUEx5VmlMTFFEMUd1cC1MdjBXelBvOWtoLWwyMHh1RW1DX2dmZ2VZMnFQcGsyOEphWHExUGlvN05kdUlyX3JTanVaOGRmcUNSWG5EVlNxNTNZMjBsd0tqQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：取材に応じる狩野監督：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE44Mnp5T2pGdTFXM3NpS2JITW5ibVdhMkhHVjctTDJDT1A3V0d5ZEE0eUZCNXJxSFVKN1BFeUh1NFNjTklEWG80VWVJQ0dYVWN6d2ZsdTBTQVlfaGpfeTRQdDFjakk?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | メルカリが格安スマホ終了 来年６月末、開始から２年で - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE13aVFZc29XUlI3cEhRUjdja29NeFFoRENUV19jbXhvMVE1bUdwQmc1Y0ZwdUZ6TEpIclNxbUl6Tmd4R0hTR2o1Z01LeW9pSW1oWWJhY2VVc3MyVHJNX2o0emtPRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ドコモに行政指導 １１月の３度通信障害で―総務省 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BOXZ6UTlyUWgtQjUybnlYQ0QxWVVHZ1FzQ193c0F5R21ENDVNMy1la1hma1FITldqYjM5WWF3NWNJRUVqTkx6RXRTOW4yeEctQUh4bzRsczN4Ym1GdVkzY3NWWQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ダービー馬３頭が激突 ２７日に有馬記念―競馬 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lcjNOMVR2Q0puT3lyTG9CTkpyU0pPWnZYM2xSd2szZngxNFVoMy1GSHZHMzdfQkFIVXVQdVRlb1BUSHlxRHlGeHVIRGJKSzNFZWxDSnBCYUVaQ0pWSWdJUDdVTQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 富山市職員ら２１人書類送検 国勢調査で人口水増し容疑―動機解明へ検証チーム発足 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE84cy1mUHhYZWY0MnpycHNSZEhTamQ5UF9vT1poQjN5bXVkdUF1SFVLMDBrcC1PUWVEa21zTzRtR3VBR29DUzgxbHdoVzBLNWJqemlOcUowY2ZvWFpYT2tkNUZJMA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：衆院定数３１減法が成立：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwU1Q3UU9rc3JVczZOemQ4eEdKVGdHNjJvVE5HWXo4bFdJLUU2SEZjdldRSC16RHZfVWJCcDhsUDJDd3dXZ3hBeEFHZ0NzSHQ2dHlTQ3p5c3FFYXRjbzhjd1RMN3E?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 普天間返還期日巡り日米協議 沖縄振興費は３１７８億円―保守県政後押しへ高市首相伝達 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1RHUtVDc4aXpiRnd3R1FsWThGZVhvMFByaGxUN0UweW1aRmRzN0xtLWdkRnNIV0F4SmV6QW90NTVFVUpBeXF5WlR5WXZRUDM4LWxvVTBKMHNHbGI3OFAwdXNrNA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】立民は長妻昭衆院議員ら８人の入党を承認した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rWW9MUDEtQmU4S2ticlVEb2phZFlvRUcwdGw2TFloTlFURDFMTnpRcWViOXozbjlSWTR5Q3VjaDZHdkFEamhscE51TnZuQzdnaTVPeHdTXzd2MlBuVnFCTzh1d3B2UQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ＪＴなどの買収案に前向き 来年１月まで交渉延長―英たばこ大手インペリアル - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kTDhBN3N0SS1Ua0VuSHF2S0sxNUR3MWp6WE8zSjVfeXc1Mzkzdm5iRTczQ3d6aWU5VHk4M0h4cnlwSUd1YmowcEtoV1M3OW1OSFAyZGtVRjI4bVBXYVpvOGpCOA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：準決勝で攻める奈良：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HTjZURUl2QkpfdDdaamxucU9USjBicTR2eDFXODBxMUFiSzdGRjh1M05aSnpKMjQ4Nl9uVmVnbDdad0g5YllfSEVQRlJxUTk4QVFleDhHTXhRSXl6RGY5MnpLN24?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 立民、長妻氏らの入党承認：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yT0Q0R1ZMeHA5ZTJHMTlGUlFOaDZFRFVKeURocUZ1T3ZfS0M5SjVFR3d4QVVzV0lkeW14SWRtUGJCT1NFQUdlc2g5QkZQVWVyYzVzY0drdjlwdTdmbGxvekgxYw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | いのち、参院会派を解散 ４人が離党届、大島氏は自由党へ - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE51cTBTcUtwUk94aTBVdjIyWlRLcWdzMEVTOGlwNWd3UGhyQ1pQZm9EdHd0UEZXeXB0OG5NR1N5QnRLNnhXTU5ZOFNEQzh2YXNzNkoxYkdxcWtuOXNxRFU2ZnlHYw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 基調インフレ、３年ぶり高水準 年明け利上げの観測強まる―米ＦＲＢ - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBod1I3Tk8ybDllWlBoLVhUV2RFWkR2bm1jWkFZbG9JejM4dUROd3BQY2h2N1g0MENWcnJ2M0oxcVBrUWw1ODdxdVhtbDBkVDVBVGhtZVJ1SHlmemNiWE9GTDhISQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | こども性暴力防止法が施行 性犯歴確認は１年遅れ - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tS3ByQU44d2ZGZkRBTExmZGVhZGlRZWlWaUdRbURUT2NpWjJYWENZYU9fSDdveHZiRkwzYVZGTU9vU2wxc29vVG1PRGVfRUhiN2k2Z2RldDNQalViVkFVWjdqdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 民主改革、解党へ 離党１４人、所属「５人」割る：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1laGU1VTdmN09fVzVzZngxVEdTMU1oVFBxdkNzaF9ieDFIYkg3TWJPRFRBZnRHajZuTWFreVdCdjJOVldTcm1xNGZ0VkN5LVRNbXdmMFF5RFRGeW0xTGh1T3hCRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ２号機海側に汚染土壌 最大毎時８８ミリシーベルト―福島第１原発 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE56cTZsV0kxaHJvcWdLb205dFh2NUpWc1N4MVBtRFJrOGw3aXFYTzBLN2FDaWktcl9MSjhFakRaQlI2c01jYS00SHg5di1MY0tVQnpMREtnbDdsby1idjNKajI5SQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ディーン・フジオカ、来年も「セクシー＆ハッピー」でまい進！ ５年半ぶりに写真集、「新たな出会いのきっかけに」 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ONnI5UHRRUFVsWU5rRFFDX3FDc0JZb1JCTllPY2U3eDdWbVZVRnF6VnlFRlJHUVVRREFfamN5NzlLVWd0NnlpUUJpYjhwVjJHTDk2VHJuTzdTVFlYbE0yNUpMRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ＧＭＯ、不正アクセスのクラウド終了 １０月から停止、再開できず - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKNkowS05ncDVjSnJvY0QzOXN5NXpGNmp2dWZHWU9GSG8tZXRfZkpoYThmbVJuNnlWSXFVX0JxbUFrUjI5bEZ5Zlg1QnhsTEFuY19haGpZQjB1b1BoTk5MQ1dJRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】小泉防衛相は２５日に特別防衛監察の初期報告を受ける：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE56cHg1WVJNcTFuNzlFRGFDZWFodV9QcVVJTnc4dktlXzZyT203SHR3cXZjLUUzVHBYQUpvS0NVUFJrQW5yWFFJcWtBSjZIYTVWWXB3alV2YWhobFdLaW5KU2tjREdSQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 防衛監察、２５日に初期報告 小泉氏らの初動焦点―３尉死亡 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPdHFPLXJTMTNNSS02RHFzZFlUMlpQR0RjZVB0bER6RlJoUmttSkJQc0tuVlFKOC1IckEyWFV1WkxZLWxROUt1azdOczQ1cXNPbXlzdmNObWFsa2lxQ3JQVXBtcw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ロシアとウクライナ、クリスマス停戦入り 違反主張、合意崩壊も - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvaFRxWC1GaUVHOWhzUG1pVnpoSkJsVGxxX0J1UTk1eWcyYTBLdF9paXZzaTZqcVoxQjRiRjZNN2lxdTNpSW9vY05QeEhuSWxWaHRQRllSMVZiRmJ5QW5ZOVdUWQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：調整する千葉 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9veGhwYTZmNko1Rl9zcHVIaG9sMkVrbDN6TjYxYTRjU2x4NDV5VUR0MUFfTnpLWFBPZVhxR2JSVFhLRndCaFh4MVdqX0h1VDlBY1BPX3U4dmFvUWlWYVd0TUNuYlU?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 不正アクセスでレース中止 顧客情報漏えいの可能性―競輪 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bER5UzNfRTlRMERhdW5EbWlUeGVZaGoyaHJWaDNhaTlqRjNDMFg3OWZfb25zWmVfUVpDdEtUSzc4dkY5VXhmT3NfTWQ4ZnpSei1hdF9YQmN4ckp4TWVSbzJHYw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 京成線、一両日中の再開目指す 車両脱線、復旧作業続く - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XLWFpcWJKalFHc2EyLWdPMjdjWG1IakJHNndYdlV5ZDVxbkxYRXR4dlZGT0F6eWFTcnk4YmNUZzJ3ZXl3LTlyLXhtaXBXM01KbTRFNURpMll6dzNrY1ZsLVk0bw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 小泉氏への報告の課題指摘 背広、制服組双方に―私的「訓練」巡る防衛監察初期報告 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPd2JxMmtiTkFIRmdTQW1mLWEzZTY0OFFyU2RoVlI1bUUxbXdEMUdWVXR6RXY2ZzFONFVUUnZlNDE5WXE3b0tERTJtdFRkNEw0ZGRId2Z1SWxQbGFTeWwxUnltdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 規制緩和の動き「風化感じる」 電通過労自殺の高橋まつりさん母 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE4ya2RkcmFwRExSSFFsaWZ0a1BscHFKa1hMaHQ2YlMzVzRENXlUVlZ0NFhGSG1GX09JaS0zbmtsR2VlLVJMTTFaRDZPMm0yYkR3Qm1aVWZJMmtFa3BvTnU4bjdRYw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：道新記者拘束、３回目の領事面会：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zd0ZYQlQyMm5Yb3p0bFVyUGwxd2l1YnhCUWljdmROTkJZb2REQUV1a2Z2OXJ5T1FlQU5Cb085VFNLcU5tcXJ5ZVVlRzNpbTlEN2Rqd0RnaEk0VERQSnVuTmNIdWI?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】米大統領はＮＢＣニュースに対し、半導体の輸出規制を強化する法案に署名すると言明した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fQUNPdlk0N2hYcDZyUXIxLWVmSGRWQ01QdGtlenBUUmpaWEhTNGJJZFY0ZmlvRXRjeGt3cG1DVUwtNjlsWkNLSHFrSXdMa19yMXhxUTVYZ0xQRHkyaXFLUWllT3Ztdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】臨時国会最終盤、内閣支持率はどう変動した？防衛費、自衛官死亡事件対応に関する世論は？2026年12月電話×ネット意識調査 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE9wRE5pTEV2c1lCdnJpMWs2SEEtbEd6R1pKS1hJZnNHU1pvckoyWXFNaDNWSExTTk5NeXBvTVdJTDhwNzV2a0cxbHpjR2VSVnloTGhLbi1FNmJEbTYxRkgxUzF1eTZFc3RacmUw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：高市首相、近年と遜色ない賃上げを：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5idWNwUHZGZDFQWHNUYWNMczVMUHFjcW83WEtkektrMnhCek9FX2RXb0ozMWVnaGRmVTNQakJpUFBDX0VyUzdLQzU0ZkNhdzNSVXpXZ3EzTHZJS25JaUo3Q2ZDM0Q?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】ロシア外務省は、日本企業の幹部１６人を入国禁止にした - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSFNKNkRaS2RUNlVrYndmczEybk5QNjVDdm0wOGg1MGlmQ0FSMExIZVpoMmJCSmNDV3BfZUpuVGhRNG56MVdSLXNOLXp2QWgzV09FWjU2RDRBYmQwa2doYXVDM3dqZw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 【速報】ロシア大統領は、ウクライナでの停戦について「双方が順守している」と述べた - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTFBERTM4cW01MUNPZ3c5WmVsUl8xd2NGTHJqRFpDcFlYZWJoUGlvd2tfRk51bnRhejBVVEQwWGRQOXlaNWpWWDVJUlMzOVFESURuNXpQbUY4YXVNcmYxd3ZJdDZHdmJkdw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | メタＡＩ眼鏡に販売停止命令 盗撮でプライバシー侵害恐れ―オランダ裁判所 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE84ODJEREN6NU52MU1uNHlRdFpkMFM5ZmlhQU5zNzNvSzlfUVFBcTZpaWxzVEdFUHY3eG0xT0JHYzFYOXVMQ3F2M1ltTXhkUDdLalBvR21wS3AwbEItdHZlUV92VQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 日本企業幹部１６人を入国禁止 ウクライナ支援に関与―ロシア - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CckRpNWNocmZCM1BucmdsVE5mWXBEbDdKRnU5M250WkFQS1MxZ0NPcDMyQzQ1NW9VM2g0OS1sVEE3bXJ1clV0a0VFdVdDandYdE8wY0NwNHBZaXlhN0l6Tk5haw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | ウクライナ停戦「双方が順守」 違反指摘も維持か―プーチン氏 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UOEl5RUliUGxTUVhsLWt1YWdYTmxJUHktSUQ5b0k0Mkk5dVIxd2RxUGE1a01aWElkVGM4Yjc3Uk9lYW1qemFpci02TC04RWNCdVE4Q1hDS01xQ0htcFFzLWFaMA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | １５歳武田琉愛、初舞台で躍動 日本女子に新たな逸材―スノーボードＨＰ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Xc2dsV2FlZnVsLW9ZTWlxVW1IY0RKd3NtcVd4VlR5b2RXamlwMl9OdVRjYjlMZFBLaVNOenJrMW1jb25ZWHZtZ2Jtd3RRMEtMNVBUSjJ3a1lHZmh5aEVTMmV5aw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 欧州、２７年は選挙イヤー 極右勝利なら「決定的転機」 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DWWdQV0tPN1JnT3RfTXpJMWZqRzEtenhLY0NKQnhpcjBRZ0JoSTR0Rk4xd1ByZDFhdXN4cjF6QUYwTWJ3VHRRQ0g2VnNmaUJ2b0dCUEhHcHpGeTI1M2JIbVFybw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 国内ツアー残留、佐久間朱莉の決断 恩師との「約束」も胸に―女子ゴルフ・クローズアップ - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jLW9UR05JZWwwWDE3MFB1bTlDUGMzdHBBNUtFZGdMU2xYdkdnVDJKRmhWdFBYd2FINGNNSUNqeXZNTmxHLVJQUGUwV3BMYnNNakRZc3FCR0pwM0Q0bll6Wk9oQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 画像・写真：調整する三浦 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Xc01leEFuZURsbDdkSnRpdktDRVE4SXNOdmpQSk95REJtTWI3bEhUOTFvZXBXOEo3UFJiZXd4elo2b0VlWURMamJWVnR4aWs0cGFPRWpkdE5hYmhNNkJUbGh2eUE?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 時価総額、ＡＩ銘柄が一時首位 日本株、主役変わらず―東京株式市場 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WUnNVcmhNM3BqQUc3NUFfRUhIQ09YZWl6Vk1SWEZmUlVSeTgwbGl6cmpQSUxxRE9UdzFxRDRQNHBiclBDak9SODdBeHpDVFI3MjdZMkNaLXlOT19aek5LTmt1Yw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 悩み相談先「十分」は３割 入院付き添いで毎日宿泊も―小児がん家族、支援に課題・国立センター - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VRG8tU2d5c0p4c3NYbkdWeEd1VTVRdlFWNkw2RzdTUzdDT01uNXFqSGU5UzROS25KMkVrSjlxSmZ2cVpjMGhzOXNKYkJWd0FJTnJ1NWpmb0pOUU9xMDR4MTF0aw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 日産、ホンダと資本提携検討 トヨタとも協力協議、勢力図一変も - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVnJaNnJIZndQMTlOQnYxamI1cWxLVWRNR1RnRUNIY19HTlI5Qk9iUWFGNlV1akFYVDNvSmdpR0VHaTB3NTBTaXM2cjFMLTl0dVFBZi1iR3BNam9jYlRFOVVFbw?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 半導体規制法案に署名へ トランプ米大統領が言明 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtX0FfeUZBa25ITE1WNG9fYTVsME53UjNERUtTWXdfYmQxQXJZX0ZMYjlnSjF4dGlzSWRmUWFDOWNOcDY3MXZHSUV3TXZkbUNaQjNsUGVJRENLajBFa0p4TU1rNA?oc=5
+- news | 時事通信 via Google News | 2026-12-24 | 「本土防衛と中国抑止」注力：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qaU03TGd0S0x0UGdyOUZiVlp0Z0VkVjUwVnJ0MDd4U0ljZUJOWnJMd2JsenQzdXBVSHlsWE1yNk5SMzk0dWsyVnlnTTBoeFF3bkxWMVg0d1ZEOEQ2S3ppbUZmaFE?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 【速報】政府は来年度予算案を閣議決定した：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TcWpoRDhtU2QyNl9CSDdzZDktLVdSRTRXeDcwTG94bEh5ODR3SXFGbEZmX2dzVnQxd2lidnlGS0NsakRRNTJic0VPcFl5UmVPak15NXFlSlhMcUtscHlaYTV1VDJ0dw?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 脳動脈で自己炎症か 遺伝子変異でミトコンドリア分解―「もやもや病」・京産大など - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE41N0kyUExsUVlwdjNyeGJDYVZtYzNDX18yM1FJblFhUzhLRUF5NTBiYU42Q2s5SWdfTzhnSTVWWnd1RTJEdWFfZGdtRFhvY3R3REhHZnVWNU1hUFZHQkZxTHo2TQ?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | ２６年度２次補正、１４．１兆円 ガソリン補助金など充当、閣議決定 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE94dkk3cjZGU3Y1Rl9DYV9WWG5qLUUxYWtudjd2Yi1pbEw1WWRKdE5BdE1CbEZ6Y05yWDJxTS1Jc2lUVmtfYmc2aUVDNWNFQXp4cTRuWmNWMWJlaDJaNFBiOEg2NA?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 米中、首脳外交に限界も 半導体密輸など火種くすぶる - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE83LWdpVzZ0ZENXUGRqUVZtOWtfMXh6ektvXzdBX3pfaXdNV25yTUFLNFdnR05FbW5uMlNCYzk1T1ppR2RXR3Y3bnlVSjcxcVJkUzREWjY0eHRwUEtRa09rUFRXYw?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 画像・写真：内閣広報費、８．７倍に：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE01cktNU2htWTZ1b2g5VW5YeTFUejhRMUwzZ3B3UEkyVEpDUXY0Q2toWVhiaDRyZVVRaU02alNoWjk1Mi1wQ1pPNDdqcW1xbmJzUjRaZHlqbHRJQk0tMHpUTU9UcHQ?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 悪質商法で初の早期警戒情報 類似被害ＡＩ分析、手口公表―消費者庁 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE85bnNKNTNjYVFVZTV2cE9xdzVFeEpMQTlHUkJzcXJrMUpfeGtqVUlqSHJ5V3EtcVhNWDJqeUpwd0FRci1UUWhpMExMZ1hhdWE4S3o1T3RyVThPckdCVEtrOTFRcw?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 大学定員「東京のせいにしないで」 規制撤廃、改めて主張 小池都知事：ニュース動画：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PcHZyclF6RDE0V3p0eDhQbXZ0SGdKYTg2bzM2cG5MQjk3eDYyVEFBMnNXbnRwbE5QOU9NOENTUm13RmNaeDRXWm1oOVBNMXVr?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 【速報】茂木外相は２０２７年度から５年間の思いやり予算は総額１兆６６００億円と発表した：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjR3lDNURTQVh5MUpndF82MmhCTUJBZ3FpNGxNX25XZldYekJTemYtd3VzVWxjNngzbklVLUhkMWladGJ1U2xFZzg3VFNXN25DZ2NaRnFZamhFTENWRGYxRlJpTDVGZw?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | １２月都内物価、３．１％上昇 １年半ぶり高水準―総務省 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE16OE5IWGxmU1hCbkh2N1VjVXdfQlVCLUw2V0JSTE4zTkVJXzczRzUxUGRfUWVRdjhoMEJLd2RfUzYwMmRHbXp3ZVlfUTFhbnZXeGhpdXRXSTM1ZXBERkJVS0VSQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 画像・写真：ベツレヘムでＸマス行事：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iYkxTNlg0NjlyX2NRUVAteW1STWo3dlFwZFJfSjZUQm5IVnVtQ1hFVFl1bVhBdjRQeEFES1lzd24yNFVBSUFhR0k3ZXQ5eVM0T1VKUlBmVFlrRGd4U2ZGcl9BTUg?oc=5
+- news | 時事通信 via Google News | 2026-12-25 | 画像・写真：過去最大１５１兆円、予算案決定：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PbXpHM0NwZ3g4OUtBQmh6TTJQR1NDbUxGY25RQ09lWW1BeVFiLVFyM0E5S3B5WFB4QWxmbkxHbGRpLUhBYUpXWDU1S2Y5RXVaRWl1d1JUOGN3Q2FrTElkeGVKTWw?oc=5
+- official | 法務省 お知らせ | 2026-12-21 | 第７６回“社会を明るくする運動”作文コンテスト入賞作品等の決定について | http://www.moj.go.jp/hogo1/kouseihogoshinkou/hogo03_00193.html
+- official | 法務省 お知らせ | 2026-12-21 | 山下貴司法務大臣が、鷗友学園女子高等学校での法教育の出前授業で講演を行いました。 | https://www.moj.go.jp/hisho/kouhou/hisho06_01535.html
+- official | 法務省 お知らせ | 2026-12-21 | 日本国法務省とトルクメニスタン法務省との間で協力覚書が署名されました。 | https://www.moj.go.jp/hisho/kouhou/hisho06_01537.html
+- official | 法務省 お知らせ | 2026-12-21 | ブルースティック関連製品の品質表示の記載漏れ等事案について | http://www.moj.go.jp/kyousei1/kyousei05_00287.html
+- official | 法務省 お知らせ | 2026-12-22 | 「『再犯防止推進』都道府県連携ネットワーク」の開催について | http://www.moj.go.jp/hogo1/kouseihogoshinkou/hogo03_00197.html
+- official | 法務省 お知らせ | 2026-12-22 | 「中央アジア＋日本」法務大臣会合を開催しました。 | https://www.moj.go.jp/hisho/kouhou/hisho06_01539.html
+- official | 法務省 お知らせ | 2026-12-23 | 法務大臣閣議後記者会見の概要－令和８年１２月１８日（金） | http://www.moj.go.jp/hisho/kouhou/hisho08_01202.html
+- official | 法務省 お知らせ | 2026-12-23 | 「ウズベキスタン行政手続法解説書第２弾完成披露式典」を開催しました。 | https://www.moj.go.jp/hisho/kouhou/hisho06_01541.html
+- official | 法務省 お知らせ | 2026-12-24 | “社会を明るくする運動”～犯罪や非行を防止し、立ち直りを支える地域のチカラ～ 「プリンスアイスワールド2026－2027 THE REVUE ON ICE」 沖縄公演及び東京公演における広報活動について | http://www.moj.go.jp/hogo1/soumu/hogo01_00069.html
+- official | 法務省 お知らせ | 2026-12-25 | 法務大臣臨時記者会見の概要－令和８年１２月２２日（火） | http://www.moj.go.jp/hisho/kouhou/hisho08_01204.html
+- official | 法務省 新着・更新情報 | 2016-06-28 | 日本女子大学において法教育の講義を実施しました！！ | http://www.moj.go.jp/housei/shihouseido/housei10_00132.html
+- official | 法務省 新着・更新情報 | 2026-12-24 | 「無期刑受刑者に係る仮釈放の運用状況等について」を更新しました。 | http://www.moj.go.jp/hogo1/soumu/hogo_hogo21.html
+- official | 法務省 新着・更新情報 | 2026-12-25 | 令和８年１０月分月報公表（訟務事件統計、登記統計、検察統計、矯正統計、少年矯正統計、保護統計及び人権侵犯事件統計） | http://www.moj.go.jp/housei/toukei/toukei_ichiran_index.html
+- official | 法務省 新着・更新情報 | 2026-12-25 | 令和９年度予算（案）について（速報） | http://www.moj.go.jp/kaikei/bunsho/kaikei02_00170.html
+- official | 法務省 新着・更新情報 | 2026-12-25 | 令和８年度補正予算（第２号）（案）について（速報） | http://www.moj.go.jp/kaikei/bunsho/kaikei02_00168.html
+- official | 法務省 試験関係のお知らせ | 2026-12-10 | 令和８年度簡裁訴訟代理等能力認定考査を更新しました。 | http://www.moj.go.jp/MINJI/minji05_00806.html
+- official | 法務省 試験関係のお知らせ | 2026-12-16 | 事務補佐員の募集（訟務局・令和９年４月採用） | http://www.moj.go.jp/shoumu/shoumukouhou/shoumu01_200121_00012.html
+- official | 法務省 試験関係のお知らせ | 2026-12-16 | 事務補佐員の募集［障害者求人］（訟務局・令和９年４月採用） | http://www.moj.go.jp/shoumu/shoumukouhou/shoumu01_200121_00013.html
+- official | 法務省 試験関係のお知らせ | 2026-12-17 | 令和８年司法試験予備試験論文式試験の結果について | http://www.moj.go.jp/jinji/shihoushiken/jinji07_00335.html
+- official | 法務省 試験関係のお知らせ | 2026-12-17 | 事務補佐員の募集（大臣官房司法法制部・令和９年４月採用） | http://www.moj.go.jp/housei/shihouhousei/housei01_00047.html
+- official | 法務省 試験関係のお知らせ | 2026-12-17 | 事務補佐員の募集（民事局・令和９年４月採用） | http://www.moj.go.jp/MINJI/houki01_00119.html
+- official | 法務省 試験関係のお知らせ | 2026-12-18 | 事務補佐員（障害者雇用）の募集（民事局・令和９年４月１日採用） | http://www.moj.go.jp/MINJI/houki01_00120.html
+- official | 法務省 試験関係のお知らせ | 2026-12-18 | 令和９年司法試験の実施について（令和８年１２月１８日更新） | http://www.moj.go.jp/jinji/shihoushiken/jinji08_00297.html
+- official | 法務省 試験関係のお知らせ | 2026-12-22 | 事務補佐員の募集（人権擁護局・令和９年４月採用） | http://www.moj.go.jp/JINKEN/jinken02_00085.html
+- official | 法務省 試験関係のお知らせ | 2026-12-22 | 事務補佐員の募集【障害者雇用】（人権擁護局・令和９年４月採用） | http://www.moj.go.jp/JINKEN/jinken02_00086.html

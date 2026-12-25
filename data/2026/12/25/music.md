@@ -1,4 +1,4 @@
-# music — 2026-12-25 (Tokyo) — 92 items
+# music — 2026-12-25 (Tokyo) — 98 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-24 | Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE | https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/
@@ -80,6 +80,10 @@
 - news | KVR new plugins & apps | 2026-12-24 | Rezgari Tech CP Limit | https://www.kvraudio.com/product/cp-limit-by-rezgari-tech?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43048
 - news | KVR new plugins & apps | 2026-12-24 | Rezgari Tech CP Glimmer | https://www.kvraudio.com/product/cp-glimmer-by-rezgari-tech?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43049
 - news | KVR new plugins & apps | 2026-12-24 | Aika Apps CutLevel | https://www.kvraudio.com/product/cutlevel-by-aika-apps?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43050
+- news | KVR new plugins & apps | 2026-12-25 | Matari Audio KORREKT | https://www.kvraudio.com/product/korrekt-by-matari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43052
+- news | KVR new plugins & apps | 2026-12-25 | Matari Audio RELAY | https://www.kvraudio.com/product/relay-by-matari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43053
+- news | KVR new plugins & apps | 2026-12-25 | Planet Drumz Apocalypse | https://www.kvraudio.com/product/apocalypse-by-planet-drumz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43054
+- news | KVR new plugins & apps | 2026-12-25 | Planet Drumz Tessera | https://www.kvraudio.com/product/tessera-by-planet-drumz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43055
 - news | MusicRadar | 2026-12-24 | “Lou fixated on her and his vocal was done in one take”: How Foreigner and producer Mutt Lange created a classic hit | https://www.musicradar.com/artists/best-of-2026-lou-sang-his-vocal-to-a-girl-that-just-walked-into-the-studio-everybody-thought-she-was-with-our-group-and-she-wasnt-but-lou-fixated-on-her-and-the-vocal-was-done-in-one-take-how-foreigner-and-super-producer-mutt-lange-created-a-classic-rock-ballad-clone
 - news | MusicRadar | 2026-12-24 | Why Ryuichi Sakamoto’s spellbinding theme from Merry Christmas, Mr. Lawrence remains so captivating | https://www.musicradar.com/artists/best-of-2026-we-never-wanted-david-bowie-to-write-the-score-it-would-have-been-a-cliche-why-ryuichi-sakamotos-spellbinding-theme-from-merry-christmas-mr-lawrence-remains-so-captivating-clone
 - news | MusicRadar | 2026-12-24 | 14 alternative Christmas songs that you may not have heard | https://www.musicradar.com/artists/singles-albums/14-alternative-christmas-songs-that-you-might-not-have-heard-before
@@ -93,3 +97,5 @@
 - news | Rekkerd | 2026-12-24 | Last chance for 12 Christmas Deals at ADSR Sounds + Up to 70% OFF sounds | https://rekkerd.org/last-chance-for-12-christmas-deals-at-adsr-sounds-up-to-70-off-sounds/
 - news | Rekkerd | 2026-12-24 | Save 80% on SSL X-Essentials Bundle by Solid State Logic | https://rekkerd.org/ssl-x-essentials-bundle-by-solid-state-logic-on-sale/
 - news | Synth Anatomy | 2026-12-24 | Xfer Records Shrub: little Serum is back as a free plugin for mac, Linux, Windows and soon for iOS | https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html
+- news | Synth Anatomy | 2026-12-25 | The Usual Suspects Goldfinger: Waldorf Q Synthesizer emulator now in public beta | https://synthanatomy.com/2026/12/the-usual-suspects-goldfinger-waldorf-q-synthesizer-simulator-now-in-beta.html
+- news | Synth Anatomy | 2026-12-25 | The Usual Suspects Blue Giant: the Novation Supernova II emulator is now in public beta | https://synthanatomy.com/2026/12/the-usual-suspects-blue-giant-the-novation-supernova-ii-simulator.html

@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 113 items
+# world — 2026-12-25 (Tokyo) — 127 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -40,6 +40,16 @@
 - news | Al Jazeera | 2026-12-24 | Jerusalem Daily: Palestinians mark a muted Christmas Eve | https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | The UN’s blue helmets: Who risks their lives to keep the peace? | https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss
 - news | Al Jazeera | 2026-12-24 | What’s behind the record $1 trillion US holiday shopping spree? | https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | Libya’s eastern commander hands military command to son in succession move | https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss
+- news | Al Jazeera | 2026-12-24 | In call with Macron, Iranian president rejects cyberattack accusations | https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz | https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’ | https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | A Christmas message from the International Space Station | https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Libya reopens Tripoli International Airport after 12 years of closure | https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Gaza’s Christians mark fourth Christmas amid genocide | https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Can Libya overcome its divisions and build a unified army? | https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest | https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Crowds block city entrances amid threat of protest at Arab lawmaker’s home | https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -95,6 +105,7 @@
 - news | New York Times World | 2026-12-24 | The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On | https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html
 - news | New York Times World | 2026-12-24 | The Big Climate Stories You May Have Missed | https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
 - news | New York Times World | 2026-12-24 | Christmas Truce in Ukraine Mostly Holds, So Far | https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
+- news | New York Times World | 2026-12-25 | Pope Calls for Peace During Christmas Eve Mass | https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
 - news | The Economist: The world this week | 2026-12-24 | Cartoon: Silent night? | https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night
 - news | The Guardian World | 2026-12-24 | Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow? | https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow
 - news | The Guardian World | 2026-12-24 | When will house prices stop falling in Australia? Your burning property questions, answered | https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin
@@ -109,6 +120,9 @@
 - news | The Guardian World | 2026-12-24 | Several UK festive swims cancelled over new water safety guidelines | https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines
 - news | The Guardian World | 2026-12-24 | Man arrested over fatal stabbing of 17-year-old boy in south-east London | https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london
 - news | The Guardian World | 2026-12-24 | Pedestrian, 18, dies after being hit by marked police car in south London | https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london
+- news | The Guardian World | 2026-12-24 | Kate says need for connection ‘never greater’ in Christmas message | https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message
+- news | The Guardian World | 2026-12-25 | Two men found dead after bodies of three children located in search for missing boat off Tasmania | https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb
+- news | The Guardian World | 2026-12-25 | ‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia | https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather
 - official | UN News | 2026-12-24 | WHO supports national emergency medical teams in conflict-ravaged Yemen | https://news.un.org/feed/view/en/story/2026/12/1169071
 - official | UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
 - official | UN News | 2026-12-24 | UN urges ratification of cybercrime treaty as threat grows | https://news.un.org/feed/view/en/story/2026/12/1169069
