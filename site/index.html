@@ -175,8 +175,12 @@ async function load(){
       (S.lastVisit ? ` · ${nNew} new since your last visit` : "");
     if(status){
       const bad = status.results.filter(f => !f.ok);
+      const stale = status.results.filter(f => f.stale === true);
+      const unknown = status.results.filter(f => f.freshness === "unknown");
       document.getElementById("foot").innerHTML = `${status.results.length} feeds, ` +
-        (bad.length ? `<span class="bad">${bad.length} failing: ${bad.map(f => esc(f.name)).join(", ")}</span>` : "all working") +
+        (bad.length ? `<span class="bad">${bad.length} failing: ${bad.map(f => esc(f.name)).join(", ")}</span>` : "all reachable") +
+        (stale.length ? ` · <span class="bad">${stale.length} stale: ${stale.map(f => esc(f.name)).join(", ")}</span>` : "") +
+        (unknown.length ? ` · ${unknown.length} with unknown freshness` : "") +
         ` · <a href="data/status.json">feed status</a> · <a href="https://github.com/mosley-sk/news-feed">source &amp; feed list</a>`;
     }
     render();

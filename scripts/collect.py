@@ -20,6 +20,7 @@ import shutil
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from math import isfinite
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -35,6 +36,11 @@ ARCHIVE_SUMMARY = 600    # characters of summary kept in the archive
 PAGE_SUMMARY = 220       # characters of summary sent to the page
 DEFAULT_MAX = 40         # items per feed per run unless the feed sets `max`
 TIMEOUT = 30
+# Publication freshness is independent of successful HTTP/parse status.
+FRESHNESS_DAYS = {"news": 7, "official": 30, "journal": 60, "preprint": 30,
+                  "institute": 60, "blog": 60}
+ARCHIVE_FRESHNESS_DAYS = 60
+FUTURE_TOLERANCE = timedelta(days=1)
 UA = "news-feed/1.0 (+https://github.com/mosley-sk/news-feed; personal RSS reader)"
 SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "materials", "biology",
             "health", "energy", "space", "audio", "music", "culture", "film", "other"]
@@ -74,6 +80,57 @@ def entry_date(e) -> str | None:
         if e.get(key):
             return str(e[key])
     return None
+
+
+def stale_limit(feed: dict) -> float:
+    """Allow slower feeds to override the default publication-age threshold."""
+    default = (ARCHIVE_FRESHNESS_DAYS if feed["section"] in ARCHIVE_ONLY
+               else FRESHNESS_DAYS.get(feed["kind"], 30))
+    value = feed.get("stale_after_days", default)
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not isfinite(value) or value <= 0:
+        raise ValueError(f"{feed['id']}: stale_after_days must be a positive finite number")
+    return value
+
+
+def date_utc(value: str | None) -> datetime | None:
+    if not value:
+        return None
+    try:
+        date = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return (date.replace(tzinfo=timezone.utc) if date.tzinfo is None
+                else date.astimezone(timezone.utc))
+    except (AttributeError, ValueError, OverflowError, TypeError):
+        return None
+
+
+def newest_item_date(entries, now: datetime) -> str | None:
+    """Scan all entries (before max/dedup), not the feed-level updated timestamp."""
+    dates = []
+    for entry in entries:
+        if not clean(entry.get("title", "")) or not (entry.get("link") or "").strip().lower().startswith(("https://", "http://")):
+            continue
+        date = date_utc(entry_date(entry))
+        if date is not None and date <= now + FUTURE_TOLERANCE:
+            dates.append(date)
+    return max(dates).isoformat() if dates else None
+
+
+def apply_freshness(status: dict, feed: dict, now: datetime) -> dict:
+    """Re-age carried-forward observations without pretending they were fetched."""
+    status = dict(status)
+    limit = stale_limit(feed)
+    date = date_utc(status.get("newestItemDate"))
+    if date is not None and date > now + FUTURE_TOLERANCE:
+        date = None
+    age = max(0, (now - date).total_seconds() / 86400) if date is not None else None
+    stale = age > limit if status["ok"] and age is not None else None
+    freshness = ("unavailable" if not status["ok"] else "unknown" if stale is None
+                 else "stale" if stale else "fresh")
+    status.update(newestItemDate=date.isoformat() if date is not None else None,
+                  newestItemAgeDays=round(age, 3) if age is not None else None,
+                  staleAfterDays=limit, stale=stale, freshness=freshness)
+    return status
+
 
 
 def arxiv_fix(summary: str) -> tuple[str, str | None]:
@@ -116,23 +173,24 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
         status["http"] = r.status_code
         if r.status_code >= 400:
             status["error"] = f"HTTP {r.status_code}"
-            return status, []
+            return apply_freshness(status, feed, NOW), []
         if feed.get("format") == "reaper_changelog":
             entries = reaper_releases(r.content, feed["url"], feed.get("max", DEFAULT_MAX))
             if not entries:
                 status["error"] = "no REAPER release headers or notes"
-                return status, []
+                return apply_freshness(status, feed, NOW), []
         else:
             parsed = feedparser.parse(r.content)
             entries = parsed.entries or []
     except Exception as exc:
         status["error"] = f"{type(exc).__name__}: {exc}"[:200]
-        return status, []
+        return apply_freshness(status, feed, NOW), []
 
     status["entries"] = len(entries)
+    status["newestItemDate"] = newest_item_date(entries, NOW)
     if not entries:
         status["error"] = "no entries" + (f" ({parsed.bozo_exception})"[:150] if parsed.bozo else "")
-        return status, []
+        return apply_freshness(status, feed, NOW), []
 
     items, cap = [], feed.get("max", DEFAULT_MAX)
     for e in entries:
@@ -179,7 +237,7 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
             break
     status["ok"] = True
     status["kept"] = len(items)
-    return status, items
+    return apply_freshness(status, feed, NOW), items
 
 
 def read_jsonl(path: Path) -> list[dict]:
@@ -224,6 +282,13 @@ def main() -> int:
         print(f"Unknown sections in feeds.yaml: {bad_sections}")
         return 1
 
+    try:
+        for f in feeds:
+            stale_limit(f)
+    except ValueError as exc:
+        print(exc)
+        return 1
+
     today = NOW.astimezone(JST).date()
     history = {d: read_jsonl(day_dir(d) / "items.jsonl")
                for d in (today - timedelta(days=i) for i in range(DEDUP_DAYS))}
@@ -260,15 +325,18 @@ def main() -> int:
     statuses = []
     for f in feeds:
         s = current.get(f["id"]) or previous.get(f["id"])
-        if s is None:
+        if s is None or s.get("url") != f["url"]:
             s = {"id": f["id"], "name": f["name"], "section": f["section"], "url": f["url"],
                  "ok": False, "entries": 0, "kept": 0, "checkedAt": None, "error": "not yet checked"}
-        statuses.append(s)
+        statuses.append(apply_freshness(s, f, NOW))
     status_doc = {"updated": NOW.isoformat(), "newItems": len(new_items),
                   "collectionMode": "core" if args.core else "full",
                   "lastFullCollection": (prior.get("lastFullCollection") or (prior.get("updated") if not prior.get("collectionMode") else None)) if args.core else NOW.isoformat(),
                   "checkedFeeds": len(selected), "feeds": len(feeds),
-                  "failing": sum(not s["ok"] for s in statuses), "results": statuses}
+                  "failing": sum(not s["ok"] for s in statuses),
+                  "stale": sum(s["stale"] is True for s in statuses),
+                  "freshnessUnknown": sum(s["freshness"] == "unknown" for s in statuses),
+                  "results": statuses}
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data" / "status.json").write_text(json.dumps(status_doc, ensure_ascii=False, indent=1),
                                                encoding="utf-8")
@@ -295,12 +363,19 @@ def main() -> int:
                         "items": window}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         shutil.copy(ROOT / "data" / "status.json", site / "data" / "status.json")
 
-    print(f"{len(feeds)} feeds, {len(new_items)} new items, {status_doc['failing']} failing")
+    print(f"{len(feeds)} feeds, {len(new_items)} new items, {status_doc['failing']} failing, {status_doc['stale']} stale, "
+          f"{status_doc['freshnessUnknown']} freshness unknown")
     for s in statuses:
         if not s["ok"]:
             print(f"  FAIL {s['id']}: {s['error']}")
+        elif s["stale"]:
+            print(f"  STALE {s['id']}: newest {s['newestItemDate']} "
+                  f"({s['newestItemAgeDays']}d > {s['staleAfterDays']}d)")
+        elif s["freshness"] == "unknown":
+            print(f"  UNKNOWN FRESHNESS {s['id']}: no usable item date")
     return 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
+

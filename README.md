@@ -79,6 +79,12 @@ Edit [`feeds.yaml`](feeds.yaml). Each feed needs `id`, `name`, `url`, `section` 
 (`lang: ja` for Japanese sources). `max` caps items per feed per run (default 40);
 `enabled: false` pauses a feed. After the next run, `data/status.json` shows whether it worked.
 
+### Feed freshness
+
+A successful HTTP request and parse (`ok`) does not mean the feed is current. Each status record now includes `newestItemDate` (UTC, most recent usable item publication date, with update/create fallback), `newestItemAgeDays`, `staleAfterDays`, `stale` (true/false/null), and `freshness` (`fresh`, `stale`, `unknown`, or `unavailable`). Dates are scanned before the per-feed item cap and independently of archive deduplication. Dates over 24 hours in the future are ignored; a feed with no usable dates is `unknown`, not fresh. HTTP/parse failures remain `unavailable` and are counted separately from stale feeds. A core run re-ages prior observations without changing their `checkedAt` and never reuses a prior observation for a changed URL. `stale` and `freshnessUnknown` are also top-level counts. Stale feeds are reported, not automatically deleted or prevented from archiving.
+
+Default freshness limits: news 7 days; official and preprint 30 days; journal, institute and blog 60 days; archive-only sections 60 days. Override per feed with `stale_after_days: 90` (positive days), e.g. for infrequently updated releases. The limit is based on the most recent dated item, not the RSS response or fetch time.
+
 ## Running it
 
 Actions tab → **Collect feeds** → **Run workflow**, or locally:
@@ -89,3 +95,5 @@ Actions tab → **Collect feeds** → **Run workflow**, or locally:
 `data/editorial-candidates.json` is the latest rolling 24-hour neutral discovery snapshot, also saved under `data/YYYY/MM/DD/`. It contains ranked and recent (three-hour) candidates by section, firstSeen/lastSeen and original source publication timestamps, URLs, source names and collection timestamp. No personal interests are used. Existing personal `candidates.md` scoring is unchanged. Scores and clusters are discovery heuristics, not evidence of truth or independent corroboration. Verify all selected claims; use targeted web search for gaps or stale feeds.
 
 `data/status.json` adds `collectionMode`, `lastFullCollection`, `checkedFeeds`, and per-feed `checkedAt`. Overall freshness does not imply every feed was checked. Full collections remain six-hourly; intermediate runs collect world, Japan, markets, tech, music and audio. Manual workflow dispatch runs a full collection. Actual GitHub scheduling delays are possible. Market quote verification remains separate. The consumer must fall back if snapshots are missing, invalid, stale or incomplete.
+
+The separate **Validate feed freshness** GitHub Actions workflow runs the unit suite and read-only live probes when the collector or feed configuration changes, or when manually dispatched. It does not publish, alter archives, or use repository secrets.
