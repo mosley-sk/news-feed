@@ -1,7 +1,8 @@
-# film — 2026-12-25 (Tokyo) — 19 items
+# film — 2026-12-25 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-24 | Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie | https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/
+- news | IndieWire | 2026-12-24 | ‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’ | https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/
 - news | The Hollywood Reporter | 2026-12-24 | Jon Batiste at the Piano: Reimagining Mozart, Processing Colbert and Scoring Michael B. Jordan’s ‘The Thomas Crown Affair’ in Real Time | https://www.hollywoodreporter.com/music/music-features/jon-batiste-piano-colbert-mozart-michael-b-jordan-1236783318/
 - news | The Hollywood Reporter | 2026-12-24 | The Battle Over the Lakers Multibillion Dollar TV Rights Deal Gets Ugly | https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646/
 - news | The Hollywood Reporter | 2026-12-24 | Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It | https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/
@@ -11,6 +12,10 @@
 - news | The Hollywood Reporter | 2026-12-24 | ‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line | https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/
 - news | The Hollywood Reporter | 2026-12-24 | ‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending” | https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/
 - news | The Hollywood Reporter | 2026-12-24 | U2 Releasing New Version of ‘Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman’ on Christmas Eve | https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/
+- news | The Hollywood Reporter | 2026-12-24 | ‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win | https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/
+- news | The Hollywood Reporter | 2026-12-24 | Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94 | https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803/
+- news | The Hollywood Reporter | 2026-12-25 | Please Stop Messing With ‘Fairytale of New York’ | https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842/
+- news | The Hollywood Reporter | 2026-12-25 | When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot | https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
 - news | Variety | 2026-12-24 | ‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’ | https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187/
 - news | Variety | 2026-12-24 | Russell Brand’s Production Company Threatened With Closure | https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214/
 - news | Variety | 2026-12-24 | Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online | https://variety.com/2026/shopping/news/how-to-watch-jake-paul-vs-cedric-doumbe-ppv-boxing-dazn-online-1236978847/
@@ -20,3 +25,6 @@
 - news | Variety | 2026-12-24 | Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC | https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/
 - news | Variety | 2026-12-24 | ‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film | https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/
 - news | Variety | 2026-12-24 | Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files | https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/
+- news | Variety | 2026-12-24 | ‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE) | https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/
+- news | Variety | 2026-12-24 | ‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE) | https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/
+- news | Variety | 2026-12-24 | Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time | https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/

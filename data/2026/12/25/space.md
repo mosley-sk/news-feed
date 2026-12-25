@@ -1,4 +1,4 @@
-# space — 2026-12-25 (Tokyo) — 10 items
+# space — 2026-12-25 (Tokyo) — 18 items
 # kind | source | published | title | link
 
 - news | Space.com | 2026-12-24 | Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) | https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos
@@ -11,3 +11,11 @@
 - news | Space.com | 2026-12-24 | 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US | https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us
 - news | Space.com | 2026-12-24 | Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line | https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line
 - news | The Planetary Society | 2026-12-24 | Calendar of space events 2027 | https://www.planetary.org/articles/calendar-of-space-events-2027
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases | https://arxiv.org/abs/2612.40184
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | Tianwen-2 target (469219) Kamo'oalewa is most consistent with an enstatite achondrite | https://arxiv.org/abs/2612.40250
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging | https://arxiv.org/abs/2612.40381
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | Quantifying Partial Cold Trapping and Strong Volatile Depletion in the Ultra-hot Jupiter TOI-1518 b | https://arxiv.org/abs/2612.40497
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach | https://arxiv.org/abs/2612.40685
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | A Four Martian Years Climatology of the Vertical Properties of Martian Water Ice Clouds with TGO/ACS MIR | https://arxiv.org/abs/2612.40733
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | Magnetic field, accretion, and planet of the youngest known transiting-planet host | https://arxiv.org/abs/2612.39870
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-25 | Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations | https://arxiv.org/abs/2612.40894

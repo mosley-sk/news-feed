@@ -1,4 +1,4 @@
-# world — 2026-12-25 (Tokyo) — 127 items
+# world — 2026-12-25 (Tokyo) — 164 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-24 | International Stabilisation Force to deploy in Gaza by February | https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss
@@ -50,6 +50,24 @@
 - news | Al Jazeera | 2026-12-25 | Can Libya overcome its divisions and build a unified army? | https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | ‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest | https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Crowds block city entrances amid threat of protest at Arab lawmaker’s home | https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel | https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households | https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Cars swept away by flash floods in DR Congo amid deadly torrential rains | https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Trump welcomes Russia-Ukraine Christmas ceasefire | https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Trinidad and Tobago downgrades ties with Cuba as US tensions mount | https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Christmas Eve flooding hits California’s Bay Area | https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | China accuses US of ‘weaponising’ trade as Trump to sign chip export bill | https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | OpenAI reveals details about ‘wedding’ organised by its AI agents | https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Khartoum’s Christians look to church for hope after years of Sudan war | https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | A Ukrainian soldier prays for peace on Christmas | https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai | https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Moment building collapses in Egypt’s Assiut governorate | https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand | https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Iraq’s prime minister says army to be deployed across country | https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Did Iran use smuggled Nvidia chips on its drones to target US bases? | https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Peru landslide death toll climbs to 64 as rescue operations continue | https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Richarlison leaves Tottenham to join Trabzonspor, links up with Salah | https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Russia launches blitz on Ukraine before ceasefire, insists it is winning | https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss
 - news | BBC World | 2026-12-24 | Watch: Santa's many faces and festivities around the world | https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Australian mainland set for first white Christmas in 20 years | https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire | https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
@@ -68,6 +86,8 @@
 - news | BBC World | 2026-12-24 | Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station | https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins | https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-24 | Christmas Eve storms bring flight chaos and flood warnings to US | https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-25 | As Bangladesh's ousted leader says she'll return any minute, people fear violence | https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-25 | Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds | https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-24 | Why Japan's LGBTQ+ campaigners see resistance as progress | https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-24 | India and Pakistan close 2026 with old rows, new accusations | https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-24 | Storms spark US holiday travel chaos | https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf
@@ -94,6 +114,9 @@
 - news | France 24 | 2026-12-24 | France to get accelerated access to pancreatic cancer treatment Rasonque | https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque
 - news | France 24 | 2026-12-24 | Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides | https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides
 - news | France 24 | 2026-12-24 | Trump says weighing whether Cuba military action necessary | https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary
+- news | France 24 | 2026-12-25 | Pope Leo prays for peace as world celebrates Christmas | https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas
+- news | France 24 | 2026-12-25 | In pictures: Santa Claus pops up in unexpected places around the world this Christmas | https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas
+- news | France 24 | 2026-12-25 | Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce | https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce
 - news | NPR World | 2026-12-24 | Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war | https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war
 - news | NPR World | 2026-12-24 | Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan | https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan
 - news | NPR World | 2026-12-24 | Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia | https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires
@@ -106,6 +129,14 @@
 - news | New York Times World | 2026-12-24 | The Big Climate Stories You May Have Missed | https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html
 - news | New York Times World | 2026-12-24 | Christmas Truce in Ukraine Mostly Holds, So Far | https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html
 - news | New York Times World | 2026-12-25 | Pope Calls for Peace During Christmas Eve Mass | https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html
+- news | New York Times World | 2026-12-25 | What Nepal’s Flood Survivors Need to Rebuild | https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html
+- news | New York Times World | 2026-12-25 | Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again. | https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html
+- news | New York Times World | 2026-12-25 | China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips | https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html
+- news | New York Times World | 2026-12-25 | At a Mass Burial Site in Nepal, Some Families are Finding Closure | https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html
+- news | New York Times World | 2026-12-25 | Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe | https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html
+- news | New York Times World | 2026-12-25 | London’s Biggest Christmas Tradition Is Turning Everything Off | https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html
+- news | New York Times World | 2026-12-25 | Photos: Christmas Celebrations Around the World | https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html
+- news | New York Times World | 2026-12-25 | Japan Will Pay 50 Percent More for U.S. Troop Presence | https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html
 - news | The Economist: The world this week | 2026-12-24 | Cartoon: Silent night? | https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night
 - news | The Guardian World | 2026-12-24 | Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow? | https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow
 - news | The Guardian World | 2026-12-24 | When will house prices stop falling in Australia? Your burning property questions, answered | https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin
@@ -123,6 +154,12 @@
 - news | The Guardian World | 2026-12-24 | Kate says need for connection ‘never greater’ in Christmas message | https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message
 - news | The Guardian World | 2026-12-25 | Two men found dead after bodies of three children located in search for missing boat off Tasmania | https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb
 - news | The Guardian World | 2026-12-25 | ‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia | https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather
+- news | The Guardian World | 2026-12-25 | No money, no homes, no hope: Nepal flood survivors despair at slow progress | https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress
+- news | The Guardian World | 2026-12-25 | Former head of civil service says he is ‘big into’ power of AI to transform state | https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai
+- news | The Guardian World | 2026-12-25 | Rare all-white panda in China makes ‘amazing’ survival into adulthood | https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood
+- news | The Guardian World | 2026-12-25 | Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms | https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb
+- news | The Guardian World | 2026-12-25 | Alarm at US building new Jerusalem embassy on Palestinian land | https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land
+- news | The Guardian World | 2026-12-25 | Most Britons uncomfortable over use of smart glasses, poll finds | https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds
 - official | UN News | 2026-12-24 | WHO supports national emergency medical teams in conflict-ravaged Yemen | https://news.un.org/feed/view/en/story/2026/12/1169071
 - official | UN News | 2026-12-24 | War-torn Sudan launches polio vaccine drive in 12 states | https://news.un.org/feed/view/en/story/2026/12/1169070
 - official | UN News | 2026-12-24 | UN urges ratification of cybercrime treaty as threat grows | https://news.un.org/feed/view/en/story/2026/12/1169069

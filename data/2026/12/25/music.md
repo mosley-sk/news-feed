@@ -1,14 +1,17 @@
-# music — 2026-12-25 (Tokyo) — 98 items
+# music — 2026-12-25 (Tokyo) — 111 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-24 | Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE | https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/
 - news | Bedroom Producers Blog | 2026-12-24 | Fracture Sounds releases Blueprint: Angelic Choir: a FREE vocal ensemble for Kontakt 8 Player | https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/
 - news | Bedroom Producers Blog | 2026-12-24 | Noah-Benedikt Hahn turned his 1894 Blüthner grand piano into a FREE plugin | https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/
 - news | Bedroom Producers Blog | 2026-12-24 | The 11 best FREE plugins for Linux released in 2026 | https://bedroomproducersblog.com/2026/12/24/linux-plugins-2026/
+- news | Bedroom Producers Blog | 2026-12-25 | Shrub, Xfer’s FREE alternative to Serum, is back as a VST3 plugin | https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/
+- news | Bedroom Producers Blog | 2026-12-25 | Surge XT synthesizer updated with 551 patches and two new effects | https://bedroomproducersblog.com/2026/12/25/surge-xt-update-2026/
 - news | CDM (Create Digital Music) | 2026-12-24 | Vintage 60s computer holidays: caroling with a Honeywell 800, PDP-1 | https://cdm.link/vintage-60s-computer-holidays-caroling-with-a-honeywell-800-pdp-1/
 - news | CDM (Create Digital Music) | 2026-12-24 | The best Christmas music is played on the Yamaha Electone organ | https://cdm.link/a-very-electone-xmas/
 - news | Gearnews | 2026-12-24 | Chromaphon X, Kaleidoscope, and a Digital Vinyl System for your Eurorack: Synth Journal | https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/
 - news | Gearnews | 2026-12-24 | Unique Audio Plugins that Sound Like Nothing Else | https://www.gearnews.com/unique-audio-plugins-studio/
+- news | Gearnews | 2026-12-25 | Happy Holidays 2026: Gearnews Wishes You and Yours a Wonderful Holiday Season | https://www.gearnews.com/happy-holidays-2026-gearnews/
 - news | KVR Audio effects news | 2026-12-23 | Pointless Audio releases DustGlass - Free Granular Delay Plugin (VST3, AU, CLAP & AAX) | https://www.kvraudio.com/news/pointless-audio-releases-dustglass---free-granular-delay-plugin-vst3-au-clap-and-aax-70796?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70796
 - news | KVR Audio effects news | 2026-12-23 | Alaudra Featherbreath - 50% Off Until January 3 | https://www.kvraudio.com/news/alaudra-featherbreath---50-off-until-january-3-70807?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70807
 - news | KVR Audio effects news | 2026-12-23 | Comet Sound Christmas Sale - 40% Off Plug-ins and Orbit Suite Bundle | https://www.kvraudio.com/news/comet-sound-christmas-sale---40-off-plug-ins-and-orbit-suite-bundle-70805?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70805
@@ -84,6 +87,16 @@
 - news | KVR new plugins & apps | 2026-12-25 | Matari Audio RELAY | https://www.kvraudio.com/product/relay-by-matari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43053
 - news | KVR new plugins & apps | 2026-12-25 | Planet Drumz Apocalypse | https://www.kvraudio.com/product/apocalypse-by-planet-drumz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43054
 - news | KVR new plugins & apps | 2026-12-25 | Planet Drumz Tessera | https://www.kvraudio.com/product/tessera-by-planet-drumz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43055
+- news | KVR new plugins & apps | 2026-12-25 | kasnow works Afterwave Pro | https://www.kvraudio.com/product/afterwave-pro-by-kasnow-works?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43056
+- news | KVR new plugins & apps | 2026-12-25 | Moonquake Substansive | https://www.kvraudio.com/product/substansive-by-moonquake?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43057
+- news | KVR new plugins & apps | 2026-12-25 | kasnow works Afterwave Lite | https://www.kvraudio.com/product/afterwave-lite-by-kasnow-works?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43058
+- news | KVR new plugins & apps | 2026-12-25 | Bout Labs Wubbler | https://www.kvraudio.com/product/wubbler-by-bout-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43059
+- news | KVR new plugins & apps | 2026-12-25 | Tsubaki Audio PETAL STACK FREE | https://www.kvraudio.com/product/petal-stack-free-by-tsubaki-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43060
+- news | KVR new plugins & apps | 2026-12-25 | Tsubaki Audio PETAL STACK | https://www.kvraudio.com/product/petal-stack-by-tsubaki-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43061
+- news | KVR new plugins & apps | 2026-12-25 | Tsubaki Audio Starwake Overdrive | https://www.kvraudio.com/product/starwake-overdrive-by-tsubaki-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43062
+- news | KVR new plugins & apps | 2026-12-25 | Tsubaki Audio KASUMI Depth Shaper | https://www.kvraudio.com/product/kasumi-depth-shaper-by-tsubaki-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43063
+- news | KVR new plugins & apps | 2026-12-25 | Cycles & Spots Reaktor TapeSpace | https://www.kvraudio.com/product/reaktor-tapespace-by-cycles-and-spots?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43064
+- news | KVR new plugins & apps | 2026-12-25 | hirokutsu PDGlide | https://www.kvraudio.com/product/pdglide-by-hirokutsu?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43065
 - news | MusicRadar | 2026-12-24 | “Lou fixated on her and his vocal was done in one take”: How Foreigner and producer Mutt Lange created a classic hit | https://www.musicradar.com/artists/best-of-2026-lou-sang-his-vocal-to-a-girl-that-just-walked-into-the-studio-everybody-thought-she-was-with-our-group-and-she-wasnt-but-lou-fixated-on-her-and-the-vocal-was-done-in-one-take-how-foreigner-and-super-producer-mutt-lange-created-a-classic-rock-ballad-clone
 - news | MusicRadar | 2026-12-24 | Why Ryuichi Sakamoto’s spellbinding theme from Merry Christmas, Mr. Lawrence remains so captivating | https://www.musicradar.com/artists/best-of-2026-we-never-wanted-david-bowie-to-write-the-score-it-would-have-been-a-cliche-why-ryuichi-sakamotos-spellbinding-theme-from-merry-christmas-mr-lawrence-remains-so-captivating-clone
 - news | MusicRadar | 2026-12-24 | 14 alternative Christmas songs that you may not have heard | https://www.musicradar.com/artists/singles-albums/14-alternative-christmas-songs-that-you-might-not-have-heard-before

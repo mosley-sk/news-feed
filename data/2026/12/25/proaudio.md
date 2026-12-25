@@ -1,4 +1,4 @@
-# proaudio — 2026-12-25 (Tokyo) — 14 items
+# proaudio — 2026-12-25 (Tokyo) — 32 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-24 | XREAL、ARグラス用アクセサリ「XREAL Neo」日本発売を中止 | https://av.watch.impress.co.jp/docs/news/2167747.html
@@ -6,7 +6,20 @@
 - news | AV Watch | 2026-12-24 | ジブリパークに「風の谷のナウシカ」新エリア。王蟲の抜け殻、腐海の森、巨神兵も | https://av.watch.impress.co.jp/docs/news/2167790.html
 - news | AV Watch | 2026-12-24 | アンカー、アプリ連携でPCのバッテリー劣化を抑制するUSB急速充電器 | https://av.watch.impress.co.jp/docs/news/2167806.html
 - news | AV Watch | 2026-12-24 | Amazonで「Apple Watch SE 3」タイムセール。40mmが35400円【今日みつけたお買い得品】 | https://av.watch.impress.co.jp/docs/news/todayssales/2167824.html
+- news | AV Watch | 2026-12-24 | 日本が諦めた“印刷式有機EL”も着実に進化中！ TCL CSOTパネル工場見学 | https://av.watch.impress.co.jp/docs/topic/2167708.html
+- news | AV Watch | 2026-12-24 | スマホを我慢して物欲に勝ったはずが、気づけばタンテとミラーレス一眼を買っていた by三月旭 | https://av.watch.impress.co.jp/docs/topic/pb2026/2167520.html
+- news | AV Watch | 2026-12-24 | 憧れていたオーディオ機器を買い、ブルーアーカイブのリアルイベントに遠征した1年 | https://av.watch.impress.co.jp/docs/topic/pb2026/2167495.html
+- news | AV Watch | 2026-12-24 | 【麻倉怜士の大閻魔帳】“世界初”ダイヤモンド振動板から45回転レコードまで。'26年印象的アイテム前編 | https://av.watch.impress.co.jp/docs/series/asakura/2165335.html
+- news | AV Watch | 2026-12-24 | アニメ新番組一覧2027年1月期。「新 美味しんぼ」「あかね噺 第2期」「BanG Dream! MyGO!!!!! // Ave Mujica」 | https://av.watch.impress.co.jp/docs/topic/newanime/2165250.html
+- news | AV Watch | 2026-12-24 | マランツの“音が決まる部屋”に、B&W「801 D5」とマランツ「10シリーズ」。仕事道具に選ばれた理由[Sponsored] | https://av.watch.impress.co.jp/docs/topic/special/2165095.html
+- news | AV Watch | 2026-12-25 | BLUESOUNDの3キャンペーン、商品の供給遅れで期間を1カ月延長 | https://av.watch.impress.co.jp/docs/news/2167753.html
+- news | AV Watch | 2026-12-25 | finalの超軽量ヘッドフォン「PORTA」を“もふもふ”にするイヤーパッド「MOFU」 | https://av.watch.impress.co.jp/docs/news/2167923.html
+- news | AV Watch | 2026-12-25 | マクドナルド「鬼滅の刃」コラボバーガー。1月6日から | https://av.watch.impress.co.jp/docs/news/2167988.html
+- news | AV Watch | 2026-12-25 | アニメ「CLANNAD」、TBSで1月から再放送。地上波初のHDマスター版 | https://av.watch.impress.co.jp/docs/news/2168011.html
+- news | AV Watch | 2026-12-25 | HBOの新「ハリー・ポッター」、Huluで25日17時配信開始。初回は1、2話同時 | https://av.watch.impress.co.jp/docs/news/2167975.html
+- news | AV Watch | 2026-12-25 | 「国宝」初放送、「孤独のグルメ」大晦日SP、「VIVANT スペシャルエディション」など年末年始特番/配信情報 | https://av.watch.impress.co.jp/docs/topic/2167375.html
 - news | DTMステーション | 2026-12-24 | iZotope RXの対抗馬が大幅進化！AIノイズ除去からステム分離、マスタリングまでこなすAcoustica 8の実力 | https://www.dtmstation.com/archives/82805.html
+- news | DTMステーション | 2026-12-25 | 今年のベストDTM機材はどれだ!? 149製品から選ぶRock oN AWARD 2027が投票受付中。レビュー投稿で最大1,500円分のポイントも | https://www.dtmstation.com/archives/83034.html
 - news | Mix via Google News | 2026-12-24 | Bringing Zappa’s ‘One Size Fits All’ to Immersive Audio - Mixonline | https://news.google.com/rss/articles/CBMiqAFBVV95cUxORGJXMHBDWHMtU1ZnR0pHVENiLWZvZjVyMlRpamc1NVpBX1FiakN2TmV6cG50S01QbU9VWG85SVBjczdIclpEQWZ3LXROT3JIWnNwd0dPYUpsSGRVb3N5aGV2dVhOYjVkR2RWY05LbjdTdnVIanlHZTNvU05YdG00TjRPQ3VjbnZkN3ZxUnpUQzJ3VjYwUGNXaGRBVkk4U2wyTWxxdUNLT3g?oc=5
 - news | Sound On Sound | 2026-12-24 | Gainlab Audio release Plugin Recall Sheet | https://www.soundonsound.com/news/gainlab-audio-release-plugin-recall-sheet
 - news | Synthtopia | 2026-12-24 | Christmas Synth Jam: Mannheim Steamroller’s “Deck the Halls” With Classic Synths | https://www.synthtopia.com/content/2026/12/24/christmas-synth-jam-mannheim-steamrollers-deck-the-halls-with-classic-synths/
@@ -14,4 +27,9 @@
 - news | Synthtopia | 2026-12-24 | New Cartridge Turns Your Boy New Into A Portable Music Player | https://www.synthtopia.com/content/2026/12/24/new-cartridge-turns-your-boy-new-into-a-portable-music-player/
 - news | Synthtopia | 2026-12-24 | Thermo Synthesizer Now Available For Apple Vision Pro | https://www.synthtopia.com/content/2026/12/24/thermo-synthesizer-now-available-for-apple-vision-pro/
 - news | Synthtopia | 2026-12-24 | Klevgrand OneShot2 Drum Sampler Arrives On iPad | https://www.synthtopia.com/content/2026/12/24/klevgrand-oneshot2-drum-sampler-arrives-on-ipad/
+- news | Synthtopia | 2026-12-24 | Artifact Instruments RINGFOLD Combines Ring Modulation, Wavefolding And Feedback | https://www.synthtopia.com/content/2026/12/24/artifact-instruments-ringfold-combines-ring-modulation-wavefolding-and-feedback/
+- news | Synthtopia | 2026-12-24 | Modbap Brings oneTHNG Effects Plugins To Akai MPC Hardware | https://www.synthtopia.com/content/2026/12/24/modbap-brings-onethng-effects-plugins-to-akai-mpc-hardware/
+- news | Synthtopia | 2026-12-24 | SinTH2 Update Adds Independent Envelopes And Filters For Every Oscillator | https://www.synthtopia.com/content/2026/12/24/sinth2-update-adds-independent-envelopes-and-filters-for-every-oscillator/
+- news | Synthtopia | 2026-12-25 | Paulk Soundworks Carrier Synth Puts Four-Operator FM Synthesis On One Screen | https://www.synthtopia.com/content/2026/12/24/paulk-soundworks-carrier-synth-puts-four-operator-fm-synthesis-on-one-screen/
 - news | サウンド＆レコーディング・マガジン | 2026-12-24 | ループを用いてもロック的なズレが生きる。アンジーヌ・ド・ポワトリーヌ「Sarniezz」の演奏を分析｜連載「横川理彦のグルーヴ・アカデミー」第27回 | https://www.snrec.jp/entry/ex/column/groove-academy_27
+- news | サウンド＆レコーディング・マガジン | 2026-12-25 | XLN Audioから、Addictive Drumsの新バージョン「Addictive Drums 2.10」発売。Sonorのドラムキットを中心に新たに音源を収録、ミックス機能も追加 | https://www.snrec.jp/entry/2026/12/25/120000

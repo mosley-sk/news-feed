@@ -1,7 +1,10 @@
-# opensource — 2026-12-25 (Tokyo) — 17 items
+# opensource — 2026-12-25 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-24 | Kali Linux 2026.4 Is Out with Linux Kernel 7.2, GNOME 51, and New Tools | https://9to5linux.com/kali-linux-2026-4-is-out-with-linux-kernel-7-2-gnome-51-and-new-tools
+- news | 9to5Linux | 2026-12-24 | qBittorrent 5.3.2 Open-Source BitTorrent Client Brings Various Bug Fixes | https://9to5linux.com/qbittorrent-5-3-2-open-source-bittorrent-client-brings-various-bug-fixes
+- news | 9to5Linux | 2026-12-25 | Distrobox 2.0 Released with a Complete Rewrite in Go and a New Migration Tool | https://9to5linux.com/distrobox-2-0-released-with-a-complete-rewrite-in-go-and-a-new-migration-tool
+- news | 9to5Linux | 2026-12-25 | DietPi 10.10 Improves Support for Orange Pi 5, ROCK Pi S, and Radxa ZERO 3 SBCs | https://9to5linux.com/dietpi-10-10-improves-support-for-orange-pi-5-rock-pi-s-and-radxa-zero-3-sbcs
 - official | Arch Linux | 2026-12-24 | gcc-libs to be replaced by libgcc, libstdc++, etc. by next gcc release | https://archlinux.org/news/gcc-libs-to-be-replaced-by-libgcc-libstdc-etc-by-next-gcc-release/
 - news | It's FOSS | 2026-12-24 | This Open Source Android Auto Alternative Ditches Google, Except for One Certificate | https://feed.itsfoss.com/link/24361/17576377/aare-android-auto-alternative
 - news | It's FOSS | 2026-12-24 | FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff | https://feed.itsfoss.com/link/24361/17576441/foss-weekly-26-52
@@ -18,3 +21,12 @@
 - news | Phoronix | 2026-12-24 | Rust 1.101 Released With Per-Function Configurable Optimizations | https://www.phoronix.com/news/Rust-1.101
 - news | Phoronix | 2026-12-24 | CachyOS Ending 2026 With Some Performance Improvements, Some Regressions | https://www.phoronix.com/review/cachyos-december-2026
 - news | Phoronix | 2026-12-24 | New ARM/ARM64 CRC Optimizations Merged For Linux 7.5 | https://www.phoronix.com/news/Linux-7.5-CRC
+- news | Phoronix | 2026-12-24 | Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards | https://www.phoronix.com/news/Coreboot-26.12-Released
+- news | Phoronix | 2026-12-24 | New "Tokamak" Visual Style Shown For KDE Plasma | https://www.phoronix.com/news/KDE-Tokamak-Design-Style
+- news | Phoronix | 2026-12-24 | 67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older | https://www.phoronix.com/news/Linux-7.5-x86-mm
+- news | Phoronix | 2026-12-25 | LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns | https://www.phoronix.com/news/LZ4-1.12-Released
+- news | Phoronix | 2026-12-25 | Distrobox 2.0 Released Following Rewrite In Go | https://www.phoronix.com/news/Distrobox-2.0-Released
+- news | Phoronix | 2026-12-25 | Happy Holidays 2026 | https://www.phoronix.com/news/Happy-Holidays-2026
+- news | Phoronix | 2026-12-25 | SVT-AV2 v0.1 Tagged As First Official Release | https://www.phoronix.com/news/SVT-AV2-0.1
+- blog | Planet GNOME | 2026-12-17 | Aryan Karamtoth: Introductory Talk about Damned Lies & Indian Localisation at AnthillHacks 2026 in Karnataka, India | https://blogs.gnome.org/aryankaramtoth/2026/12/17/introductory-talk-about-damned-lies-indian-localisation-at-anthillhacks-2026-in-karnataka-india/
+- blog | Planet GNOME | 2026-12-18 | Hylke Bons: End-of-year Sponsors Update | https://planetpeanut.studio/post/2026/12/18/end-of-year-sponsors-update

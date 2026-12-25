@@ -1,10 +1,11 @@
-# video — 2026-12-25 (Tokyo) — 35 items
+# video — 2026-12-25 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-24 | AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW | https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/
 - news | CineD | 2026-12-24 | How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148 | https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/
 - news | DPReview | 2026-12-24 | New Year’s resolutions report card: how the DPReview team did in 2026 | https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026/
 - news | DaVinci Resolve coverage via Google News | 2026-12-23 | Alex Zarfati’s Fail Safe Shot with Blackmagic PYXIS 12K - FilmInk | https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3VEcldhZFkxbjdmdU5PNV9ZdzdLQXdLeVdyTm5Wek1GVFFNYUZrdThOWlhET1BRVWppa1Nra3Z4RXJkU2tTWVJqNDlsZ3RBdUJoMnpKcGFYZ295X2kxdFgzMFg2Q0VpMDNZTE9BVkJoa3RKV3ZwOHhlbE5meWlyUFFKTjVKNWZfX2p2V09DQUpTZUxRczgydlZ3Rlc?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-24 | Oscar® Nominated “Two People Exchanging Saliva” Posted with DaVinci Resolve Studio - FilmInk | https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2VKRlJHbUp1MTctUi14QTFMTEE0LUVicGVIYkd2dTJibmgzUkczMmtrT1lRMXI5aVZFUmhFZnVTSktHRmJMVUwxdWE4WWRxSWtNcjlyWUo3REh3aldRbXd5bDNuVUc2NEg2LU5CNTBZVFdMT1lYckdQbHFlZWR3N29ZVTNRTjdNenNOeFdLeERjZGZUT29feFJ5b05lV2FwNHFUWUplaXJBMWNRYndJcHBLNDJRdmhaZHZZczZB?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-24 | Who Owns DaVinci Resolve? Blackmagic Design and Its Founders - GadgetStripe | https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HMU1rZWlld1ZDckpGbDExQ3kxWjd1SU1hMVJidWdycGRSRFlld3dPZFM4YkIxLUZiS3JGVFc3LVJueFEwRW9zbU52X2JnalRxeFdpc1ZBVkxNbVY0S2pB?oc=5
 - news | Digital Camera World | 2026-12-24 | 3 Legged Thing Punks 3 Brian review: tall and lean, Brian hits heights that most travel tripods can only dream of | https://www.digitalcameraworld.com/cameras/tripods/3-legged-thing-punks-3-brian-review
 - news | Digital Camera World | 2026-12-24 | Could this free software finally break Adobe’s grip on photographers? Meet Greycard | https://www.digitalcameraworld.com/tech/software/could-this-free-software-finally-break-adobes-grip-on-photographers-meet-greycard
@@ -17,22 +18,52 @@
 - news | Digital Camera World | 2026-12-24 | Printers are annoying. This is the photo printer that gives me the fewest headaches – and the price has never been lower | https://www.digitalcameraworld.com/tech/printers/printers-are-annoying-this-is-the-photo-printer-that-gives-me-the-fewest-headaches-and-the-price-has-never-been-lower
 - news | Digital Camera World | 2026-12-24 | Winter nights are ideal for light-painting photography: here are 3 creative projects you can try when it's dark out | https://www.digitalcameraworld.com/photography/photo-technique/winter-nights-are-ideal-for-light-painting-photography-here-are-3-creative-projects-you-can-try-when-its-dark-out
 - news | Digital Camera World | 2026-12-24 | Heipi KB50 2-in-1 Hybrid Head hands-on review: A clever photo & video head that can also turn its mind to gimbal-style support | https://www.digitalcameraworld.com/cameras/tripods/heipi-kb50-2-in-1-hybrid-head-hands-on-review
+- news | Digital Camera World | 2026-12-24 | Neewer RGB18 II Ring Light review: A ring light with a creative twist | https://www.digitalcameraworld.com/cameras/neewer-rgb18-ii-ring-light-review
+- news | Digital Camera World | 2026-12-24 | Baseus PrimeSentinel W1 review: I've spent a month with this affordable 4K security camera, and I'm seriously impressed | https://www.digitalcameraworld.com/cameras/security-cameras/baseus-primesentinel-w1-review
+- news | Digital Camera World | 2026-12-25 | 4 of the best award-winning photos from 2026 –including wildlife captured at 2am in broad daylight and tiny seahorses gathered around their 'father' | https://www.digitalcameraworld.com/photography/awards-and-competitions/4-of-the-best-award-winning-photos-from-2026-including-wildlife-captured-at-2am-in-broad-daylight-and-tiny-seahorses-gathered-around-their-father
 - news | Newsshooter | 2026-12-24 | Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter on sale for $199 USD | https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd/
 - news | Newsshooter | 2026-12-24 | Save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light | https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light/
+- news | Newsshooter | 2026-12-25 | ASUS announced 5 new ROG OLED Monitors | https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors/
 - news | No Film School | 2026-12-24 | 'It's a Wonderful Life'... and How Capra Makes Us Wait for the Premise | https://nofilmschool.com/frank-capra-wonderful-life-structure
 - news | No Film School | 2026-12-24 | Hiding Exposition Inside Conflict | https://nofilmschool.com/hiding-exposition-inside-conflict
 - news | No Film School | 2026-12-24 | NANLITE Adds a Helpful Phone Clip to This Lil’ LED Mini Pocket Light | https://nofilmschool.com/nanlite-pico-led-mini
 - news | No Film School | 2026-12-24 | Adobe’s Camera Raw Gets a Nice Boost With New Analog Film and Lighting Masks Features | https://nofilmschool.com/adobe-camera-raw-update-19-1
+- news | PRONEWS | 2026-12-24 | 映像伝送部門発表。現場の映像をつなぎ、確かめる新製品 Vol.04 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612241301808372.html
 - news | PRONEWS | 2026-12-24 | キヤノン、リモートカメラ「CR-N700/N400/N350」とコントローラー2種の最新ファームウェアを公開 | https://jp.pronews.com/news/202612241930811568.html
+- news | PRONEWS | 2026-12-25 | オーディオ部門発表。現場の声と音を確実に届ける新製品 Vol.05 [PRONEWS AWARD 2026] | https://jp.pronews.com/news/202612251506808418.html
+- news | PRONEWS | 2026-12-25 | ソニーと世界水泳連盟、競泳選手と映像作家を追う映像作品を公開 | https://jp.pronews.com/news/202612251517811457.html
+- news | PRONEWS | 2026-12-25 | ソニー「FX5」で九州を撮る。7人のクリエイターと福岡天神で見た創作の熱量 [Report NOW!] | https://jp.pronews.com/news/202612251625810649.html
+- news | PRONEWS | 2026-12-25 | Peak Design、ガジェットの新ライン「CEライン」発売。カード型トラッカーや2-in-1充電スタンドなど4製品 | https://jp.pronews.com/news/202612251639811430.html
 - news | PetaPixel | 2026-12-24 | Vintage Photographs Document a Century of Hidden Love | https://petapixel.com/2026/12/24/vintage-photographs-document-a-century-of-hidden-love/
 - news | PetaPixel | 2026-12-24 | Asus Unveils Five New Bright and Fast ROG OLED Monitors | https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/
 - news | PetaPixel | 2026-12-24 | Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears | https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/
 - news | PetaPixel | 2026-12-24 | The Smithsonian Celebrates Aviation and Space History in New Photo Book | https://petapixel.com/2026/12/24/the-smithsonian-celebrates-aviation-and-space-history-in-new-photo-book/
 - news | PetaPixel | 2026-12-24 | PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market | https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/
 - news | PetaPixel | 2026-12-24 | Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans | https://petapixel.com/2026/12/24/learn-wildlife-filmmaking-from-bbc-netflix-and-nat-geo-veterans/
+- news | PetaPixel | 2026-12-24 | Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI | https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/
+- news | PetaPixel | 2026-12-24 | Panasonic Lumix in 2026: What a Weird Mix of New Cameras | https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras/
+- news | PetaPixel | 2026-12-24 | Edd Carr Printed Cyanotypes Onto Thrifted Denim for Girl in Red’s ‘Blue’ Music Video | https://petapixel.com/2026/12/24/edd-carr-printed-cyanotypes-onto-thrifted-denim-for-girl-in-reds-blue-music-video/
 - news | ProVideo Coalition | 2026-12-24 | AtomOS 12.9.0 Adds On-Device Display Calibration to Ninja Recorders | https://www.provideocoalition.com/atomos-12-9-0-update/
 - news | Y.M.Cinema | 2026-12-24 | Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming | https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent/
 - news | Y.M.Cinema | 2026-12-24 | This Is What the Sony FX5 Looks Like as a Full-Size Cinema Camera | https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera/
 - news | デジカメ Watch | 2026-12-24 | 厚底でクッション性を高めたGORE-TEX採用の防水レザーブーツ 米国ブーツブランド「DANNER」の別注モデル | https://dc.watch.impress.co.jp/docs/news/2167750.html
 - news | デジカメ Watch | 2026-12-24 | 撮影での長距離移動に。後席まで届く巻き取り式ケーブル内蔵の9in1カーチャージャー | https://dc.watch.impress.co.jp/docs/news/2167773.html
 - news | デジカメ Watch | 2026-12-24 | キャンペーン：動画編集ソフト「Filmora」の永続ライセンスが1,500円引き 年末年始セール AIクレジットは最大1万7,500円OFF | https://dc.watch.impress.co.jp/docs/news/campaign/2167802.html
+- news | デジカメ Watch | 2026-12-24 | カメラバカにつける薬 in デジカメ Watch：センサーリードアウトタイムというらしい | https://dc.watch.impress.co.jp/docs/comic/clinic/2167775.html
+- news | デジカメ Watch | 2026-12-24 | 岡嶋和幸の「あとで買う」 2,065点目：ノートPCのモニター拡張で作業効率アップ - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2167683.html
+- news | デジカメ Watch | 2026-12-24 | 私はこれを買いました！：望遠画角とアプリの遠隔操作で映像の幅が広がった Osmo Pocket 4P（わっき） | https://dc.watch.impress.co.jp/docs/review/buy/2167137.html
+- news | デジカメ Watch | 2026-12-24 | 私はこれを買いました！：ブルーインパルス撮影の新しい相棒 EOS R6 Mark III（粒木友香里） | https://dc.watch.impress.co.jp/docs/review/buy/2167139.html
+- news | デジカメ Watch | 2026-12-24 | 本日発売：12月25日（金）発売の新製品｜4,102万画素のニコンDX機「Z70」が登場 | https://dc.watch.impress.co.jp/docs/news/release/2167815.html
+- news | デジカメ Watch | 2026-12-25 | 「東京夜景ヘリコプター」の予約・決済がオンラインで可能に スカイツリー、東京タワーなどの上空を遊覧 カメラの持ち込みも可 | https://dc.watch.impress.co.jp/docs/news/2167902.html
+- news | デジカメ Watch | 2026-12-25 | H&Y REVORING Mark IIに「46-62mm」が追加 67mm径フィルターを複数のレンズで共用 | https://dc.watch.impress.co.jp/docs/news/2167493.html
+- news | デジカメ Watch | 2026-12-25 | 私はこれを買いました！：45mmも良かったけれど…いまはこのレンズが活躍中 RF50mm F1.4 L VCM（岡嶋和幸） | https://dc.watch.impress.co.jp/docs/review/buy/2166686.html
+- news | デジカメ Watch | 2026-12-25 | ロモグラフィーの福袋「ラッキーバッグ2027」 5,000円から7万7,000円まで Lomo MC-Aキットも | https://dc.watch.impress.co.jp/docs/news/2167978.html
+- news | デジカメ Watch | 2026-12-25 | 新幹線も乗り放題の「キュン♥パス」に9,500円の新タイプ 「やまびこ」「つばさ」「なすの」の指定席を2回まで利用可 2〜3月の平日限定 | https://dc.watch.impress.co.jp/docs/news/2168008.html
+- news | デジカメ Watch | 2026-12-25 | 動画で残したい場面、1位は「子どもの成長」 写真ではなく動画を選ぶ理由は「当時の人の表情や声まで残せる」が最多 | https://dc.watch.impress.co.jp/docs/news/2168035.html
+- news | デジカメ Watch | 2026-12-25 | Peak Design、非カメラアイテムの「CEライン」を展開 薄型65W充電器や40Gbps対応ケーブルなど | https://dc.watch.impress.co.jp/docs/news/2168047.html
+- news | デジカメ Watch | 2026-12-25 | 江の島サムエル・コッキング苑で本年度も「ウィンターチューリップ」が開花 幻想的なイルミネーションイベントが同時期に | https://dc.watch.impress.co.jp/docs/news/2168046.html
+- news | デジカメ Watch | 2026-12-25 | 「岡田 敦｜幻の馬 Yururi Island 1950-2026」が東京都写真美術館で開催中 現代の“ロスト・ワールド”をめぐる15年の記録と記憶 | https://dc.watch.impress.co.jp/docs/news/exhibition/2168066.html
+- news | デジカメ Watch | 2026-12-25 | Nextorageのサブブランド「N/U」から3:2比率のモバイルディスプレイなど 半固体電池のモバイルバッテリーも | https://dc.watch.impress.co.jp/docs/news/2167977.html
+- news | デジカメ Watch | 2026-12-25 | 広角19mm相当のGFX用シフトレンズ TTArtisanから8万5,000円で | https://dc.watch.impress.co.jp/docs/news/2167355.html
+- news | デジカメ Watch | 2026-12-25 | 車内を整理しつつ保冷・保温もできる収納バッグ | https://dc.watch.impress.co.jp/docs/news/2168102.html
+- news | デジカメ Watch | 2026-12-25 | 17型ノートPC「LG gram Pro」に新モデル 重さ1,199gの16型も DCI-P3を99%カバー | https://dc.watch.impress.co.jp/docs/news/2168127.html

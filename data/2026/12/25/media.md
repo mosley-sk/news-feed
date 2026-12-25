@@ -1,4 +1,4 @@
-# media — 2026-12-25 (Tokyo) — 33 items
+# media — 2026-12-25 (Tokyo) — 57 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-24 | Did Our Own Reactions to the ‘Timberlake’ Apple Docuseries Match the Public Conversation About It? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/justin-timberlake-apple-series-greatest-pop-stars-podcast-1236413301/
@@ -11,6 +11,11 @@
 - news | Billboard | 2026-12-24 | Tragedy Khadafi, New York Rap Architect, Dies at 55 | https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/
 - news | Billboard | 2026-12-24 | 2 Chainz Teases Two New Albums for 2027: ‘They’re Done’ | https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344/
 - news | Billboard | 2026-12-24 | Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’ | https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359/
+- news | Billboard | 2026-12-24 | Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut | https://www.billboard.com/music/chart-beat/noah-kahan-live-from-the-great-divide-no-1-billboard-chart-1236413441/
+- news | Billboard | 2026-12-24 | JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’ | https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/
+- news | Billboard | 2026-12-24 | From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays | https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/
+- news | Billboard | 2026-12-25 | Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84 | https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/
+- news | Billboard | 2026-12-25 | How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online | https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/
 - news | Deadline | 2026-12-24 | HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland | https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/
 - news | Deadline | 2026-12-24 | Russell Brand’s Production Company On Verge Of Being Shut Down | https://deadline.com/2026/12/russell-brand-production-outfit-strike-off-companies-house-1237258081/
 - news | Deadline | 2026-12-24 | James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie | https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/
@@ -21,7 +26,19 @@
 - news | Deadline | 2026-12-24 | ‘The Gilded Age’ Courts Another Series Viewership High For Season 4 Finale | https://deadline.com/2026/12/the-gilded-age-season-4-finale-viewership-hbo-1237258147/
 - news | Deadline | 2026-12-24 | ‘The Traitors’ Season 5 Premiere & Ariana Grande ‘Eternal Sunshine’ Concert Film Get NBC Airings; ‘Reggie Dinkins’ Dates Season 2 Finale | https://deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135/
 - news | Deadline | 2026-12-24 | Felicia Day’s ‘The Guild: Ren Faire’d’ Feature Film Brings Web Series Original Cast Back Together | https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156/
+- news | Deadline | 2026-12-24 | Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time | https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/
+- news | Deadline | 2026-12-24 | ‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series | https://deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728/
+- news | Deadline | 2026-12-24 | The Top Late-Night Moments Of 2026 | https://deadline.com/2026/12/best-late-night-tv-moments-2026-1237254677/
+- news | Deadline | 2026-12-24 | ‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview | https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/
+- news | Deadline | 2026-12-24 | ‘Emily In Paris’ Stars Lily Collins & Ashley Park Discuss “Delicious” Cameos In Show’s Final Season: “It Felt Like A Breath Of Fresh Air” | https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/
+- news | Deadline | 2026-12-24 | Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them | https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/
+- news | Deadline | 2026-12-25 | Five Anime TV Series & Movies Poised To Take Off In 2027 | https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/
+- news | Deadline | 2026-12-25 | ‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression” | https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/
+- news | Deadline | 2026-12-25 | Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected” | https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/
+- news | Deadline | 2026-12-25 | Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death | https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/
 - news | Digiday | 2026-12-24 | TikTok Shop looks back on 2026 and sees creators everywhere | https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-25 | As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027 | https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-25 | The creator economy’s 2027 hot takes: less engagement, more creativity and longer-form storytelling | https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-24 | The 95 independents who built podcasting | https://podnews.net/update/95-independents-podcasting
 - news | The Ankler | 2026-12-24 | 🎧 Harry Potter TV: The New HBO Faces Its Biggest Test | https://theankler.com/harry-potter-tv-the-new-hbo-faces-its-biggest-test/
 - news | TheWrap | 2026-12-24 | The 12 Best Deaths in the MCU, Ranked | https://www.thewrap.com/creative-content/movies/mcu-best-deaths-ranked/
@@ -34,3 +51,10 @@
 - news | TheWrap | 2026-12-24 | All of Netflix’s 2026 Christmas Movies, Ranked | https://www.thewrap.com/creative-content/movies/netflix-christmas-movies-2026-ranked/
 - news | TheWrap | 2026-12-24 | ‘Emily in Paris’ Creator Darren Star Unpacks That Series Finale, Possibility for a Movie | https://www.thewrap.com/creative-content/tv-shows/emily-in-paris-season-6-netflix-series-finale-darren-star-interview/
 - news | TheWrap | 2026-12-24 | Charter Sues LA Lakers, Seeks ‘No Liability’ Ruling Over $200 Million Spectrum SportsNet Deal | https://www.thewrap.com/media-platforms/tv/spectrum-sportsnet-charter-sues-la-lakers-tv-rights-deal/
+- news | TheWrap | 2026-12-24 | How to Watch the 2026 AKC National Championship Dog Show | https://www.thewrap.com/creative-content/what-to-watch/how-to-watch-2026-akc-national-championship-dog-show/
+- news | TheWrap | 2026-12-24 | Bruce Willis Can No Longer Say ‘Die Hard’ Catchphrase Amid Dementia Battle, Wife Shares | https://www.thewrap.com/creative-content/movies/bruce-willis-cannot-say-die-hard-catchphrase-dementia/
+- news | TheWrap | 2026-12-24 | ‘Heated Rivalry’ Season 2 to Explore New Chapter for Ilya and Shane Without Losing Its Edge: ‘Same Smutty Show’ | https://www.thewrap.com/creative-content/tv-shows/heated-rivalry-creator-season-2-ilya-shane-relationship-update/
+- news | TheWrap | 2026-12-24 | The Russo Brothers Reveal It Was a Mutual Decision to Kill Off [Spoiler] in ‘Avengers: Doomsday’ | https://www.thewrap.com/creative-content/movies/the-russo-brothers-discuss-decision-to-kill-off-characters-avengers-doomsday/
+- news | TheWrap | 2026-12-24 | The 10 Best Netflix Original Movies of 2026, Ranked | https://www.thewrap.com/creative-content/movies/best-2026-netflix-original-movies-ranked/
+- news | TheWrap | 2026-12-24 | Savannah Guthrie Renews Emotional Plea for Missing Mom Nancy: ‘Bring Her Home’ | https://www.thewrap.com/culture-lifestyle/culture/savannah-guthrie-renews-plea-nancy-bring-her-home/
+- news | TheWrap | 2026-12-24 | Oprah Daily Bids Farewell After More Than 25 Years: ‘Thank You for Reading’ | https://www.thewrap.com/media-platforms/journalism/oprah-daily-bids-farewell-after-more-than-25-years/

@@ -1,4 +1,4 @@
-# science — 2026-12-25 (Tokyo) — 37 items
+# science — 2026-12-25 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - institute | MIT News (research) | 2026-12-24 | MIT engineers turn plastic waste into food ingredients | https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
@@ -32,6 +32,8 @@
 - news | Phys.org | 2026-12-24 | How a parasite rewrites the rules of protein production | https://phys.org/news/2026-12-parasite-rewrites-protein-production.html
 - news | Phys.org | 2026-12-24 | Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu | https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html
 - news | Phys.org | 2026-12-24 | Custom protein scaffolds guide crystal growth with atomic precision | https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html
+- news | Phys.org | 2026-12-24 | JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core | https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html
+- news | Science (news) | 2026-12-24 | AI medical advice can turn dangerous when patients push back | https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back
 - news | Science (news) | 2026-12-24 | The closest known relative of dinosaurs was a fierce nighttime hunter | https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter
 - news | ScienceDaily top science | 2026-12-24 | Stanford scientists discover a surprising way to reverse memory loss through the gut | https://www.sciencedaily.com/releases/2026/12/261218221310.htm
 - news | ScienceDaily top science | 2026-12-24 | Scientists discover a surprisingly human trait in baboons | https://www.sciencedaily.com/releases/2026/12/261222065115.htm
