@@ -39,11 +39,10 @@ feeds:
   # Aggregator fallbacks: verify original links; prefer direct feeds when available.
   - {id: jiji-gn,         name: "時事通信 via Google News", section: japan, kind: news, lang: ja, max: 100, url: "https://news.google.com/rss/search?q=site%3Ajiji.com%2Fjc+when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja"}
   - {id: isa-gn,          name: "出入国在留管理庁 via Google News", section: japan, kind: official, lang: ja, url: "https://news.google.com/rss/search?q=site%3Amoj.go.jp%2Fisa%20when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja"}
-  # Direct Ministry of Justice RSS directory: https://www.moj.go.jp/content/rss.html
-  # Pending validation (HTTP 403 on 2026-12-25; do not activate until RSS is retrievable):
-  # https://www.moj.go.jp/info.xml — お知らせ
-  # https://www.moj.go.jp/test.xml — 試験関係のお知らせ
-  # https://www.moj.go.jp/news.xml — 新着・更新情報
+  # Direct official feeds verified from GitHub Actions on 2026-12-25.
+  - {id: moj-info,        name: "法務省 お知らせ", section: japan, kind: official, lang: ja, url: "https://www.moj.go.jp/info.xml"}
+  - {id: moj-exams,       name: "法務省 試験関係のお知らせ", section: japan, kind: official, lang: ja, stale_after_days: 90, url: "https://www.moj.go.jp/test.xml"}
+  - {id: moj-news,        name: "法務省 新着・更新情報", section: japan, kind: official, lang: ja, url: "https://www.moj.go.jp/news.xml"}
   - {id: boj,             name: Bank of Japan,        section: japan, kind: official, url: "https://www.boj.or.jp/en/rss/whatsnew.xml"}
 
   # ── Markets & economy ────────────────────────────────────────────────────
@@ -51,7 +50,8 @@ feeds:
   - {id: cnbc-economy,    name: CNBC Economy,         section: markets, kind: news, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"}
   - {id: cnbc-finance,    name: CNBC Finance,         section: markets, kind: news, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"}
   - {id: mw-top,          name: MarketWatch Top Stories, section: markets, kind: news, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"}
-  - {id: mw-pulse,        name: MarketWatch Market Pulse, section: markets, kind: news, url: "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"}
+  # Frozen since 2025-07-03; mw-top remains active.
+  - {id: mw-pulse,        name: MarketWatch Market Pulse, section: markets, kind: news, enabled: false, url: "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"}
   - {id: wsj-markets,     name: WSJ Markets,          section: markets, kind: news, url: "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain"}
   - {id: fed-press,       name: Federal Reserve press releases, section: markets, kind: official, url: "https://www.federalreserve.gov/feeds/press_all.xml"}
   - {id: ecb-press,       name: ECB press,            section: markets, kind: official, url: "https://www.ecb.europa.eu/rss/press.html"}
@@ -104,7 +104,9 @@ feeds:
   # ── Health & medicine ────────────────────────────────────────────────────
   - {id: stat,            name: STAT News,            section: health, kind: news, url: "https://www.statnews.com/feed/"}
   - {id: medxpress,       name: Medical Xpress,       section: health, kind: news, url: "https://medicalxpress.com/rss-feed/", max: 60}
-  - {id: who-news,        name: WHO news,             section: health, kind: official, url: "https://www.who.int/rss-feeds/news-english.xml"}
+  # Direct RSS frozen since 2026-10-10; use official-domain Google News fallback pending recovery.
+  - {id: who-news,        name: WHO news,             section: health, kind: official, enabled: false, url: "https://www.who.int/rss-feeds/news-english.xml"}
+  - {id: who-news-gn,     name: "WHO news via Google News", section: health, kind: official, url: "https://news.google.com/rss/search?q=site%3Awho.int%2Fnews%2Fitem+when%3A30d&hl=en&gl=US&ceid=US%3Aen"}
   - {id: nejm,            name: NEJM,                 section: health, kind: journal, url: "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss"}
   - {id: lancet,          name: The Lancet,           section: health, kind: journal, url: "https://www.thelancet.com/rssfeed/lancet_current.xml"}
   - {id: nature-medicine, name: Nature Medicine,      section: health, kind: journal, url: "https://www.nature.com/nm.rss"}
@@ -146,7 +148,8 @@ feeds:
   - {id: pitchfork-albums, name: Pitchfork album reviews, section: music, kind: news, url: "https://pitchfork.com/feed/feed-album-reviews/rss"}
 
   # ── Culture & internet ───────────────────────────────────────────────────
-  - {id: kym-news,        name: Know Your Meme news,  section: culture, kind: news, url: "https://knowyourmeme.com/news.rss"}
+  # Frozen since 2025-04-29; kym-editorial and kym-entries remain active in trends.
+  - {id: kym-news,        name: Know Your Meme news,  section: culture, kind: news, enabled: false, url: "https://knowyourmeme.com/news.rss"}
   - {id: polygon,         name: Polygon,              section: culture, kind: news, url: "https://www.polygon.com/rss/index.xml"}
   - {id: rollingstone,    name: Rolling Stone,        section: culture, kind: news, url: "https://www.rollingstone.com/feed/"}
   - {id: mashable,        name: Mashable,             section: culture, kind: news, url: "https://mashable.com/feeds/rss/all"}
