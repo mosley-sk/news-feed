@@ -1,0 +1,14 @@
+# proaudio — 2026-12-26 (Tokyo) — 11 items
+# kind | source | published | title | link
+
+- news | AV Watch | 2026-12-25 | 映画「Michael／マイケル」Prime Video独占配信開始 | https://av.watch.impress.co.jp/docs/news/2168155.html
+- news | AV Watch | 2026-12-25 | iPhone Airが21% OFF。Amazonタイムセール【今日みつけたお買い得品】 | https://av.watch.impress.co.jp/docs/news/todayssales/2168124.html
+- news | AV Watch | 2026-12-25 | NHK Eテレで「スターウォーズ沼」26日夜。「銀河の片隅で繰り広げられる壮大すぎる偏愛の物語」 | https://av.watch.impress.co.jp/docs/news/2168105.html
+- news | AV Watch | 2026-12-25 | 映画「バイオハザード」27年3月に4Kブルーレイ化。“配達人”バッグ風ケース仕様 | https://av.watch.impress.co.jp/docs/news/2168080.html
+- news | FOH | 2026-12-25 | Peavey to Distribute Dillinger Labs & SKAA-Wireless in Indonesia | https://fohonline.com/newsroom/on-the-move/peavey-to-distribute-dillinger-labs-skaa-wireless-in-indonesia/
+- news | FOH | 2026-12-25 | 1SOUND Launches the Sona Focus | https://fohonline.com/blogs/new-gear/1sound-launches-the-sona-focus/
+- news | Production Expert | 2026-12-25 | Merry Christmas 2026 - A Message From The Team | https://www.production-expert.com/production-expert-1/merry-christmas-2026-a-message-from-the-team
+- news | Sound On Sound | 2026-12-25 | Steinberg Cubasis 3.9 now available | https://www.soundonsound.com/news/steinberg-cubasis-39-now-available
+- news | サウンド＆レコーディング・マガジン | 2026-12-25 | ハンドヘルド・マイクの体験会「歌って、聴いて、比べてみよう！自分の声に合うマイクを見つける体験会」開催。2027年2月9日（火）下北沢で | https://www.snrec.jp/entry/news/PIT_mic-event
+- news | サウンド＆レコーディング・マガジン | 2026-12-25 | 「作曲は本質的に社会的な行為」──心理学で解きほぐすDTMerの孤独｜連載「挫折するDTMer、完成させるDTMer」第5話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep5-part1
+- news | サウンド＆レコーディング・マガジン | 2026-12-25 | TASCAMのデジタル・ミキサーSonicviewシリーズに、4UラックマウントのSonicview Rack登場。音声ルーターとして使用可能、N-1マトリクスアプリも | https://www.snrec.jp/entry/2026/12/25/193000

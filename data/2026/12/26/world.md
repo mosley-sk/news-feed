@@ -1,4 +1,4 @@
-# world — 2026-12-26 (Tokyo) — 54 items
+# world — 2026-12-26 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-25 | Israel finds its military most likely killed captive soldier in Gaza | https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss
@@ -19,6 +19,12 @@
 - news | Al Jazeera | 2026-12-25 | Finland says it likely shot down an armed Russian cruise missile | https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Europe’s far right says it is saving Christmas; but from whom? | https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Suspected AI hack compromises data of 860,000 travellers to South Korea | https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Air attack kills two at Yemen fuel port | https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Stampede at Nigeria Christmas charity event kills 19 | https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | How is Iran exporting oil despite the US naval blockade? | https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau | https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base | https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration | https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
 - news | BBC World | 2026-12-24 | DR Congo floods kill at least 115 in Kinshasa | https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | The Nairobi roundabout home to 50 churches | https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | China warns of global economic chaos over US chip law | https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss
@@ -29,6 +35,8 @@
 - news | DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Iran: Victims without justice one year after protests | https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Bangladesh braces for possible return of ex-PM Sheikh Hasina | https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-25 | Falling birth rates: Russia's controversial anti-abortion drive | https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-25 | Saudi pop music is thriving — but for the right reasons? | https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-25 | Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos | https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos
 - news | France 24 | 2026-12-25 | Premier League: Manchester United's strange Christmas, between crisis and festivities | https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities
 - news | France 24 | 2026-12-25 | At least 115 people killed in DR Congo after days of flooding in Kinshasa | https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa
@@ -54,4 +62,6 @@
 - news | The Guardian World | 2026-12-25 | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message | https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message
 - news | The Guardian World | 2026-12-25 | King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’ | https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity
 - news | The Guardian World | 2026-12-25 | Wham!’s Last Christmas becomes UK Christmas No 1 for third time | https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1
+- news | The Guardian World | 2026-12-25 | 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target | https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target
 - official | UN News | 2026-12-25 | Yemen: Women forced into roadside births amid funding cuts | https://news.un.org/feed/view/en/story/2026/12/1169056
+- official | UN News | 2026-12-25 | Christmas in Gaza: Wishes of peace and justice for all | https://news.un.org/feed/view/en/story/2026/12/1169074

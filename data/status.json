@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T17:41:05.205799+00:00",
- "newItems": 199,
- "collectionMode": "core",
- "lastFullCollection": "2026-12-25T08:30:41.174751+00:00",
- "checkedFeeds": 62,
+ "updated": "2026-12-25T19:24:17.062598+00:00",
+ "newItems": 322,
+ "collectionMode": "full",
+ "lastFullCollection": "2026-12-25T19:24:17.062598+00:00",
+ "checkedFeeds": 345,
  "feeds": 345,
- "failing": 12,
- "stale": 1,
+ "failing": 11,
+ "stale": 2,
  "freshnessUnknown": 1,
  "results": [
   {
@@ -20,11 +20,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T17:30:13+00:00",
-   "newestItemAgeDays": 0.008,
+   "newestItemAgeDays": 0.079,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "bbc-asia",
@@ -37,11 +37,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T12:46:02+00:00",
-   "newestItemAgeDays": 1.205,
+   "newestItemAgeDays": 1.277,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "guardian-world",
@@ -53,12 +53,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T16:49:53+00:00",
-   "newestItemAgeDays": 0.036,
+   "newestItemDate": "2026-12-25T19:15:56+00:00",
+   "newestItemAgeDays": 0.006,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nyt-world",
@@ -70,12 +70,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T17:33:12+00:00",
-   "newestItemAgeDays": 0.005,
+   "newestItemDate": "2026-12-25T17:47:16+00:00",
+   "newestItemAgeDays": 0.067,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "npr-world",
@@ -88,11 +88,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T12:21:37+00:00",
-   "newestItemAgeDays": 0.222,
+   "newestItemAgeDays": 0.294,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "aljazeera",
@@ -104,12 +104,12 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T16:09:27+00:00",
-   "newestItemAgeDays": 0.064,
+   "newestItemDate": "2026-12-25T19:12:43+00:00",
+   "newestItemAgeDays": 0.008,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "dw-world",
@@ -117,16 +117,16 @@
    "section": "world",
    "url": "https://rss.dw.com/rdf/rss-en-world",
    "ok": true,
-   "entries": 13,
-   "kept": 13,
+   "entries": 12,
+   "kept": 12,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T13:34:00+00:00",
-   "newestItemAgeDays": 0.172,
+   "newestItemDate": "2026-12-25T18:30:00+00:00",
+   "newestItemAgeDays": 0.038,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "france24",
@@ -139,11 +139,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T17:18:34+00:00",
-   "newestItemAgeDays": 0.016,
+   "newestItemAgeDays": 0.087,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "un-news",
@@ -156,11 +156,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T12:00:00+00:00",
-   "newestItemAgeDays": 0.237,
+   "newestItemAgeDays": 0.309,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "economist-week",
@@ -173,11 +173,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T12:38:59+00:00",
-   "newestItemAgeDays": 1.21,
+   "newestItemAgeDays": 1.281,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "japantimes",
@@ -190,11 +190,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T09:21:00+00:00",
-   "newestItemAgeDays": 0.347,
+   "newestItemAgeDays": 0.419,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "japantoday",
@@ -207,11 +207,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T12:32:41+00:00",
-   "newestItemAgeDays": 0.214,
+   "newestItemAgeDays": 0.286,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nikkei-asia",
@@ -228,7 +228,7 @@
    "staleAfterDays": 7,
    "stale": null,
    "freshness": "unknown",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nhk-main",
@@ -241,11 +241,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T16:10:03+00:00",
-   "newestItemAgeDays": 0.063,
+   "newestItemAgeDays": 0.135,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nhk-science",
@@ -258,11 +258,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T13:55:47+00:00",
-   "newestItemAgeDays": 0.156,
+   "newestItemAgeDays": 0.228,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nhk-politics",
@@ -275,11 +275,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T15:58:30+00:00",
-   "newestItemAgeDays": 0.071,
+   "newestItemAgeDays": 0.143,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nhk-economy",
@@ -292,11 +292,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T16:10:03+00:00",
-   "newestItemAgeDays": 0.063,
+   "newestItemAgeDays": 0.135,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nhk-intl",
@@ -309,11 +309,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T17:15:25+00:00",
-   "newestItemAgeDays": 0.018,
+   "newestItemAgeDays": 0.089,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kyodo-ja",
@@ -325,12 +325,12 @@
    "kept": 100,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T15:01:39+00:00",
-   "newestItemAgeDays": 0.111,
+   "newestItemDate": "2026-12-25T19:22:03+00:00",
+   "newestItemAgeDays": 0.002,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jiji-gn",
@@ -342,12 +342,12 @@
    "kept": 100,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T17:22:36+00:00",
-   "newestItemAgeDays": 0.013,
+   "newestItemDate": "2026-12-25T19:12:47+00:00",
+   "newestItemAgeDays": 0.008,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "isa-gn",
@@ -355,16 +355,16 @@
    "section": "japan",
    "url": "https://news.google.com/rss/search?q=site%3Amoj.go.jp%2Fisa%20when%3A30d&hl=ja&gl=JP&ceid=JP%3Aja",
    "ok": true,
-   "entries": 77,
+   "entries": 75,
    "kept": 40,
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T14:52:54+00:00",
-   "newestItemAgeDays": 0.117,
+   "newestItemAgeDays": 0.188,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "moj-info",
@@ -377,11 +377,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T07:44:00+00:00",
-   "newestItemAgeDays": 0.415,
+   "newestItemAgeDays": 0.486,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "moj-exams",
@@ -394,11 +394,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T04:25:00+00:00",
-   "newestItemAgeDays": 3.553,
+   "newestItemAgeDays": 3.625,
    "staleAfterDays": 90,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "moj-news",
@@ -411,11 +411,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T09:00:00+00:00",
-   "newestItemAgeDays": 0.362,
+   "newestItemAgeDays": 0.434,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "boj",
@@ -428,11 +428,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemAgeDays": 0.475,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cnbc-top",
@@ -445,11 +445,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T16:38:12+00:00",
-   "newestItemAgeDays": 0.044,
+   "newestItemAgeDays": 0.115,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cnbc-economy",
@@ -462,11 +462,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T06:41:17+00:00",
-   "newestItemAgeDays": 1.458,
+   "newestItemAgeDays": 1.53,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cnbc-finance",
@@ -479,11 +479,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T16:34:28+00:00",
-   "newestItemAgeDays": 1.046,
+   "newestItemAgeDays": 1.118,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mw-top",
@@ -495,12 +495,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T14:30:00+00:00",
-   "newestItemAgeDays": 0.133,
+   "newestItemDate": "2026-12-25T19:15:00+00:00",
+   "newestItemAgeDays": 0.006,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "wsj-markets",
@@ -513,11 +513,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T15:19:00+00:00",
-   "newestItemAgeDays": 0.099,
+   "newestItemAgeDays": 0.17,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fed-press",
@@ -530,11 +530,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T21:00:00+00:00",
-   "newestItemAgeDays": 3.862,
+   "newestItemAgeDays": 3.934,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ecb-press",
@@ -547,11 +547,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T07:00:00+00:00",
-   "newestItemAgeDays": 1.445,
+   "newestItemAgeDays": 1.517,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ars",
@@ -564,11 +564,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T11:00:28+00:00",
-   "newestItemAgeDays": 0.278,
+   "newestItemAgeDays": 0.35,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "verge",
@@ -581,11 +581,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T13:00:00+00:00",
-   "newestItemAgeDays": 0.195,
+   "newestItemAgeDays": 0.267,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "techcrunch",
@@ -598,11 +598,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T22:32:42+00:00",
-   "newestItemAgeDays": 0.797,
+   "newestItemAgeDays": 0.869,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "wired",
@@ -615,11 +615,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T12:00:00+00:00",
-   "newestItemAgeDays": 0.237,
+   "newestItemAgeDays": 0.309,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "register",
@@ -632,11 +632,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:31:00+00:00",
-   "newestItemAgeDays": 0.382,
+   "newestItemAgeDays": 0.454,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mit-tr",
@@ -649,11 +649,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T10:00:00+00:00",
-   "newestItemAgeDays": 0.32,
+   "newestItemAgeDays": 0.392,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "404media",
@@ -666,11 +666,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T17:24:22+00:00",
-   "newestItemAgeDays": 0.012,
+   "newestItemAgeDays": 0.083,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "techmeme",
@@ -682,12 +682,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T17:25:01+00:00",
-   "newestItemAgeDays": 0.011,
+   "newestItemDate": "2026-12-25T19:10:01+00:00",
+   "newestItemAgeDays": 0.01,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "hn-front",
@@ -700,11 +700,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T14:59:10+00:00",
-   "newestItemAgeDays": 0.112,
+   "newestItemAgeDays": 0.184,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ieee-spectrum",
@@ -717,11 +717,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T14:00:03+00:00",
-   "newestItemAgeDays": 1.153,
+   "newestItemAgeDays": 1.225,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "openai",
@@ -734,11 +734,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T00:00:00+00:00",
-   "newestItemAgeDays": 2.737,
+   "newestItemAgeDays": 2.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "deepmind",
@@ -751,11 +751,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T14:02:46+00:00",
-   "newestItemAgeDays": 3.152,
+   "newestItemAgeDays": 3.223,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "huggingface",
@@ -768,11 +768,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T18:12:39+00:00",
-   "newestItemAgeDays": 3.978,
+   "newestItemAgeDays": 4.05,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "simonw",
@@ -785,11 +785,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T15:45:33+00:00",
-   "newestItemAgeDays": 0.08,
+   "newestItemAgeDays": 0.152,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-cs-ro",
@@ -802,11 +802,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nature",
@@ -816,30 +816,31 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nature.rss (Caused by NameResolutionError(\"HTTPSConnection(host='www.nature.com', port=443): Fail",
+   "error": "HTTP 503",
+   "http": 503,
    "newestItemDate": null,
    "newestItemAgeDays": null,
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nature-comms",
    "name": "Nature Communications",
    "section": "science",
    "url": "https://www.nature.com/ncomms.rss",
-   "ok": true,
-   "entries": 8,
-   "kept": 8,
-   "error": null,
-   "http": 200,
-   "newestItemDate": "2026-12-24T00:00:00+00:00",
-   "newestItemAgeDays": 1.737,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "HTTP 503",
+   "http": 503,
+   "newestItemDate": null,
+   "newestItemAgeDays": null,
    "staleAfterDays": 60,
-   "stale": false,
-   "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": null,
+   "freshness": "unavailable",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sci-adv",
@@ -852,11 +853,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T08:00:00+00:00",
-   "newestItemAgeDays": 7.404,
+   "newestItemAgeDays": 7.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pnas",
@@ -869,11 +870,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T08:00:00+00:00",
-   "newestItemAgeDays": 3.404,
+   "newestItemAgeDays": 3.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "science-news",
@@ -885,12 +886,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T11:15:00+00:00",
-   "newestItemAgeDays": 1.268,
+   "newestItemDate": "2026-12-24T02:00:00+00:00",
+   "newestItemAgeDays": 1.725,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "quanta",
@@ -903,11 +904,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T15:18:59+00:00",
-   "newestItemAgeDays": 2.099,
+   "newestItemAgeDays": 2.17,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "newscientist",
@@ -920,11 +921,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T13:00:00+00:00",
-   "newestItemAgeDays": 1.195,
+   "newestItemAgeDays": 1.267,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sciencedaily",
@@ -936,12 +937,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T17:40:53+00:00",
-   "newestItemAgeDays": 1.0,
+   "newestItemDate": "2026-12-25T15:33:18+00:00",
+   "newestItemAgeDays": 0.16,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "physorg",
@@ -953,12 +954,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T20:20:05+00:00",
-   "newestItemAgeDays": 0.89,
+   "newestItemDate": "2026-12-25T17:20:01+00:00",
+   "newestItemAgeDays": 0.086,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sciencedaily-tech",
@@ -970,12 +971,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T11:11:57+00:00",
-   "newestItemAgeDays": 1.27,
+   "newestItemDate": "2026-12-25T13:46:57+00:00",
+   "newestItemAgeDays": 0.234,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nist",
@@ -988,11 +989,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T12:00:00+00:00",
-   "newestItemAgeDays": 7.237,
+   "newestItemAgeDays": 7.309,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mit-research",
@@ -1005,11 +1006,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T15:50:00+00:00",
-   "newestItemAgeDays": 1.077,
+   "newestItemAgeDays": 1.149,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "riken",
@@ -1022,11 +1023,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T15:00:00+00:00",
-   "newestItemAgeDays": 8.112,
+   "newestItemAgeDays": 8.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "prl",
@@ -1039,11 +1040,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T10:00:00+00:00",
-   "newestItemAgeDays": 1.32,
+   "newestItemAgeDays": 1.392,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-app-ph",
@@ -1056,11 +1057,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-quant-ph",
@@ -1073,28 +1074,28 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nature-materials",
    "name": "Nature Materials",
    "section": "materials",
    "url": "https://www.nature.com/nmat.rss",
-   "ok": true,
-   "entries": 8,
-   "kept": 8,
-   "error": null,
-   "http": 200,
-   "newestItemDate": "2026-12-23T00:00:00+00:00",
-   "newestItemAgeDays": 2.737,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "HTTP 503",
+   "http": 503,
+   "newestItemDate": null,
+   "newestItemAgeDays": null,
    "staleAfterDays": 60,
-   "stale": false,
-   "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": null,
+   "freshness": "unavailable",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-mtrl",
@@ -1107,11 +1108,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "elife",
@@ -1119,16 +1120,16 @@
    "section": "biology",
    "url": "https://elifesciences.org/rss/recent.xml",
    "ok": true,
-   "entries": 100,
-   "kept": 40,
+   "entries": 28,
+   "kept": 28,
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T00:00:00+00:00",
-   "newestItemAgeDays": 1.737,
+   "newestItemAgeDays": 1.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cell-reports",
@@ -1141,11 +1142,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T00:00:00+00:00",
-   "newestItemAgeDays": 8.737,
+   "newestItemAgeDays": 8.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "biorxiv-neuro",
@@ -1158,11 +1159,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T00:00:00+00:00",
-   "newestItemAgeDays": 2.737,
+   "newestItemAgeDays": 2.809,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "biorxiv-bioeng",
@@ -1175,11 +1176,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T00:00:00+00:00",
-   "newestItemAgeDays": 2.737,
+   "newestItemAgeDays": 2.809,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "stat",
@@ -1192,11 +1193,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T19:00:00+00:00",
-   "newestItemAgeDays": 0.945,
+   "newestItemAgeDays": 1.017,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "medxpress",
@@ -1208,12 +1209,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T20:20:03+00:00",
-   "newestItemAgeDays": 0.89,
+   "newestItemDate": "2026-12-25T18:40:01+00:00",
+   "newestItemAgeDays": 0.031,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "who-news-gn",
@@ -1221,16 +1222,16 @@
    "section": "health",
    "url": "https://news.google.com/rss/search?q=site%3Awho.int%2Fnews%2Fitem+when%3A30d&hl=en&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 48,
+   "entries": 45,
    "kept": 40,
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T13:37:40+00:00",
-   "newestItemAgeDays": 1.169,
+   "newestItemAgeDays": 1.241,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nejm",
@@ -1243,11 +1244,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T10:00:00+00:00",
-   "newestItemAgeDays": 2.32,
+   "newestItemAgeDays": 2.392,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "lancet",
@@ -1260,28 +1261,28 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-19T00:00:00+00:00",
-   "newestItemAgeDays": 6.737,
+   "newestItemAgeDays": 6.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nature-medicine",
    "name": "Nature Medicine",
    "section": "health",
    "url": "https://www.nature.com/nm.rss",
-   "ok": true,
-   "entries": 8,
-   "kept": 8,
-   "error": null,
-   "http": 200,
-   "newestItemDate": "2026-12-21T00:00:00+00:00",
-   "newestItemAgeDays": 4.737,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "HTTP 503",
+   "http": 503,
+   "newestItemDate": null,
+   "newestItemAgeDays": null,
    "staleAfterDays": 60,
-   "stale": false,
-   "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": null,
+   "freshness": "unavailable",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sciencedaily-health",
@@ -1293,12 +1294,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T14:22:59+00:00",
-   "newestItemAgeDays": 1.138,
+   "newestItemDate": "2026-12-25T12:33:38+00:00",
+   "newestItemAgeDays": 0.285,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "medrxiv",
@@ -1311,11 +1312,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T00:00:00+00:00",
-   "newestItemAgeDays": 2.737,
+   "newestItemAgeDays": 2.809,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "joule",
@@ -1328,28 +1329,28 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T00:00:00+00:00",
-   "newestItemAgeDays": 10.737,
+   "newestItemAgeDays": 10.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nature-energy",
    "name": "Nature Energy",
    "section": "energy",
    "url": "https://www.nature.com/nenergy.rss",
-   "ok": true,
-   "entries": 8,
-   "kept": 8,
-   "error": null,
-   "http": 200,
-   "newestItemDate": "2026-12-22T00:00:00+00:00",
-   "newestItemAgeDays": 3.737,
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "HTTP 503",
+   "http": 503,
+   "newestItemDate": null,
+   "newestItemAgeDays": null,
    "staleAfterDays": 60,
-   "stale": false,
-   "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": null,
+   "freshness": "unavailable",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "electrek",
@@ -1361,12 +1362,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T23:00:00+00:00",
-   "newestItemAgeDays": 0.779,
+   "newestItemDate": "2026-12-25T13:58:51+00:00",
+   "newestItemAgeDays": 0.226,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "canary",
@@ -1379,11 +1380,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T08:30:00+00:00",
-   "newestItemAgeDays": 1.383,
+   "newestItemAgeDays": 1.454,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "esa-top",
@@ -1396,11 +1397,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T13:56:16+00:00",
-   "newestItemAgeDays": 2.156,
+   "newestItemAgeDays": 2.228,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "spacenews",
@@ -1413,11 +1414,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T17:24:28+00:00",
-   "newestItemAgeDays": 3.012,
+   "newestItemAgeDays": 3.083,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "spacecom",
@@ -1429,12 +1430,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T19:08:06+00:00",
-   "newestItemAgeDays": 0.94,
+   "newestItemDate": "2026-12-25T17:00:00+00:00",
+   "newestItemAgeDays": 0.1,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "planetary",
@@ -1447,11 +1448,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemAgeDays": 0.475,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-astro-ep",
@@ -1464,11 +1465,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-eess-as",
@@ -1481,11 +1482,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arxiv-cs-sd",
@@ -1498,11 +1499,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:00:00+00:00",
-   "newestItemAgeDays": 0.529,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 30,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "musicradar",
@@ -1515,27 +1516,28 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T17:00:00+00:00",
-   "newestItemAgeDays": 0.029,
+   "newestItemAgeDays": 0.1,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "synthanatomy",
    "name": "Synth Anatomy",
    "section": "music",
    "url": "https://synthanatomy.com/feed",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "newestItemDate": null,
-   "newestItemAgeDays": null,
+   "ok": true,
+   "entries": 10,
+   "kept": 10,
+   "error": null,
+   "http": 200,
+   "newestItemDate": "2026-12-25T02:20:24+00:00",
+   "newestItemAgeDays": 0.711,
    "staleAfterDays": 7,
-   "stale": null,
-   "freshness": "unavailable",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "stale": false,
+   "freshness": "fresh",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cdm",
@@ -1548,11 +1550,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T15:37:16+00:00",
-   "newestItemAgeDays": 0.086,
+   "newestItemAgeDays": 0.158,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gearnews",
@@ -1564,12 +1566,12 @@
    "kept": 9,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T17:00:00+00:00",
-   "newestItemAgeDays": 0.029,
+   "newestItemDate": "2026-12-25T18:00:00+00:00",
+   "newestItemAgeDays": 0.059,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kvr-top",
@@ -1582,11 +1584,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T12:19:35+00:00",
-   "newestItemAgeDays": 1.223,
+   "newestItemAgeDays": 1.295,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kvr-effects",
@@ -1599,11 +1601,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T15:05:36+00:00",
-   "newestItemAgeDays": 1.108,
+   "newestItemAgeDays": 1.18,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kvr-instruments",
@@ -1616,11 +1618,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T12:32:06+00:00",
-   "newestItemAgeDays": 1.215,
+   "newestItemAgeDays": 1.286,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kvr-newindb",
@@ -1633,11 +1635,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T16:48:59+00:00",
-   "newestItemAgeDays": 0.036,
+   "newestItemAgeDays": 0.108,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "rekkerd",
@@ -1650,11 +1652,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T17:53:16+00:00",
-   "newestItemAgeDays": 0.992,
+   "newestItemAgeDays": 1.063,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "bpb",
@@ -1667,11 +1669,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:08:42+00:00",
-   "newestItemAgeDays": 0.397,
+   "newestItemAgeDays": 0.469,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "musictech",
@@ -1684,11 +1686,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T15:48:50+00:00",
-   "newestItemAgeDays": 3.078,
+   "newestItemAgeDays": 3.15,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mbw",
@@ -1701,11 +1703,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T09:49:31+00:00",
-   "newestItemAgeDays": 2.327,
+   "newestItemAgeDays": 2.399,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pitchfork-albums",
@@ -1718,11 +1720,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T05:00:00+00:00",
-   "newestItemAgeDays": 2.529,
+   "newestItemAgeDays": 2.6,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T17:41:05.205799+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "polygon",
@@ -1734,12 +1736,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:00:17+00:00",
-   "newestItemAgeDays": 0.445,
+   "newestItemDate": "2026-12-25T19:01:20+00:00",
+   "newestItemAgeDays": 0.016,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "rollingstone",
@@ -1751,12 +1753,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T00:00:25+00:00",
-   "newestItemAgeDays": 0.737,
+   "newestItemDate": "2026-12-25T17:44:57+00:00",
+   "newestItemAgeDays": 0.069,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mashable",
@@ -1768,12 +1770,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemDate": "2026-12-25T16:54:36+00:00",
+   "newestItemAgeDays": 0.104,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "variety",
@@ -1785,12 +1787,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T23:00:00+00:00",
-   "newestItemAgeDays": 0.779,
+   "newestItemDate": "2026-12-25T18:37:40+00:00",
+   "newestItemAgeDays": 0.032,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "indiewire",
@@ -1802,12 +1804,12 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T21:30:00+00:00",
-   "newestItemAgeDays": 0.841,
+   "newestItemDate": "2026-12-25T18:09:00+00:00",
+   "newestItemAgeDays": 0.052,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "thr",
@@ -1819,12 +1821,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T02:56:45+00:00",
-   "newestItemAgeDays": 0.614,
+   "newestItemDate": "2026-12-25T18:08:37+00:00",
+   "newestItemAgeDays": 0.053,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ebert",
@@ -1836,12 +1838,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-23T14:00:00+00:00",
-   "newestItemAgeDays": 2.154,
+   "newestItemDate": "2026-12-24T14:00:00+00:00",
+   "newestItemAgeDays": 1.225,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "atlas-obscura",
@@ -1854,11 +1856,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T21:00:00+00:00",
-   "newestItemAgeDays": 0.862,
+   "newestItemAgeDays": 0.934,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "aeon",
@@ -1871,11 +1873,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T11:01:00+00:00",
-   "newestItemAgeDays": 1.278,
+   "newestItemAgeDays": 1.35,
    "staleAfterDays": 7,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "accessnow",
@@ -1888,11 +1890,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T09:00:00+00:00",
-   "newestItemAgeDays": 10.362,
+   "newestItemAgeDays": 10.434,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "aclu",
@@ -1905,11 +1907,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T16:38:03+00:00",
-   "newestItemAgeDays": 2.044,
+   "newestItemAgeDays": 2.115,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "amnesty",
@@ -1922,28 +1924,28 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T16:11:45+00:00",
-   "newestItemAgeDays": 10.062,
+   "newestItemAgeDays": 10.134,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "bbw",
    "name": "Big Brother Watch",
    "section": "rights",
    "url": "https://bigbrotherwatch.org.uk/feed/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "no entries (<unknown>:94:2: mismatched tag)",
+   "ok": true,
+   "entries": 60,
+   "kept": 40,
+   "error": null,
    "http": 200,
-   "newestItemDate": null,
-   "newestItemAgeDays": null,
+   "newestItemDate": "2026-12-21T02:27:43+00:00",
+   "newestItemAgeDays": 4.706,
    "staleAfterDays": 60,
-   "stale": null,
-   "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": false,
+   "freshness": "fresh",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "bellingcat",
@@ -1956,11 +1958,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-16T15:53:20+00:00",
-   "newestItemAgeDays": 9.075,
+   "newestItemAgeDays": 9.146,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "citizenlab",
@@ -1973,11 +1975,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T19:47:48+00:00",
-   "newestItemAgeDays": 2.912,
+   "newestItemAgeDays": 2.984,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cpj",
@@ -1990,11 +1992,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T09:15:05+00:00",
-   "newestItemAgeDays": 2.351,
+   "newestItemAgeDays": 2.423,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "edri",
@@ -2007,11 +2009,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T10:43:46+00:00",
-   "newestItemAgeDays": 10.29,
+   "newestItemAgeDays": 10.361,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "eff",
@@ -2023,12 +2025,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T17:16:02+00:00",
-   "newestItemAgeDays": 1.017,
+   "newestItemDate": "2026-12-25T17:01:59+00:00",
+   "newestItemAgeDays": 0.099,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "epic",
@@ -2040,12 +2042,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-17T18:04:06+00:00",
-   "newestItemAgeDays": 7.984,
+   "newestItemDate": "2026-12-21T21:38:38+00:00",
+   "newestItemAgeDays": 3.907,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fpf",
@@ -2058,11 +2060,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T21:47:00+00:00",
-   "newestItemAgeDays": 6.829,
+   "newestItemAgeDays": 6.901,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "netz",
@@ -2074,12 +2076,12 @@
    "kept": 25,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:08:51+00:00",
-   "newestItemAgeDays": 0.439,
+   "newestItemDate": "2026-12-25T08:58:57+00:00",
+   "newestItemAgeDays": 0.434,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ooni",
@@ -2092,11 +2094,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T00:00:00+00:00",
-   "newestItemAgeDays": 7.737,
+   "newestItemAgeDays": 7.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "openrights",
@@ -2109,11 +2111,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-08T10:59:14+00:00",
-   "newestItemAgeDays": 17.279,
+   "newestItemAgeDays": 17.351,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pi",
@@ -2126,11 +2128,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-09T11:54:40+00:00",
-   "newestItemAgeDays": 16.241,
+   "newestItemAgeDays": 16.312,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "propublica",
@@ -2143,11 +2145,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T19:15:00+00:00",
-   "newestItemAgeDays": 0.935,
+   "newestItemAgeDays": 1.006,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "article19",
@@ -2160,11 +2162,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T10:21:02+00:00",
-   "newestItemAgeDays": 1.306,
+   "newestItemAgeDays": 1.377,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "schneier",
@@ -2177,11 +2179,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T12:07:46+00:00",
-   "newestItemAgeDays": 1.231,
+   "newestItemAgeDays": 1.303,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "brave",
@@ -2194,11 +2196,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T00:00:00+00:00",
-   "newestItemAgeDays": 8.737,
+   "newestItemAgeDays": 8.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ente",
@@ -2211,11 +2213,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T00:00:00+00:00",
-   "newestItemAgeDays": 3.737,
+   "newestItemAgeDays": 3.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fdroid",
@@ -2228,11 +2230,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T00:00:00+00:00",
-   "newestItemAgeDays": 4.737,
+   "newestItemAgeDays": 4.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "graphene",
@@ -2245,11 +2247,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-16T00:00:00+00:00",
-   "newestItemAgeDays": 9.737,
+   "newestItemAgeDays": 9.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mozilla",
@@ -2262,11 +2264,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-10T18:36:02+00:00",
-   "newestItemAgeDays": 44.962,
+   "newestItemAgeDays": 45.034,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "privacyguides",
@@ -2279,11 +2281,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T19:48:32+00:00",
-   "newestItemAgeDays": 0.911,
+   "newestItemAgeDays": 0.983,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "proton",
@@ -2296,11 +2298,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T10:02:09+00:00",
-   "newestItemAgeDays": 2.319,
+   "newestItemAgeDays": 2.39,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "signal",
@@ -2313,11 +2315,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-20T00:00:00+00:00",
-   "newestItemAgeDays": 35.737,
+   "newestItemAgeDays": 35.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tails",
@@ -2330,11 +2332,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T00:00:00+00:00",
-   "newestItemAgeDays": 8.737,
+   "newestItemAgeDays": 8.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tor",
@@ -2347,11 +2349,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T00:00:00+00:00",
-   "newestItemAgeDays": 8.737,
+   "newestItemAgeDays": 8.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tuta",
@@ -2364,11 +2366,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T00:00:00+00:00",
-   "newestItemAgeDays": 3.737,
+   "newestItemAgeDays": 3.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "biogerontology",
@@ -2385,24 +2387,24 @@
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "agingresearch",
    "name": "Alliance for Aging Research",
    "section": "longevity",
    "url": "https://www.agingresearch.org/feed/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "no entries (<unknown>:94:2: mismatched tag)",
+   "ok": true,
+   "entries": 10,
+   "kept": 10,
+   "error": null,
    "http": 200,
-   "newestItemDate": null,
-   "newestItemAgeDays": null,
+   "newestItemDate": "2026-12-21T14:39:42+00:00",
+   "newestItemAgeDays": 4.198,
    "staleAfterDays": 60,
-   "stale": null,
-   "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": false,
+   "freshness": "fresh",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "buck",
@@ -2415,11 +2417,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-08-19T18:04:31+00:00",
-   "newestItemAgeDays": 127.984,
+   "newestItemAgeDays": 128.055,
    "staleAfterDays": 60,
    "stale": true,
    "freshness": "stale",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "euraging",
@@ -2436,7 +2438,7 @@
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fightaging",
@@ -2448,12 +2450,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T19:22:28+00:00",
-   "newestItemAgeDays": 0.93,
+   "newestItemDate": "2026-12-25T11:22:44+00:00",
+   "newestItemAgeDays": 0.334,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gerosci",
@@ -2470,7 +2472,7 @@
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "lifespan",
@@ -2483,11 +2485,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T21:00:35+00:00",
-   "newestItemAgeDays": 1.861,
+   "newestItemAgeDays": 1.933,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nataging",
@@ -2504,7 +2506,7 @@
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "scidailyage",
@@ -2517,11 +2519,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T05:33:48+00:00",
-   "newestItemAgeDays": 1.505,
+   "newestItemAgeDays": 1.577,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "attia",
@@ -2534,28 +2536,28 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T05:15:00+00:00",
-   "newestItemAgeDays": 4.518,
+   "newestItemAgeDays": 4.59,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "barbell",
    "name": "Barbell Medicine",
    "section": "wellness",
    "url": "https://www.barbellmedicine.com/feed/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "no entries (<unknown>:94:2: mismatched tag)",
+   "ok": true,
+   "entries": 10,
+   "kept": 10,
+   "error": null,
    "http": 200,
-   "newestItemDate": null,
-   "newestItemAgeDays": null,
+   "newestItemDate": "2026-12-13T20:21:02+00:00",
+   "newestItemAgeDays": 11.961,
    "staleAfterDays": 60,
-   "stale": null,
-   "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": false,
+   "freshness": "fresh",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "blueprint",
@@ -2568,11 +2570,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T16:33:54+00:00",
-   "newestItemAgeDays": 3.047,
+   "newestItemAgeDays": 3.118,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "foundmyfitness",
@@ -2585,11 +2587,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-06T19:38:00+00:00",
-   "newestItemAgeDays": 48.919,
+   "newestItemAgeDays": 48.99,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "huberman",
@@ -2602,11 +2604,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T09:00:00+00:00",
-   "newestItemAgeDays": 1.362,
+   "newestItemAgeDays": 1.434,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nutritionfacts",
@@ -2619,11 +2621,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T13:00:22+00:00",
-   "newestItemAgeDays": 1.195,
+   "newestItemAgeDays": 1.267,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "painscience",
@@ -2636,11 +2638,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T07:00:00+00:00",
-   "newestItemAgeDays": 2.445,
+   "newestItemAgeDays": 2.517,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "precision",
@@ -2653,11 +2655,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-10-26T18:41:37+00:00",
-   "newestItemAgeDays": 59.958,
+   "newestItemAgeDays": 60.03,
    "staleAfterDays": 60,
-   "stale": false,
-   "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": true,
+   "freshness": "stale",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cochrane",
@@ -2670,11 +2672,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T00:00:00+00:00",
-   "newestItemAgeDays": 4.737,
+   "newestItemAgeDays": 4.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jama",
@@ -2687,11 +2689,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T00:00:00+00:00",
-   "newestItemAgeDays": 3.737,
+   "newestItemAgeDays": 3.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "retract",
@@ -2704,11 +2706,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T13:00:00+00:00",
-   "newestItemAgeDays": 2.195,
+   "newestItemAgeDays": 2.267,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sbm",
@@ -2721,11 +2723,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:02:00+00:00",
-   "newestItemAgeDays": 0.402,
+   "newestItemAgeDays": 0.474,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "scidailyfit",
@@ -2737,12 +2739,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-23T11:51:31+00:00",
-   "newestItemAgeDays": 2.243,
+   "newestItemDate": "2026-12-25T12:33:38+00:00",
+   "newestItemAgeDays": 0.285,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "scidailynut",
@@ -2754,12 +2756,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T14:22:59+00:00",
-   "newestItemAgeDays": 1.138,
+   "newestItemDate": "2026-12-25T03:27:26+00:00",
+   "newestItemAgeDays": 0.664,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "scidailysleep",
@@ -2772,11 +2774,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T01:24:24+00:00",
-   "newestItemAgeDays": 4.678,
+   "newestItemAgeDays": 4.75,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "9to5linux",
@@ -2789,11 +2791,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T07:44:54+00:00",
-   "newestItemAgeDays": 0.414,
+   "newestItemAgeDays": 0.486,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "arch",
@@ -2806,11 +2808,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T19:10:55+00:00",
-   "newestItemAgeDays": 0.938,
+   "newestItemAgeDays": 1.009,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "debian",
@@ -2823,11 +2825,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-21T00:00:00+00:00",
-   "newestItemAgeDays": 34.737,
+   "newestItemAgeDays": 34.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fedora",
@@ -2840,11 +2842,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T08:00:00+00:00",
-   "newestItemAgeDays": 2.404,
+   "newestItemAgeDays": 2.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "foss",
@@ -2856,12 +2858,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T12:08:00+00:00",
-   "newestItemAgeDays": 1.231,
+   "newestItemDate": "2026-12-25T09:12:00+00:00",
+   "newestItemAgeDays": 0.425,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fsf",
@@ -2874,11 +2876,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-03T19:49:29+00:00",
-   "newestItemAgeDays": 21.911,
+   "newestItemAgeDays": 21.983,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gnome",
@@ -2891,11 +2893,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T23:33:45+00:00",
-   "newestItemAgeDays": 0.755,
+   "newestItemAgeDays": 0.827,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kde",
@@ -2908,11 +2910,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T00:00:00+00:00",
-   "newestItemAgeDays": 3.737,
+   "newestItemAgeDays": 3.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kernel",
@@ -2925,11 +2927,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T09:45:53+00:00",
-   "newestItemAgeDays": 2.33,
+   "newestItemAgeDays": 2.402,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "linuxmag",
@@ -2942,11 +2944,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T18:05:04+00:00",
-   "newestItemAgeDays": 7.983,
+   "newestItemAgeDays": 8.055,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "lwn",
@@ -2958,12 +2960,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T16:03:22+00:00",
-   "newestItemAgeDays": 1.068,
+   "newestItemDate": "2026-12-25T17:25:31+00:00",
+   "newestItemAgeDays": 0.082,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "omgubuntu",
@@ -2976,11 +2978,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T01:09:11+00:00",
-   "newestItemAgeDays": 1.689,
+   "newestItemAgeDays": 1.76,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "osi",
@@ -2993,11 +2995,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T20:54:26+00:00",
-   "newestItemAgeDays": 2.866,
+   "newestItemAgeDays": 2.937,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "phoronix",
@@ -3009,12 +3011,12 @@
    "kept": 32,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:00:00+00:00",
-   "newestItemAgeDays": 0.445,
+   "newestItemDate": "2026-12-25T18:35:51+00:00",
+   "newestItemAgeDays": 0.034,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sfc",
@@ -3027,11 +3029,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-05T18:32:00+00:00",
-   "newestItemAgeDays": 49.965,
+   "newestItemAgeDays": 50.036,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "apnic",
@@ -3044,11 +3046,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T23:17:48+00:00",
-   "newestItemAgeDays": 1.766,
+   "newestItemAgeDays": 1.838,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cloudflare",
@@ -3061,11 +3063,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T20:11:04+00:00",
-   "newestItemAgeDays": 1.896,
+   "newestItemAgeDays": 1.968,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "docker",
@@ -3078,11 +3080,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T17:00:00+00:00",
-   "newestItemAgeDays": 3.029,
+   "newestItemAgeDays": 3.1,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "isoc",
@@ -3095,11 +3097,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T15:21:08+00:00",
-   "newestItemAgeDays": 3.097,
+   "newestItemAgeDays": 3.169,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jellyfin",
@@ -3112,11 +3114,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-10T00:00:00+00:00",
-   "newestItemAgeDays": 45.737,
+   "newestItemAgeDays": 45.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "omv",
@@ -3129,11 +3131,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T09:48:43+00:00",
-   "newestItemAgeDays": 1.328,
+   "newestItemAgeDays": 1.4,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ripe",
@@ -3146,11 +3148,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T09:59:18+00:00",
-   "newestItemAgeDays": 7.321,
+   "newestItemAgeDays": 7.392,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "selfhost",
@@ -3163,11 +3165,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T13:11:47+00:00",
-   "newestItemAgeDays": 7.187,
+   "newestItemAgeDays": 7.259,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sth",
@@ -3180,11 +3182,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T18:00:12+00:00",
-   "newestItemAgeDays": 0.987,
+   "newestItemAgeDays": 1.058,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "storage",
@@ -3197,11 +3199,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T19:08:20+00:00",
-   "newestItemAgeDays": 2.939,
+   "newestItemAgeDays": 3.011,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "syncthing",
@@ -3214,11 +3216,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-19T12:52:49+00:00",
-   "newestItemAgeDays": 6.2,
+   "newestItemAgeDays": 6.272,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tailscale",
@@ -3231,11 +3233,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T15:00:00+00:00",
-   "newestItemAgeDays": 2.112,
+   "newestItemAgeDays": 2.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "truenas",
@@ -3248,11 +3250,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T00:15:10+00:00",
-   "newestItemAgeDays": 10.726,
+   "newestItemAgeDays": 10.798,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ghlog",
@@ -3265,11 +3267,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T19:35:18+00:00",
-   "newestItemAgeDays": 0.921,
+   "newestItemAgeDays": 0.992,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "github",
@@ -3282,11 +3284,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T16:00:00+00:00",
-   "newestItemAgeDays": 3.07,
+   "newestItemAgeDays": 3.142,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "infoq",
@@ -3298,12 +3300,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:09:00+00:00",
-   "newestItemAgeDays": 0.439,
+   "newestItemDate": "2026-12-25T11:00:00+00:00",
+   "newestItemAgeDays": 0.35,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jetbrains",
@@ -3316,11 +3318,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T14:00:00+00:00",
-   "newestItemAgeDays": 2.154,
+   "newestItemAgeDays": 2.225,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "newstack",
@@ -3332,12 +3334,12 @@
    "kept": 26,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T20:17:09+00:00",
-   "newestItemAgeDays": 0.892,
+   "newestItemDate": "2026-12-25T16:16:42+00:00",
+   "newestItemAgeDays": 0.13,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nodejs",
@@ -3350,11 +3352,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T16:19:39+00:00",
-   "newestItemAgeDays": 2.057,
+   "newestItemAgeDays": 2.128,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pyinsider",
@@ -3367,11 +3369,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T00:00:00+00:00",
-   "newestItemAgeDays": 10.737,
+   "newestItemAgeDays": 10.809,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "stack",
@@ -3383,12 +3385,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T05:40:00+00:00",
-   "newestItemAgeDays": 0.501,
+   "newestItemDate": "2026-12-25T15:00:00+00:00",
+   "newestItemAgeDays": 0.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "webkit",
@@ -3401,11 +3403,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T19:30:08+00:00",
-   "newestItemAgeDays": 6.924,
+   "newestItemAgeDays": 6.996,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "eclectic",
@@ -3417,12 +3419,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemDate": "2026-12-25T12:30:00+00:00",
+   "newestItemAgeDays": 0.288,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ghacks",
@@ -3434,12 +3436,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T13:27:41+00:00",
-   "newestItemAgeDays": 1.176,
+   "newestItemDate": "2026-12-25T15:26:30+00:00",
+   "newestItemAgeDays": 0.165,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "iwatch",
@@ -3451,12 +3453,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemDate": "2026-12-25T11:45:00+00:00",
+   "newestItemAgeDays": 0.319,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "macrumors",
@@ -3468,12 +3470,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T21:00:12+00:00",
-   "newestItemAgeDays": 0.862,
+   "newestItemDate": "2026-12-25T15:00:13+00:00",
+   "newestItemAgeDays": 0.183,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mado",
@@ -3485,12 +3487,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:30:00+00:00",
-   "newestItemAgeDays": 0.424,
+   "newestItemDate": "2026-12-25T12:28:27+00:00",
+   "newestItemAgeDays": 0.289,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mrmac",
@@ -3503,11 +3505,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T19:17:21+00:00",
-   "newestItemAgeDays": 3.933,
+   "newestItemAgeDays": 4.005,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pcwatch",
@@ -3520,11 +3522,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:12:33+00:00",
-   "newestItemAgeDays": 0.395,
+   "newestItemAgeDays": 0.466,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tomshardware",
@@ -3536,12 +3538,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T21:30:00+00:00",
-   "newestItemAgeDays": 0.841,
+   "newestItemDate": "2026-12-25T15:28:06+00:00",
+   "newestItemAgeDays": 0.164,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "bleeping",
@@ -3553,12 +3555,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T20:35:45+00:00",
-   "newestItemAgeDays": 0.879,
+   "newestItemDate": "2026-12-25T15:21:32+00:00",
+   "newestItemAgeDays": 0.169,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cert",
@@ -3571,11 +3573,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-16T17:32:48+00:00",
-   "newestItemAgeDays": 9.006,
+   "newestItemAgeDays": 9.077,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "darkreading",
@@ -3588,11 +3590,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T14:30:00+00:00",
-   "newestItemAgeDays": 1.133,
+   "newestItemAgeDays": 1.204,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ipa",
@@ -3605,11 +3607,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T15:00:00+00:00",
-   "newestItemAgeDays": 4.112,
+   "newestItemAgeDays": 4.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jpcert",
@@ -3622,11 +3624,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T07:40:00+00:00",
-   "newestItemAgeDays": 1.417,
+   "newestItemAgeDays": 1.489,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jvn",
@@ -3639,11 +3641,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T03:00:00+00:00",
-   "newestItemAgeDays": 0.612,
+   "newestItemAgeDays": 0.684,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "krebs",
@@ -3656,11 +3658,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T23:05:56+00:00",
-   "newestItemAgeDays": 3.774,
+   "newestItemAgeDays": 3.846,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "malwarebytes",
@@ -3673,11 +3675,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T11:49:33+00:00",
-   "newestItemAgeDays": 1.244,
+   "newestItemAgeDays": 1.316,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "record",
@@ -3690,11 +3692,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T15:00:00+00:00",
-   "newestItemAgeDays": 1.112,
+   "newestItemAgeDays": 1.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sans",
@@ -3706,12 +3708,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-23T08:24:03+00:00",
-   "newestItemAgeDays": 2.387,
+   "newestItemDate": "2026-12-25T10:15:10+00:00",
+   "newestItemAgeDays": 0.381,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "securityweek",
@@ -3723,12 +3725,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T12:34:14+00:00",
-   "newestItemAgeDays": 1.213,
+   "newestItemDate": "2026-12-25T12:33:46+00:00",
+   "newestItemAgeDays": 0.285,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "talos",
@@ -3741,11 +3743,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T19:00:00+00:00",
-   "newestItemAgeDays": 7.945,
+   "newestItemAgeDays": 8.017,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "advocate",
@@ -3758,11 +3760,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T00:52:14+00:00",
-   "newestItemAgeDays": 0.701,
+   "newestItemAgeDays": 0.772,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cityjournal",
@@ -3775,11 +3777,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T14:00:00+00:00",
-   "newestItemAgeDays": 1.154,
+   "newestItemAgeDays": 1.225,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "compact",
@@ -3792,11 +3794,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T12:50:06+00:00",
-   "newestItemAgeDays": 1.202,
+   "newestItemAgeDays": 1.274,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "critic",
@@ -3813,7 +3815,7 @@
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "dispatch",
@@ -3826,11 +3828,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemAgeDays": 0.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "dissent",
@@ -3843,11 +3845,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T19:28:40+00:00",
-   "newestItemAgeDays": 1.925,
+   "newestItemAgeDays": 1.997,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fire-main",
@@ -3860,11 +3862,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T14:00:00+00:00",
-   "newestItemAgeDays": 2.154,
+   "newestItemAgeDays": 2.225,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fire-podcast",
@@ -3877,11 +3879,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T14:45:00+00:00",
-   "newestItemAgeDays": 4.122,
+   "newestItemAgeDays": 4.194,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "freepress",
@@ -3893,12 +3895,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T16:02:04+00:00",
-   "newestItemAgeDays": 1.069,
+   "newestItemDate": "2026-12-25T10:01:53+00:00",
+   "newestItemAgeDays": 0.391,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "heterodox-alt",
@@ -3911,11 +3913,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T13:02:05+00:00",
-   "newestItemAgeDays": 7.194,
+   "newestItemAgeDays": 7.265,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jacobin",
@@ -3927,12 +3929,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T12:36:49+00:00",
-   "newestItemAgeDays": 1.211,
+   "newestItemDate": "2026-12-25T13:05:05+00:00",
+   "newestItemAgeDays": 0.263,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mojo-gn",
@@ -3944,12 +3946,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T01:52:45+00:00",
-   "newestItemAgeDays": 0.659,
+   "newestItemDate": "2026-12-25T14:32:06+00:00",
+   "newestItemAgeDays": 0.203,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nat-review-gn",
@@ -3961,12 +3963,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T19:46:43+00:00",
-   "newestItemAgeDays": 0.913,
+   "newestItemDate": "2026-12-25T11:00:00+00:00",
+   "newestItemAgeDays": 0.35,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nation",
@@ -3978,12 +3980,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T13:30:32+00:00",
-   "newestItemAgeDays": 1.174,
+   "newestItemDate": "2026-12-25T13:30:51+00:00",
+   "newestItemAgeDays": 0.245,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "newrepublic",
@@ -3995,12 +3997,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T11:00:00+00:00",
-   "newestItemAgeDays": 1.279,
+   "newestItemDate": "2026-12-25T11:00:00+00:00",
+   "newestItemAgeDays": 0.35,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "quillette",
@@ -4013,11 +4015,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T19:00:00+00:00",
-   "newestItemAgeDays": 0.945,
+   "newestItemAgeDays": 1.017,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reason",
@@ -4029,12 +4031,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemDate": "2026-12-25T12:30:51+00:00",
+   "newestItemAgeDays": 0.287,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sexmatters",
@@ -4047,11 +4049,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T14:28:02+00:00",
-   "newestItemAgeDays": 2.134,
+   "newestItemAgeDays": 2.206,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "spiked",
@@ -4064,11 +4066,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T01:00:12+00:00",
-   "newestItemAgeDays": 0.695,
+   "newestItemAgeDays": 0.767,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "unherd",
@@ -4081,11 +4083,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T00:03:57+00:00",
-   "newestItemAgeDays": 0.734,
+   "newestItemAgeDays": 0.806,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "vox",
@@ -4097,12 +4099,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T13:00:00+00:00",
-   "newestItemAgeDays": 1.195,
+   "newestItemDate": "2026-12-25T13:15:00+00:00",
+   "newestItemAgeDays": 0.256,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gallup-gn",
@@ -4114,12 +4116,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-21T05:02:08+00:00",
-   "newestItemAgeDays": 4.527,
+   "newestItemDate": "2026-12-17T04:29:32+00:00",
+   "newestItemAgeDays": 8.621,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ipsos",
@@ -4132,11 +4134,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T14:57:35+00:00",
-   "newestItemAgeDays": 3.114,
+   "newestItemAgeDays": 3.185,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "morepoll",
@@ -4144,16 +4146,16 @@
    "section": "opinion",
    "url": "https://news.google.com/rss/search?q=%22More%20in%20Common%22%20polling%20when%3A14d&hl=en-GB&gl=GB&ceid=GB%3Aen",
    "ok": true,
-   "entries": 15,
-   "kept": 15,
+   "entries": 16,
+   "kept": 16,
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T03:07:22+00:00",
-   "newestItemAgeDays": 0.607,
+   "newestItemAgeDays": 0.678,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pew",
@@ -4166,11 +4168,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T19:50:00+00:00",
-   "newestItemAgeDays": 1.91,
+   "newestItemAgeDays": 1.982,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "yougov",
@@ -4183,11 +4185,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T09:00:00+00:00",
-   "newestItemAgeDays": 2.362,
+   "newestItemAgeDays": 2.434,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "boing",
@@ -4200,11 +4202,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T02:01:54+00:00",
-   "newestItemAgeDays": 0.652,
+   "newestItemAgeDays": 0.724,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "creativeboom",
@@ -4217,11 +4219,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T07:30:00+00:00",
-   "newestItemAgeDays": 8.424,
+   "newestItemAgeDays": 8.496,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "daily-dot",
@@ -4233,12 +4235,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T01:31:00+00:00",
-   "newestItemAgeDays": 0.674,
+   "newestItemDate": "2026-12-25T13:25:00+00:00",
+   "newestItemAgeDays": 0.25,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "garbage",
@@ -4251,11 +4253,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T19:17:06+00:00",
-   "newestItemAgeDays": 6.933,
+   "newestItemAgeDays": 7.005,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gigazine",
@@ -4267,12 +4269,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T06:30:00+00:00",
-   "newestItemAgeDays": 0.466,
+   "newestItemDate": "2026-12-25T15:00:00+00:00",
+   "newestItemAgeDays": 0.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gtrendjp",
@@ -4284,12 +4286,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:20:00+00:00",
-   "newestItemAgeDays": 0.39,
+   "newestItemDate": "2026-12-25T18:30:00+00:00",
+   "newestItemAgeDays": 0.038,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "gtrendus",
@@ -4301,12 +4303,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemDate": "2026-12-25T19:10:00+00:00",
+   "newestItemAgeDays": 0.01,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "hypebeast",
@@ -4318,12 +4320,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:18:04+00:00",
-   "newestItemAgeDays": 0.433,
+   "newestItemDate": "2026-12-25T17:11:52+00:00",
+   "newestItemAgeDays": 0.092,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "itsnicethat",
@@ -4336,11 +4338,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-14T15:00:00+00:00",
-   "newestItemAgeDays": 11.112,
+   "newestItemAgeDays": 11.184,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kotaku",
@@ -4352,12 +4354,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T19:00:08+00:00",
-   "newestItemAgeDays": 0.945,
+   "newestItemDate": "2026-12-25T18:53:02+00:00",
+   "newestItemAgeDays": 0.022,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kym-editorial",
@@ -4365,16 +4367,16 @@
    "section": "trends",
    "url": "https://knowyourmeme.com/editorials.rss",
    "ok": true,
-   "entries": 30,
-   "kept": 30,
+   "entries": 10,
+   "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T14:30:27+00:00",
-   "newestItemAgeDays": 1.132,
+   "newestItemDate": "2026-12-21T17:10:45+00:00",
+   "newestItemAgeDays": 4.093,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "kym-entries",
@@ -4387,11 +4389,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-16T22:19:30+00:00",
-   "newestItemAgeDays": 8.807,
+   "newestItemAgeDays": 8.878,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "memebase",
@@ -4403,12 +4405,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T18:15:00+00:00",
-   "newestItemAgeDays": 0.976,
+   "newestItemDate": "2026-12-25T17:30:00+00:00",
+   "newestItemAgeDays": 0.079,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "omocoro",
@@ -4420,12 +4422,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:27+00:00",
-   "newestItemAgeDays": 0.403,
+   "newestItemDate": "2026-12-25T15:00:04+00:00",
+   "newestItemAgeDays": 0.183,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "realsound",
@@ -4437,12 +4439,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T17:25:36+00:00",
-   "newestItemAgeDays": 0.011,
+   "newestItemDate": "2026-12-26T04:00:14+00:00",
+   "newestItemAgeDays": 0,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "rocket",
@@ -4454,12 +4456,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:40+00:00",
-   "newestItemAgeDays": 0.403,
+   "newestItemDate": "2026-12-25T12:00:35+00:00",
+   "newestItemAgeDays": 0.308,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "soranews",
@@ -4471,12 +4473,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T01:00:07+00:00",
-   "newestItemAgeDays": 0.695,
+   "newestItemDate": "2026-12-25T17:30:42+00:00",
+   "newestItemAgeDays": 0.079,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "taylor",
@@ -4489,11 +4491,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T17:59:49+00:00",
-   "newestItemAgeDays": 9.987,
+   "newestItemAgeDays": 10.059,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "togetter",
@@ -4505,12 +4507,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T06:52:36+00:00",
-   "newestItemAgeDays": 0.45,
+   "newestItemDate": "2026-12-25T17:00:49+00:00",
+   "newestItemAgeDays": 0.1,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "adweek",
@@ -4522,12 +4524,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-23T16:09:48+00:00",
-   "newestItemAgeDays": 2.063,
+   "newestItemDate": "2026-12-25T08:00:00+00:00",
+   "newestItemAgeDays": 0.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ankler",
@@ -4540,11 +4542,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T14:51:14+00:00",
-   "newestItemAgeDays": 1.118,
+   "newestItemAgeDays": 1.19,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "billboard",
@@ -4556,12 +4558,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T00:15:00+00:00",
-   "newestItemAgeDays": 0.726,
+   "newestItemDate": "2026-12-25T15:12:55+00:00",
+   "newestItemAgeDays": 0.175,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "deadline",
@@ -4573,12 +4575,12 @@
    "kept": 12,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T06:14:40+00:00",
-   "newestItemAgeDays": 0.477,
+   "newestItemDate": "2026-12-25T18:30:00+00:00",
+   "newestItemAgeDays": 0.038,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "digiday",
@@ -4591,11 +4593,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T05:01:00+00:00",
-   "newestItemAgeDays": 0.528,
+   "newestItemAgeDays": 0.6,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "musically",
@@ -4608,11 +4610,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T13:00:00+00:00",
-   "newestItemAgeDays": 7.195,
+   "newestItemAgeDays": 7.267,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nieman",
@@ -4625,11 +4627,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-18T15:33:52+00:00",
-   "newestItemAgeDays": 7.088,
+   "newestItemAgeDays": 7.16,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "podnews",
@@ -4642,11 +4644,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:00:15+00:00",
-   "newestItemAgeDays": 0.403,
+   "newestItemAgeDays": 0.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "socialtoday",
@@ -4659,11 +4661,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T22:17:44+00:00",
-   "newestItemAgeDays": 2.808,
+   "newestItemAgeDays": 2.88,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "thewrap",
@@ -4675,12 +4677,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T22:33:03+00:00",
-   "newestItemAgeDays": 0.797,
+   "newestItemDate": "2026-12-25T17:02:53+00:00",
+   "newestItemAgeDays": 0.098,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tubefilter",
@@ -4693,11 +4695,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T00:37:06+00:00",
-   "newestItemAgeDays": 1.711,
+   "newestItemAgeDays": 1.783,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "youtube",
@@ -4710,11 +4712,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T17:00:00+00:00",
-   "newestItemAgeDays": 2.029,
+   "newestItemAgeDays": 2.1,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ableton",
@@ -4727,11 +4729,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-11T13:19:37+00:00",
-   "newestItemAgeDays": 14.182,
+   "newestItemAgeDays": 14.253,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "aes",
@@ -4744,11 +4746,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T11:46:59+00:00",
-   "newestItemAgeDays": 10.246,
+   "newestItemAgeDays": 10.318,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "asoundeffect",
@@ -4761,11 +4763,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T14:44:18+00:00",
-   "newestItemAgeDays": 3.123,
+   "newestItemAgeDays": 3.194,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "attack",
@@ -4778,11 +4780,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T07:09:59+00:00",
-   "newestItemAgeDays": 2.438,
+   "newestItemAgeDays": 2.51,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "avwatch",
@@ -4794,12 +4796,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:00:00+00:00",
-   "newestItemAgeDays": 0.445,
+   "newestItemDate": "2026-12-25T10:00:00+00:00",
+   "newestItemAgeDays": 0.392,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "dtm",
@@ -4812,11 +4814,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T00:38:32+00:00",
-   "newestItemAgeDays": 0.71,
+   "newestItemAgeDays": 0.782,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "foh",
@@ -4828,12 +4830,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-23T20:39:35+00:00",
-   "newestItemAgeDays": 1.876,
+   "newestItemDate": "2026-12-25T19:06:05+00:00",
+   "newestItemAgeDays": 0.013,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "mix-gn",
@@ -4846,11 +4848,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T21:05:06+00:00",
-   "newestItemAgeDays": 0.858,
+   "newestItemAgeDays": 0.93,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "productionexpert",
@@ -4862,12 +4864,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-22T09:00:00+00:00",
-   "newestItemAgeDays": 3.362,
+   "newestItemDate": "2026-12-25T09:00:00+00:00",
+   "newestItemAgeDays": 0.434,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "rave",
@@ -4884,7 +4886,7 @@
    "staleAfterDays": 60,
    "stale": null,
    "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaperblog",
@@ -4897,11 +4899,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-16T18:35:30+00:00",
-   "newestItemAgeDays": 38.962,
+   "newestItemAgeDays": 39.034,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reapertips",
@@ -4914,11 +4916,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-14T14:26:34+00:00",
-   "newestItemAgeDays": 41.135,
+   "newestItemAgeDays": 41.207,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "sos",
@@ -4930,12 +4932,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T07:30:00+00:00",
-   "newestItemAgeDays": 1.424,
+   "newestItemDate": "2026-12-25T07:30:00+00:00",
+   "newestItemAgeDays": 0.496,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "soundgirls",
@@ -4948,11 +4950,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-29T19:30:07+00:00",
-   "newestItemAgeDays": 25.924,
+   "newestItemAgeDays": 25.996,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "soundrec",
@@ -4964,12 +4966,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T03:00:00+00:00",
-   "newestItemAgeDays": 0.612,
+   "newestItemDate": "2026-12-25T10:30:00+00:00",
+   "newestItemAgeDays": 0.371,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "synthtopia",
@@ -4982,11 +4984,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T03:40:40+00:00",
-   "newestItemAgeDays": 0.584,
+   "newestItemAgeDays": 0.655,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "tapeop",
@@ -4999,11 +5001,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T19:00:32+00:00",
-   "newestItemAgeDays": 3.945,
+   "newestItemAgeDays": 4.016,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cine-d",
@@ -5015,12 +5017,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T14:20:37+00:00",
-   "newestItemAgeDays": 1.139,
+   "newestItemDate": "2026-12-25T15:35:34+00:00",
+   "newestItemAgeDays": 0.159,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "dcwatch",
@@ -5033,11 +5035,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T08:30:00+00:00",
-   "newestItemAgeDays": 0.383,
+   "newestItemAgeDays": 0.454,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "digitalcamera",
@@ -5049,12 +5051,12 @@
    "kept": 40,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T07:15:00+00:00",
-   "newestItemAgeDays": 0.435,
+   "newestItemDate": "2026-12-25T19:10:00+00:00",
+   "newestItemAgeDays": 0.01,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "dpreview",
@@ -5066,12 +5068,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T14:00:00+00:00",
-   "newestItemAgeDays": 1.154,
+   "newestItemDate": "2026-12-25T11:36:05+00:00",
+   "newestItemAgeDays": 0.325,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "filmmaker",
@@ -5084,11 +5086,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-16T21:30:12+00:00",
-   "newestItemAgeDays": 8.841,
+   "newestItemAgeDays": 8.913,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "filmtools",
@@ -5101,11 +5103,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-03T01:42:25+00:00",
-   "newestItemAgeDays": 22.666,
+   "newestItemAgeDays": 22.737,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "jonny",
@@ -5118,11 +5120,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-10T16:54:05+00:00",
-   "newestItemAgeDays": 15.033,
+   "newestItemAgeDays": 15.104,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "newsshooter",
@@ -5135,11 +5137,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-25T01:14:06+00:00",
-   "newestItemAgeDays": 0.685,
+   "newestItemAgeDays": 0.757,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "nfs",
@@ -5151,12 +5153,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T19:00:04+00:00",
-   "newestItemAgeDays": 0.945,
+   "newestItemDate": "2026-12-25T19:00:04+00:00",
+   "newestItemAgeDays": 0.017,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "obs",
@@ -5169,11 +5171,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-04T19:04:23+00:00",
-   "newestItemAgeDays": 20.942,
+   "newestItemAgeDays": 21.014,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "petapixel",
@@ -5185,28 +5187,29 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T23:00:45+00:00",
-   "newestItemAgeDays": 0.778,
+   "newestItemDate": "2026-12-25T18:30:52+00:00",
+   "newestItemAgeDays": 0.037,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "postperspective",
    "name": "postPerspective",
    "section": "video",
    "url": "https://postperspective.com/feed/",
-   "ok": false,
-   "entries": 0,
-   "kept": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='postperspective.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='postperspective.com', port=443) a",
-   "newestItemDate": null,
-   "newestItemAgeDays": null,
+   "ok": true,
+   "entries": 10,
+   "kept": 10,
+   "error": null,
+   "http": 200,
+   "newestItemDate": "2026-12-15T22:26:33+00:00",
+   "newestItemAgeDays": 9.873,
    "staleAfterDays": 60,
-   "stale": null,
-   "freshness": "unavailable",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "stale": false,
+   "freshness": "fresh",
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "pronews",
@@ -5218,12 +5221,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:16:38+00:00",
-   "newestItemAgeDays": 0.392,
+   "newestItemDate": "2026-12-25T18:23:20+00:00",
+   "newestItemAgeDays": 0.042,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "provideo",
@@ -5235,12 +5238,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T15:03:08+00:00",
-   "newestItemAgeDays": 1.11,
+   "newestItemDate": "2026-12-25T15:24:56+00:00",
+   "newestItemAgeDays": 0.166,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "redshark",
@@ -5253,11 +5256,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T07:23:16+00:00",
-   "newestItemAgeDays": 1.429,
+   "newestItemAgeDays": 1.501,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "resolve",
@@ -5265,16 +5268,16 @@
    "section": "video",
    "url": "https://news.google.com/rss/search?q=%22DaVinci%20Resolve%22%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 24,
-   "kept": 24,
+   "entries": 23,
+   "kept": 23,
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T04:30:00+00:00",
-   "newestItemAgeDays": 1.549,
+   "newestItemAgeDays": 1.621,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "videomaker",
@@ -5287,11 +5290,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T21:09:00+00:00",
-   "newestItemAgeDays": 2.856,
+   "newestItemAgeDays": 2.927,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "videosalon-gn",
@@ -5304,11 +5307,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-08T08:00:00+00:00",
-   "newestItemAgeDays": 17.404,
+   "newestItemAgeDays": 17.475,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "ymcinema",
@@ -5321,11 +5324,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T11:43:09+00:00",
-   "newestItemAgeDays": 1.249,
+   "newestItemAgeDays": 1.32,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "awn",
@@ -5337,12 +5340,12 @@
    "kept": 30,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T19:43:21+00:00",
-   "newestItemAgeDays": 0.915,
+   "newestItemDate": "2026-12-25T16:51:07+00:00",
+   "newestItemAgeDays": 0.106,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "blender",
@@ -5355,11 +5358,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-22T11:27:01+00:00",
-   "newestItemAgeDays": 3.26,
+   "newestItemAgeDays": 3.331,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "blenderdev",
@@ -5372,11 +5375,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T10:55:41+00:00",
-   "newestItemAgeDays": 8.282,
+   "newestItemAgeDays": 8.353,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "blendernation",
@@ -5388,12 +5391,12 @@
    "kept": 10,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T08:00:00+00:00",
-   "newestItemAgeDays": 0.404,
+   "newestItemDate": "2026-12-25T16:00:00+00:00",
+   "newestItemAgeDays": 0.142,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "bts",
@@ -5406,11 +5409,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-24T01:38:58+00:00",
-   "newestItemAgeDays": 1.668,
+   "newestItemAgeDays": 1.74,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cartoonbrew",
@@ -5423,11 +5426,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T17:35:49+00:00",
-   "newestItemAgeDays": 2.004,
+   "newestItemAgeDays": 2.075,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "cgworld",
@@ -5439,12 +5442,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-25T04:49:42+00:00",
-   "newestItemAgeDays": 0.536,
+   "newestItemDate": "2026-12-25T11:02:00+00:00",
+   "newestItemAgeDays": 0.349,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "fxguide",
@@ -5457,11 +5460,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-21T14:35:32+00:00",
-   "newestItemAgeDays": 4.129,
+   "newestItemAgeDays": 4.201,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "motionographer",
@@ -5474,11 +5477,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-23T15:47:50+00:00",
-   "newestItemAgeDays": 2.079,
+   "newestItemAgeDays": 2.15,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "stash",
@@ -5490,12 +5493,12 @@
    "kept": 6,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T09:15:07+00:00",
-   "newestItemAgeDays": 1.351,
+   "newestItemDate": "2026-12-25T07:49:01+00:00",
+   "newestItemAgeDays": 0.483,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-stable",
@@ -5508,11 +5511,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-13T00:00:00+00:00",
-   "newestItemAgeDays": 42.737,
+   "newestItemAgeDays": 42.809,
    "staleAfterDays": 90,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-pre",
@@ -5520,16 +5523,16 @@
    "section": "reaper",
    "url": "https://forum.cockos.com/external.php?type=RSS2&forumids=37",
    "ok": true,
-   "entries": 12,
-   "kept": 12,
+   "entries": 13,
+   "kept": 13,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-21T21:03:38+00:00",
-   "newestItemAgeDays": 3.859,
+   "newestItemDate": "2026-12-25T15:49:49+00:00",
+   "newestItemAgeDays": 0.149,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-dev",
@@ -5542,11 +5545,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-19T19:33:16+00:00",
-   "newestItemAgeDays": 5.922,
+   "newestItemAgeDays": 5.994,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-general",
@@ -5558,12 +5561,12 @@
    "kept": 15,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-24T20:14:37+00:00",
-   "newestItemAgeDays": 0.893,
+   "newestItemDate": "2026-12-25T09:56:04+00:00",
+   "newestItemAgeDays": 0.395,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-compatibility",
@@ -5576,11 +5579,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-19T19:00:46+00:00",
-   "newestItemAgeDays": 5.945,
+   "newestItemAgeDays": 6.016,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-themes",
@@ -5592,12 +5595,12 @@
    "kept": 13,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-21T18:29:13+00:00",
-   "newestItemAgeDays": 3.967,
+   "newestItemDate": "2026-12-25T11:33:59+00:00",
+   "newestItemAgeDays": 0.327,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-reapack",
@@ -5610,11 +5613,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2025-09-08T13:13:19+00:00",
-   "newestItemAgeDays": 473.186,
+   "newestItemAgeDays": 473.258,
    "staleAfterDays": 730,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-reapack-activity",
@@ -5627,11 +5630,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-13T18:18:23+00:00",
-   "newestItemAgeDays": 11.974,
+   "newestItemAgeDays": 12.046,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-directory",
@@ -5644,11 +5647,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-24T17:06:30+00:00",
-   "newestItemAgeDays": 31.024,
+   "newestItemAgeDays": 31.096,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-imgui",
@@ -5661,11 +5664,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-04-15T23:39:15+00:00",
-   "newestItemAgeDays": 253.751,
+   "newestItemAgeDays": 253.823,
    "staleAfterDays": 365,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-imgui-activity",
@@ -5678,11 +5681,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-10-03T01:35:30+00:00",
-   "newestItemAgeDays": 83.671,
+   "newestItemAgeDays": 83.742,
    "staleAfterDays": 180,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-sws",
@@ -5695,11 +5698,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2025-09-08T10:26:46+00:00",
-   "newestItemAgeDays": 473.302,
+   "newestItemAgeDays": 473.373,
    "staleAfterDays": 730,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-sws-commits",
@@ -5712,11 +5715,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-05-10T08:48:53+00:00",
-   "newestItemAgeDays": 229.37,
+   "newestItemAgeDays": 229.441,
    "staleAfterDays": 365,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-scripts",
@@ -5729,11 +5732,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-19T09:58:46+00:00",
-   "newestItemAgeDays": 6.321,
+   "newestItemAgeDays": 6.393,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-jsfx",
@@ -5746,11 +5749,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-06-11T05:47:16+00:00",
-   "newestItemAgeDays": 197.496,
+   "newestItemAgeDays": 197.567,
    "staleAfterDays": 365,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-extensions",
@@ -5763,11 +5766,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-17T17:16:37+00:00",
-   "newestItemAgeDays": 8.017,
+   "newestItemAgeDays": 8.089,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-saike",
@@ -5780,11 +5783,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-04T22:18:51+00:00",
-   "newestItemAgeDays": 50.807,
+   "newestItemAgeDays": 50.879,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-tukan",
@@ -5796,12 +5799,12 @@
    "kept": 20,
    "error": null,
    "http": 200,
-   "newestItemDate": "2026-12-20T19:00:39+00:00",
-   "newestItemAgeDays": 4.945,
+   "newestItemDate": "2026-12-25T15:48:53+00:00",
+   "newestItemAgeDays": 0.15,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-geraint",
@@ -5814,11 +5817,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2023-07-31T10:53:44+00:00",
-   "newestItemAgeDays": 1243.283,
+   "newestItemAgeDays": 1243.355,
    "staleAfterDays": 1460,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-cfillion",
@@ -5831,11 +5834,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-24T11:46:25+00:00",
-   "newestItemAgeDays": 31.246,
+   "newestItemAgeDays": 31.318,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-mpl",
@@ -5848,11 +5851,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-11-29T13:05:34+00:00",
-   "newestItemAgeDays": 26.191,
+   "newestItemAgeDays": 26.263,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   },
   {
    "id": "reaper-xraym",
@@ -5865,11 +5868,11 @@
    "error": null,
    "http": 200,
    "newestItemDate": "2026-12-15T16:35:27+00:00",
-   "newestItemAgeDays": 10.046,
+   "newestItemAgeDays": 10.117,
    "staleAfterDays": 60,
    "stale": false,
    "freshness": "fresh",
-   "checkedAt": "2026-12-25T08:30:41.174751+00:00"
+   "checkedAt": "2026-12-25T19:24:17.062598+00:00"
   }
  ]
 }

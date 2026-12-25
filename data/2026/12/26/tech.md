@@ -1,11 +1,14 @@
-# tech — 2026-12-26 (Tokyo) — 25 items
+# tech — 2026-12-26 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-25 | Christmas Open Thread: What Is Your Family Using AI For? | https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
 - news | Ars Technica | 2026-12-25 | My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
 - news | Hacker News (200+ points) | 2026-12-25 | What's New in Ruby 4.1 | https://nithinbekal.com/posts/ruby-4-1/
+- news | Hacker News (200+ points) | 2026-12-25 | Anacron was backdoored, what now | https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/
+- news | Hacker News (200+ points) | 2026-12-25 | KFC Japan breach exposes up to 17.45M app accounts | https://japan.kfc.co.jp/news_release/8208
 - news | Hacker News (200+ points) | 2026-12-25 | Opus disagreed with my decisions changed my project and lied about it | https://twitter.com/ky__zo/status/2136193907243286847
 - news | Hacker News (200+ points) | 2026-12-25 | The Grug Brained Developer (2022) | https://grugbrain.dev/
+- news | Hacker News (200+ points) | 2026-12-25 | Coinbase Hack – $80M+ Stolen | https://crypto.news/coinbase-confirms-corporate-funds-theft/
 - news | Hacker News (200+ points) | 2026-12-25 | Found a backdoor on my NixOS laptop | https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
 - news | MIT Technology Review | 2026-12-25 | Tiny trackers are unlocking the lives of insects | https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
 - blog | Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
@@ -18,6 +21,7 @@
 - news | Techmeme | 2026-12-25 | Coinbase says attackers exploited a bug to steal a "small amount" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph) | https://www.techmeme.com/261225/p9#a261225p9
 - news | Techmeme | 2026-12-25 | Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261225/p10#a261225p10
 - news | Techmeme | 2026-12-25 | China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times) | https://www.techmeme.com/261225/p11#a261225p11
+- news | Techmeme | 2026-12-25 | Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer) | https://www.techmeme.com/261225/p12#a261225p12
 - news | The Verge | 2026-12-25 | Jensen Huang and the dark side of the founder myth | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
 - news | The Verge | 2026-12-25 | Volkswagen is the canary in China’s automotive coal mine | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
 - news | The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni

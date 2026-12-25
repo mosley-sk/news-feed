@@ -1,8 +1,9 @@
-# music — 2026-12-26 (Tokyo) — 10 items
+# music — 2026-12-26 (Tokyo) — 11 items
 # kind | source | published | title | link
 
 - news | CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
 - news | Gearnews | 2026-12-25 | What to Buy With Your Christmas Money: 5 Additions to Your Holiday Haul | https://www.gearnews.com/what-to-buy-with-your-christmas-money-5-additions/
+- news | Gearnews | 2026-12-25 | The Best Hardware Synths of 2026: Bangers All Year Long | https://www.gearnews.com/the-best-hardware-synths-of-2026-synth/
 - news | KVR new plugins & apps | 2026-12-25 | YBK Audio MultiConsole | https://www.kvraudio.com/product/multiconsole-by-ybk-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43070
 - news | KVR new plugins & apps | 2026-12-25 | Isaac Audio MS-LMT-ERA | https://www.kvraudio.com/product/ms-lmt-era-by-isaac-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43071
 - news | KVR new plugins & apps | 2026-12-25 | VG Trumpet VG Wind Sampler | https://www.kvraudio.com/product/vg-wind-sampler-by-vg-trumpet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43072

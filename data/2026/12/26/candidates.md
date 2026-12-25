@@ -1,10 +1,10 @@
 # Candidates — 2026-12-26 (Tokyo) — last 24h
-# 1534 eligible items, 1531 after mutes, 1331 distinct stories; top stories per section below.
+# 1622 eligible items, 1618 after mutes, 1404 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (139 stories)
+## world (148 stories)
 - 7.0 | news | 5 sources: BBC World; The Guardian World; NPR World; Al Jazeera +1 | 2026-12-25 | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message | https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message
   > Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine…
   also: https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
@@ -28,6 +28,8 @@
   also: https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | ‘Somali refugees can seek other relief options against deportation,’ says U | https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss
   > US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.
+- 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration | https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
+  > US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
 - 4.0 | news | 3 sources: BBC World; Al Jazeera; Mashable | 2026-12-24 | Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station | https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss
   > Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss https://mashable.com/science/iss-spacewalk-stuck-clamp-cooling-pump
@@ -35,10 +37,8 @@
   > A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-25 | Russian attacks kill two in Ukraine amid claims of Christmas truce violations | https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
   > Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two…
-- 3.0 | news | 1 sources: DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
-  > Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become…
 
-## japan (656 stories)
+## japan (662 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
   > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
@@ -84,7 +84,7 @@
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | Copper faces a $332 billion mining investment gap even as prices slide | https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html
   > Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.
 
-## tech (113 stories)
+## tech (115 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
   > How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…
 - 6.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-24 | OpenAI Codex now refuses to compose original music via MIDI, notation, and code | https://github.com/openai/codex/issues/70477
@@ -115,28 +115,29 @@
 - 1.0 | news | 1 sources: Ars Technica | 2026-12-25 | My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
   > This holiday season, give the gift of repairability.
 
-## science (38 stories)
+## science (46 stories)
 - 6.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | UNESCO warns that a Mediterranean tsunami is inevitable | https://www.sciencedaily.com/releases/2026/12/261221073211.htm
   > UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.
 - 4.0 | institute | 1 sources: MIT News (research) | 2026-12-24 | Surfacing the hidden architecture of synapses | https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224
   > MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.
+- 3.0 | news | 1 sources: Phys.org | 2026-12-25 | New mouse brain map offers a clearer picture of how mammalian brains are wired | https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html
+  > Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.
+- 3.0 | news | 1 sources: Phys.org | 2026-12-25 | Which molecular properties allow us to detect smells? It depends on the smell | https://phys.org/news/2026-12-molecular-properties.html
+  > Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-24 | Stanford scientists discover a surprising way to reverse memory loss through the gut | https://www.sciencedaily.com/releases/2026/12/261218221310.htm
   > Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.
 - 3.0 | news | 1 sources: Phys.org | 2026-12-24 | Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females | https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html
-  > Males of many human-biting mosquitoes find mates by hearing female wingbeats using sexually dimorphic auditory systems. Researchers are seeking to exploit these traits for sound-based mosquito population control strategies. Comparing mosquito auditory systems across species can provide insights into species-specific characteristics. This is particularly helpful when comparing species that use…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-24 | Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere | https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html
-  > Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-24 | China's delayed uncrewed moon mission scheduled for 2027 | https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html
-  > A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said…
+  > Males of many human-biting mosquitoes find mates by hearing female wingbeats using sexually dimorphic auditory systems. Researchers are seeking to exploit…
+- 2.5 | news | 2 sources: Phys.org; Japan Today | 2026-12-25 | Sydney shivers through coldest Christmas Day in years | https://japantoday.com/category/world/australia%27s-sydney-shivers-through-coldest-christmas-in-years
+  > Residents of Australia's largest city Sydney shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy…
+  also: https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html
 - 2.5 | journal | 1 sources: Nature Communications | 2026-12-24 | Cell-autonomous immunity targets mitochondria in moyamoya disease | https://www.nature.com/articles/s41467-026-80809-w
   > Nature Communications, Published online: 24 December 2026; doi:10.1038/s41467-026-80809-w The authors propose that the long-sought cause of cerebrovascular…
 - 2.0 | institute,news | 2 sources: Phys.org; MIT News (research) | 2026-12-24 | MIT engineers turn plastic waste into food ingredients | https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224
   > The researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.
   also: https://phys.org/news/2026-12-plastic-food-ingredients.html
-- 1.0 | news | 1 sources: Science (news) | 2026-12-24 | The closest known relative of dinosaurs was a fierce nighttime hunter | https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter
-  > New fossils out of Argentina shed light on the origin of dinos
-- 1.0 | news | 1 sources: New Scientist | 2026-12-24 | We finally know which neurons trigger the release of breast milk | https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > The discovery of nipple neurons that sense suckling and induce lactation could lead to a better understanding of why some people are unable to breastfeed
+- 1.0 | news | 1 sources: ScienceDaily top science | 2026-12-25 | 16,000 whales have found an unexpected feeding paradise in the Arctic | https://www.sciencedaily.com/releases/2026/12/261215225731.htm
+  > Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these…
 
 ## physics (76 stories)
 - 4.5 | preprint | 1 sources: arXiv quant-ph | 2026-12-25 | Wideband Kinetic Inductance Squeezer | https://arxiv.org/abs/2612.39872
@@ -171,7 +172,7 @@
 - 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-23 | Median Nerve Microvascularity Across Wrist Positions: A Superb Microvascular Imaging Study | https://www.biorxiv.org/content/10.64898/2026.12.15.774278v1?rss=1
   > Background: To quantify intraneural vascularity in healthy individuals using Superb Microvascular Imaging (SMI), implement a human-in-the-loop workflow, and…
 
-## health (62 stories)
+## health (69 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | A Tutorial on Population State-Transition Models in R: Modeling Open Populations by Age and Calendar Year | https://www.medrxiv.org/content/10.64898/2026.12.23.26371315v1?rss=1
   > Decision models allow for the simulation of the long-term consequences of alternative strategies under uncertainty to inform policy questions. Many of these policy questions in health and medicine concern an open population whose composition changes over time; for instance, projecting the prevalence of a disease in a country in a future year, evaluating the benefits of an intervention implemented…
 - 4.0 | official | 1 sources: WHO news via Google News | 2026-12-23 | Update to COVID-19 vaccine composition - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDUtdmZ2M25XeGlrbU5OOGRvcC10dHZoVWRBY2hVY1ZRdzVQcXBLM0tkX1dnRlFSR1FxMUxjNl9Ha3FVUU9yZXlHZXpKZmIzbjltOTNaOHZ1M0JUdEg2akd0V3VxZ2ZUWllETnJoeFNrdUxzanJfaWF6MXdyRkNFZ1Zyckpzdw?oc=5
@@ -180,14 +181,14 @@
   > Purpose: In epidemiological cohort research, variable selection from large datasets and statistical analysis are labour-intensive and time-consuming for human researchers. We developed and evaluated Epiflow, a human-artificial intelligence (AI) collaborative framework designed to support the cohort study workflow. Methods: Epiflow comprises four modules-Study Designer, Variable Searcher (hybrid…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-23 | An expanded amplicon-based (DRAG2) surveillance of Plasmodium falciparum drug resistance and antigen diversity in the Centre region of Cameroon | https://www.medrxiv.org/content/10.64898/2026.12.22.26371161v1?rss=1
   > Background: The drug resistance and antigen (DRAG) multiplex amplicon sequencing panel constitutes an integrated tool designed to support large-scale malaria molecular surveillance across endemic regions. We employed the DRAG2 multiplex amplicon-sequencing panel to track antimalarial drug resistance mechanisms and vaccine target diversity across rural and urban settings in the Centre region of…
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-24 | Synapse map reveals the hidden architecture of the brain's signaling stations | https://medicalxpress.com/news/2026-12-synapse-reveals-hidden-architecture-brain.html
-  > In the brain, messages are passed between neurons through tiny junctions called synapses. Each synapse can be composed of a unique set of molecules depending on the type of cell it interfaces with. This calls for further investigation into how the makeup of synapses shapes neural behavior and how disruptions in synaptic function contribute to brain disorders.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-24 | Brain cell map points to obesity drugs with fewer nausea-related side effects | https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html
-  > A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the…
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-24 | Q&A: The challenge of developing oral cancer vaccines | https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html
-  > Cancer immunotherapy involves activating the patient's own immune system to help it attack cancer cells. It has been attracting attention in recent years as…
-- 2.0 | official | 1 sources: WHO news via Google News | 2026-12-24 | Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkkyTFFZY3pYVEg5cWJwYVZNQ1VDY0FIXzM5T3pjWU1yTENOV1pJSWFIdU5BZ0ZVXy1GWlh5elZGZkxoNVpMbS11dnE4R0JiN2dzclppNFdvR3djM0RjWi1YT0VpaXgzNmQ5WmFfRjJ4WVNQbWcxMkhhSTJJMjJVUmw4clVxU3JHVXljUmFFRk52bklKdU1WZWRueHJpWER4RllfZXNRN2ZEN29wOVhGcVd5OE5QbllINnEwQXNkWS1QNjdDNFJXWHNwclM0Szg?oc=5
-  > Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus World Health Organization (WHO)
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | Brighter night lights in the neighborhood linked to faster brain aging | https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html
+  > Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a good night's sleep. The nights, however, are getting brighter than ever due to artificial outdoor light at night (ALAN) in urban neighborhoods.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | Disrupted TDP-43 protein interactions trigger ALS-like changes in mice | https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html
+  > Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions…
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | CRISPR gene editing delivers years of relief from severe sickle cell crises | https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html
+  > Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin…
+- 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-25 | Scientists find a surprisingly effective way to reduce irregular heartbeats | https://www.sciencedaily.com/releases/2026/12/261219011215.htm
+  > Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who…
 
 ## energy (7 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-24 | Give your parents BLUETTI backup power this Christmas – and yourself peace of mind | https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/
@@ -199,17 +200,17 @@
 - 1.0 | news | 1 sources: Canary Media | 2026-12-24 | Canary Media’s most-read stories of 2026 | https://www.canarymedia.com/articles/most-read-stories-2026
   > Canary Media published hundreds of stories this year, but readers like you loved 10 of them more than the rest. From balcony solar updates to charts, charts, and more charts, here are our most-read stories of 2026. 10. Balcony solar is taking state legislatures by storm If 2026 was the year of anything in clean…
 
-## space (18 stories)
+## space (24 stories)
 - 5.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations | https://arxiv.org/abs/2612.40894
   > A table of planetary trajectories hides much of the work of discovery: deciding what to follow and how to measure its motion. Digital Tycho asks AI agents to observe modified solar systems from a rotating planet. Agents choose the context of each exposure (time, site, pointing and magnification) and infer axial tilt, relative masses and the law of attraction. A human-guided agent improved from 79…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases | https://arxiv.org/abs/2612.40184
   > Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct. We derive one from a comparison with the Asteroid Lightcurve Database (LCDB). For the 3696 asteroids with the most reliable LCDB periods (quality U=3), 76% of the DR4 periods are correct: 88% for amplitudes above 0.5 mag…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-25 | Tianwen-2 target (469219) Kamo'oalewa is most consistent with an enstatite achondrite | https://arxiv.org/abs/2612.40250
   > (469219) Kamo'oalewa, the Tianwen-2 sample-return target, has been interpreted from telescopic data as lunar ejecta, a space-weathered primitive ordinary chondrite, or an enstatite-oldhamite assemblage, as found in enstatite achondrites (aubrites), from melted bodies with iron-poor silicates. We compared 1894 reflectance spectra with Kamo'oalewa's in brightness, in spectral shape, and in two…
-- 3.0 | news | 1 sources: Space.com | 2026-12-24 | 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US | https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us
-  > Growing geopolitical tensions, Russia's invasion of Ukraine and doubts about America's reliability have convinced Europe that it needs greater autonomy in space.
-- 3.0 | news | 1 sources: Space.com | 2026-12-24 | Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) | https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos
-  > See gorgeous photos of the December full moon captured from around the world.
+- 3.0 | news | 1 sources: Space.com | 2026-12-25 | On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan | https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026
+  > On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.
+- 3.0 | news | 1 sources: Space.com | 2026-12-25 | 5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers | https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers
+  > The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.
 
 ## audio (16 stories)
 - 7.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-25 | SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It | https://arxiv.org/abs/2612.39974
@@ -221,7 +222,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-25 | Creating Music as a Go Player: a Process Reward Model of Music Generation | https://arxiv.org/abs/2612.41009
   > Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function…
 
-## music (59 stories)
+## music (60 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-25 | Its Hello Audio Taloria | https://www.kvraudio.com/product/taloria-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43073
   > Taloria is a virtual percussion suite built from the traditional percussion ensemble of Lampung, Indonesia. Bringing together nine authentic instruments on a real-time animated 3D stage, Taloria is designed for film and game scoring, traditional and contemporary dance music, music education, and world-fusion productions. Anchored by Lampung's two most iconic melodic percussion instruments—Talo…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
@@ -248,7 +249,10 @@
 - 1.0 | news | 1 sources: MusicRadar | 2026-12-25 | How Tom Petty created his most famous song – with a little help from Jeff Lynne | https://www.musicradar.com/artists/best-of-2026-jeff-said-thats-a-really-good-riff-but-theres-one-chord-too-many-so-i-cut-it-back-a-chord-and-then-just-to-amuse-jeff-honestly-i-sang-that-first-verse-how-tom-petty-created-his-most-famous-song-with-a-little-help-from-jeff-lynne-clone
   > “Jeff said, ‘That’s a really good riff but there’s one chord too many.’ So I cut it back a chord and then – just to amuse Jeff, honestly – I sang that first…
 
-## culture (47 stories)
+## culture (67 stories)
+- 4.5 | news | 2 sources: Mashable; Al Jazeera | 2026-12-25 | Inside the bizarre virtual wedding of 17 OpenAI agents | https://mashable.com/tech/openai-ai-agents-wedding-photos
+  > OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.
+  also: https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss
 - 4.0 | news | 3 sources: Polygon; Rolling Stone; The Hollywood Reporter | 2026-12-24 | When HBO's New Harry Potter Series Officially Arrives on Christmas Day | https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/
   > Harry Potter and the Philosopher's Stone, season 1 of HBO's new Harry Potter TV series, officially releases on Christmas Day. Here's when to watch.
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/watch-harry-potter-philosophers-stone-tv-series-online-free-stream-1235683327/ https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
@@ -258,22 +262,23 @@
   > If your Spotify isn't working properly, try this.
 - 3.0 | news | 1 sources: Mashable | 2026-12-24 | A star is slurping up its planets atmosphere. Hubble caught it. | https://mashable.com/science/hubble-first-star-siphoning-planet-atmosphere
   > For the first time, NASA's Hubble sees a young star's magnetic field siphon gas from an exoplanet, DS Tucanae Ab, and swallow it.
-- 1.0 | news | 1 sources: Polygon | 2026-12-24 | What time are the Infinite Hours in Fortnite Infinite Season 1? | https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/
-  > Infinite Hours grant you higher odds at finding certain sprites in Fortnite Infinite Season 1. Here's what time they start in your time zone.
-- 1.0 | news | 1 sources: Polygon | 2026-12-24 | Is Die Hard a Christmas Movie? Streaming News | https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/
-  > He's definitely not ordering a pizza
+- 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-25 | ‘Tis the Season: Where to Stream NBA Christmas Day Games | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460/
+  > Some of the big matchups include a finals rematch between the Spurs and Knicks and the 76ers visiting the Lakers
+  also: https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/
 
-## film (26 stories)
-- 1.0 | news | 1 sources: Variety | 2026-12-24 | Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files | https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/
-  > Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.” Iglesias riffs on Californians moving to Texas, fanboying over Eddie Murphy and headlining Los Angeles’ SoFi Stadium with Jo […]
-- 1.0 | news | 1 sources: Variety | 2026-12-24 | Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC | https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/
-  > Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will get a special airing on NBC next month, while the upcoming Season 5 premiere of Peacock’s “The Traitors” will also get […]
-- 1.0 | news | 1 sources: Variety | 2026-12-24 | ‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film | https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/
-  > Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish fifth film “Werwulf” to the world, in theaters today via Focus Features. Co-written with his frequent collaborator Sjón, the film stars Aaron Taylor-Johnson, […]
-- 1.0 | news | 1 sources: IndieWire | 2026-12-24 | Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie | https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/
-  > Eggers tells IndieWire that he indeed "went through something" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. "But it wasn’t like I was consciously working through something."
-- 1.0 | news | 1 sources: The Hollywood Reporter | 2026-12-24 | U2 Releasing New Version of ‘Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman’ on Christmas Eve | https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/
-  > "A winter's night in a Dublin pub. Music and friends, songs and stories. A very special moment in time," the band posted on X.
+## film (40 stories)
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’ | https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
+  > Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders. […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once | https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
+  > “Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]
+  also: https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/
+- 1.0 | news | 1 sources: Variety | 2026-12-25 | Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews | https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/
+  > “Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. “Doomsday” will easily tower over the competition with projections of $115 million to $130 million in its sophomore outing. So far, the comic book epic has grossed $519 million domestically and […]
+- 1.0 | news | 1 sources: IndieWire | 2026-12-25 | Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million | https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/
+  > It's shaping up to be a very competitive holiday season, with "Mr Irrelevant" also hitting theaters and "Artificial" opening in limited release.
+- 1.0 | news | 1 sources: IndieWire | 2026-12-25 | ‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet | https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/
+  > "Coward' is yet another story of queer repression and suffering from the director of "Girl" and "Close," and it's often breathtaking, whether in battle or the bedroom, even if too decorous to really steal your heart away.
 
 ## other (6 stories)
 - 3.0 | news | 1 sources: Atlas Obscura | 2026-12-24 | Monument to Human Rights in Paris, France | https://www.atlasobscura.com/places/monument-to-human-rights
