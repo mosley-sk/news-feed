@@ -86,3 +86,39 @@ class RankingTest(unittest.TestCase):
         rows = editorial.build([a, b, c], NOW, NOW.isoformat())["sections"]["japan"]["candidates"]
         self.assertEqual(rows[0]["score"], 5)
 
+
+    def test_diversity_fills_from_below_cutoff_and_preserves_cap(self):
+        rows = [{"source": "a", "id": i} for i in range(6)] + [
+            {"source": "b", "id": 6}, {"source": "c", "id": 7}]
+        selected = rank.diverse_candidates(rows, 5, lambda r: r["source"])
+        self.assertEqual([r["id"] for r in selected], [0, 1, 2, 6, 7])
+        self.assertEqual(len(rank.diverse_candidates(rows[:6], 5, lambda r: r["source"])), 3)
+
+    def diverse_fixtures(self):
+        rows = [article(f"dominant{i}", feed="dominant", kind="official") for i in range(6)]
+        rows += [article(f"other{i}", feed=f"other{i}") for i in range(4)]
+        rows += [dict(article(f"world{i}", feed="dominant", kind="official"), section="world") for i in range(5)]
+        return rows
+
+    def test_editorial_diversity_in_both_windows_and_each_section(self):
+        with patch.dict(editorial.QUOTAS, {"japan": 5, "world": 5}):
+            sections = editorial.build(self.diverse_fixtures(), NOW, NOW.isoformat())["sections"]
+        self.assertEqual(sections["japan"]["total"], 10)
+        self.assertEqual(sections["japan"]["recentTotal"], 10)
+        for window in ("candidates", "recent"):
+            self.assertEqual(len(sections["japan"][window]), 5)
+            self.assertEqual(sum(r["source"] == "dominant" for r in sections["japan"][window]), 3)
+            self.assertEqual(len(sections["world"][window]), 3)
+
+    def test_rank_main_caps_lead_sources_and_backfills(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(rank, "ROOT", Path(tmp)), patch.object(rank, "NOW", NOW), patch.dict(rank.QUOTA, {"japan": 5, "world": 5}), patch.dict(os.environ, {"INTERESTS_YAML": ""}):
+            folder = rank.day_dir(NOW.astimezone(rank.JST).date())
+            folder.mkdir(parents=True)
+            (folder / "items.jsonl").write_text("\n".join(json.dumps(a) for a in self.diverse_fixtures()) + "\n", encoding="utf-8")
+            self.assertEqual(rank.main(), 0)
+            lines = (folder / "candidates.md").read_text(encoding="utf-8").splitlines()
+            titles = [line.split(" | ")[-2] for line in lines if line.startswith("- ")]
+            self.assertEqual(len(titles), 8)
+            self.assertEqual(sum(title.startswith("dominant") for title in titles), 3)
+            self.assertEqual(sum(title.startswith("other") for title in titles), 2)
+            self.assertEqual(sum(title.startswith("world") for title in titles), 3)

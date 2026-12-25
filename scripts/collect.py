@@ -18,11 +18,13 @@ import json
 import re
 import shutil
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from math import isfinite
 from pathlib import Path
-from urllib.parse import urlencode
+from threading import Lock
+from urllib.parse import urlencode, urlsplit
 
 import feedparser
 import requests
@@ -36,6 +38,9 @@ ARCHIVE_SUMMARY = 600    # characters of summary kept in the archive
 PAGE_SUMMARY = 220       # characters of summary sent to the page
 DEFAULT_MAX = 40         # items per feed per run unless the feed sets `max`
 TIMEOUT = 30
+SPRINGER_NATURE_DELAY = 2
+SPRINGER_NATURE_RETRY_DELAY = 4
+SPRINGER_NATURE_LOCK = Lock()
 # Publication freshness is independent of successful HTTP/parse status.
 FRESHNESS_DAYS = {"news": 7, "official": 30, "journal": 60, "preprint": 30,
                   "institute": 60, "blog": 60}
@@ -165,11 +170,30 @@ def reaper_releases(content: bytes, url: str, limit: int) -> list[dict]:
     return rows
 
 
+def request_feed(url: str):
+    """Serialize Springer Nature requests and retry a transient 503 once."""
+    host = (urlsplit(url).hostname or "").rstrip(".").lower()
+    kwargs = {"headers": {"User-Agent": UA}, "timeout": TIMEOUT}
+    if not (host == "nature.com" or host.endswith(".nature.com")
+            or host == "link.springer.com"):
+        return requests.get(url, **kwargs)
+    with SPRINGER_NATURE_LOCK:
+        try:
+            response = requests.get(url, **kwargs)
+            if response.status_code == 503:
+                time.sleep(SPRINGER_NATURE_RETRY_DELAY)
+                response = requests.get(url, **kwargs)
+            return response
+        finally:
+            # Keep the cooldown inside the shared lock, including on failure.
+            time.sleep(SPRINGER_NATURE_DELAY)
+
+
 def fetch(feed: dict) -> tuple[dict, list[dict]]:
     status = {"id": feed["id"], "name": feed["name"], "section": feed["section"], "url": feed["url"],
               "ok": False, "entries": 0, "kept": 0, "error": None}
     try:
-        r = requests.get(feed["url"], headers={"User-Agent": UA}, timeout=TIMEOUT)
+        r = request_feed(feed["url"])
         status["http"] = r.status_code
         if r.status_code >= 400:
             status["error"] = f"HTTP {r.status_code}"

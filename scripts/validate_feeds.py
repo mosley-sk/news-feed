@@ -9,7 +9,8 @@ ROOT = Path(__file__).resolve().parent.parent
 REQUIRED = ("nhk-main", "nhk-science", "nhk-politics", "nhk-economy",
             "nhk-intl", "kyodo-ja", "jiji-gn", "isa-gn",
             "moj-info", "moj-exams", "moj-news", "who-news-gn")
-REVIEW = ("mw-pulse", "mw-top", "kym-news", "kym-editorial", "kym-entries", "who-news")
+REVIEW = ("mw-pulse", "mw-top", "kym-news", "kym-editorial", "kym-entries", "who-news",
+          "nature", "biogerontology")
 ORIGINAL_JIJI = "https://news.google.com/rss/search?q=site%3Ajiji.com%20when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja"
 
 def main():

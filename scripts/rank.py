@@ -70,6 +70,20 @@ def official_bonus(item):
             and feed != "isa-gn" and not feed.startswith("moj-"))
 
 
+def diverse_candidates(rows, quota, source_key, per_source=3):
+    """Select the highest-ranked eligible rows, capped per lead source."""
+    selected, counts = [], Counter()
+    for row in rows:
+        if len(selected) >= quota:
+            break
+        source = source_key(row)
+        if counts[source] >= per_source:
+            continue
+        selected.append(row)
+        counts[source] += 1
+    return selected
+
+
 def day_dir(d):
     return ROOT / "data" / f"{d:%Y}" / f"{d:%m}" / f"{d:%d}"
 
@@ -191,7 +205,8 @@ def main() -> int:
            "# Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.", ""]
     kept = 0
     for section, quota in QUOTA.items():
-        rows = sorted(by_section.get(section, []), key=lambda s: -s["score"])[:quota]
+        rows = diverse_candidates(sorted(by_section.get(section, []), key=lambda s: -s["score"]),
+                                  quota, lambda s: s["lead"]["source"])
         if not rows:
             continue
         out.append(f"## {section} ({len(by_section[section])} stories)")

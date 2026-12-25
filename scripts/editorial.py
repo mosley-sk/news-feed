@@ -5,7 +5,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from rank import tokens, read_jsonl, SIM, instant, candidate_eligible, official_bonus
+from rank import tokens, read_jsonl, SIM, instant, candidate_eligible, official_bonus, diverse_candidates
 
 ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
@@ -61,7 +61,8 @@ def build(items, now, collection_updated):
         rows = sorted(by_section[section], key=lambda it: (-it["score"], -instant(it["lastSeen"]).timestamp(), it["url"]))
         recent = [it for it in rows if instant(it["lastSeen"]) >= now - timedelta(hours=3)]
         sections[section] = {"total": len(rows), "recentTotal": len(recent),
-                             "candidates": rows[:quota], "recent": recent[:quota]}
+                             "candidates": diverse_candidates(rows, quota, lambda it: it["source"]),
+                             "recent": diverse_candidates(recent, quota, lambda it: it["source"])}
     return {"schemaVersion": 1, "generatedAt": now.isoformat(), "collectionUpdated": collection_updated,
             "neutral": True, "windowHours": 24, "recentHours": 3,
             "items": len(valid), "clusters": len(clusters), "sections": sections}
