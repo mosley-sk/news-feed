@@ -24,6 +24,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -31,38 +33,11 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
 
-      - run: pip install -r requirements.txt
-
-      - name: Collect feeds and build the page
+      - name: Collect, rank and commit on current main
         env:
           SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          if [ "$SCHEDULE" = "11 0,2,3,4,5,6,8,9,10,11,12,14,15,16,17,18,20,21,22,23 * * *" ]; then
-            python scripts/collect.py --core --site _site
-          else
-            python scripts/collect.py --site _site
-          fi
-
-      - name: Rank the last 24 hours into candidates.md
-        run: python scripts/rank.py
-        env:
           INTERESTS_YAML: ${{ secrets.INTERESTS_YAML }}
-
-      - name: Build neutral editorial candidates
-        run: python scripts/editorial.py
-
-      - name: Commit new items
-        run: |
-          git config user.name "news-feed-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then
-            echo "No changes"
-          else
-            git commit -q -m "Collect feeds $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull -q --rebase --autostash
-            git push -q
-          fi
+        run: bash scripts/run_collection.sh
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
