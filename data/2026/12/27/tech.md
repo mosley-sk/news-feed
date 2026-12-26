@@ -1,10 +1,11 @@
-# tech — 2026-12-27 (Tokyo) — 26 items
+# tech — 2026-12-27 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-26 | Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe | https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/
 - news | Hacker News (200+ points) | 2026-12-25 | A proposal for a new KDE design system | https://thelibre.news/a-proposal-for-a-new-kde-styling-system/
 - news | Hacker News (200+ points) | 2026-12-25 | Challenging projects every programmer should try (2019) | https://austinhenley.com/blog/challengingprojects.html
 - news | Hacker News (200+ points) | 2026-12-25 | Astronauts conduct Christmas Eve spacewalk to repair ISS | https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/
+- news | Hacker News (200+ points) | 2026-12-26 | Show HN: Touch screens for Home Assistant – esphome / lvgl | https://github.com/MaxGramser/homeassistant_espscreen
 - news | Hacker News (200+ points) | 2026-12-26 | Lost our home in Georgia to eminent domain for a data center | https://twitter.com/Ansleysgarden/status/2135831753877016946
 - news | Hacker News (200+ points) | 2026-12-26 | Simpler, Faster, Alternative to Nix | https://namios.dev/#
 - news | Hacker News (200+ points) | 2026-12-26 | Everyone is building something and no one is using anything | https://news.ycombinator.com/item?id=51061881
@@ -13,9 +14,11 @@
 - blog | Simon Willison | 2026-12-25 | datasette-sparklines 0.1 | https://simonwillison.net/2026/Dec/25/datasette-sparklines/
 - news | TechCrunch | 2026-12-26 | The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-26 | The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
+- news | TechCrunch | 2026-12-26 | Study finds AI chatbots abandon safe medical advice when users push back | https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
 - news | Techmeme | 2026-12-26 | An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg) | https://www.techmeme.com/261226/p6#a261226p6
 - news | Techmeme | 2026-12-26 | Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian) | https://www.techmeme.com/261226/p7#a261226p7
 - news | Techmeme | 2026-12-26 | Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times) | https://www.techmeme.com/261226/p8#a261226p8
+- news | Techmeme | 2026-12-26 | AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...) | https://www.techmeme.com/261226/p9#a261226p9
 - news | The Verge | 2026-12-26 | Europe finally builds world-class EVs — but will Americans pay the price? | https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
 - news | The Verge | 2026-12-26 | One company says Congress just gave it a green light for deep-sea mining | https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
 - news | Wired | 2026-12-26 | AT&T vs. T-Mobile: Unlimited Plans Compared | https://www.wired.com/story/att-vs-tmobile/

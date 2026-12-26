@@ -1,10 +1,10 @@
 # Candidates — 2026-12-27 (Tokyo) — last 24h
-# 790 eligible items, 782 after mutes, 618 distinct stories; top stories per section below.
+# 788 eligible items, 781 after mutes, 598 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (128 stories)
+## world (126 stories)
 - 8.5 | news | 6 sources: NPR World; The Guardian World; France 24; BBC World +2 | 2026-12-26 | Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence | https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military
   > Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria,…
   also: https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers
@@ -19,24 +19,27 @@
 - 6.0 | news | 3 sources: France 24; Al Jazeera; The Guardian World | 2026-12-26 | Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor | https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
   > At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm…
   also: https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss
-- 6.0 | news | 3 sources: The Japan Times; Al Jazeera; NPR World | 2026-12-26 | Russian missiles target Kyiv after Christmas truce ends | https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/
-  > The ceasefire, which started late Wednesday, had seen a marked drop-off in large-scale attacks, though each side had accused the other of violations.
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends
+- 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-26 | Israeli strikes on Gaza kill at least 11, including child | https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
+  > Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi…
+  also: https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-26 | US warship spotted off Cuban coast | https://www.france24.com/en/us-warship-spotted-off-cuban-coast
   > A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel,…
   also: https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss
-- 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration | https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
-  > US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
 - 3.0 | news | 1 sources: BBC World | 2026-12-26 | Finland accuses Russia of new airspace violation, days after shooting down suspected missile | https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss
   > Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 - 3.0 | news | 1 sources: BBC World | 2026-12-25 | Bruce Willis' wife calls for US dementia registry | https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss
   > Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-26 | Israeli attacks on Gaza kill at least four Palestinians, wound girl | https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss
-  > The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-26 | What’s happening along the Sudan-Ethiopia border? | https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss
   > Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.
+- 3.0 | news | 1 sources: DW World | 2026-12-26 | Russians snap up new homes built on Ukraine 'graveyard' | https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf
+  > Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-26 | Missile debris kills two women in Riyadh as Yemen fighting intensifies | https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss
+  > First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
 
-## japan (218 stories)
+## japan (239 stories)
+- 7.5 | news | 4 sources: Japan Today; The Japan Times; Al Jazeera; NPR World | 2026-12-26 | Russia hits Kyiv with missiles one hour after Christmas truce ends | https://japantoday.com/category/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13
+  > Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said. Meanwhile, Finland said a Russian…
+  also: https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/ https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss
 - 4.5 | news | 2 sources: The Japan Times; France 24 | 2026-12-26 | Suspected Russian plane near Porvoo | https://www.france24.com/en/suspected-russian-plane-near-porvoo
   > Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down over central Finland on Wednesday was believed to be a Russian missile carrying explosives.
   also: https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/
@@ -44,12 +47,10 @@
   > The experts noted the need to accept foreign residents in a way that prevents their number from rapidly increasing beyond what is socially acceptable.
 - 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-25 | マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分 - 時事ドットコム | https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzZ6NWR6U1FCSDlaZ1R1YVJFM0dhNmhoVk1peGpRdFRZRFFwRF9FdFZVWG1IMmJPV0V4TWpRbDc0UlBRSmg0cldwRW45MksxVzhWMTVyc2VVQVRzbExBTEc4eHdsMl9pNVpfWkVaMVVVUUVzMFpTdjZiTDJCaU1PTA?oc=5
   > マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分 時事ドットコム
-- 3.0 | news | 1 sources: Japan Today | 2026-12-25 | U.S. military says no major long-range attacks reported during Ukraine ceasefire | https://japantoday.com/category/world/us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire
-  > Russia and Ukraine both halted major long-range attacks for a Christmas truce on Friday, the U.S. military said, bringing rare quiet to Ukrainian cities, although both sides reported…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-25 | China vows to retaliate against U.S. chip export controls | https://japantoday.com/category/world/china-vows-to-retaliate-against-us-chip-export-controls
-  > China vowed on Friday to retaliate against new U.S. restrictions on chip exports that President Donald Trump is preparing to sign into law, warning that their implementation would…
-- 3.0 | news | 1 sources: Japan Today | 2026-12-25 | Finnish president says downed object was likely a Russian cruise missile | https://japantoday.com/category/world/finnish-president-says-object-shot-down-by-finnish-air-force-was-%27highly-likely%27-a-russian-cruise-missile
-  > Finnish President Alexander Stubb said Friday that the object shot down in his country’s airspace was “highly likely” a Russian cruise missile carrying…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-26 | Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed | https://japantoday.com/category/world/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile
+  > Debris from an intercepted missile killed two women in the Saudi capital on Saturday, the kingdom said, blaming the attack on Iran-backed Houthi rebels in neighboring Yemen as…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-26 | Girl under 6 declared brain dead in Japan; organs transplanted | https://japantoday.com/category/national/update1-girl-under-6-declared-brain-dead-in-japan-organs-transplanted
+  > A girl under 6 has been declared brain dead at a hospital in southwestern Japan, with her family consenting to organ donation, the Japan Organ Transplant…
 - 3.0 | news | 1 sources: Nikkei Asia |  | Taiwan's 'family friendly' tech industry holds back working moms | https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-26 | The quest to achieve affordability in an age of shocks is a treacherous one | https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/
   > An important lesson from this era of shocks is that while central banks are focused on the inflation rate, most people are fixated on the price level.
@@ -76,7 +77,7 @@
 - 1.0 | news | 1 sources: WSJ Markets | 2026-12-25 | Opinion | The Benefit of High Credit-Card Interest | https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main
   > The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.
 
-## tech (42 stories)
+## tech (43 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-25 | New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion) | https://www.techmeme.com/261225/p13#a261225p13
   > Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion — You rarely see Congress pass anything unanimously. But both the House and the Senate passed a new raft of export control measures …
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-25 | datasette-sparklines 0.1 | https://simonwillison.net/2026/Dec/25/datasette-sparklines/
@@ -107,21 +108,19 @@
 - 1.0 | news | 1 sources: Wired | 2026-12-26 | Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI | https://www.wired.com/gallery/the-best-puffer-jacket/
   > Our favorite down puffer jackets will keep you warm in the backcountry and around town.
 
-## science (19 stories)
+## science (10 stories)
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-26 | James Webb spots a monster black hole from the dawn of time | https://www.sciencedaily.com/releases/2026/12/261214215237.htm
   > Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-25 | New mouse brain map offers a clearer picture of how mammalian brains are wired | https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html
-  > Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.
-- 3.0 | news | 1 sources: Phys.org | 2026-12-25 | Which molecular properties allow us to detect smells? It depends on the smell | https://phys.org/news/2026-12-molecular-properties.html
-  > Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct…
 - 1.0 | news | 1 sources: ScienceDaily top science | 2026-12-26 | AI may have solved one of math’s greatest mysteries, but no human understands the proof | https://www.sciencedaily.com/releases/2026/12/261220235615.htm
   > After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a…
 - 1.0 | news | 1 sources: ScienceDaily top science | 2026-12-26 | No colonoscopy needed? New stool test detects 90% of colorectal cancer cases | https://www.sciencedaily.com/releases/2026/12/261220230524.htm
   > Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.
 - 1.0 | news | 1 sources: Phys.org | 2026-12-26 | People give up money for a chance at feedback that challenges their self-image, study finds | https://phys.org/news/2026-12-people-money-chance-feedback-image.html
-  > What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful…
-- 1.0 | news | 1 sources: ScienceDaily top technology | 2026-12-25 | NASA’s Hubble spots a bizarre galaxy whose center spins sideways | https://www.sciencedaily.com/releases/2026/12/261213035439.htm
-  > A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy.…
+  > What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.
+- 1.0 | news | 1 sources: Phys.org | 2026-12-26 | Computer simulations challenge the idea that the womb is completely dark | https://phys.org/news/2026-12-simulations-idea-womb-dark.html
+  > The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.
+- 1.0 | news | 1 sources: Phys.org | 2026-12-26 | Honeybees maintain cooling behavior even when some workers are impaired | https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html
+  > Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected…
 
 ## biology (18 stories)
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-26 | Astrocytic aconitase 1 (ACO1) expression declines with the progression of Alzheimer's disease neuropathology across ten regions of the human cerebral cortex | https://www.biorxiv.org/content/10.64898/2026.12.19.775465v1?rss=1
@@ -133,7 +132,7 @@
 - 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-25 | Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae | https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1?rss=1
   > Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of…
 
-## health (39 stories)
+## health (32 stories)
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-25 | Inversion of the therapeutic ladder in Escherichia coli: falling extended-spectrum cephalosporin non-susceptibility with rising carbapenem non-susceptibility and difficult-to-treat resistance across 13 years at a Saudi tertiary hospital | https://www.medrxiv.org/content/10.64898/2026.12.23.26371380v1?rss=1
   > Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents. We examined whether the resistance burden in Escherichia coli shifted between antimicrobial classes over 13 years at a Saudi tertiary hospital. Methods We retrospectively analyzed 8,437…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-25 | The YOUNGER Study: Protocol for a Decentralized, Prospective Evaluation of Multimodal Biological Aging Responses | https://www.medrxiv.org/content/10.64898/2026.12.23.26371365v1?rss=1
@@ -142,28 +141,22 @@
   > Impaired inhibitory brain processes, via altered GABAergic neurotransmission, have been hypothesized to contribute to hyperarousal in chronic insomnia (CI), although findings are mixed. Cognitive behavioural therapy for insomnia (CBTi) is the first-line treatment for chronic insomnia, yet its effects on hyperarousal processes remain largely understudied. This secondary analysis of a randomised…
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-26 | How long parents sleep predicts how long their children later sleep, study finds | https://medicalxpress.com/news/2026-12-parents-children.html
   > Sleep problems, anxiety and depression often emerge together, in some cases affecting more than one member of the same family. Understanding how sleep and mental health symptoms are connected and why related people sometimes share these difficulties may help to develop better initiatives for supporting entire families.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | Brighter night lights in the neighborhood linked to faster brain aging | https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html
-  > Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a good night's sleep. The nights, however, are getting brighter than ever due to artificial outdoor light at night (ALAN) in urban neighborhoods.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | Disrupted TDP-43 protein interactions trigger ALS-like changes in mice | https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html
-  > Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions…
-- 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-25 | Scientists find a surprisingly effective way to reduce irregular heartbeats | https://www.sciencedaily.com/releases/2026/12/261219011215.htm
-  > Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who…
 - 1.0 | news | 1 sources: ScienceDaily top health | 2026-12-26 | Scientists develop $60 blood test that detects lung cancer with remarkable accuracy | https://www.sciencedaily.com/releases/2026/12/261213035452.htm
-  > A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The…
+  > A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream. The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.
 
 ## energy (1 stories)
 - 1.0 | news | 1 sources: Electrek | 2026-12-26 | The world’s largest offshore wind farm just generated its first power | https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/
   > Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid. more…
 
-## space (9 stories)
+## space (3 stories)
 - 3.0 | news | 1 sources: Space.com | 2026-12-26 | January full moon 2027: When, where and how to see the Wolf Moon | https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon
   > Your guide to January's full Wolf Moon, from peak times to skywatching highlights.
 - 3.0 | news | 1 sources: Space.com | 2026-12-26 | Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight | https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27
   > The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.
-- 3.0 | news | 1 sources: Space.com | 2026-12-25 | On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan | https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026
-  > On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.
+- 1.0 | news | 1 sources: Space.com | 2026-12-26 | On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit | https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026
+  > On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.
 
-## music (42 stories)
+## music (56 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-26 | Audio Alchemist (Elite Audio Records) Azo Delay | https://www.kvraudio.com/product/azo-delay-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43096
   > Azo Delay is a stereo delay for Mac that does two things well: fast, musical echoes, and deep, playful sound design. Simple mode is for fast echoes: set the time, feedback, and mix, and the delay sits in the mix without a lot of fiddling. Forge mode is for moving a single repeat around: move it, pan it across the room, or play it backwards, for repeats that feel like they are alive in the space.…
   also: https://www.kvraudio.com/product/rubedo-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43097 https://www.kvraudio.com/product/omega-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43095
@@ -191,32 +184,30 @@
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-25 | Jesús Gómez Calero releases "Channel Time Delayer" for Windows | https://www.kvraudio.com/news/jesus-gomez-calero-releases-channel-time-delayer-for-windows-70839?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70839
   > Jesús Gómez Calero has released Channel Time Delayer , a linear-phase multiband channel delay and stereo imaging VST3 plugin for Windows x64. Key features : 1…
 
-## culture (57 stories)
+## culture (37 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-26 | Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97 | https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription
   > Get lifetime access to 1min.AI’s Advanced Business Plan for $64.97 (reg. $540) through Jan. 3.
-- 3.0 | news | 1 sources: Mashable | 2026-12-25 | Inside the bizarre virtual wedding of 17 OpenAI agents | https://mashable.com/tech/openai-ai-agents-wedding-photos
-  > OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.
-- 2.5 | news | 2 sources: Rolling Stone; The Hollywood Reporter | 2026-12-25 | ‘Tis the Season: Where to Stream NBA Christmas Day Games | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460/
-  > Some of the big matchups include a finals rematch between the Spurs and Knicks and the 76ers visiting the Lakers
-  also: https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/
-- 2.5 | news | 2 sources: Mashable; IndieWire | 2026-12-25 | ‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been | https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/
-  > Andrew Garfield is a diabolical villain as techno-nihilist Sam Altman in the sequel "The Social Network" deserves.
-  also: https://mashable.com/entertainment/artificial-review-andrew-garfield-sam-altman
 - 1.0 | news | 1 sources: Polygon | 2026-12-26 | Heath Ledger’s 132-Minute Medieval Adventure Is Officially Back on Netflix | https://www.polygon.com/a-knights-tale-heath-ledger-netflix/
   > Now back on Netflix, Heath Ledger’s A Knight’s Tale remains an irresistible blend of medieval adventure, romance, comedy, and classic rock.
 - 1.0 | news | 1 sources: Polygon | 2026-12-26 | 'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge | https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/
   > Christmas was a great time for movie theaters. And 'Avengers: Doomsday' led the holiday box office charge.
+- 1.0 | news | 1 sources: Polygon | 2026-12-26 | 8 Must-Play JRPGs For People With Real-Life Schedules | https://www.polygon.com/low-commitment-jrpgs/
+  > Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.
+  also: https://www.polygon.com/low-commitment-open-world-rpgs/
+- 1.0 | news | 1 sources: Rolling Stone | 2026-12-26 | Charley Crockett Gifts New Song ‘Amarillo Slim’ on Christmas | https://www.rollingstone.com/music/music-country/charley-crockett-new-song-amarillo-slim-christmas-1235683547/
+  > Following move to Montana, singer recorded new album Raw Deal with producer Shooter Jennings
+- 1.0 | news | 1 sources: Rolling Stone | 2026-12-26 | 10 Best New Podcasts of 2026 | https://www.rollingstone.com/culture/culture-lists/best-new-podcasts-2026-1235680902/
+  > From true-crime investigations and heartbreaking audio memoirs to deep dives into beloved but problematic figures, here are our picks for top podcasts that…
 
-## film (33 stories)
-- 4.0 | news | 3 sources: Variety; The Hollywood Reporter; IndieWire | 2026-12-25 | Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews | https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/
-  > “Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. “Doomsday” will easily tower over the competition with projections of $115 million to $130 million in its sophomore outing. So far, the comic book epic has grossed $519 million domestically and […]
-  also: https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/ https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’ | https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
-  > Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders. […]
-  also: https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once | https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/
-  > “Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once. Here’s the official description for “Bridgerton” Season 5, which will focus on the love story between […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/
+## film (21 stories)
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-26 | Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day | https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/
+  > Christmas Day releases “Jumanji: Open World,” “Werwulf” and “Mr. Irrelevant” were no match for the superhero strength of “Avengers: Doomsday,” which, unsurprisingly, defended its top spot at the box office for a second Friday in a row. Marvel and Disney’s blockbuster remained at No. 1 on Friday with $40 million from 4,020 North American locations. […]
+  also: https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/
+- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’ | https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
+  > Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime anchor of NBC News’ “Today,” anchor has endured nearly a yearlong ordeal that began […]
+  also: https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/
+- 1.0 | news | 1 sources: Variety | 2026-12-26 | Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie | https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/
+  > If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach: “We wanted to almost make this like a scratch-and-sniff film. You want people to feel an emotion when watching it […]
 - 1.0 | news | 1 sources: IndieWire | 2026-12-26 | ‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’ | https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/
   > Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.
 - 1.0 | news | 1 sources: The Hollywood Reporter | 2026-12-26 | Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/
