@@ -1,14 +1,17 @@
-# music — 2026-12-27 (Tokyo) — 28 items
+# music — 2026-12-27 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-26 | Bloom Ensemble Strings Lite is FREE again at Plugin Boutique | https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/
 - news | Bedroom Producers Blog | 2026-12-26 | Pick one of four SoundMorph sound effects libraries for FREE this Christmas | https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/
 - news | Bedroom Producers Blog | 2026-12-26 | Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60 | https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/
+- news | Gearnews | 2026-12-26 | My Favourite 2026 Highlights in the World of Synths | https://www.gearnews.com/my-2026-highlights-in-the-world-of-synths/
 - news | KVR Audio effects news | 2026-12-24 | FunkyKatAudio Deal: 20% Off FKA AutoWah Pro | https://www.kvraudio.com/news/funkykataudio-deal-20-off-fka-autowah-pro-70826?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70826
 - news | KVR Audio effects news | 2026-12-25 | PSP Holiday Sale - 50% Off | https://www.kvraudio.com/news/psp-holiday-sale---50-off-70836?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70836
 - news | KVR Audio effects news | 2026-12-26 | ToneLib Christmas Sale: Up to 60% Storewide | https://www.kvraudio.com/news/tonelib-christmas-sale-up-to-60-storewide-70845?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70845
 - news | KVR Audio instruments news | 2026-12-25 | Efimov Audio Holiday Sale - Up To 90% Off | https://www.kvraudio.com/news/efimov-audio-holiday-sale---up-to-90-off-70835?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70835
 - news | KVR Audio instruments news | 2026-12-26 | Reveal Sound updates "Spire" Synthesizer to v1.5.50 | https://www.kvraudio.com/news/reveal-sound-updates-spire-synthesizer-to-v1-5-50-70846?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70846
+- news | KVR Audio top stories | 2026-12-24 | Carbonated Audio releases Carbonator 3 | https://www.kvraudio.com/news/carbonated-audio-releases-carbonator-3-70829?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70829
+- news | KVR Audio top stories | 2026-12-26 | FreQtik introduces Tape Stop — Tape Effect with Sidechain and Drift Motor for Windows | https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081
 - news | KVR Audio top stories | 2026-12-26 | Aly James Lab releases Elastic Bender v3.0 – Vintage Pitch Shifting, BF-2 Flanger Emulation and New Rubber Tone Effect | https://www.kvraudio.com/news/aly-james-lab-releases-elastic-bender-v3-0-vintage-pitch-shifting-bf-2-flanger-emulation-and-new-rubber-tone-effect-70842?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70842
 - news | KVR Audio top stories | 2026-12-26 | HoRNet RhyGenerator One MK2 Released - Free MIDI Rhythm Generator | https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824
 - news | KVR new plugins & apps | 2026-12-26 | Choke Software Choke Riser | https://www.kvraudio.com/product/choke-riser-by-choke-software?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43087

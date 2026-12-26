@@ -1,4 +1,4 @@
-# world — 2026-12-27 (Tokyo) — 55 items
+# world — 2026-12-27 (Tokyo) — 71 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-26 | What’s happening along the Sudan-Ethiopia border? | https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss
@@ -21,15 +21,22 @@
 - news | Al Jazeera | 2026-12-26 | Hezbollah supporters block Beirut airport road as protests resume | https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss
 - news | Al Jazeera | 2026-12-26 | At least 20 dead as Nigeria suffers second Christmas crush in two days | https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss
 - news | Al Jazeera | 2026-12-26 | Al Jazeera responds to Pakistan’s closure of its Islamabad bureau | https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | US lawmakers increasingly warn Trump against taking military action in Cuba | https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Iran says oil tanker ablaze after sea mine collision in Hormuz | https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Moment landslide crashes down an Indonesian hillside on Christmas Day | https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Peruvians fight on Christmas Day to settle disputes | https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Missile debris kills two women in Riyadh as Yemen fighting intensifies | https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss
 - news | BBC World | 2026-12-25 | Bruce Willis' wife calls for US dementia registry | https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Love Is Blind South Africa fuels debate over paying bride prices | https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Finland accuses Russia of new airspace violation, days after shooting down suspected missile | https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return | https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-26 | Sudan: Rival armies clash near Ethiopian border, both claim victory | https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | DR Congo: Ebola outbreak death toll tops 7,000 | https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | Far right in power: How Europe's parties compare to AfD | https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | North Korea's Kim opens ski resort in tourism drive | https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | Fact check: Did you fall for these viral fakes in 2026? | https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | Russians snap up new homes built on Ukraine 'graveyard' | https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-26 | Mada Masr case in Egypt puts independent journalism on trial | https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-26 | Thousands protest in Bangladesh as ousted PM Hasina set to return from exile | https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile
 - news | France 24 | 2026-12-26 | Ebola death toll tops 7,000 in record outbreak, government data shows | https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows
 - news | France 24 | 2026-12-26 | US warship spotted off Cuban coast | https://www.france24.com/en/us-warship-spotted-off-cuban-coast
@@ -37,8 +44,12 @@
 - news | France 24 | 2026-12-26 | Ukraine: Several Russian strikes reported after Christmas truce ends | https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends
 - news | France 24 | 2026-12-26 | South America is grappling with El Niño weather phenomenon | https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon
 - news | France 24 | 2026-12-26 | Russia restarts strikes across Ukraine | https://www.france24.com/en/russia-restarts-strikes-across-ukraine
+- news | France 24 | 2026-12-26 | Boko Haram attacks kill 56 in Chad | https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad
+- news | France 24 | 2026-12-26 | Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends | https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends
+- news | France 24 | 2026-12-26 | Serbia to hold presidential election | https://www.france24.com/en/serbia-to-hold-presidential-election
 - news | NPR World | 2026-12-26 | Boko Haram attack kills dozens of Chadian soldiers | https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers
 - news | NPR World | 2026-12-26 | UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list | https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list
+- news | NPR World | 2026-12-26 | Israeli fire kills at least 4 people in Gaza, and other Mideast news | https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news
 - news | New York Times World | 2026-12-26 | To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong | https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 - news | New York Times World | 2026-12-26 | Pakistan Shuts Down Al Jazeera’s Islamabad Bureau | https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
 - news | New York Times World | 2026-12-26 | Best of 2026, Canada Edition | https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
@@ -46,6 +57,7 @@
 - news | New York Times World | 2026-12-26 | In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow | https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html
 - news | New York Times World | 2026-12-26 | Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer. | https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html
 - news | New York Times World | 2026-12-26 | Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel | https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html
+- news | New York Times World | 2026-12-26 | Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate | https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html
 - news | The Guardian World | 2026-12-26 | China hopes boosting childcare will address looming demographic crisis | https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline
 - news | The Guardian World | 2026-12-26 | Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run | https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio
 - news | The Guardian World | 2026-12-26 | Pass the brine! Pickle juice drinks prove popular this Christmas | https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas
@@ -56,3 +68,7 @@
 - news | The Guardian World | 2026-12-26 | UK warned immigration overhaul will leave country ‘out of step’ with Europe | https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity
 - news | The Guardian World | 2026-12-26 | Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds | https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds
 - news | The Guardian World | 2026-12-26 | King Charles wins Christmas Day TV ratings battle | https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle
+- news | The Guardian World | 2026-12-26 | Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz | https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz
+- news | The Guardian World | 2026-12-26 | Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK | https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting
+- news | The Guardian World | 2026-12-26 | Flood warnings announced after one of UK’s warmest Christmas Days on record | https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record
+- official | UN News | 2026-12-26 | ‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub | https://news.un.org/feed/view/en/story/2026/12/1169068

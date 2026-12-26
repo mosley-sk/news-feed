@@ -1,0 +1,71 @@
+# trends — 2026-12-27 (Tokyo) — 68 items
+# kind | source | published | title | link
+
+- news | GIGAZINE | 2026-12-26 | APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」 | https://gigazine.net/news/20261226-pomerado/
+- news | GIGAZINE | 2026-12-26 | ついに始まったGIGAZINE冬のプレゼント企画への応募ドシドシお待ちしています！2026年度11月分のGIGAZINEのアクセス解析結果はこんな感じ | https://gigazine.net/news/20261227-access/
+- news | Google Trends Japan | 2026-12-26 | ジェラードン | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%89%E3%83%B3&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | イプスウィッチ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A4%E3%83%97%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 角田夏実 | https://trends.google.com/trends/explore?geo=JP&q=%E8%A7%92%E7%94%B0%E5%A4%8F%E5%AE%9F&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | アーセナルfc | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%ABfc&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | ハル 対 リヴァプール | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%83%AB+%E5%AF%BE+%E3%83%AA%E3%83%B4%E3%82%A1%E3%83%97%E3%83%BC%E3%83%AB&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | トライアウト | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | チャンピオンシップ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 活動 休止 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B4%BB%E5%8B%95+%E4%BC%91%E6%AD%A2&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | トッテナム | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%88%E3%83%83%E3%83%86%E3%83%8A%E3%83%A0&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | hull vs liverpool | https://trends.google.com/trends/explore?geo=JP&q=hull+vs+liverpool&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | chip kelly | https://trends.google.com/trends/explore?geo=US&q=chip+kelly&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | is anthony davis playing tonight | https://trends.google.com/trends/explore?geo=US&q=is+anthony+davis+playing+tonight&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | virginia tech football | https://trends.google.com/trends/explore?geo=US&q=virginia+tech+football&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | rio ngumoha | https://trends.google.com/trends/explore?geo=US&q=rio+ngumoha&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | jason statham | https://trends.google.com/trends/explore?geo=US&q=jason+statham&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | amazon action movie streaming success | https://trends.google.com/trends/explore?geo=US&q=amazon+action+movie+streaming+success&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | jo frost | https://trends.google.com/trends/explore?geo=US&q=jo+frost&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | sophie cunningham omitted viral list | https://trends.google.com/trends/explore?geo=US&q=sophie+cunningham+omitted+viral+list&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | impuesto | https://trends.google.com/trends/explore?geo=US&q=impuesto&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | air france boeing 777 | https://trends.google.com/trends/explore?geo=US&q=air+france+boeing+777&date=2026-12-27+2026-12-27
+- news | Hypebeast | 2026-12-26 | Barbour and EDWIN Revisit Three Decades of Vintage Denim | https://hypebeast.com/2026/12/barbour-x-edwin-denim-jeans-collab-release-info
+- news | Hypebeast | 2026-12-26 | Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026 | https://hypebeast.com/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up
+- news | Hypebeast | 2026-12-26 | “1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup | https://hypebeast.com/2026/12/lebron-bronny-james-first-nba-father-son-matchup-lakers-76ers-christmas
+- news | Hypebeast | 2026-12-26 | Studio Ghibli Turns the Spinning Wheel From ‘Spirited Away’ Into a Working Tape Dispenser | https://hypebeast.com/2026/12/studio-ghibli-spirited-away-boh-spinning-wheel-tape-dispenser-donguri-republic
+- news | Hypebeast | 2026-12-26 | Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe | https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports
+- news | Hypebeast | 2026-12-26 | ssstein Gives a Vintage Flight Jacket a Hidden Zip for BEAMS’ 50th Anniversary | https://hypebeast.com/2026/12/ssstein-international-gallery-beams-50th-anniversary-calf-leather-flight-jacket-release-date
+- news | Hypebeast | 2026-12-26 | What Actually Sold at Five Japanese Sneaker Shops in 2026 | https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95
+- news | Hypebeast | 2026-12-26 | New Arrivals From HBX: Human Made | https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13
+- news | Kotaku | 2026-12-26 | Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’ | https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006
+- news | Kotaku | 2026-12-26 | Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies | https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671
+- news | Kotaku | 2026-12-26 | Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’ | https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676
+- news | Kotaku | 2026-12-26 | Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight | https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674
+- news | Memebase | 2026-12-26 | 25+ Dune: Part Three Memes Going on One Last Worm Ride | https://cheezburger.com/47751173/25-dune-part-three-memes-going-on-one-last-worm-ride
+- news | Memebase | 2026-12-26 | 'Would You Like to... NVM': 20 Introvert Memes That Speak to the Shy Soul | https://cheezburger.com/47763205/would-you-like-to-nvm-20-introvert-memes-that-speak-to-the-shy-soul
+- news | Memebase | 2026-12-26 | Girldad Memes for all Dads and Little Girls Spending Quality Time Together | https://cheezburger.com/47758085/girldad-memes-for-all-dads-and-little-girls-spending-quality-time-together
+- news | Memebase | 2026-12-26 | 25 Pictures Telling a Tale of Unfortunate Events and Unexpected Laughter (December 26, 2026) | https://cheezburger.com/47749893/25-pictures-telling-a-tale-of-unfortunate-events-and-unexpected-laughter-december-26-2026
+- news | Memebase | 2026-12-26 | 25+ of the Funniest Shower Thoughts of the Month for Deep Thinkers (December 26, 2026) | https://cheezburger.com/47761413/25-of-the-funniest-shower-thoughts-of-the-month-for-deep-thinkers-december-26-2026
+- news | Memebase | 2026-12-26 | 20 Millennial Nostalgia Memes to Remember How Christmas Used to Feel Like | https://cheezburger.com/47780613/20-millennial-nostalgia-memes-to-remember-how-christmas-used-to-feel-like
+- news | Real Sound | 2026-12-26 | 西野未姫、家族の笑顔溢れるクリスマスパーティー にこりちゃん&頑馬くんのサンタ姿に「可愛いの渋滞」「見てるだけで幸せ」 | https://realsound.jp/2026/12/post-2629856.html
+- news | Real Sound | 2026-12-26 | TAKARAはなぜ“会話”を掲げたのか 答えの提示からさらに一歩先へ――『2:FACE』で見せるヒップホップの醍醐味 | https://realsound.jp/2026/12/post-2629558.html
+- news | Real Sound | 2026-12-26 | 歌声分析 Vol.30：HANA 個性が際立つほど強くなる7人の歌声、表現のディテールに宿るグループの強さ | https://realsound.jp/2026/12/post-2622710.html
+- news | Real Sound | 2026-12-26 | SUKEROQUEの音楽が想起させる“失われゆくあの頃” SMAPからマイケルまで、影響源をダイレクトに注ぎ込んだワンマンを観て | https://realsound.jp/2026/12/post-2629575.html
+- news | Real Sound | 2026-12-26 | ナナヲアカリ、Shin SakiuraフルプロデュースによるEP『BECOMING』リリース “未完成”がテーマに | https://realsound.jp/2026/12/post-2629705.html
+- news | SoraNews24 | 2026-12-26 | New-school Japanese crime group robs old-school yakuza, everyone arrested | https://soranews24.com/2026/12/26/new-school-japanese-crime-group-robs-old-school-yakuza-everyone-arrested/
+- news | SoraNews24 | 2026-12-26 | Jump manga platform awards serialization to generative AI-art “indie” series, prompting backlash | https://soranews24.com/2026/12/27/jump-manga-platform-awards-serialization-to-generative-ai-art-indie-series-prompting-backlash/
+- news | The Daily Dot | 2026-12-26 | ‘I Feel Blindsided’: Bridesmaid Faces an Extra $1,000 Bachelorette Trip Bill After Maid of Honor Introduces a Payment Rule Nobody Disclosed Beforehand | https://dailydot.com/bridesmaid-3000-new-orleans-bachelorette-trip-bill/
+- news | The Daily Dot | 2026-12-26 | ‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’ | https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/
+- news | The Daily Dot | 2026-12-26 | ‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its First Two Episodes | https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes/
+- news | The Daily Dot | 2026-12-26 | ‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It | https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/
+- news | The Daily Dot | 2026-12-26 | Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds a Clever Way to Hit Back | https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/
+- news | Togetter | 2026-12-26 | AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた（結果あり）「予測で終わらず実践してみたのがえらい」 | https://togetter.com/li/2789917
+- news | Togetter | 2026-12-26 | 妻が勝手に町内会を抜けていた…地域コミュニティでお仕事をしている地方の弁護士が絶望「お前、商売人の嫁だよな」 | https://togetter.com/li/2789981
+- news | Togetter | 2026-12-26 | 今まで通っていた歯医者では虫歯ゼロだったのに、新しい歯医者で検診してもらったら虫歯9か所、「今は全然大丈夫だけど治療するのが良い」と言われた…どうすれば？ | https://togetter.com/li/2789993
+- news | Togetter | 2026-12-26 | 片道30分の山間部のお宅に訪問したら近所の人が値段を尋ねてきたので答えたら「バカか、お前、異常やわ、普通はその半分」と言われた…その後頼んできたので断った話 | https://togetter.com/li/2790035
+- news | Togetter | 2026-12-26 | 職場の手洗い場にある自分の名前を書いたハンドソープ、すげー勢いで減るので勝手に使う人がいるとは思いたくなかったけど、休み明けに出社したらガッツリ減っていた話 | https://togetter.com/li/2790062
+- news | Togetter | 2026-12-26 | ちいかわに「すぐ泣いて弱すぎうざい」と言う人がいるが、ひきわり納豆の池で溺れたら大人でも泣く…泣いても困難に立ち向かう特撮ヒーローの精神がある話も | https://togetter.com/li/2790156
+- news | Togetter | 2026-12-26 | 漫画雑誌『なかよし』の「漫画版 虎に翼」付録問題、編集者の発言は、講談社だけの問題に収まらない可能性があった | https://togetter.com/li/2790180
+- news | Togetter | 2026-12-26 | 「政治史に残る転換点をリアルタイムで見れた」高市首相に注目が集まった2026年の政治、本当の注目ポイントは「民主党の滅亡」ではないか | https://togetter.com/li/2790207
+- news | Togetter | 2026-12-26 | なんとなくイメージしがちなペリーが日本に来た航路と、実際に辿ってきた航路の違い「そりゃ“開国してくださいよ”連呼したくもなるわ」 | https://togetter.com/li/2790231
+- news | Togetter | 2026-12-26 | CASIOに15年前の腕時計の電池交換を頼んだら謎理論を吹っかけられ動くようになった時計だけ持たされ追い返された「職人気質が過ぎる」 | https://togetter.com/li/2790254
+- news | オモコロ | 2026-12-26 | 【4コマ漫画】悲熊「トナカイ」 | https://omocoro.jp/comic/591628/
+- news | オモコロ | 2026-12-26 | 伝統的に続いてるけど実はこれっていらなくないですか？を語る | https://omocoro.jp/video/604029/
+- news | オモコロ | 2026-12-26 | ニュース！オモコロウォッチ！201「最初の許容値は切ない」 | https://omocoro.jp/radio/604083/
+- news | ロケットニュース24 | 2026-12-26 | マルタイに袋麺があったなんて知らんかった！ 昭和44年発売の「屋台ラーメン」を「うまかっちゃん」と食べ比べてみた | https://rocketnews24.com/2026/12/26/2875241/
+- news | ロケットニュース24 | 2026-12-26 | 大人気ノート「ロルバーン」入り！ デルフォニックスの福袋が争奪戦にふさわしい内容だった | https://rocketnews24.com/2026/12/26/2881146/
+- news | ロケットニュース24 | 2026-12-26 | 【4コマ】魔王軍はホワイト企業 2215話目「年末の城下町⑮」 | https://rocketnews24.com/2026/12/26/2886479/

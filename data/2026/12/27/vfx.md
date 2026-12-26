@@ -1,0 +1,6 @@
+# vfx — 2026-12-27 (Tokyo) — 3 items
+# kind | source | published | title | link
+
+- news | BlenderNation | 2026-12-26 | How does High Bandwidth Memory Work and How is it Made? | https://www.blendernation.com/2026/12/26/how-does-high-bandwidth-memory-work-and-how-is-it-made/
+- news | BlenderNation | 2026-12-26 | Real Curvature in Blender Eevee (Geometry Nodes) | https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/
+- news | BlenderNation | 2026-12-26 | Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria | https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/
