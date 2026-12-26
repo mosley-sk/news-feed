@@ -1,4 +1,4 @@
-# trends — 2026-12-27 (Tokyo) — 68 items
+# trends — 2026-12-27 (Tokyo) — 101 items
 # kind | source | published | title | link
 
 - news | GIGAZINE | 2026-12-26 | APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」 | https://gigazine.net/news/20261226-pomerado/
@@ -13,6 +13,16 @@
 - news | Google Trends Japan | 2026-12-26 | 活動 休止 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B4%BB%E5%8B%95+%E4%BC%91%E6%AD%A2&date=2026-12-27+2026-12-27
 - news | Google Trends Japan | 2026-12-26 | トッテナム | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%88%E3%83%83%E3%83%86%E3%83%8A%E3%83%A0&date=2026-12-27+2026-12-27
 - news | Google Trends Japan | 2026-12-26 | hull vs liverpool | https://trends.google.com/trends/explore?geo=JP&q=hull+vs+liverpool&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | アップル 初売り | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB+%E5%88%9D%E5%A3%B2%E3%82%8A&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 貴乃花 光司 | https://trends.google.com/trends/explore?geo=JP&q=%E8%B2%B4%E4%B9%83%E8%8A%B1+%E5%85%89%E5%8F%B8&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | ジャンプフェスタ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 石川雅規 | https://trends.google.com/trends/explore?geo=JP&q=%E7%9F%B3%E5%B7%9D%E9%9B%85%E8%A6%8F&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | ハチ北スキー場 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%83%81%E5%8C%97%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 西田有志 | https://trends.google.com/trends/explore?geo=JP&q=%E8%A5%BF%E7%94%B0%E6%9C%89%E5%BF%97&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 競馬投票 | https://trends.google.com/trends/explore?geo=JP&q=%E7%AB%B6%E9%A6%AC%E6%8A%95%E7%A5%A8&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | tbsテレビ | https://trends.google.com/trends/explore?geo=JP&q=tbs%E3%83%86%E3%83%AC%E3%83%93&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 渡辺翔太 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B8%A1%E8%BE%BA%E7%BF%94%E5%A4%AA&date=2026-12-27+2026-12-27
+- news | Google Trends Japan | 2026-12-26 | 谷原 章介 | https://trends.google.com/trends/explore?geo=JP&q=%E8%B0%B7%E5%8E%9F+%E7%AB%A0%E4%BB%8B&date=2026-12-27+2026-12-27
 - news | Google Trends US | 2026-12-26 | chip kelly | https://trends.google.com/trends/explore?geo=US&q=chip+kelly&date=2026-12-27+2026-12-27
 - news | Google Trends US | 2026-12-26 | is anthony davis playing tonight | https://trends.google.com/trends/explore?geo=US&q=is+anthony+davis+playing+tonight&date=2026-12-27+2026-12-27
 - news | Google Trends US | 2026-12-26 | virginia tech football | https://trends.google.com/trends/explore?geo=US&q=virginia+tech+football&date=2026-12-27+2026-12-27
@@ -23,6 +33,16 @@
 - news | Google Trends US | 2026-12-26 | sophie cunningham omitted viral list | https://trends.google.com/trends/explore?geo=US&q=sophie+cunningham+omitted+viral+list&date=2026-12-27+2026-12-27
 - news | Google Trends US | 2026-12-26 | impuesto | https://trends.google.com/trends/explore?geo=US&q=impuesto&date=2026-12-27+2026-12-27
 - news | Google Trends US | 2026-12-26 | air france boeing 777 | https://trends.google.com/trends/explore?geo=US&q=air+france+boeing+777&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | pelicans vs nets | https://trends.google.com/trends/explore?geo=US&q=pelicans+vs+nets&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | lightning vs panthers | https://trends.google.com/trends/explore?geo=US&q=lightning+vs+panthers&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | steelers lineup changes before panthers | https://trends.google.com/trends/explore?geo=US&q=steelers+lineup+changes+before+panthers&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | nick sirianni | https://trends.google.com/trends/explore?geo=US&q=nick+sirianni&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | southern georgia floods | https://trends.google.com/trends/explore?geo=US&q=southern+georgia+floods&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | jessica simpson | https://trends.google.com/trends/explore?geo=US&q=jessica+simpson&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | al golden | https://trends.google.com/trends/explore?geo=US&q=al+golden&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | ginny and georgia season 4 release date | https://trends.google.com/trends/explore?geo=US&q=ginny+and+georgia+season+4+release+date&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | streaming movies | https://trends.google.com/trends/explore?geo=US&q=streaming+movies&date=2026-12-27+2026-12-27
+- news | Google Trends US | 2026-12-26 | boye mafe | https://trends.google.com/trends/explore?geo=US&q=boye+mafe&date=2026-12-27+2026-12-27
 - news | Hypebeast | 2026-12-26 | Barbour and EDWIN Revisit Three Decades of Vintage Denim | https://hypebeast.com/2026/12/barbour-x-edwin-denim-jeans-collab-release-info
 - news | Hypebeast | 2026-12-26 | Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026 | https://hypebeast.com/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up
 - news | Hypebeast | 2026-12-26 | “1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup | https://hypebeast.com/2026/12/lebron-bronny-james-first-nba-father-son-matchup-lakers-76ers-christmas
@@ -35,17 +55,22 @@
 - news | Kotaku | 2026-12-26 | Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies | https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671
 - news | Kotaku | 2026-12-26 | Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’ | https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676
 - news | Kotaku | 2026-12-26 | Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight | https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674
+- news | Kotaku | 2026-12-26 | Hideshi Hino, Illustrious Horror Mangaka Who Charlie Sheen Called The FBI Over, Dies At 80 | https://kotaku.com/hideshi-hino-illustrious-horror-mangaka-who-charlie-sheen-called-the-fbi-over-dies-at-80-2001013682
+- news | Kotaku | 2026-12-26 | Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off | https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703
 - news | Memebase | 2026-12-26 | 25+ Dune: Part Three Memes Going on One Last Worm Ride | https://cheezburger.com/47751173/25-dune-part-three-memes-going-on-one-last-worm-ride
 - news | Memebase | 2026-12-26 | 'Would You Like to... NVM': 20 Introvert Memes That Speak to the Shy Soul | https://cheezburger.com/47763205/would-you-like-to-nvm-20-introvert-memes-that-speak-to-the-shy-soul
 - news | Memebase | 2026-12-26 | Girldad Memes for all Dads and Little Girls Spending Quality Time Together | https://cheezburger.com/47758085/girldad-memes-for-all-dads-and-little-girls-spending-quality-time-together
 - news | Memebase | 2026-12-26 | 25 Pictures Telling a Tale of Unfortunate Events and Unexpected Laughter (December 26, 2026) | https://cheezburger.com/47749893/25-pictures-telling-a-tale-of-unfortunate-events-and-unexpected-laughter-december-26-2026
 - news | Memebase | 2026-12-26 | 25+ of the Funniest Shower Thoughts of the Month for Deep Thinkers (December 26, 2026) | https://cheezburger.com/47761413/25-of-the-funniest-shower-thoughts-of-the-month-for-deep-thinkers-december-26-2026
 - news | Memebase | 2026-12-26 | 20 Millennial Nostalgia Memes to Remember How Christmas Used to Feel Like | https://cheezburger.com/47780613/20-millennial-nostalgia-memes-to-remember-how-christmas-used-to-feel-like
+- news | Memebase | 2026-12-26 | ‘Cat or Loaf?’: 20 Orange Cat Memes to Celebrate Mischievousness | https://cheezburger.com/47702789/cat-or-loaf-20-orange-cat-memes-to-celebrate-mischievousness
+- news | Memebase | 2026-12-26 | 26 Sweet Romantic Memes for Lovebirds Who Never Get Tired of Being in Love | https://cheezburger.com/47756549/26-sweet-romantic-memes-for-lovebirds-who-never-get-tired-of-being-in-love
 - news | Real Sound | 2026-12-26 | 西野未姫、家族の笑顔溢れるクリスマスパーティー にこりちゃん&頑馬くんのサンタ姿に「可愛いの渋滞」「見てるだけで幸せ」 | https://realsound.jp/2026/12/post-2629856.html
 - news | Real Sound | 2026-12-26 | TAKARAはなぜ“会話”を掲げたのか 答えの提示からさらに一歩先へ――『2:FACE』で見せるヒップホップの醍醐味 | https://realsound.jp/2026/12/post-2629558.html
 - news | Real Sound | 2026-12-26 | 歌声分析 Vol.30：HANA 個性が際立つほど強くなる7人の歌声、表現のディテールに宿るグループの強さ | https://realsound.jp/2026/12/post-2622710.html
 - news | Real Sound | 2026-12-26 | SUKEROQUEの音楽が想起させる“失われゆくあの頃” SMAPからマイケルまで、影響源をダイレクトに注ぎ込んだワンマンを観て | https://realsound.jp/2026/12/post-2629575.html
 - news | Real Sound | 2026-12-26 | ナナヲアカリ、Shin SakiuraフルプロデュースによるEP『BECOMING』リリース “未完成”がテーマに | https://realsound.jp/2026/12/post-2629705.html
+- news | Real Sound | 2026-12-27 | 浜田省吾はなぜ世代を超えて支持され続けるのか ソロ50周年と『J.BOY』40周年から考える変わらぬ魅力 | https://realsound.jp/2026/12/post-2622175.html
 - news | SoraNews24 | 2026-12-26 | New-school Japanese crime group robs old-school yakuza, everyone arrested | https://soranews24.com/2026/12/26/new-school-japanese-crime-group-robs-old-school-yakuza-everyone-arrested/
 - news | SoraNews24 | 2026-12-26 | Jump manga platform awards serialization to generative AI-art “indie” series, prompting backlash | https://soranews24.com/2026/12/27/jump-manga-platform-awards-serialization-to-generative-ai-art-indie-series-prompting-backlash/
 - news | The Daily Dot | 2026-12-26 | ‘I Feel Blindsided’: Bridesmaid Faces an Extra $1,000 Bachelorette Trip Bill After Maid of Honor Introduces a Payment Rule Nobody Disclosed Beforehand | https://dailydot.com/bridesmaid-3000-new-orleans-bachelorette-trip-bill/
@@ -63,6 +88,14 @@
 - news | Togetter | 2026-12-26 | 「政治史に残る転換点をリアルタイムで見れた」高市首相に注目が集まった2026年の政治、本当の注目ポイントは「民主党の滅亡」ではないか | https://togetter.com/li/2790207
 - news | Togetter | 2026-12-26 | なんとなくイメージしがちなペリーが日本に来た航路と、実際に辿ってきた航路の違い「そりゃ“開国してくださいよ”連呼したくもなるわ」 | https://togetter.com/li/2790231
 - news | Togetter | 2026-12-26 | CASIOに15年前の腕時計の電池交換を頼んだら謎理論を吹っかけられ動くようになった時計だけ持たされ追い返された「職人気質が過ぎる」 | https://togetter.com/li/2790254
+- news | Togetter | 2026-12-26 | 「破産した。もう無理だ。貯蓄がなくなった。今後困った。もう終わりだ」クリスマスに帰宅した旦那が一言…そこからずっと情緒がおかしくて困惑する妻を心配する声が集まる | https://togetter.com/li/2790271
+- news | Togetter | 2026-12-26 | 風呂掃除で天井のカビキラーが右目にストライク→流水で15分洗ったが視界に白いモヤがあるので眼科へ行ったら、医師から怖すぎる診断が | https://togetter.com/li/2790272
+- news | Togetter | 2026-12-26 | 今月の家賃を払うために大家さんの家を尋ねたら亡くなっていた…なお誰かがマンションの郵便物を全てゴミに出したせいで電気代の請求書がなくなっていてマズい事態へ | https://togetter.com/li/2790273
+- news | Togetter | 2026-12-26 | セカストから「クレジットカード情報が漏れたんで再発行してくださーい」的なお知らせがメールで来てたんで流石にブチ切れ 舐めてんじゃねぇぞ→企業側の責任が軽すぎる問題 | https://togetter.com/li/2790275
+- news | Togetter | 2026-12-26 | 母の化粧品を処分する為に整理中、表も裏も美しいコンパクトケースを発見「これを廃棄しちゃうのはもったいない」 | https://togetter.com/li/2790276
+- news | Togetter | 2026-12-26 | 「私は今、25000円を払って壁を見に来ています」「22万円を払って立つことを許さず、しかもパイプ椅子」スクールデイズのクリスマスライブの運営がお粗末過ぎて返金レベル | https://togetter.com/li/2790283
+- news | Togetter | 2026-12-26 | 初妊娠してからのクリスマスに「テレビ番組への意見の相違」というしょうもない理由で旦那が家出してひとりぼっちに…その後、数時間話し合って和解 | https://togetter.com/li/2790290
+- news | Togetter | 2026-12-26 | 病院でMRIを撮ることになり、体内に金属はあるかと問われて答えたら先生半笑い、看護師さんその場に崩れ落ちる | https://togetter.com/li/2790294
 - news | オモコロ | 2026-12-26 | 【4コマ漫画】悲熊「トナカイ」 | https://omocoro.jp/comic/591628/
 - news | オモコロ | 2026-12-26 | 伝統的に続いてるけど実はこれっていらなくないですか？を語る | https://omocoro.jp/video/604029/
 - news | オモコロ | 2026-12-26 | ニュース！オモコロウォッチ！201「最初の許容値は切ない」 | https://omocoro.jp/radio/604083/

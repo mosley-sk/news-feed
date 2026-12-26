@@ -1,4 +1,4 @@
-# japan — 2026-12-27 (Tokyo) — 137 items
+# japan — 2026-12-27 (Tokyo) — 157 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-26 | Israeli strikes in Gaza kill nine, including child; Hamas says official killed | https://japantoday.com/category/world/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed
@@ -20,6 +20,7 @@
 - news | Japan Today | 2026-12-26 | Man arrested for allegedly assaulting passenger in front of him on overnight bus | https://japantoday.com/category/crime/Man-arrested-for-allegedly-assaulting-passenger-in-front-of-him-on-overnight-bus
 - news | Japan Today | 2026-12-26 | 3-year-old boy found dead in ditch during kindergarten trip in Niigata | https://japantoday.com/category/national/update1-3-year-old-boy-found-dead-in-ditch-during-kindergarten-trip-in-japan
 - news | Japan Today | 2026-12-26 | Popular Japan TV personality Tamori leaves 'Music Station' after 40 years | https://japantoday.com/category/entertainment/update1-popular-japan-tv-personality-tamori-leaves-music-station-after-40-years
+- news | Japan Today | 2026-12-26 | What to stream: 'Spider-Man: Brand New Day,' New Year's Eve specials, 'Forgotten Island' | https://japantoday.com/category/entertainment/what-to-stream-%27spider-man-brand-new-day-%27-new-year%27s-eve-specials-%27forgotten-island%27
 - news | NHK ニュース 主要 | 2026-12-26 | 新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認 | https://news.web.nhk/newsweb/na/nd-20261226de98240
 - news | NHK ニュース 主要 | 2026-12-26 | フィギュア全日本選手権 中井亜美が初優勝 女子シングル | https://news.web.nhk/newsweb/na/nd-20261226de98272
 - news | NHK ニュース 主要 | 2026-12-26 | 【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時） | https://news.web.nhk/newsweb/na/nd-20261226de98285
@@ -31,9 +32,15 @@
 - news | NHK ニュース 主要 | 2026-12-26 | ゼレンスキー大統領 “ロシアが大規模攻撃を準備” | https://news.web.nhk/newsweb/na/nd-20261227de98359
 - news | NHK ニュース 主要 | 2026-12-26 | 名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに | https://news.web.nhk/newsweb/na/nd-20261227de98338
 - news | NHK ニュース 主要 | 2026-12-26 | 【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒 | https://news.web.nhk/newsweb/na/nd-20261227de98358
+- news | NHK ニュース 主要 | 2026-12-26 | 福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ | https://news.web.nhk/newsweb/na/nd-20261227de98336
+- news | NHK ニュース 主要 | 2026-12-26 | JR横須賀線 大船～逗子の上下線で運転見合わせ | https://news.web.nhk/newsweb/na/nd-20261227de98389
+- news | NHK ニュース 主要 | 2026-12-26 | 【交通影響】北海道や関西の鉄道 運休や遅れ続く | https://news.web.nhk/newsweb/na/nd-20261227de98377
+- news | NHK ニュース 主要 | 2026-12-26 | 【動画】大雪の見通し 注意点は 気象予報士が解説（27日7時） | https://news.web.nhk/newsweb/na/nd-20261227de98367
 - news | NHK ニュース 経済 | 2026-12-26 | 旅行会社に予約システム提供の会社 個人情報約235万件漏えいか | https://news.web.nhk/newsweb/na/nd-20261226de98257
 - news | Nikkei Asia |  | NATO sounds out Japan on joint procurement pact for defense equipment | https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment
 - news | Nikkei Asia |  | Foreign buyers snap up Japan companies at record pace in 2026 | https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026
+- news | Nikkei Asia |  | Middle East LNG shipping recovers to 50% of precrisis level | https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level
+- news | The Japan Times | 2026-12-26 | Brighton routs struggling Fulham to move into second place in Premier League | https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/
 - news | 共同通信 | 2026-12-26 | インドネシア移転報道を否定 トルコのロシア製ミサイル | https://news.jp/i/1509493698242036315
 - news | 共同通信 | 2026-12-26 | 新潟で男児意識不明、雪遊びの活動中か | https://news.jp/i/1509497595552219631
 - news | 共同通信 | 2026-12-26 | 「全件録音・録画を」 取り調べ可視化法制10年シンポ | https://news.jp/i/1509499860973814641
@@ -57,6 +64,13 @@
 - news | 共同通信 | 2026-12-26 | 漫画家の日野日出志さん死去 独特のタッチのホラー、80歳 | https://news.jp/i/1509562146371945130
 - news | 共同通信 | 2026-12-26 | 今井記者「応援に心から感謝」と伝言 | https://news.jp/i/1509569701494752065
 - news | 共同通信 | 2026-12-26 | ＜あのころ＞新幹線「500系」完成 31年前の12月27日 | https://news.jp/i/1509572474357629677
+- news | 共同通信 | 2026-12-26 | 駐留費負担「同盟へ投資」 米国務省、総額に触れず | https://news.jp/i/1509663442209358247
+- news | 共同通信 | 2026-12-26 | イスラエルで政権抗議デモ 打倒狙う前首相呼びかけ | https://news.jp/i/1509667003010171332
+- news | 共同通信 | 2026-12-26 | ロシア、大規模攻撃を準備か 年末停戦前とウクライナ大統領 | https://news.jp/i/1509670989532725799
+- news | 共同通信 | 2026-12-26 | WHOの緊急宣言後、7千人死亡 エボラ熱、収束見通せず | https://news.jp/i/1509674766239252718
+- news | 共同通信 | 2026-12-26 | 中国、磁器の都「景徳鎮」に若者集まる 人気の移住先、7月に世界遺産登録 | https://news.jp/i/1509677786020905356
+- news | 共同通信 | 2026-12-26 | 28日の天気（東日本） | https://news.jp/i/1509677794883764255
+- news | 共同通信 | 2026-12-26 | 28日の天気（西日本） | https://news.jp/i/1509677804622561734
 - official | 出入国在留管理庁 via Google News | 2026-12-07 | 001475868.docx - 法務省 | https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lTkdOOGRmVGNJTzJ5SmFER041MjNCeDNrcGVwakIzZk1SUTdPVGlZbzRlaEdlaEV4bXNFQ1NVVFZVMmZ2S2pHTDFnYWlqZEJaNWhzWGNNQ2x3U1Yz?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 政府、「陰謀論者」の動画公開 有名俳優、放送作家を起用 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPT01NV19HXzRUSThLWlYxVF9NWDhoV05FY3I2NFJGTC1lR0I3S3hmSElqR1hNZUdGdzVoekp0QnN0LVdVcTAtSnNXNm9CQ3d4UW1qeW0yVVpkMXVQNGxjUVhENFFDMHdrRVpvWVlLbVR1anZQcy1jODV6WTVoTTdpbUVn?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：高校生の大石夢陽ら本戦へ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GUVdBOGlYajYtNGQzRGFRc2U0MWlNQ0stZnhOV2lrMDNFdzUzUjZLWU1MMU1TR2pXcld3cXpOMEtlMzNwR1dsdTh2TGFSaXVabmt2N01CZHlURnZJSmMxSFF1a24?oc=5
@@ -68,6 +82,7 @@
 - news | 時事通信 via Google News | 2026-12-26 | 【西武東戸塚Ｓ.Ｃ.】4つの新春イベントを開催：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE14eW5MaWdPNGNheE50c1piQl90MGdFUnd4TjhxcjlmaUFwdUxpQTFZSWpDVkxseVhsZjNadTVDTWFBdF96YV9OU2tIU29rWnlsUG9INE9iM2k4M2JIbEdxdkx2NTg4QVZ5Wk1r?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：世田谷一家殺害で追悼集会：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZMzN2NjVVZ25xbWVKWlBzc1ozNWc4eml3STBmRVI0di1UYlVzbTdsVGM0aTk4VENhYTE2N2FxN2lBaFBORnAyUjhxMVZhRmhmanBWS2FCdjE4ZGR0UFlXUDhOQVc?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 姫路市立美術館 モネ没後100年記念調査研究プロジェクト特別展示 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTFB2aTVVNkc3UnZNOGlCVFVYU0htSUxpSGRPOFJBNU1UaVg2NldQWjRxNUVnSnJKVDh3NUdCdHFHeUxKNDJLOFBCNGJ0R09XZU9FVUhfUjZ2eFp6ejAxWS15ZDYyRFZuX2NQbzVn?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | アトラスからのクリスマスプレゼント！『ペルソナ４ リバイバル』「SNOWFLAKES -Revival-」先行配信開始＆リリックビデオ公開！ - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE14NE9jbmZKN2VqOVdDaldPS1RxOFlBQzFrdVRrS01zdzVoR19RV01tdkd0UDJfOUtLUzZyeEFMMjI4OUpHUjhpX0hzUlBjbThDTFdlNGR0UHFURjlIUmVtMWI5ZUFqRDR2Nkh3?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 高齢者施設で火災、１４人死亡 ブラジル：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVQ2s5b2p2YUYzN0tiNjFKaXlXN1NwQlNSVWh2cTBNZFNpbEdXRm4tWVlIcEYwRUJBZkYxSjBHWlVnMENaSnpoWHdkdWJVaFhnNDBDYzhQS2lGektkdkgzTE00cw?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 短期養殖マグロ、飲食店に広がり 天然に近い身質、安定供給も - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0VpekhpN000QWxMTFZEcWRlNkUydG1SMnc1SmMtZHpCc3IzcmhHMXhjN0RSc0NiRzVjUXE4NUJqQW1malU4RGZ0cTB2dmFNTUotNWkwYXdjNWV5VUg3X0M1NWZJcXlxNTRVc0dvcmRITlNXQjZTUndHQm0wYVBZVENB?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 「焼酎カクテル」、魅力を海外へ 日本人バーテンダーが奮闘 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4d2MtUmpYZlo0MHk5dUhtTFpnQ3E5SW56Smo0RkVpRmxhR004QllHMTIxNm1HOW1rWldIc2NKMzdjOXRCUEJWajdUYVZGcEtpX0x3cFVEZHBYNGdqXzFqQ3Mzdw?oc=5
@@ -110,6 +125,7 @@
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：パートンのトライ ラグビーリーグワン：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE00MzVyNWhYWFkxNVRXWGtOYkkzVWlMbjdIcGdaTVhfQWVSSnE0Zl83VFVYV3hjTzNtcGlyOTlRclBjWmM4anFwOVlIRjFlSGtMVEV4ZXg1SmZiRFZLZVU1Tkh4anE?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 石井亜海、光った勝負勘 「私しか金取れない」―全日本レスリング - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sRkx4Nkh6di0wNTBOM1lMYnBpc09GQ3EzZzN2TUVSbFJXX013bGZNUkdIS1g0MFJ1X0U1bDh3VXREbHcxU0NSRWVybjk5TFd3QlNiWmdyVEpoNjI3a3ZYRW11NA?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 石井亜海、光った勝負勘 「私しか金取れない」―全日本レスリング - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0VOM3N3VVk1T1RVZC0tbmtoY1paTWRUcVJQbTZQY3JWbzAyZUJXM1M0U0w5bHVPWFpJN3ZFMGVkRVFwLThCQk5nWHUtYXp4SUJTWUxJUjRFVDlDclU5Y2NCMWZQcm1IM0JnQUxTSGlSNUd5cEpNTjBSMnJwdDVIMUNB?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | 元関脇琴ケ梅しのび通夜 八角理事長ら別れ惜しむ―大相撲 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE03V2ZCMjBrWS1VOGlXZTRLU0lHLXhNOE1XbmNDREphQlpQRERsWlhabTRjU2t0V3JWVzUyektuVkhQODhYUWJGNzhrZEt0akxjX285VV9MdEJndHdlbGRRNEpKaw?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：短期養殖マグロ、飲食店に広がり：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNWxOdDRNYUZ0RGZSMDRXSHlxWkRmUmRKSHNlR1daRHV4ckZjVS13cEhYSFFPZGRyWHM4QkEyNUh3cVVTa1BWZ1ktRTBldkw5cEVaNy03bUdlZFNadHVuRUN6dlk?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：日本海側中心に大雪：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rbjM0V3dOM0YydWd1OE0yRmlVSGs5TkY5aHp2NTA5MXBEMnlDc2xuTEVYaXBneTZsd2dMcVFIVmVqa2lQM1JOTHFHeVRtVUtWRFAta3NfRUdoQWMxZ3VFNW12WVo?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：元関脇琴ケ梅しのび通夜：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE8waTZ3dXUzRFBaa2JGczFlWlhBWVNCNXFZS291ZTh1VHcwR1JpOTAySVNtOHpkQjhnMXpFWjByZkkzWVR1aWtVbm5KQTVoUExjQWJZWEwyVW0ycHdObkM2cjdhSVo?oc=5
@@ -120,11 +136,13 @@
 - news | 時事通信 via Google News | 2026-12-26 | 中井亜美が初Ｖ、島田麻央３位 本田真凜、宇野昌磨組はＲＤ４位―全日本フィギュア - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPOTh3ZXIxUlg1eWZ0NjlBMmRuaUdzaHpNck5DcVh4bmtTMkY5SUJuVkcyMWFMaUJINTN1QzVYMkNhc0VMUWk2aElBNVVnMkNkWXhwamtST0JQMFFxdzkwRThlMjE1OGhHbUN1WEhEVV9uNkN0R2FvMTgxTVpRS3kxOVFB?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：喜ぶ中井 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VY2pTV3pfUDBkS2ZIZy00aFBMaVRxSjhzcnBMMUZnc0hkOUJ5T1lmMDgxcnpEdWFoUDJtUThEVlJLcmJodWgyM1hZRFdqaVdTWXhlbjRIT043TnladF9oX2Q4RmI?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 全日本フィギュア・談話：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sZXZUWVlzYmtBQXZTTFVMcnl5T1pxUGxMdUc3Zi1oZ2hJQUdMaFFlb19nRHBSeVlsbkRzM0xQZmlHc0VLVGU4eTNvZXE5ZUdMVS1jX3VVRGpHRGxHdTlzSFVObw?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | 首相動静（１２月２６日）：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzT2RoeFNJODdjSEJpYS11akh3SnBOZGJIOUV0OHdFSGcwaW1iWHBMNGsyMU9ab2NZcXE1MjliWUczdXZ4NXptSlJSWEpraVFTRU5lV0pEN0tuNDNuYnhYNWNCVQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 島田、連日の涙 「もっと強くなる」―全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtdG5vWTZQOVZuWnNGSHJLTWpCOG5UT3c3aWVZNVVCSWtGbW1pSGRmYVFmcXZEUlcxRElTQ0N1dUU0NFlTM29sREFIZ01Kcmd5eGJuYXI4ZjI2R2dUTDlocUtuVQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 千葉、腹くくって 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kVGw1dERMcXl6UEZOY1I4RXZZX2QtSEZ1WTFFdVVYUF9oZzhiRHIzSmJaX1Z1NEgwYmswell5VmxiYXhNZ0dXQW9jUjV3MHNCeDRXSzRTcTI4M25mN1h1cUhPTQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：千葉、腹くくって 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPRG9hanJ0bmNtLW5CZVBNSGd5SHBwMVh3V1pSQ0tJaUFVVVc0RGZ1ZnRwV0FlZVdVRk9NNHZOY3lHUkU3d0tJUGZnSkU3UURsbzJVeW1oUlFQMkh1d3V4TFRZbzVwUVZkM1h5VEdHX0pXZDFtUjBob1l1OWNOSW5PejJn?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 中井、はつらつ 勝負強く初の頂点―全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MTUVfa0JUUnkxRElqb3ItVGRpYlljWW96Y3dBQUsyelJ2WTVRc3ZzNWxfbml3cjJYSTVvdEU2VmE2Mkl4WmpxZ2FXNnVhREJuNzBNMzl2WGtKYkFwbzZGVDlJNA?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：中井、はつらつ 勝負強く初の頂点―全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVVNY2hrY0VpN0tGNHlEZkRXRnBiWXNkMTZNMFJPMDV6VTgzS2lndVJJRzF3S20xQUpRS2hfeXRqdHlabFRRMkV1cGVtOTNPeTQzOHFfeUJ4aWFJcHlUV2twWXB2YXJIdkR5RGJyZy1VamN5eHFkeGhwM2N1R3Npc05R?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | 中庭コーチ、涙止まらず 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZcWEtWG5BV3o0b3FPUVYzb3ZxZFQ3b3AyVkxpNUJ4T01LcWZXbzItalpfZXB2bTBNR0owQTl3dkxmelNrSlIwUWpGbXltRDJaNzMwMmtLMzhMdFEwOE9HSXpxSQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：笑顔の中井ら 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFcDVfSnQ5NnJIZk5hLUVWUGZvZ3R3dXhCa3JSWC1BaU5VT1dXTnEyREdUZGlNWkNzbzJfNXkxTWh1RE5Kc2tZNkZONnVCQjRvVzNncHU5M3ZuV240akRWQlFFQm4?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：優勝したスタースポット：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE85cFlLUFNqNVZyc1hDQWVtbGE3M1k4dW02VmwwUWx6RHE3cFkxZ1dwZkNDYTNvaVFBVmZSMWU3Zm1ETHJydFlfa2h0aEM4N1N0NjFCSXRIS1ZTTTRHY2NMZmFPbjQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | フィギュアスケート・アイスダンス 本田真凜、宇野昌磨ペア 写真特集 - 時事ドットコム | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nQjhOZjNLbjNVUDZ4b1JvYUxKWnVMYmNPRGFfLXhiN0xiRG1wQ3ZjVkxQb1d4SFJ4TU5keXJyckZDQnp0cUhuUm1LMVI1TW1yMnZaU2ViSFJoOVFkdklsTDFReGpDbnM?oc=5
@@ -138,3 +156,5 @@
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：強い冬型、交通障害警戒：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZTXAwbFJaVkh4d0poNTdtcWFHblFjRGl3UC1UaWtWb1k2UDdaNlE5Ml9ON0dmWmFhak9qWVBXZURaMnFLb3F3U3pfLUpvYWRZby1RbmN6TjBPc29hWGpSaU41U3M?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：千葉のフリー 全日本フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZdmhiMkJKVWhNMThXRm13VmlXdGhMZFk4ZXZVc24wNjBOSVc1Y3ByZ19hX1lHY1NUTkk1OEZOWjRZVUFyYVJPVnc4YTNJemFuTW1qcENFVUdtRFk4cFhfZ0V1TmM?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 画像・写真：女子５３キロ級は清岡もえ３連覇：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IWkRDT0dJakg2X1FsRWl1U3gwLXJtNFYybnRhUDVOWTdjZWRJZXNyRVRjYko3X2JhcF9qQTkzc1QwZ2hXbTJmQnlWc3poWXpwQXdMZlljNHpMWmhnZ0I0azN1dy0?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iZG1NdnhuWmh6bVh2UWMwQ2FKc3NCa1F2Slg1dy1FZm5UbmFzRE1ERmlTLWNzOEp2aklxanplWnRqdW9rSmMxMW42NFhsRXlvWk1uYnRfbGJES185RXlqbHFkbw?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | ＩＴバブル？ＡＩ相場で乱高下 「今回は違う」指摘も―２６年の東京株式市場 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aWTl1NFNWMGNpYm1FbmFHNFZfSXFPRHNRRTNRQWt4aDVicXNOVlg4NGpRZ1E3ZkpYT0tOcy1jRVNaeW1pQllSeFY0Vk03cWJaYVdVQ3JNNUZYaUdRYzFMM3ExZw?oc=5

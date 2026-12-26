@@ -1,4 +1,4 @@
-# computing — 2026-12-27 (Tokyo) — 26 items
+# computing — 2026-12-27 (Tokyo) — 27 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-26 | How to Collect Christmas Photos From iPhone and Android Users | https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/
@@ -23,6 +23,7 @@
 - news | Tom's Hardware | 2026-12-26 | Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount | https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount
 - news | Tom's Hardware | 2026-12-26 | Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream | https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review
 - news | Tom's Hardware | 2026-12-26 | Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card | https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card
+- news | Tom's Hardware | 2026-12-26 | Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K | https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k
 - news | gHacks | 2026-12-26 | GameNative 1.4.3 Prerelease Brings Rocket League Anti-Cheat and GTA V Back to Android Phones | https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/
 - news | gHacks | 2026-12-26 | Samsung Arbitration Opt-Out Gives New Galaxy Owners 30 Days to Keep Their Right to Sue | https://www.ghacks.net/2026/12/26/samsung-arbitration-opt-out-galaxy-30-days/
 - news | gHacks | 2026-12-26 | EIM-1 Agents Wrote Poetry, Trained a Daughter Model and Held a Wedding, OpenAI Report Says | https://www.ghacks.net/2026/12/26/openai-eim-1-agents-wedding-daughter-report/

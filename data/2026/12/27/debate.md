@@ -1,11 +1,18 @@
-# debate — 2026-12-27 (Tokyo) — 18 items
+# debate — 2026-12-27 (Tokyo) — 26 items
 # kind | source | published | title | link
 
+- news | City Journal | 2026-12-26 | What’s Causing America’s Murder Decline? | https://www.city-journal.org/article/bleeding-out-thomas-abt-american-way-of-killing-malcolm-gladwell
 - news | Jacobin | 2026-12-26 | The Collapse of Industrial Europe | https://jacobin.com/2026/12/europe-china-manufacturing-auto-tech
 - news | Jacobin | 2026-12-26 | Who Owns Brazil’s Yellow Jersey? | https://jacobin.com/2026/12/the-ugly-side-of-the-beautiful-game
 - news | Jacobin | 2026-12-26 | Solidarity Isn’t the Same as Being an “Ally” | https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship
 - news | Mother Jones via Google News | 2026-11-20 | My Estranged Mother Died Unhoused and Alone. Then I Retraced Her Steps. - Mother Jones | https://news.google.com/rss/articles/CBMitgFBVV95cUxQcnRQZ05vRy1OVUI0UHBvcldWSmZfNDBUR0FvZzlpYU1QeWhpZWtDemZ5WmZTQ0xSeS1EV01HdDJ2MXlvQ0VIcGtieDlCZURnR3BlVFNsZEIxeXh1bkdtT3E1S205VjlFUVNkZXlBeVJtSmlrSGgzUjRMczF5c1hHLU9hTGJoS2FFM2YydXl0ckZQbnhVUmpuNHA3Rm1TemlPWnFGVi02NXl2NWtKYWQxUEoyX0U5Zw?oc=5
+- news | Mother Jones via Google News | 2026-12-26 | Reveal’s smallest, most meaningful investigations yet - Mother Jones | https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWVlsVTRkQWIyOGlaRVFUVm1YYjJjaGh0Q1F6djN4Z29FN0E2S0dLNHhxU25lMThXMFNLYmZVdHoyQWwwSzVReFZWVWUxd3RUeHJGTnRHMHRoZlNWLWNDM3h4b25UYTFQdzBtUEtWXy1kOVNWa205RUFENGdkZEJ1LTFQNGlhT1VCb2xVOUt1bHN1VHA2bXlCS0lVaDNWSzhBTU1jME9SS2QwUGlrSndtQ3dYRmsxenlVNHY4VjdvSEEtMWZNUnRnY1AxZzZYcklfSDFDQ0d4aTc2MFU?oc=5
 - news | Mother Jones via Google News | 2026-12-26 | Hero of 2026: Resale Platforms - Mother Jones | https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXJQamE1WUVMTnpocXpocGFIbjQ5OC1fNVF6bDRnbzROM3hfako1VFdycUpXR3JQZ29hYk94NVF0QWJaZTlfMzR6eTV2eFY2VEZlYkZ3X3A1ekgxSEFNMllucE9wYVZ1ZHpNbWxOSkdHU00wR1JldW01Wk1TY1NHWQ?oc=5
+- news | National Review via Google News | 2026-12-22 | Howard Lutnick’s Disgrace and Donald Trump’s Political Grievances - National Review | https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1pzeU0tNmo5Z2QybWhRdlNUQmtwRHZrM3ZKeTZaSVRjSE1ZcnNaaGc4VUVGSFkwdm80bzBrdVVNMllFSXFjQjd2bGViaGVobFVHSDJvdXBUWTVwVXc3aFVkSXpnZklTQUpKel94eG5HeVYtWVhaMTU3SlBtYlB5ZFRJVVVHXzNwa1pLMFJQQjdqUEZxcWdCVTAwWGQ?oc=5
+- news | National Review via Google News | 2026-12-26 | How Trump Accounts Are Reshaping Philanthropy - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUdoZFlReGhFTU1VVUx2RXdiVVF0X1NOLWw2MzRvdUlRdmxPV1M5YURRcDltZVg4TDZlV2p3SHJ3dVI1UjVRMzFlbjRja25FNkcxLXprX1RZX0hGMGJUa25rU190MkFJLWlNUnQ2dU82bTlEc1BGRXFLMzRKbHY5RF9rbTdPcDQ1ZlR6NGhn?oc=5
+- news | National Review via Google News | 2026-12-26 | George Washington’s Bold Crossing of the Delaware - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTE9vZWVUVFljTDdNUlhIcm5kY3c4NEV0TW1NMUY1VzVvd01ianB3SU56aTg5Z1N1cDdqM1RaSzNDWjNZWDR3ME9uVmdXNmlVcy1QaV81dHFySVJ1Skg4N0lRMmFrd0NlemNXUFRaZk00YkVmcEtHZWpZMXdpWnJudw?oc=5
+- news | National Review via Google News | 2026-12-26 | A Federal Judge’s Failure to Impose Life Sentence on Luigi Mangione - National Review | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM2F2a0J0QzJqX2dHMFJHRURhaUJTVmdFNXBMbDFLVUJjUWw2UG5ZZDNFRzhSbkdQYk1PMFVOeTNzUUo1STVmS2REekRMdGhHekVJXzdnWHpOdVVOQ2paS25neF8ybmJ1UWp4X3pxQlg0SWk1WUIyV0dmc01zQ0FVck9Yd09xTXNMeEdqY0dkYVphRWl4TUZZWUg1c0NFNVJCU3NSUUs4Tkx1dw?oc=5
+- news | National Review via Google News | 2026-12-26 | Tolkien and Lewis Were Rebels with a Cause - National Review | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0FMV2c0UXJlTmRsM3VKQXhxUHVTbjI2d241akRYRjJ4ZVRfWXRIWlVwWFZSbHVENmJ2ejlNdmhDVVU3aEFtQU1ZZlFvaU5xN0o1ZkR5cXA5eHB5aGs2MGtGUm0yRE1FYXNEZGR3REhtWmVNd2lQelIzVk56TFpha0NGcmY4TlpQ?oc=5
 - news | Reason | 2026-12-26 | Open Thread | https://reason.com/volokh/2026/12/26/open-thread-430/
 - news | Reason | 2026-12-26 | Archives: January 2027 | https://reason.com/2026/12/26/archives-january-2027/
 - news | Reason | 2026-12-26 | Today in Supreme Court History: December 26, 1907 | https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/
@@ -15,6 +22,7 @@
 - news | The Dispatch | 2026-12-26 | Of Actors and Movie Stars | Ruminant | https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/
 - news | The Free Press | 2026-12-26 | Could Japan Have Survived 1945? With James M. Scott | https://www.thefp.com/p/could-japan-have-survived-1945-with
 - news | The Free Press | 2026-12-26 | They Became Symbols This Year | https://www.thefp.com/p/they-became-symbols-this-year
+- news | The Free Press | 2026-12-26 | The New ‘Harry Potter’ Show Is for the Readers | https://www.thefp.com/p/the-new-harry-potter-show-is-for-the-readers
 - news | The New Republic | 2026-12-26 | Kash Patel Keeps Hitting New Lows | https://newrepublic.com/article/219294/kash-patel-idiot-year-2026-new-lows
 - news | The New Republic | 2026-12-26 | How Hinojosa and Talarico Broke Republicans’ Stranglehold in Texas | https://newrepublic.com/article/219122/hinojosa-talarico-broke-republicans-stranglehold-texas
 - news | Vox | 2026-12-26 | How Germany’s far-right party is winning power | https://www.vox.com/podcasts/514767/germany-far-right-afd-ulrich-siegmund

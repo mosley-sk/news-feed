@@ -1,4 +1,4 @@
-# music — 2026-12-27 (Tokyo) — 71 items
+# music — 2026-12-27 (Tokyo) — 75 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-26 | Bloom Ensemble Strings Lite is FREE again at Plugin Boutique | https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/
@@ -66,9 +66,13 @@
 - news | KVR new plugins & apps | 2026-12-26 | Lucidsamples TAL Noisemaker US EDM Vol. 3 | https://www.kvraudio.com/product/tal-noisemaker-us-edm-vol-3-by-lucidsamples?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43434
 - news | KVR new plugins & apps | 2026-12-26 | Lucidsamples Techno Kits 2025 | https://www.kvraudio.com/product/techno-kits-2025-by-lucidsamples?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43435
 - news | KVR new plugins & apps | 2026-12-26 | Sound Overflow PRISM | https://www.kvraudio.com/product/prism-by-sound-overflow?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43436
+- news | KVR new plugins & apps | 2026-12-26 | Eigenbau Audio Terpsichore | https://www.kvraudio.com/product/terpsichore-by-eigenbau-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43439
+- news | KVR new plugins & apps | 2026-12-26 | max1mus audio He1ght | https://www.kvraudio.com/product/he1ght-by-max1mus-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43440
+- news | KVR new plugins & apps | 2026-12-26 | max1mus audio W1dth | https://www.kvraudio.com/product/w1dth-by-max1mus-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43441
 - news | MusicRadar | 2026-12-26 | Giles Martin on the overwhelming talent of Brian Wilson | https://www.musicradar.com/artists/best-of-2026-i-said-dad-what-you-did-with-the-beatles-was-kind-of-amazing-wasnt-it-he-looked-at-me-and-said-not-as-amazing-as-brian-wilson-giles-martin-on-the-overwhelming-talent-of-brian-wilson
 - news | MusicRadar | 2026-12-26 | The song John Lennon called “the best I've ever written” – and Yoko Ono’s uncredited contribution | https://www.musicradar.com/artists/best-of-2026-anti-religious-anti-nationalistic-anti-conventional-anti-capitalistic-but-because-it-is-sugarcoated-it-is-accepted-the-song-john-lennon-called-the-best-ive-ever-written-and-yoko-onos-uncredited-contribution-clone
 - news | MusicRadar | 2026-12-26 | “It was John’s original inspiration, I think my melody, I think my guitar riff”: The story of one of The Beatles’ most poignant songs | https://www.musicradar.com/artists/best-of-2026-it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs-clone
 - news | MusicRadar | 2026-12-26 | “I don’t know whether my voice is coming back”: Barry Manilow says he doesn’t “sound like me” after cancer surgery | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-i-looked-at-my-band-and-they-were-all-looking-at-the-floor-so-that-was-the-first-hint-that-something-was-not-right-barry-manilow-says-that-he-doesnt-sound-like-me-after-cancer-surgery-clone
 - news | Rekkerd | 2026-12-26 | Get a free SoundMorph sound library with $49 USD Christmas Cash | https://rekkerd.org/free-soundmorph-sound-library-christmas-gift/
 - news | Synth Anatomy | 2026-12-26 | Behringer Pro-VS Mini 3.0: new update supercharges it with 4OP FM, new effects, and more | https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html
+- news | Synth Anatomy | 2026-12-26 | Faderfox Christa: a fully customizable 82-knob MIDI controller | https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html
