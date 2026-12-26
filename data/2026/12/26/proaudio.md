@@ -1,4 +1,4 @@
-# proaudio — 2026-12-26 (Tokyo) — 16 items
+# proaudio — 2026-12-26 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-25 | 映画「Michael／マイケル」Prime Video独占配信開始 | https://av.watch.impress.co.jp/docs/news/2168155.html
@@ -14,6 +14,10 @@
 - news | Synthtopia | 2026-12-25 | Audiofile Engineering SoundEdit 1.5 Adds AUv3 Plugin, Denoise & DAW Sync | https://www.synthtopia.com/content/2026/12/25/audiofile-engineering-soundedit-1-5-adds-auv3-plugin-denoise-daw-sync/
 - news | Synthtopia | 2026-12-25 | Stochos Turns The TrimUI Brick Into A Generative Music Instrument | https://www.synthtopia.com/content/2026/12/25/stochos-turns-the-trimui-brick-into-a-generative-music-instrument/
 - news | Synthtopia | 2026-12-25 | Focão Plugins Releases Four Free Audio Effects For Mac & Windows | https://www.synthtopia.com/content/2026/12/25/focao-plugins-releases-four-free-audio-effects-for-mac-windows/
+- news | Synthtopia | 2026-12-26 | Behringer Mutator Dual Analog Filter Now Available To Preorder | https://www.synthtopia.com/content/2026/12/25/behringer-mutator-dual-analog-filter-now-available-to-preorder/
+- news | Synthtopia | 2026-12-26 | A Christmas Miracle: The Complete Blade Runner Soundtrack | https://www.synthtopia.com/content/2026/12/25/a-christmas-miracle-the-complete-blade-runner-soundtrack/
+- news | Synthtopia | 2026-12-26 | Sonic Weather Machine Turns Any Audio Into An Evolving Ambient Soundscapes | https://www.synthtopia.com/content/2026/12/25/sonic-weather-machine-turns-any-audio-into-an-evolving-ambient-soundscapes/
+- news | Synthtopia | 2026-12-26 | Rave Generation MOD-3 Recreates The TB-303 With Expanded Acid-Synth Features | https://www.synthtopia.com/content/2026/12/25/rave-generation-mod-3-recreates-the-tb-303-with-expanded-acid-synth-features/
 - news | サウンド＆レコーディング・マガジン | 2026-12-25 | ハンドヘルド・マイクの体験会「歌って、聴いて、比べてみよう！自分の声に合うマイクを見つける体験会」開催。2027年2月9日（火）下北沢で | https://www.snrec.jp/entry/news/PIT_mic-event
 - news | サウンド＆レコーディング・マガジン | 2026-12-25 | 「作曲は本質的に社会的な行為」──心理学で解きほぐすDTMerの孤独｜連載「挫折するDTMer、完成させるDTMer」第5話・前編 | https://www.snrec.jp/entry/ex/column/dtmer-ep5-part1
 - news | サウンド＆レコーディング・マガジン | 2026-12-25 | TASCAMのデジタル・ミキサーSonicviewシリーズに、4UラックマウントのSonicview Rack登場。音声ルーターとして使用可能、N-1マトリクスアプリも | https://www.snrec.jp/entry/2026/12/25/193000

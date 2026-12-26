@@ -1,4 +1,4 @@
-# culture — 2026-12-26 (Tokyo) — 33 items
+# culture — 2026-12-26 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-25 | Werwulfs Willem Dafoe, Robert Eggers, Aaron Taylor-Johnson, and Lily-Rose Depp on finding their inner animal | https://mashable.com/entertainment/werwulf-rob-eggers-willem-dafoe
@@ -10,6 +10,11 @@
 - news | Mashable | 2026-12-25 | Inside the bizarre virtual wedding of 17 OpenAI agents | https://mashable.com/tech/openai-ai-agents-wedding-photos
 - news | Mashable | 2026-12-25 | Pope Leo XIV issues a Christmas Day wake-up call on AI | https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026
 - news | Mashable | 2026-12-25 | Get a lifetime of documentary rabbit holes to enjoy for just $109.97 | https://mashable.com/entertainment/dec-25-curiosity-stream-standard-plan-lifetime-subscription
+- news | Mashable | 2026-12-26 | Hurdle hints and answers for December 26, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-26-2026
+- news | Mashable | 2026-12-26 | NYT Connections hints today: Meanings for each word for Dec. 26, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-26-2026
+- news | Mashable | 2026-12-26 | NYT Connections hints today: Clues, answers for December 26, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-26-2026
+- news | Mashable | 2026-12-26 | NYT Strands hints, answers for December 26, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-26-2026
+- news | Mashable | 2026-12-26 | Wordle today: Answer, hints for December 26, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-26-2026
 - news | Polygon | 2026-12-25 | The 11 Best RPGs Under $20 in the Steam Winter Sale | https://www.polygon.com/best-rpgs-under-20-steam-winter-sale/
 - news | Polygon | 2026-12-25 | Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix | https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/
 - news | Polygon | 2026-12-25 | 5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe | https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/
@@ -26,6 +31,11 @@
 - news | Polygon | 2026-12-25 | Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release | https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/
 - news | Polygon | 2026-12-25 | 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27) | https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-25-27/
 - news | Polygon | 2026-12-25 | 4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age | https://www.polygon.com/dragon-age-alternatives-2027-rpgs/
+- news | Polygon | 2026-12-25 | Keanu Reeves Sets Official Return to John Wick Franchise for New Movie | https://www.polygon.com/john-wick-animated-movie-keanu-reeves/
+- news | Polygon | 2026-12-26 | The 25 Best Switch 2 Games | https://www.polygon.com/best-switch-2-games-december-2026/
+- news | Polygon | 2026-12-26 | 6 Upcoming Steam Games to Wishlist After Christmas | https://www.polygon.com/wishlister-dec-25/
+- news | Polygon | 2026-12-26 | 8 Must-Play Open-World RPGs for People With Real-Life Schedules | https://www.polygon.com/low-commitment-open-world-rpgs/
+- news | Polygon | 2026-12-26 | Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming | https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/
 - news | Rolling Stone | 2026-12-25 | ‘Tis the Season: Where to Stream NBA Christmas Day Games | https://www.rollingstone.com/tv-movies/tv-movie-news/stream-nba-christmas-games-lakers-76ers-knicks-spurs-online-1235682460/
 - news | Rolling Stone | 2026-12-25 | Phish’s Page McConnell Wanted to Make a Chill Solo Album. He Called Iggy Pop’s Drummer | https://www.rollingstone.com/music/music-features/page-mcconnell-phish-solo-album-dirty-keys-interview-1235681868/
 - news | Rolling Stone | 2026-12-25 | This Year, Democrats Won Over Young Male Voters. Here’s How They Can Keep Them | https://www.rollingstone.com/politics/political-commentary/democrats-young-men-midterms-1235682936/
@@ -34,3 +44,4 @@
 - news | Rolling Stone | 2026-12-25 | ‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’ | https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/
 - news | Rolling Stone | 2026-12-25 | Pope Leo XIV Again Warns of AI in Christmas Day Message | https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/
 - news | Rolling Stone | 2026-12-25 | World Junior Hockey Championship Livestream: Where to Watch 2027 IIHF Tournament Streaming Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/world-junior-hockey-championship-2027-livestream-online-free-1235681154/
+- news | Rolling Stone | 2026-12-25 | From Abercrombie to Zappos, These Boxing Day Sales Offer Up to 75% Off Online | https://www.rollingstone.com/product-recommendations/style/best-boxing-day-2026-sales-deals-promo-code-discounts-online-1235680899/

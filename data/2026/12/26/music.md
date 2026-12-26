@@ -1,4 +1,4 @@
-# music — 2026-12-26 (Tokyo) — 18 items
+# music — 2026-12-26 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
@@ -6,6 +6,7 @@
 - news | CDM (Create Digital Music) | 2026-12-25 | DOS Christmas cards, robot unicorns, and Internet Archive preservation | https://cdm.link/a-very-internet-christmas/
 - news | Gearnews | 2026-12-25 | What to Buy With Your Christmas Money: 5 Additions to Your Holiday Haul | https://www.gearnews.com/what-to-buy-with-your-christmas-money-5-additions/
 - news | Gearnews | 2026-12-25 | The Best Hardware Synths of 2026: Bangers All Year Long | https://www.gearnews.com/the-best-hardware-synths-of-2026-synth/
+- news | Gearnews | 2026-12-26 | Best Free Plugins of 2026: 10 Freebies Worth Downloading | https://www.gearnews.com/best-free-plugins-freeware-2026/
 - news | KVR Audio effects news | 2026-12-24 | Asterix Audio releases Gem and Nocturne | https://www.kvraudio.com/news/asterix-audio-releases-gem-and-nocturne-70831?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70831
 - news | KVR Audio effects news | 2026-12-25 | Jesús Gómez Calero releases "Channel Time Delayer" for Windows | https://www.kvraudio.com/news/jesus-gomez-calero-releases-channel-time-delayer-for-windows-70839?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70839
 - news | KVR Audio effects news | 2026-12-25 | touski releases SauceBloom - Effect rack for loops and samples | https://www.kvraudio.com/news/touski-releases-saucebloom---effect-rack-for-loops-and-samples-70841?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70841
@@ -15,7 +16,17 @@
 - news | KVR new plugins & apps | 2026-12-25 | Its Hello Audio Taloria | https://www.kvraudio.com/product/taloria-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43073
 - news | KVR new plugins & apps | 2026-12-25 | Darwin's Cat Deep Groove Bass | https://www.kvraudio.com/product/deep-groove-bass-by-darwins-cat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43075
 - news | KVR new plugins & apps | 2026-12-26 | Gram Trance Gram Ultimate TRANCE Kick - 300 + Bonus 70 | https://www.kvraudio.com/product/gram-ultimate-trance-kick---300-and-bonus-70-by-gram-trance?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43076
+- news | KVR new plugins & apps | 2026-12-26 | Crema DSP Crema 9 Bar | https://www.kvraudio.com/product/crema-9-bar-by-crema-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43077
+- news | KVR new plugins & apps | 2026-12-26 | MeloneX AIFinish | https://www.kvraudio.com/product/aifinish-by-melonex?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43078
+- news | KVR new plugins & apps | 2026-12-26 | MeloneX PhoneProof | https://www.kvraudio.com/product/phoneproof-by-melonex?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43079
+- news | KVR new plugins & apps | 2026-12-26 | MeloneX UtaBlend | https://www.kvraudio.com/product/utablend-by-melonex?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43080
+- news | KVR new plugins & apps | 2026-12-26 | Nefes Logic nefeSYNTH | https://www.kvraudio.com/product/nefesynth-by-nefes-logic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43081
+- news | KVR new plugins & apps | 2026-12-26 | Rezgari Tech CP Studio 2027 | https://www.kvraudio.com/product/cp-studio-2027-by-rezgari-tech?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43082
+- news | KVR new plugins & apps | 2026-12-26 | Console Ref Mix Console Ref Mix | https://www.kvraudio.com/product/console-ref-mix-by-console-ref-mix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43083
+- news | KVR new plugins & apps | 2026-12-26 | Console Ref Mix Console Volume | https://www.kvraudio.com/product/console-volume-by-console-ref-mix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43084
+- news | KVR new plugins & apps | 2026-12-26 | Console Ref Mix Console Ref Mix iPhone app | https://www.kvraudio.com/product/console-ref-mix-iphone-app-by-console-ref-mix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43085
 - news | MusicRadar | 2026-12-25 | How Christine McVie and Lindsey Buckingham combined to create an '80s Fleetwood Mac classic | https://www.musicradar.com/artists/best-of-2026-he-slowed-the-tape-down-really-slowly-and-played-the-parts-slowly-when-it-came-up-to-the-right-speed-it-sounded-amazing-how-christine-mcvies-pop-songcraft-and-lindsey-buckinghams-production-genius-created-one-of-fleetwood-macs-biggest-80s-hits-clone
 - news | MusicRadar | 2026-12-25 | Billy Gibbons on ZZ Top’s blues roots, ’80s mega-hits and their unique “sense of weird” | https://www.musicradar.com/artists/best-of-2026-we-discovered-pretty-early-on-that-we-were-not-going-to-succeed-by-trying-to-emulate-the-likes-of-bob-dylan-there-are-some-very-strange-things-on-zz-top-records-billy-gibbons-on-zzs-blues-roots-80s-mega-hits-and-their-unique-sense-of-weird-clone
 - news | MusicRadar | 2026-12-25 | How Tom Petty created his most famous song – with a little help from Jeff Lynne | https://www.musicradar.com/artists/best-of-2026-jeff-said-thats-a-really-good-riff-but-theres-one-chord-too-many-so-i-cut-it-back-a-chord-and-then-just-to-amuse-jeff-honestly-i-sang-that-first-verse-how-tom-petty-created-his-most-famous-song-with-a-little-help-from-jeff-lynne-clone
 - news | MusicRadar | 2026-12-25 | The 18 best Christmas number 1s of all time | https://www.musicradar.com/artists/the-18-best-christmas-number-1s-of-all-time
+- news | Pitchfork album reviews | 2026-12-26 | Harmacy (30th Anniversary Expanded Edition) | https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/

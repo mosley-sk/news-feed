@@ -1,4 +1,4 @@
-# computing — 2026-12-26 (Tokyo) — 26 items
+# computing — 2026-12-26 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-25 | 手軽にホームシアターを楽しむ、Ankerのプロジェクター「Nebula」シリーズがAmazonでセール中 角度を調整可能なフリップ式スピーカー搭載「Nebula P1i」が4万4990円など | https://internet.watch.impress.co.jp/docs/shopping/2167515.html
@@ -6,7 +6,10 @@
 - news | MacRumors | 2026-12-25 | Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50 | https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/
 - news | MacRumors | 2026-12-25 | Unwrapped New AirPods? Try These 5 Tips First | https://www.macrumors.com/2026/12/25/new-airpods-5-tips/
 - news | MacRumors | 2026-12-25 | Got a New iPhone? How to Get Free Temporary iCloud Storage | https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/
+- news | MacRumors | 2026-12-26 | Don't Want That Apple Gift? You Have Until January 8 to Return It | https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/
 - news | PC Watch | 2026-12-25 | Escape from Tarkovにメモリ64GBは必要なのか？G TUNEの推奨モデルでその効果を確かめた [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2164909.html
+- news | PC Watch | 2026-12-26 | 【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch | https://pc.watch.impress.co.jp/docs/topic/readitnow/2168357.html
+- news | PC Watch | 2026-12-26 | 【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch | https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html
 - blog | The Eclectic Light Company | 2026-12-25 | Christmas Paintings: The Nativity | https://eclecticlight.co/2026/12/25/christmas-paintings-the-nativity/
 - news | Tom's Hardware | 2026-12-25 | Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator | https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free
 - news | Tom's Hardware | 2026-12-25 | AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted | https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added

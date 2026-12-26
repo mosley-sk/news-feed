@@ -1,10 +1,10 @@
 # Candidates — 2026-12-26 (Tokyo) — last 24h
-# 1461 eligible items, 1456 after mutes, 1230 distinct stories; top stories per section below.
+# 1227 eligible items, 1220 after mutes, 1051 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (137 stories)
+## world (150 stories)
 - 8.5 | news | 6 sources: BBC World; The Guardian World; NPR World; Al Jazeera +2 | 2026-12-25 | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message | https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message
   > Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine…
   also: https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
@@ -14,11 +14,14 @@
 - 5.0 | news | 1 sources: Al Jazeera | 2026-12-25 | China accuses US of ‘weaponising’ trade as Trump to sign chip export bill | https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
   > Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.
   also: https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss
+- 4.5 | news | 2 sources: Al Jazeera; The Guardian World | 2026-12-26 | Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor | https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
+  > At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm…
+  also: https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss
 - 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-26 | Russian missiles target Kyiv after Christmas truce ends | https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/
   > The ceasefire, which started late Wednesday, had seen a marked drop-off in large-scale attacks, though each side had accused the other of violations.
   also: https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-25 | Pope Leo prays for peace as world celebrates Christmas | https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas
-  > Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.
+  > Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss
 - 4.0 | news | 3 sources: BBC World; France 24; Al Jazeera | 2026-12-25 | At least 115 people killed in DR Congo after days of flooding in Kinshasa | https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa
   > Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain,…
@@ -34,15 +37,11 @@
   > A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-25 | Russian attacks kill two in Ukraine amid claims of Christmas truce violations | https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
   > Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two…
-- 3.0 | news | 1 sources: DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
-  > Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become…
 
-## japan (686 stories)
-- 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
-  > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
-- 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
-  > 社会受容範囲で外国人受け入れを 外国人受け入れの基本的な在り方を話し合う政府の有識者会議が25日、意見書を取りまとめた。「外国人が社...
-  also: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TWDhZT2xuTy13VGhFdk9lSzFTV0M2WFNOd3RhM3h3VWpLN01WbmlJbGRQdnA2aEZlN3k1TUxidzZaQ0VxMHVHZEtTNDlIbUE0VWdyTFlqMURMdDI0czJXcVRCUQ?oc=5
+## japan (443 stories)
+- 6.0 | news | 3 sources: Al Jazeera; The Japan Times; Japan Today | 2026-12-26 | North Korea's Kim opens ski resort as daughter hits slopes | https://japantoday.com/category/world/north-korea%27s-kim-opens-ski-resort-as-daughter-hits-slopes
+  > North Korean leader Kim Jong Un celebrated the opening of a new ski resort near the country's border with China, state media said Saturday, with his teenage daughter…
+  also: https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/
 - 5.5 | news | 2 sources: NHK ニュース 主要; 共同通信 | 2026-12-25 | 【更新】マイナポータル不正アクセス 約30万人分 情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261225de97443
   > 古川デジタル大臣は、オンライン上で行政手続きができる「マイナポータル」のシステムに不正なアクセスがあった影響で、およそ9000人分のマイナンバーを含む、およそ30万人分の個人情報が漏えいした可能性があ…
   also: https://news.jp/i/1509067263397036071
@@ -50,22 +49,22 @@
 - 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-25 | China urges US to 'cease threats of force' against Cuba as Trump weighs military action | https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action
   > China on Friday urged the US to cease all threats of force against Cuba and said it would "firmly support" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the "next couple of weeks" whether launching military operations in Cuba was necessary.
   also: https://japantoday.com/category/world/china-vows-to-retaliate-against-us-chip-export-controls
-- 4.0 | news | 3 sources: NHK ニュース 政治; NHK ニュース 主要; 共同通信 | 2026-12-25 | 【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大 | https://news.web.nhk/newsweb/na/nd-20261225de97287
-  > 政府は、25日の閣議で来年度、2027年度の予算案を決定しました。一般会計の総額を過去最大の151兆6587億円とする一方、税収を過去最高の99兆円余りと見込み、新たな国債発行額は39兆5120億円に…
-  also: https://news.web.nhk/newsweb/na/nd-20261225de97878 https://news.web.nhk/newsweb/na/nd-20261223de96196
 - 4.0 | news | 1 sources: NHK ニュース 政治 | 2026-12-25 | 外国人が日本語など学ぶプログラム創設へ有識者会議が報告書 | https://news.web.nhk/newsweb/na/nd-20261225de97576
   > 政府の有識者会議は、外国人が日本語や日本のルールを学ぶプログラムの創設に向けた報告書をまとめました。入国前からインターネットを活用してプログラムの一部の受講を求めるほか、永住などの許可の審査では、試験…
-- 4.0 | news | 3 sources: 共同通信; 時事通信 via Google News; NHK ニュース 国際 | 2026-12-24 | 「クリスマス停戦」おおむね順守 ロシアとウクライナの首脳 | https://news.web.nhk/newsweb/na/nd-20261225de97250
-  > クリスマスにあわせて始まったロシアとウクライナによる一時的な停戦、いわゆる「クリスマス停戦」について両国の首脳は、これまでのところ停戦合意はおおむね守られているとの認識を示しました。このまま停戦が維持…
-  also: https://news.jp/i/1509206930183046067 https://news.jp/i/1509305205068792173
 - 4.0 | news | 3 sources: 共同通信; NHK ニュース 国際; 時事通信 via Google News | 2026-12-25 | フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性” | https://news.web.nhk/newsweb/na/nd-20261226de97945
   > 北欧フィンランドのストゥブ大統領は今週、フィンランドの領空に侵入し軍が撃墜した飛行物体がロシアの巡航ミサイルだった可能性が非常に高いと明らかにし、これを受けてNATO＝北大西洋条約機構は警戒する姿勢を…
   also: https://news.jp/i/1509166702792736790 https://news.jp/i/1509159402963763455
-- 4.0 | news | 3 sources: 共同通信; NHK ニュース 科学・文化; NHK ニュース 経済 | 2026-12-25 | 国土交通省 メールシステムに不正アクセス 個人情報漏えいか | https://news.web.nhk/newsweb/na/nd-20261225de97520
-  > 国土交通省は、今月16日にメールシステムが不正アクセスを受け、個人情報が漏えいしたおそれがあると発表しました。 職員のメールの一部が第三者に閲覧された可能性があるということですが、漏えいした情報の内…
-  also: https://news.jp/i/1509153832998634192 https://news.web.nhk/newsweb/na/nd-20261224de97199
+- 4.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-25 | 2026年版「出入国在留管理」日本語版 - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE11dEZzYzY4U2hoUHZjRGxLTW8tTTJPTjlTYVFGY0xibzNiTmdxZFFHZ3BtekVnT0JzUms0VV96d3c2ZExVYTdCYlc1bHdxaTZMeVZYRDBjcGVPR244WDBWWnhiLVF4VXRY?oc=5
+  > 2026年版「出入国在留管理」日本語版 法務省
+- 4.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2026-12-25 | 2026 Immigration Control and Residency Management - 法務省 | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pbkt3dzh5aVNnOVcyckFweVpNWUJFOXdFZm5CZjl1QlFDcTA2aGJyU1dHeGJ1bm9XMEd5NlJocm1iWlhtV1ZlaFRNcjBjU3N6RXZWTWgzQzY1LU1kVE1tNkFuTkN5RUh6?oc=5
+  > 2026 Immigration Control and Residency Management 法務省
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-25 | Experts avoid opinion on controlling number of foreign residents | https://www.japantimes.co.jp/news/2026/12/26/japan/society/experts-number-foreign-residents/
+  > The experts noted the need to accept foreign residents in a way that prevents their number from rapidly increasing beyond what is socially acceptable.
+- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-25 | 【速報】デジタル庁は、マイナポータルへの不正アクセスで個人情報３０万人分が流出した可能性があると発表した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTWtRdWJYWHFZbl9pYS1ydEluUnJxT093dUtINTRKTXRSWF9PaVV1X2JfZTNFdkprRVJUdThnLVBvSU5IU1dPM0kwd1A1TlJFN1ZDUTJtOGQtX1gwUlc0NFh0WnZTUQ?oc=5
+  > 【速報】デジタル庁は、マイナポータルへの不正アクセスで個人情報３０万人分が流出した可能性があると発表した 時事ドットコム
+  also: https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzZ6NWR6U1FCSDlaZ1R1YVJFM0dhNmhoVk1peGpRdFRZRFFwRF9FdFZVWG1IMmJPV0V4TWpRbDc0UlBRSmg0cldwRW45MksxVzhWMTVyc2VVQVRzbExBTEc4eHdsMl9pNVpfWkVaMVVVUUVzMFpTdjZiTDJCaU1PTA?oc=5 https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYTVrMW92Mi0tYW1QMlVySXdvUlVGSGNDZTN2VTRnVkg1WmNTenBjSzdfTWEzVEJBdTVXZmVheDA4WEFjUXh6WlF6UDFfS1YxbnFkRlkxRC00aUZ5eTVWcmdUNU8?oc=5
 
-## markets (8 stories)
+## markets (10 stories)
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | AI is accelerating cyberattacks. The playbook looks familiar | https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
   > Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
 - 1.0 | news | 1 sources: WSJ Markets | 2026-12-25 | The Premium Card War Is Coming With a Steep Price Tag for American Express | https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main
@@ -74,14 +73,14 @@
   > Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.
 - 1.0 | news | 1 sources: WSJ Markets | 2026-12-25 | Opinion | The Benefit of High Credit-Card Interest | https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main
   > The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | Copper faces a $332 billion mining investment gap even as prices slide | https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html
-  > Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.
-- 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties | https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html
-  > The top Democrats in the US House of Representatives and the Senate spoke on Thursday to new Israeli Prime Minister Gadi Eisenkot.
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-26 | An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027 | https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html
+  > Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand
+- 1.0 | news | 1 sources: CNBC Top News | 2026-12-25 | Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes | https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html
+  > Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-25 | Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate | https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories
   > Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.
 
-## tech (105 stories)
+## tech (108 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
   > How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-25 | New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion) | https://www.techmeme.com/261225/p13#a261225p13
@@ -107,10 +106,10 @@
   > Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-25 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | https://twitter.com/_sholtodouglas/status/2136543791209455758
   > Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 238 # Comments:…
+- 3.0 | blog | 1 sources: Simon Willison | 2026-12-26 | Quoting Sholto Douglas, Anthropic | https://simonwillison.net/2026/Dec/26/sholto-douglas/
+  > 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing…
 - 1.0 | news | 1 sources: Ars Technica | 2026-12-25 | My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
   > This holiday season, give the gift of repairability.
-- 1.0 | news | 1 sources: The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
-  > I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the…
 
 ## science (12 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-25 | New mouse brain map offers a clearer picture of how mammalian brains are wired | https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html
@@ -151,23 +150,27 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-25 | How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents | https://arxiv.org/abs/2612.40874
   > Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept…
 
-## health (13 stories)
+## biology (1 stories)
+- 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-25 | Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae | https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1?rss=1
+  > Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of…
+
+## health (43 stories)
 - 4.0 | official | 1 sources: WHO news via Google News | 2026-12-23 | Update to COVID-19 vaccine composition - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDUtdmZ2M25XeGlrbU5OOGRvcC10dHZoVWRBY2hVY1ZRdzVQcXBLM0tkX1dnRlFSR1FxMUxjNl9Ha3FVUU9yZXlHZXpKZmIzbjltOTNaOHZ1M0JUdEg2akd0V3VxZ2ZUWllETnJoeFNrdUxzanJfaWF6MXdyRkNFZ1Zyckpzdw?oc=5
   > Update to COVID-19 vaccine composition World Health Organization (WHO)
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-25 | Inversion of the therapeutic ladder in Escherichia coli: falling extended-spectrum cephalosporin non-susceptibility with rising carbapenem non-susceptibility and difficult-to-treat resistance across 13 years at a Saudi tertiary hospital | https://www.medrxiv.org/content/10.64898/2026.12.23.26371380v1?rss=1
+  > Introduction Aggregate multidrug-resistance metrics summarize local resistance but weight every antimicrobial category equally and can move in the opposite direction to resistance among last-line agents. We examined whether the resistance burden in Escherichia coli shifted between antimicrobial classes over 13 years at a Saudi tertiary hospital. Methods We retrospectively analyzed 8,437…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-25 | The YOUNGER Study: Protocol for a Decentralized, Prospective Evaluation of Multimodal Biological Aging Responses | https://www.medrxiv.org/content/10.64898/2026.12.23.26371365v1?rss=1
+  > Background: Biomarkers of biological aging now span DNA methylation (DNAm) clocks, organ-system aging scores, plasma proteomic organ ages, clinical chemistry, cognitive performance, facial appearance, physical function, brain imaging and wearable-derived measures. Most were developed to distinguish individuals from one another or to predict disease and death. Whether they detect change within a…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-25 | 1H-MRS GABA in chronic insomnia and following cognitive behavioural therapy | https://www.medrxiv.org/content/10.64898/2026.12.23.26371262v1?rss=1
+  > Impaired inhibitory brain processes, via altered GABAergic neurotransmission, have been hypothesized to contribute to hyperarousal in chronic insomnia (CI), although findings are mixed. Cognitive behavioural therapy for insomnia (CBTi) is the first-line treatment for chronic insomnia, yet its effects on hyperarousal processes remain largely understudied. This secondary analysis of a randomised…
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | Brighter night lights in the neighborhood linked to faster brain aging | https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html
   > Our body's circadian rhythm is fine-tuned to the light and dark cycle of a 24-hour day. As the day moves from bright noon to soft dusk and then to a dark night, that rhythm prepares our body for a good night's sleep. The nights, however, are getting brighter than ever due to artificial outdoor light at night (ALAN) in urban neighborhoods.
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | Disrupted TDP-43 protein interactions trigger ALS-like changes in mice | https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html
-  > Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions of people worldwide. Some of these conditions, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), have been linked with abnormalities affecting a protein called TDP-43.
+  > Neurodegenerative conditions, disorders that cause the progressive deterioration and loss of nerve cells in the central nervous system (CNS), affect millions…
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-25 | CRISPR gene editing delivers years of relief from severe sickle cell crises | https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html
-  > Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin that causes red blood cells to deform into a sickle or crescent shape. These misshapen cells, which are often rigid, can block blood flow, causing recurrent, severe pain attacks, anemia and, in the long run, even progressive organ damage.
+  > Days spent in extreme pain become a part of life for many living with sickle cell disease. The genetic blood disorder involves an abnormal form of hemoglobin…
 - 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-25 | Scientists find a surprisingly effective way to reduce irregular heartbeats | https://www.sciencedaily.com/releases/2026/12/261219011215.htm
-  > Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a…
-- 2.0 | official | 1 sources: WHO news via Google News | 2026-12-24 | Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMizwFBVV95cUxPVkkyTFFZY3pYVEg5cWJwYVZNQ1VDY0FIXzM5T3pjWU1yTENOV1pJSWFIdU5BZ0ZVXy1GWlh5elZGZkxoNVpMbS11dnE4R0JiN2dzclppNFdvR3djM0RjWi1YT0VpaXgzNmQ5WmFfRjJ4WVNQbWcxMkhhSTJJMjJVUmw4clVxU3JHVXljUmFFRk52bklKdU1WZWRueHJpWER4RllfZXNRN2ZEN29wOVhGcVd5OE5QbllINnEwQXNkWS1QNjdDNFJXWHNwclM0Szg?oc=5
-  > Statement of the WHO Technical Advisory Group on Virus Evolution (TAG-VE) on MERS-Coronavirus World Health Organization (WHO)
-- 2.0 | official | 1 sources: WHO news via Google News | 2026-12-23 | IPC South Sudan food insecurity and malnutrition analysis - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMioAFBVV95cUxQQnhtelhSSzNnRXhyTWd2cnhXQkQxVXQxejg3MGZBU1NybFZIWFdFYnBQRnk2RmVaNkZQLVF0LUQ2N041RHZMUnZZbm0yN2RYek1ZbzhWNmUzMjhHSDROenpCUGhNQ0dQZ2FkZFdOVVczVUxNS2lkYWR5b0xHc3NSdzJ1czczZU8zMjB1VVJlb2VpWjQ4ajN1TjZCQ2R5TVVt?oc=5
-  > IPC South Sudan food insecurity and malnutrition analysis World Health Organization (WHO)
-- 1.0 | news | 1 sources: ScienceDaily top health | 2026-12-25 | Ozempic may become less effective every time you stop and restart it | https://www.sciencedaily.com/releases/2026/12/261218015849.htm
-  > A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a…
+  > Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who…
 
 ## energy (2 stories)
 - 3.0 | news | 1 sources: Electrek | 2026-12-24 | Give your parents BLUETTI backup power this Christmas – and yourself peace of mind | https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/
@@ -197,7 +200,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-25 | Creating Music as a Go Player: a Process Reward Model of Music Generation | https://arxiv.org/abs/2612.41009
   > Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function…
 
-## music (41 stories)
+## music (47 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-25 | Its Hello Audio Taloria | https://www.kvraudio.com/product/taloria-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43073
   > Taloria is a virtual percussion suite built from the traditional percussion ensemble of Lampung, Indonesia. Bringing together nine authentic instruments on a real-time animated 3D stage, Taloria is designed for film and game scoring, traditional and contemporary dance music, music education, and world-fusion productions. Anchored by Lampung's two most iconic melodic percussion instruments—Talo…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
@@ -212,9 +215,6 @@
   > touski has released SauceBloom , an effect rack built to turn loops and samples into new material. It is the fifth plugin in the Bloom series . The rack starts…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-25 | Jesús Gómez Calero releases "Channel Time Delayer" for Windows | https://www.kvraudio.com/news/jesus-gomez-calero-releases-channel-time-delayer-for-windows-70839?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70839
   > Jesús Gómez Calero has released Channel Time Delayer , a linear-phase multiband channel delay and stereo imaging VST3 plugin for Windows x64. Key features : 1…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-25 | The Usual Suspects Blue Giant: the Novation Supernova II emulator is now in public beta | https://synthanatomy.com/2026/12/the-usual-suspects-blue-giant-the-novation-supernova-ii-simulator.html
-  > The Usual Suspects Blue Giant: the long-awaited Novation Supernova II polyphonic Synthesizer emulator is now in public beta. Update 25/12/2026: Blue Giant is…
-  also: https://synthanatomy.com/2026/12/the-usual-suspects-goldfinger-waldorf-q-synthesizer-simulator-now-in-beta.html
 - 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-25 | Surge XT synthesizer updated with 551 patches and two new effects | https://bedroomproducersblog.com/2026/12/25/surge-xt-update-2026/
   > For me, Surge XT is definitely one of the top two or three free synths available right now. It’s right up there with Vital, and of course, it’s even better…
 - 4.0 | news | 1 sources: Bedroom Producers Blog | 2026-12-25 | Shrub, Xfer’s FREE alternative to Serum, is back as a VST3 plugin | https://bedroomproducersblog.com/2026/12/25/xfer-shrub-serum-free/
@@ -223,8 +223,10 @@
   > BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song…
 - 1.0 | news | 1 sources: MusicRadar | 2026-12-25 | The 18 best Christmas number 1s of all time | https://www.musicradar.com/artists/the-18-best-christmas-number-1s-of-all-time
   > Your votes have been cast and counted - now find out who's sitting on top of the tree...
+- 1.0 | news | 1 sources: MusicRadar | 2026-12-25 | How Tom Petty created his most famous song – with a little help from Jeff Lynne | https://www.musicradar.com/artists/best-of-2026-jeff-said-thats-a-really-good-riff-but-theres-one-chord-too-many-so-i-cut-it-back-a-chord-and-then-just-to-amuse-jeff-honestly-i-sang-that-first-verse-how-tom-petty-created-his-most-famous-song-with-a-little-help-from-jeff-lynne-clone
+  > “Jeff said, ‘That’s a really good riff but there’s one chord too many.’ So I cut it back a chord and then – just to amuse Jeff, honestly – I sang that first…
 
-## culture (50 stories)
+## culture (55 stories)
 - 4.5 | news | 2 sources: Mashable; Al Jazeera | 2026-12-25 | Inside the bizarre virtual wedding of 17 OpenAI agents | https://mashable.com/tech/openai-ai-agents-wedding-photos
   > OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.
   also: https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss
@@ -243,7 +245,7 @@
   > The all-new series premieres on HBO Max on Christmas Day, but if you don't already have a subscription, we found a hack to watch without paying
   also: https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/
 
-## film (30 stories)
+## film (34 stories)
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’ | https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/
   > Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote in a tribute on Instagram with a photo of him as a toddler perched on his dad’s shoulders. […]
   also: https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/

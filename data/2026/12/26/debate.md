@@ -1,9 +1,11 @@
-# debate — 2026-12-26 (Tokyo) — 26 items
+# debate — 2026-12-26 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - news | Jacobin | 2026-12-25 | Christmas Is a Rebuke to Capitalism | https://jacobin.com/2026/12/christmas-capitalism-meaning-family-friends
 - news | Jacobin | 2026-12-25 | Hallmark Invites Big Capital Home for the Holidays | https://jacobin.com/2026/12/film-hallmark-christmas-tech-capital
 - news | Mother Jones via Google News | 2025-05-16 | She Escaped Her Abuser. But Not Before He Buried Her in Debt. - Mother Jones | https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFZrUk1Ja2lJTWMzSnZRUFZIZk5iX1pMZ21DQXlXd1RyMXIwc3UyTFFpTkdadU15V3ZsdXRJT1BsZkRUSzBkOW9ka3ZZZW1RS0hJUTVBUnZ2Z0tGaEN4Vk5XUXdpWnVUdjY3RTV2aXhVeUx2NlNWUDFpQkkwbE5pTm85THEtclF1V3RFaHRGY1AzRjRRYWNCcUNTSVdCZFE?oc=5
+- news | Mother Jones via Google News | 2025-11-25 | It’s One of the Most Influential Social Psychology Studies Ever. Was It All a Lie? - Mother Jones | https://news.google.com/rss/articles/CBMimAFBVV95cUxPTVVYaHUyRkhDZmh3Rzd4a05pSmprLWp6TVBfUmxlM2RVelAxV3J1U0NIalNrRUpOaTFqV3RLbktxLVgxdW4tbWJtbmE2V3BkT25CNjFGalJRMU5JWHAzRkR4S0NtQVEyN1FWM3FfMkUyLVdCYlRoWGxqVjE0dTluU3VpbUNaRzFselByMzRqb0pjaG5zeTVxYg?oc=5
+- news | Mother Jones via Google News | 2026-09-02 | Take a video tour of the president’s pet construction projects in Washington, DC - Mother Jones | https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlRnSzdwQXUyWVNZSmpqbGlVOG5Zb1RJTklKbzVnVnBLMUNxNlprUThpcE5zU3JGa0s0Q0wtaHVHdy1acnBqVktFckNnS1NYVU9aMTItWTlidWdmM09EZEhHMjZYY3lxNUlzRTc4RkJxQ2d3dHZubkdiOWJuVTVyNnRwMjZtU3Q4aTQ0eHBiUmNFeVpWOGFB?oc=5
 - news | Mother Jones via Google News | 2026-12-25 | Hero: Ms. Rachel - Mother Jones | https://news.google.com/rss/articles/CBMibEFVX3lxTE5yNlVQZFlzSUdsLTRGa0RWT3NhRGVIOE5EdElfekFCTjE2MUpGQ0syMDZ1Y1VKQ0kzX2E5S0x6bXJIeC1tZGVURjItWVFNX0dLRUo2T3dvLUZDV3dqUVRRdGpwMk9tc1lwM1NZZw?oc=5
 - news | Mother Jones via Google News | 2026-12-25 | Hero of 2026: Olivia Rodrigo - Mother Jones | https://news.google.com/rss/articles/CBMifkFVX3lxTE84WE1SUTUwLW5HRl9BVVZtY2c4ZUhUVTJlTi1VdEJpYVJYSGVjMkpUQ0Z2NDZMMC1fNlVyN3R4Wm1kSWFVVzBobTR2WWRreXVIWmNTWS1YanF5SURfdnBxR3hUTjZ5WGt4RFQtY3hBQ1Z5Q1hRYVNmc0cySndKdw?oc=5
 - news | Mother Jones via Google News | 2026-12-25 | Monster of 2026: Spineless Celebs - Mother Jones | https://news.google.com/rss/articles/CBMipwFBVV95cUxOckItMVYyMXZGOWRERU9SQUxHNjJWREdMNzBidXNCbFRrWFlFZ24xaFNMRWw0eWNqZUtIV2lacWtaa0hnRXVDX2Fxd05MQXd2VzFlTU5uemgwN2I3OVlCcnhqTnpQUDJ5NXJLN2ZDdUctOFFaVlVjY1Nkc3BDa2NRdXBpTFAxSTk2OWlJaEtEOU1WYVpIbWVzdTRTbzdUYWVoakdxOVdMYw?oc=5
@@ -12,17 +14,26 @@
 - news | National Review via Google News | 2026-12-24 | Scrooge’s Vice Wasn’t Money, It Was the Love of Money - National Review | https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGJmMnlwWXNBMEdGYV9WRHB2cE5vblYwN1FIUTFod2ZwMmg5cUJwbFM3MjZRYXdGdk1fU3BvaEJPOU1vRWZQWEZlZVl6WUNYV2pKREJMdDlTc0swVVhRMC1PdUlDelZzUEduSzFud0o5RVVBUTUxdWhVUVQ3Z3ZGS0h2X2E1allNY09VcHZCRTZKSEo5?oc=5
 - news | National Review via Google News | 2026-12-25 | The True Meaning of Christmas and the Power of the Incarnation - National Review | https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ENllfeEJQakRkMlB2U3FYakJTUjJ0SDdoS012aE52aFhDdlV2WkFPclJXZlh6QnhhVHpxRXVCclRxVVBjTXR4blh5alJtTm5HY1ZraTVtOXYtSnZ3UGJ3?oc=5
 - news | National Review via Google News | 2026-12-25 | The Light Still Shines: Hope in the Christmas Story - National Review | https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVh3dk5yLUF2YWdQMWlUWVFxUFJuZTd6RE9CY0dBVzhhYlEyNm1pUUs2SlNFaFppQkxNSlZLQ09pUjNCY0pCRVdFTXVRT3V2Zk1SbFZTbFQ0U1N6SFZCRzVMYmk3em9uNnNUeWNra09xd2xRcDRtUDg5V3RzSXg4cFIyM2JlMDV4cm1GcjVLcWpTbVFCSE9XTG5mU2tmQjg?oc=5
+- news | National Review via Google News | 2026-12-25 | Review: ‘Possible Love’ Explores Politics of Class Envy - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxQRGJaTTc5YXRpcTZmcDJsbEFVTWFqR1piWjVrQU9SbVJIMDUxRnJIa1JGazBtbGxtVHd0ZnVUWk9Nbzg0MmlQY2c3a0xLOTNzSlhaMEFqdTNrT0dmRlJwTi1ISmpkTEFweTM4YzlFV3h6RVJENElNQVJ5NEdxTUxJRFJsT0NVdw?oc=5
+- news | Quillette | 2026-12-25 | The Glass Bead Game | https://quillette.com/2026/12/25/the-glass-bead-game-ai-mathematics/
 - news | Reason | 2026-12-25 | Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal | https://reason.com/volokh/2026/12/25/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-90/
 - news | Reason | 2026-12-25 | Brickbat: Snitch Line | https://reason.com/2026/12/25/brickbat-snitch-line/
 - news | Reason | 2026-12-25 | Review: A Psychiatrist Refutes the Common Notion That Addiction Is a Disease | https://reason.com/2026/12/25/not-a-disease/
 - news | Reason | 2026-12-25 | Review: The Virginia Retreat Where Herbert Hoover Worked Out His Disastrous Tariff Agenda | https://reason.com/2026/12/25/rapidan-camp/
 - news | Reason | 2026-12-25 | Ban on Chinese Cars Is Driven by Protectionism, Not National Security | https://reason.com/2026/12/25/ban-on-chinese-cars-is-driven-by-protectionism-not-national-security/
+- news | Spiked | 2026-12-26 | Not even Zohran Mamdani can pass the left’s purity tests | https://www.spiked-online.com/2026/12/26/not-even-zohran-mamdani-can-pass-the-lefts-purity-tests/
+- news | The Dispatch | 2026-12-26 | To Be a Mainer Is to Go Into the Woods | https://thedispatch.com/article/maine-woods-identity-north/
+- news | The Dispatch | 2026-12-26 | This Winter, Let ‘War and Peace’ Win You Over | https://thedispatch.com/article/war-and-peace-human-relationships/
+- news | The Dispatch | 2026-12-26 | ‘Artificial’ Doesn’t Get Sam Altman | https://thedispatch.com/article/artificial-review-sam-altman-openai-agi-elon-musk/
 - news | The Free Press | 2026-12-25 | Ross Douthat: Have Yourself a Very Human Christmas | https://www.thefp.com/p/ross-douthat-have-yourself-a-very
 - news | The Nation | 2026-12-25 | Jesus Was a Refugee | https://www.thenation.com/article/politics/jesus-was-a-refugee-2/
 - news | The Nation | 2026-12-25 | Lives We Lost, 2026 | https://www.thenation.com/article/politics/lives-we-lost-2026/
 - news | The New Republic | 2026-12-25 | How Pope Leo XIV Filled the Vacuum of Moral Authority | https://newrepublic.com/article/219341/pope-leo-xiv-citizen-year
 - news | The New Republic | 2026-12-25 | Middle-Earth is Everywhere | https://newrepublic.com/article/219070/tolkien-politics-middle-earth-everywhere
 - news | The New Republic | 2026-12-25 | Failed Media Mastermind of the Year: Bari Weiss | https://newrepublic.com/article/219045/bari-weiss-cbs-news-failed-media-mastermind
+- news | UnHerd | 2026-12-26 | The euthanasia of the West | https://unherd.com/2026/12/the-euthanasia-of-the-west/?edition=us
+- news | UnHerd | 2026-12-26 | Why are children angry? | https://unherd.com/2026/12/why-are-children-angry/?edition=us
+- news | UnHerd | 2026-12-26 | The old war films that expose Britain’s soul | https://unherd.com/2026/12/fifties-war-films-expose-britains-soul/?edition=us
 - news | Vox | 2026-12-25 | The Jewish roots of your favorite Christmas music | https://www.vox.com/podcasts/515553/christmas-music-jewish-composers-history
 - news | Vox | 2026-12-25 | A better, cheaper power grid is yours for the taking | https://www.vox.com/future-perfect/511719/community-solar-cheaper-electricity-neighbors
 - news | Vox | 2026-12-25 | The 12 Days of Christmas: The story behind the holiday’s most annoying carol | https://www.vox.com/21796404/12-days-of-christmas-explained

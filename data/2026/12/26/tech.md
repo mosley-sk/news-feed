@@ -1,4 +1,4 @@
-# tech — 2026-12-26 (Tokyo) — 39 items
+# tech — 2026-12-26 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-25 | Christmas Open Thread: What Is Your Family Using AI For? | https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
@@ -13,10 +13,13 @@
 - news | Hacker News (200+ points) | 2026-12-25 | Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | https://news.ycombinator.com/item?id=51050528
 - news | Hacker News (200+ points) | 2026-12-25 | Inference Cooperative | https://docs.inference.coop/
 - news | Hacker News (200+ points) | 2026-12-25 | Freenet 1.0 | https://freenet.org/about/news/freenet-1-0/
+- news | Hacker News (200+ points) | 2026-12-25 | Ask HN: What fiction books have you been reading in 2026? | https://news.ycombinator.com/item?id=51053147
 - news | Hacker News (200+ points) | 2026-12-25 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | https://twitter.com/_sholtodouglas/status/2136543791209455758
+- news | Hacker News (200+ points) | 2026-12-25 | End of an Era | https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
 - news | MIT Technology Review | 2026-12-25 | Tiny trackers are unlocking the lives of insects | https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
 - blog | Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - blog | Simon Willison | 2026-12-25 | Pelican brass band Christmas carols | https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+- blog | Simon Willison | 2026-12-26 | Quoting Sholto Douglas, Anthropic | https://simonwillison.net/2026/Dec/26/sholto-douglas/
 - news | TechCrunch | 2026-12-25 | 2026 was the year AI pace-quitting became a thing | https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
 - news | TechCrunch | 2026-12-25 | A look back at the European unicorns of 2026 | https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
 - news | Techmeme | 2026-12-25 | Pope Leo XIV warns of AI risks in his Christmas sermon, decrying "the tendency to subjugate human life to economic interests and the pursuit of power" (Joshua McElwee/Reuters) | https://www.techmeme.com/261225/p4#a261225p4
@@ -32,6 +35,11 @@
 - news | Techmeme | 2026-12-25 | A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703) | https://www.techmeme.com/261225/p14#a261225p14
 - news | Techmeme | 2026-12-26 | Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut) | https://www.techmeme.com/261225/p15#a261225p15
 - news | Techmeme | 2026-12-26 | Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal) | https://www.techmeme.com/261225/p16#a261225p16
+- news | Techmeme | 2026-12-26 | Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times) | https://www.techmeme.com/261226/p1#a261226p1
+- news | Techmeme | 2026-12-26 | Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg) | https://www.techmeme.com/261226/p2#a261226p2
+- news | Techmeme | 2026-12-26 | Filing: Meta spends "somewhere north of $100M in an annual run rate" for news content, including an October 2024 deal worth $11.2M/year for "real-time AI use" (Lara O'Reilly/Business Insider) | https://www.techmeme.com/261226/p3#a261226p3
+- news | Techmeme | 2026-12-26 | Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times) | https://www.techmeme.com/261226/p4#a261226p4
+- news | Techmeme | 2026-12-26 | A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal) | https://www.techmeme.com/261226/p5#a261226p5
 - news | The Verge | 2026-12-25 | Jensen Huang and the dark side of the founder myth | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
 - news | The Verge | 2026-12-25 | Volkswagen is the canary in China’s automotive coal mine | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
 - news | The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni

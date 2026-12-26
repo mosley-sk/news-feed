@@ -1,4 +1,4 @@
-# video — 2026-12-26 (Tokyo) — 26 items
+# video — 2026-12-26 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-25 | Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras | https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/
@@ -12,7 +12,12 @@
 - news | Digital Camera World | 2026-12-25 | This compact mirrorless camera won 7 awards in 2026! Take a look at this year's award-winning cameras, from full-frame to APS-C | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/this-compact-mirrorless-camera-won-7-awards-in-2026-take-a-look-at-this-years-award-winning-cameras-from-full-frame-to-aps-c
 - news | Digital Camera World | 2026-12-25 | 12 lenses of Christmas: Nikon starts the year on a fitness kick, launching a new slimmer, trimmer, lightweight standard zoom | https://www.digitalcameraworld.com/cameras/lenses/12-lenses-of-christmas-nikon-starts-the-year-on-a-fitness-kick-launching-a-new-slimmer-trimmer-lightweight-standard-zoom
 - news | Digital Camera World | 2026-12-25 | Pro photographer shares 5 tips for shooting better winter landscapes –and what you need to take with you | https://www.digitalcameraworld.com/photography/landscape-photography/pro-photographer-shares-5-tips-for-shooting-better-winter-landscapes-and-what-you-need-to-take-with-you
+- news | Digital Camera World | 2026-12-26 | "Do I use AI?" It's the question I get asked most often as a pro photographer – and the one most people get confused by | https://www.digitalcameraworld.com/tech/artificial-intelligence/do-i-use-ai-its-the-question-i-get-asked-most-often-as-a-pro-photographer-and-the-one-most-people-get-confused-by
+- news | Digital Camera World | 2026-12-26 | I used a multi-exposure, high-key approach to create my own unique photo of cherry blossom in northern Japan | https://www.digitalcameraworld.com/photography/travel-photography/i-used-a-multi-exposure-high-key-approach-to-create-my-own-unique-photo-of-cherry-blossom-in-northern-japan
+- news | Digital Camera World | 2026-12-26 | 2026 saw some absurd camera releases –has this crazy year been about photography vibes or viral fads? | https://www.digitalcameraworld.com/cameras/2026-saw-some-absurd-camera-releases-has-this-crazy-year-been-about-photography-vibes-or-viral-fads
 - news | Newsshooter | 2026-12-25 | Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX | https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/
+- news | Newsshooter | 2026-12-25 | Bright Tangerine Chakra Wheel Grip Handle | https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle/
+- news | Newsshooter | 2026-12-26 | LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor | https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/
 - news | No Film School | 2026-12-25 | Krotos Studio Adds More Sound Design Controls and Customizations With Latest Update | https://nofilmschool.com/krotos-studio-update-3-2-3
 - news | No Film School | 2026-12-25 | DYK? The Same Director Made 'Black Christmas' and 'A Christmas Story' | https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy
 - news | No Film School | 2026-12-25 | 100 Ideas for Movies About Santa Claus | https://nofilmschool.com/ideas-for-movies-about-santa
@@ -21,9 +26,15 @@
 - news | PRONEWS | 2026-12-25 | Avid、東京藝大とNetflixの中級編集ワークショップを支援 | https://jp.pronews.com/news/202612251737811867.html
 - news | PRONEWS | 2026-12-25 | YUWOOD、Sigma FP2専用「ウッドサイドグリップ」発売。前面のウッドグリップと背面のサムレストを一体化 | https://jp.pronews.com/news/202612252139811731.html
 - news | PRONEWS | 2026-12-25 | SupremeとKODAKがコラボ。ホワイトボディのSuper 8フィルムカメラを発売 | https://jp.pronews.com/news/202612260323811992.html
+- news | PRONEWS | 2026-12-26 | LG、39.7型5K2K曲面モニター「40U990C-W」発売 | https://jp.pronews.com/news/202612261103811630.html
+- news | PRONEWS | 2026-12-26 | パナソニックLUMIX「SHX1」で自主映画を撮る。大川祥吾監督に聞く [OnGoingReView] | https://jp.pronews.com/column/202612261119811000.html
 - news | PetaPixel | 2026-12-25 | Festive Film Friday: The Best Color Films to Fill Your Christmas Stocking | https://petapixel.com/2026/12/25/festive-film-friday-the-best-color-films-to-fill-your-christmas-stocking/
 - news | PetaPixel | 2026-12-25 | This 19th-Century Inventor Used Photography To Create a Precursor To 3D Printing | https://petapixel.com/2026/12/25/this-19th-century-inventor-used-photography-to-create-a-precursor-to-3d-printing/
 - news | PetaPixel | 2026-12-25 | Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras | https://petapixel.com/2026/12/25/leica-celebrates-christmas-by-showing-off-some-of-its-rarest-cameras/
 - news | ProVideo Coalition | 2026-12-25 | Review: Detail Pro app for iPad/iPhone for inboard dual-cam recordings, with built-in teleprompter | https://www.provideocoalition.com/review-detail-pro-app-for-ipad-iphone-for-inboard-dual-cam-recordings-with-built-in-teleprompter/
+- news | RedShark News | 2026-12-26 | DJI Osmo Nano 2 teaser: January 7 reveal | https://www.redsharknews.com/dji-osmo-nano-2-teaser-january-7-lofic
 - news | Y.M.Cinema | 2026-12-25 | Sony FX5 vs. ARRI ALEXA 35: One for Instagram, the Other for the Big Screen? | https://ymcinema.com/2026/12/25/sony-fx5-arri-alexa-35-viewing-platform/
 - news | デジカメ Watch | 2026-12-25 | 岡嶋和幸の「あとで買う」 2,066点目：消火機能を備えた自動車緊急脱出ツール - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168270.html
+- news | デジカメ Watch | 2026-12-26 | 吉村和敏の「フィルムカメラ撮影記」 風景と言葉を交わすカメラ――マミヤRZ67 Professional II - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/filmcamera/2166742.html
+- news | デジカメ Watch | 2026-12-26 | 交換レンズレビュー：Hasselblad XCD 1,7/65E 中判ならではの美しいボケと、目を見張る解像性能 | https://dc.watch.impress.co.jp/docs/review/lens_review_2/2167418.html
+- news | デジカメ Watch | 2026-12-26 | 私はこれを買いました！：可変絞りより驚いたのは標準カメラの写り iPhone 18 Pro Max（中原一雄） | https://dc.watch.impress.co.jp/docs/review/buy/2166200.html

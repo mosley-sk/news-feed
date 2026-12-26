@@ -1,4 +1,4 @@
-# world — 2026-12-26 (Tokyo) — 91 items
+# world — 2026-12-26 (Tokyo) — 125 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-25 | Israel finds its military most likely killed captive soldier in Gaza | https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss
@@ -42,6 +42,26 @@
 - news | Al Jazeera | 2026-12-26 | Iranians mark Christmas amid war and economic hardship | https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss
 - news | Al Jazeera | 2026-12-26 | Israeli military officer tells class to shoot four-year-old children | https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss
 - news | Al Jazeera | 2026-12-26 | Russian missile attack hits Kyiv after Christmas truce ends, says mayor | https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | US warship spotted off Cuban coast as fears of a strike grow | https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Families in DR Congo grieve over Christmas after deadly floods | https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Kyiv attacked by missiles as Christmas ceasefire ends | https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Fire engulfs commercial stores in the Philippines as fireworks explode | https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | 17 dead in Ecuador after El Nino-linked floods and landslides | https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | How Ron DeSantis is using Florida law to target Muslim civil rights groups | https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | MahamaCares: After US aid cuts, Ghana looks within | https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | New Zealand wildfire destroys 16 homes, forces hundreds to evacuate | https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Eisenkot to restore regular briefings for opposition head Netanyahu | https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse | https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | US warship spotted near Cuba as military tensions escalate | https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | North Korea’s leader attends opening of ski resort with daughter in tow | https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28 | https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Government versus Hezbollah: Can Lebanon’s political system change? | https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | 17 people killed in landslides and floods in Ecuador | https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | War and inflation define uncertain future prospects for Iranians | https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Manchester United vs Nottingham Forest: Premier League – teams, prediction | https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Humiliation is a pillar of Zionism | https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history | https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | What the Middle East needs in 2027 | https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss
 - news | BBC World | 2026-12-24 | DR Congo floods kill at least 115 in Kinshasa | https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | Why the world's seemingly unshakeable powers may be more fragile than they look | https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | The Nairobi roundabout home to 50 churches | https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss
@@ -50,8 +70,13 @@
 - news | BBC World | 2026-12-25 | Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing | https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | South African influencer Sbahle Mpisane, 33, found dead in Johannesburg | https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | US storms leave over 200,000 without power and travel disrupted on Christmas Day | https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-25 | Harry Potter fans and critics give their verdicts on new TV show | https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | Christmas truce between Russia and Ukraine ends with no reports of major strikes | https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Cockroaches, memes and cricket: What got India talking in 2026 | https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Rescuers search for survivors after deadly Ecuador landslides | https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Japan's defence minister admits communication failures in soldier's death | https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | At least 14 elderly killed in retirement home fire in southern Brazil | https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Al Jazeera network banned from operating in Pakistan | https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Iran: Victims without justice one year after protests | https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Bangladesh braces for possible return of ex-PM Sheikh Hasina | https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf
@@ -72,6 +97,8 @@
 - news | France 24 | 2026-12-25 | Peru's mudslide death toll rises to more than 70, with scores still missing | https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains
 - news | France 24 | 2026-12-25 | French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch | https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch
 - news | France 24 | 2026-12-25 | Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban | https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban
+- news | France 24 | 2026-12-26 | Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends | https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends
+- news | France 24 | 2026-12-26 | Boko Haram attack kills more than 50 Chadian soldiers | https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers
 - news | NPR World | 2026-12-25 | Trump says he will sign a bill curbing China's access to advanced U.S. computing chips | https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips
 - news | NPR World | 2026-12-25 | Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message | https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
 - news | New York Times World | 2026-12-25 | Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’ | https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html
@@ -79,6 +106,7 @@
 - news | New York Times World | 2026-12-25 | King Charles Warns of A.I. Dangers in Christmas Address | https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
 - news | New York Times World | 2026-12-25 | At Least 19 Killed During Christmas Day Stampede in Nigeria | https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
 - news | New York Times World | 2026-12-26 | Russia Hammers Kyiv Minutes After Cease-Fire Ends | https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
+- news | New York Times World | 2026-12-26 | Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen? | https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html
 - news | The Guardian World | 2026-12-25 | Queen Camilla to miss Christmas Day church service as she recovers from flu | https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu
 - news | The Guardian World | 2026-12-25 | Russian attacks kill two in Ukraine amid claims of Christmas truce violations | https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
 - news | The Guardian World | 2026-12-25 | ‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave | https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock
@@ -90,5 +118,11 @@
 - news | The Guardian World | 2026-12-25 | 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target | https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target
 - news | The Guardian World | 2026-12-25 | Nato to bolster defences after suspected Russian missile shot down over Finland | https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland
 - news | The Guardian World | 2026-12-26 | Iran designates Australian Navy as terrorist organisation in political retaliation | https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb
+- news | The Guardian World | 2026-12-26 | More wild weather on way for Australia’s south-east as Queensland braces for cyclone | https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone
+- news | The Guardian World | 2026-12-26 | Labour MPs fear ministers running out of time to ban trail hunting | https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting
+- news | The Guardian World | 2026-12-26 | Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor | https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
+- news | The Guardian World | 2026-12-26 | At least 14 die in retirement home fire in Brazil | https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil
+- news | The Guardian World | 2026-12-26 | Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed | https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed
+- news | The Guardian World | 2026-12-26 | Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence | https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military
 - official | UN News | 2026-12-25 | Yemen: Women forced into roadside births amid funding cuts | https://news.un.org/feed/view/en/story/2026/12/1169056
 - official | UN News | 2026-12-25 | Christmas in Gaza: Wishes of peace and justice for all | https://news.un.org/feed/view/en/story/2026/12/1169074

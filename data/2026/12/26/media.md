@@ -1,4 +1,4 @@
-# media — 2026-12-26 (Tokyo) — 25 items
+# media — 2026-12-26 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-25 | Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration | https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/
@@ -20,6 +20,9 @@
 - news | Deadline | 2026-12-25 | Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95 | https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/
 - news | Deadline | 2026-12-25 | Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’ | https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/
 - news | Deadline | 2026-12-25 | J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast | https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/
+- news | Deadline | 2026-12-25 | Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos” | https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/
+- news | Deadline | 2026-12-26 | Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight | https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/
+- news | Deadline | 2026-12-26 | Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint | https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/
 - news | TheWrap | 2026-12-25 | ‘Harry Potter’ Director Mark Mylod Talks ‘Darker’ Opening Scene, Expanding Gringotts Mystery and How Season 2 Is Going | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-mark-mylod-episode-1-2-interview/
 - news | TheWrap | 2026-12-25 | ‘Bridgerton’ Season 5 Gets Spring Premiere, Trailer Teases Francesca and Michaela’s Connection | https://www.thewrap.com/creative-content/tv-shows/bridgerton-season-5-premiere-date-netflix-teaser-trailer/
 - news | TheWrap | 2026-12-25 | The 10 Best Christmas Movies to Watch on Netflix This Year | https://www.thewrap.com/creative-content/what-to-watch/best-christmas-movies-on-netflix-2026/
