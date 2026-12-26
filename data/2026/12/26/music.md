@@ -1,4 +1,4 @@
-# music — 2026-12-26 (Tokyo) — 29 items
+# music — 2026-12-26 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/
@@ -25,6 +25,7 @@
 - news | KVR new plugins & apps | 2026-12-26 | Console Ref Mix Console Ref Mix | https://www.kvraudio.com/product/console-ref-mix-by-console-ref-mix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43083
 - news | KVR new plugins & apps | 2026-12-26 | Console Ref Mix Console Volume | https://www.kvraudio.com/product/console-volume-by-console-ref-mix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43084
 - news | KVR new plugins & apps | 2026-12-26 | Console Ref Mix Console Ref Mix iPhone app | https://www.kvraudio.com/product/console-ref-mix-iphone-app-by-console-ref-mix?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43085
+- news | KVR new plugins & apps | 2026-12-26 | Crema DSP Crema PRC-1 | https://www.kvraudio.com/product/crema-prc-1-by-crema-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43086
 - news | MusicRadar | 2026-12-25 | How Christine McVie and Lindsey Buckingham combined to create an '80s Fleetwood Mac classic | https://www.musicradar.com/artists/best-of-2026-he-slowed-the-tape-down-really-slowly-and-played-the-parts-slowly-when-it-came-up-to-the-right-speed-it-sounded-amazing-how-christine-mcvies-pop-songcraft-and-lindsey-buckinghams-production-genius-created-one-of-fleetwood-macs-biggest-80s-hits-clone
 - news | MusicRadar | 2026-12-25 | Billy Gibbons on ZZ Top’s blues roots, ’80s mega-hits and their unique “sense of weird” | https://www.musicradar.com/artists/best-of-2026-we-discovered-pretty-early-on-that-we-were-not-going-to-succeed-by-trying-to-emulate-the-likes-of-bob-dylan-there-are-some-very-strange-things-on-zz-top-records-billy-gibbons-on-zzs-blues-roots-80s-mega-hits-and-their-unique-sense-of-weird-clone
 - news | MusicRadar | 2026-12-25 | How Tom Petty created his most famous song – with a little help from Jeff Lynne | https://www.musicradar.com/artists/best-of-2026-jeff-said-thats-a-really-good-riff-but-theres-one-chord-too-many-so-i-cut-it-back-a-chord-and-then-just-to-amuse-jeff-honestly-i-sang-that-first-verse-how-tom-petty-created-his-most-famous-song-with-a-little-help-from-jeff-lynne-clone
