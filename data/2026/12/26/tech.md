@@ -1,4 +1,4 @@
-# tech — 2026-12-26 (Tokyo) — 35 items
+# tech — 2026-12-26 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-25 | Christmas Open Thread: What Is Your Family Using AI For? | https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/
@@ -13,10 +13,12 @@
 - news | Hacker News (200+ points) | 2026-12-25 | Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | https://news.ycombinator.com/item?id=51050528
 - news | Hacker News (200+ points) | 2026-12-25 | Inference Cooperative | https://docs.inference.coop/
 - news | Hacker News (200+ points) | 2026-12-25 | Freenet 1.0 | https://freenet.org/about/news/freenet-1-0/
+- news | Hacker News (200+ points) | 2026-12-25 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | https://twitter.com/_sholtodouglas/status/2136543791209455758
 - news | MIT Technology Review | 2026-12-25 | Tiny trackers are unlocking the lives of insects | https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
 - blog | Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 - blog | Simon Willison | 2026-12-25 | Pelican brass band Christmas carols | https://simonwillison.net/2026/Dec/25/pelican-brass-band/
 - news | TechCrunch | 2026-12-25 | 2026 was the year AI pace-quitting became a thing | https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+- news | TechCrunch | 2026-12-25 | A look back at the European unicorns of 2026 | https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
 - news | Techmeme | 2026-12-25 | Pope Leo XIV warns of AI risks in his Christmas sermon, decrying "the tendency to subjugate human life to economic interests and the pursuit of power" (Joshua McElwee/Reuters) | https://www.techmeme.com/261225/p4#a261225p4
 - news | Techmeme | 2026-12-25 | Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters) | https://www.techmeme.com/261225/p5#a261225p5
 - news | Techmeme | 2026-12-25 | AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc) | https://www.techmeme.com/261225/p6#a261225p6
@@ -28,6 +30,8 @@
 - news | Techmeme | 2026-12-25 | Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer) | https://www.techmeme.com/261225/p12#a261225p12
 - news | Techmeme | 2026-12-25 | New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion) | https://www.techmeme.com/261225/p13#a261225p13
 - news | Techmeme | 2026-12-25 | A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703) | https://www.techmeme.com/261225/p14#a261225p14
+- news | Techmeme | 2026-12-26 | Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates (Angelina Chapin/The Cut) | https://www.techmeme.com/261225/p15#a261225p15
+- news | Techmeme | 2026-12-26 | Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal) | https://www.techmeme.com/261225/p16#a261225p16
 - news | The Verge | 2026-12-25 | Jensen Huang and the dark side of the founder myth | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
 - news | The Verge | 2026-12-25 | Volkswagen is the canary in China’s automotive coal mine | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
 - news | The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni

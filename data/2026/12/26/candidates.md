@@ -1,10 +1,10 @@
 # Candidates — 2026-12-26 (Tokyo) — last 24h
-# 1411 eligible items, 1407 after mutes, 1191 distinct stories; top stories per section below.
+# 1461 eligible items, 1456 after mutes, 1230 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (128 stories)
+## world (137 stories)
 - 8.5 | news | 6 sources: BBC World; The Guardian World; NPR World; Al Jazeera +2 | 2026-12-25 | Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message | https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message
   > Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine…
   also: https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message
@@ -14,14 +14,20 @@
 - 5.0 | news | 1 sources: Al Jazeera | 2026-12-25 | China accuses US of ‘weaponising’ trade as Trump to sign chip export bill | https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss
   > Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.
   also: https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss
+- 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-26 | Russian missiles target Kyiv after Christmas truce ends | https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/
+  > The ceasefire, which started late Wednesday, had seen a marked drop-off in large-scale attacks, though each side had accused the other of violations.
+  also: https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-25 | Pope Leo prays for peace as world celebrates Christmas | https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas
   > Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukraine.
   also: https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss
 - 4.0 | news | 3 sources: BBC World; France 24; Al Jazeera | 2026-12-25 | At least 115 people killed in DR Congo after days of flooding in Kinshasa | https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa
-  > Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.
+  > Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain,…
   also: https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | ‘Somali refugees can seek other relief options against deportation,’ says U | https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss
   > US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.
+- 4.0 | news | 3 sources: France 24; Japan Today; Al Jazeera | 2026-12-25 | King Charles III says technology must not 'eclipse' humanity in annual Christmas message | https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message
+  > Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's "light" and the…
+  also: https://japantoday.com/category/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss
 - 4.0 | news | 1 sources: Al Jazeera | 2026-12-25 | Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration | https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss
   > US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.
 - 3.0 | news | 1 sources: BBC World | 2026-12-25 | Why are tensions high between the US and Cuba right now? | https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss
@@ -30,12 +36,8 @@
   > Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two…
 - 3.0 | news | 1 sources: DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
   > Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become…
-- 3.0 | news | 1 sources: France 24 | 2026-12-25 | Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace | https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace
-  > Finland's foreign ministry on Friday summoned Russia's ambassador over the "serious and exceptional" violation of the country's airspace earlier this week in…
-- 3.0 | news | 1 sources: BBC World | 2026-12-25 | Christmas truce between Russia and Ukraine ends with no reports of major strikes | https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
-  > The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
 
-## japan (658 stories)
+## japan (686 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-25 | Tokyo inflation exceeds 3%, keeping BOJ on track for hikes | https://www.japantimes.co.jp/business/2026/12/25/economy/tokyo-area-december-inflation/
   > The figures add to evidence of persistent inflationary pressures as the BOJ seeks to prevent underlying inflation from overshooting its target.
 - 5.5 | news | 2 sources: 共同通信; 時事通信 via Google News | 2026-12-25 | 社会受容範囲で外国人受け入れを 政府の有識者会議が意見書 | https://news.jp/i/1509009180089664041
@@ -79,7 +81,7 @@
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-25 | Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate | https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories
   > Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.
 
-## tech (101 stories)
+## tech (105 stories)
 - 6.0 | blog | 1 sources: Simon Willison | 2026-12-25 | How I build and release Datasette plugins (Datasette Advent Day 25) | https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
   > How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-25 | New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion) | https://www.techmeme.com/261225/p13#a261225p13
@@ -103,12 +105,12 @@
   > For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-25 | Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? | https://news.ycombinator.com/item?id=51050528
   > Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-25 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | https://twitter.com/_sholtodouglas/status/2136543791209455758
+  > Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 238 # Comments:…
 - 1.0 | news | 1 sources: Ars Technica | 2026-12-25 | My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/
   > This holiday season, give the gift of repairability.
 - 1.0 | news | 1 sources: The Verge | 2026-12-25 | I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
   > I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the…
-- 1.0 | news | 1 sources: The Verge | 2026-12-25 | Volkswagen is the canary in China’s automotive coal mine | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
-  > Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money…
 
 ## science (12 stories)
 - 3.0 | news | 1 sources: Phys.org | 2026-12-25 | New mouse brain map offers a clearer picture of how mammalian brains are wired | https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html
@@ -148,14 +150,6 @@
   > Nuclear fusion rates in cold bound matter - pycnonuclear stellar crystals, diatomic molecules and muonic ions - and thermonuclear reactivities in hot plasmas have long been formulated in separate variables, leaving sub-kiloelectronvolt reaction plateaus and unloading bursts in driven metal lattices without an agreed standard quantum-mechanical baseline. Here we show that equating the $s$-wave…
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-25 | How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents | https://arxiv.org/abs/2612.40874
   > Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept…
-
-## biology (3 stories)
-- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-23 | Median Nerve Microvascularity Across Wrist Positions: A Superb Microvascular Imaging Study | https://www.biorxiv.org/content/10.64898/2026.12.15.774278v1?rss=1
-  > Background: To quantify intraneural vascularity in healthy individuals using Superb Microvascular Imaging (SMI), implement a human-in-the-loop workflow, and characterize the vascular index (VI) across wrist positions and hand dominance. Methods: Twelve healthy adults underwent bilateral 24-MHz longitudinal SMI of the median nerve at nine wrist positions from 40 degrees of extension to 40 degrees…
-- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-23 | A High-Resolution Pulse-Echo Ultrasound Tomography System for Volumetric Breast Imaging | https://www.biorxiv.org/content/10.64898/2026.12.16.774287v1?rss=1
-  > Advances in graphics processing units (GPU) and ultrasound technology now provide the potential to implement advanced processing methods that improve image quality by estimating patient and regionally-specific parameters and integrating these parameters in beamformation. Such improvements are particularly important in breast imaging where alternatives to mammography and MRI are desirable. Here,…
-- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-23 | Producing an ethanol-acetate mixture in the syngas-fermenting first stage reduces the pH-control requirements in the yeast-producing second stage of a CO-to-Protein system | https://www.biorxiv.org/content/10.64898/2026.12.22.776063v1?rss=1
-  > C1 gases can be used as a carbon source for microbial protein production. Here, we integrated CO-based gas fermentation (Stage A) with microbial protein production using the yeast Saccharomyces cerevisiae (Stage B). Both ethanol and acetate are promising substrates for yeast, but a mixture of the two has not been explored extensively. We found that yeast utilized ethanol and acetate…
 
 ## health (13 stories)
 - 4.0 | official | 1 sources: WHO news via Google News | 2026-12-23 | Update to COVID-19 vaccine composition - World Health Organization (WHO) | https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDUtdmZ2M25XeGlrbU5OOGRvcC10dHZoVWRBY2hVY1ZRdzVQcXBLM0tkX1dnRlFSR1FxMUxjNl9Ha3FVUU9yZXlHZXpKZmIzbjltOTNaOHZ1M0JUdEg2akd0V3VxZ2ZUWllETnJoeFNrdUxzanJfaWF6MXdyRkNFZ1Zyckpzdw?oc=5
@@ -203,7 +197,7 @@
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-25 | Creating Music as a Go Player: a Process Reward Model of Music Generation | https://arxiv.org/abs/2612.41009
   > Evaluating and aligning music generation systems remains challenged by the gap between static, outcome-level labels and the intrinsically dynamic, process-dependent nature of musical quality. Existing post-training methods rely primarily on coarse global rewards, restricting fine-grained policy optimization and leaving models incapable of localized error correction. Inspired by value function…
 
-## music (40 stories)
+## music (41 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-25 | Its Hello Audio Taloria | https://www.kvraudio.com/product/taloria-by-its-hello-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43073
   > Taloria is a virtual percussion suite built from the traditional percussion ensemble of Lampung, Indonesia. Bringing together nine authentic instruments on a real-time animated 3D stage, Taloria is designed for film and game scoring, traditional and contemporary dance music, music education, and world-fusion productions. Anchored by Lampung's two most iconic melodic percussion instruments—Talo…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-25 | Free: add the sounds of Santa’s Music Box to your Ableton Live library | https://cdm.link/free-santa-music-box-ableton-live/

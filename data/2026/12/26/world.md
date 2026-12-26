@@ -1,4 +1,4 @@
-# world — 2026-12-26 (Tokyo) — 79 items
+# world — 2026-12-26 (Tokyo) — 91 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-25 | Israel finds its military most likely killed captive soldier in Gaza | https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss
@@ -33,6 +33,15 @@
 - news | Al Jazeera | 2026-12-25 | UK homeless remain on streets despite PM’s festive pledge | https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Analyst criticises closure of Al Jazeera in Pakistan | https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss
 - news | Al Jazeera | 2026-12-25 | Iran threatens US AI infrastructure if war resumes. What is at stake? | https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Brazil swelters on Christmas Day as Rio hits its highest heat alert | https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | AI Disaster Deadlines | https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss
+- news | Al Jazeera | 2026-12-25 | Pro-unification parties agree to form Northern Cyprus government | https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port | https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | King Charles warns of technology’s potential for harm in Christmas message | https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL | https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Iranians mark Christmas amid war and economic hardship | https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Israeli military officer tells class to shoot four-year-old children | https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Russian missile attack hits Kyiv after Christmas truce ends, says mayor | https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss
 - news | BBC World | 2026-12-24 | DR Congo floods kill at least 115 in Kinshasa | https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | Why the world's seemingly unshakeable powers may be more fragile than they look | https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | The Nairobi roundabout home to 50 churches | https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss
@@ -42,6 +51,7 @@
 - news | BBC World | 2026-12-25 | South African influencer Sbahle Mpisane, 33, found dead in Johannesburg | https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | US storms leave over 200,000 without power and travel disrupted on Christmas Day | https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-25 | Christmas truce between Russia and Ukraine ends with no reports of major strikes | https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Cockroaches, memes and cricket: What got India talking in 2026 | https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-25 | Georgia's surrogacy industry is booming, but at what cost? | https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Iran: Victims without justice one year after protests | https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-25 | Bangladesh braces for possible return of ex-PM Sheikh Hasina | https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf
@@ -68,6 +78,7 @@
 - news | New York Times World | 2026-12-25 | Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile | https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html
 - news | New York Times World | 2026-12-25 | King Charles Warns of A.I. Dangers in Christmas Address | https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html
 - news | New York Times World | 2026-12-25 | At Least 19 Killed During Christmas Day Stampede in Nigeria | https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html
+- news | New York Times World | 2026-12-26 | Russia Hammers Kyiv Minutes After Cease-Fire Ends | https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html
 - news | The Guardian World | 2026-12-25 | Queen Camilla to miss Christmas Day church service as she recovers from flu | https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu
 - news | The Guardian World | 2026-12-25 | Russian attacks kill two in Ukraine amid claims of Christmas truce violations | https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations
 - news | The Guardian World | 2026-12-25 | ‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave | https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock
@@ -78,5 +89,6 @@
 - news | The Guardian World | 2026-12-25 | Wham!’s Last Christmas becomes UK Christmas No 1 for third time | https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1
 - news | The Guardian World | 2026-12-25 | 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target | https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target
 - news | The Guardian World | 2026-12-25 | Nato to bolster defences after suspected Russian missile shot down over Finland | https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland
+- news | The Guardian World | 2026-12-26 | Iran designates Australian Navy as terrorist organisation in political retaliation | https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb
 - official | UN News | 2026-12-25 | Yemen: Women forced into roadside births amid funding cuts | https://news.un.org/feed/view/en/story/2026/12/1169056
 - official | UN News | 2026-12-25 | Christmas in Gaza: Wishes of peace and justice for all | https://news.un.org/feed/view/en/story/2026/12/1169074
