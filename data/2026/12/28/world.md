@@ -1,4 +1,4 @@
-# world — 2026-12-28 (Tokyo) — 15 items
+# world — 2026-12-28 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-27 | Stampede kills concertgoers at french rapper Tiakola’s Cameroon show | https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss
@@ -8,11 +8,45 @@
 - news | Al Jazeera | 2026-12-27 | Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon | https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | ‘US pressure on Cuba is causing enormous mental health crisis’ | https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | El Nino floods cause destruction across Paraguay, Brazil and Ecuador | https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Hezbollah holds funeral for commander killed in Israeli strike | https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Russian attacks kill at least 13 across Ukraine | https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Gaza’s displaced children share their wishes for 2027 | https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Anti-drone netting installed on Kharkiv’s outdoor ice rink | https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’ | https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Wartime budget leaves Iranian workers facing runaway inflation | https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Helicopter crash in Nepal kills all four on board | https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Ebola cases soar to 14,000 in DR Congo | https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’ | https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Rival protests erupt in Bangladesh over Hasina’s return plans | https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Manchester United beat Nottingham Forest 2-0 to move out of relegation zone | https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | CARICOM offers to mediate between Cuba and the US amid rising tensions | https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Sudan declares Ethiopia an aggressor state over alleged attacks | https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Can Iraq’s PM bring armed factions under government control? | https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss
 - news | BBC World | 2026-12-27 | Record Himalayan snow and rain raises threat of avalanches and landslides | https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | Historic Paris BHV department store closes after 170 years | https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession | https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | Astronauts complete six-hour spacewalk to fix faulty pump on ISS | https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | Polls close in Serbia's election for new president weeks after Vučić ousted | https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-27 | Serbia: Student List's Radomir Saicic set to win presidential election | https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-27 | France designates de Gaulle home a historic monument | https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument
 - news | France 24 | 2026-12-27 | Hasina faces arrest threat from Bangladeshi government | https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government
+- news | France 24 | 2026-12-27 | Inside the student movement reshaping Serbia | https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia
+- news | France 24 | 2026-12-27 | Serbia's student movement declares victory of candidate Radomir Saicic in presidential election | https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite
 - news | NPR World | 2026-12-27 | Israel kills Hezbollah military chief in major attack in Lebanon | https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon
+- news | NPR World | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
 - news | New York Times World | 2026-12-27 | Netanyahu-Led Unrest Poses Early Test for Israel’s New Government | https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
+- news | New York Times World | 2026-12-27 | At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon | https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
+- news | New York Times World | 2026-12-27 | Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone | https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
+- news | New York Times World | 2026-12-27 | Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia | https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
+- news | New York Times World | 2026-12-27 | A Quest to Undo Extinction | https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
 - news | The Guardian World | 2026-12-27 | Scene cut from Bollywood blockbuster after protests from Hindu nationalists | https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists
 - news | The Guardian World | 2026-12-27 | Vodafone says ‘limited information about some customers’ accessed in cyber-attack | https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack
 - news | The Guardian World | 2026-12-27 | ‘No basis’ to suggest majority in Northern Ireland wish to leave UK, says NIO | https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification
+- news | The Guardian World | 2026-12-27 | ‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall | https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall
+- news | The Guardian World | 2026-12-27 | Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London | https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london
+- news | The Guardian World | 2026-12-27 | At least 21 die in Cameroon stadium crush before show by French rapper Tiakola | https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon
+- news | The Guardian World | 2026-12-27 | Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah | https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah
+- news | The Guardian World | 2026-12-27 | Man charged with racially aggravated criminal damage over incidents at east London mosque | https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford
+- news | The Guardian World | 2026-12-27 | Caribbean countries offer to mediate talks between Cuba and the US | https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us
+- official | UN News | 2026-12-27 | Escalating violence forces thousands to flee in Sudan | https://news.un.org/feed/view/en/story/2026/12/1169076
+- official | UN News | 2026-12-27 | ‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan | https://news.un.org/feed/view/en/story/2026/12/1169072

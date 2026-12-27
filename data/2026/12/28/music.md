@@ -1,6 +1,15 @@
-# music — 2026-12-28 (Tokyo) — 3 items
+# music — 2026-12-28 (Tokyo) — 12 items
 # kind | source | published | title | link
 
+- news | Gearnews | 2026-12-27 | 2026 in Review: The Year Vibe-Coding Broke the Software Industry | https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/
+- news | KVR new plugins & apps | 2026-12-27 | Rue Blose i just f*cking love spectral delay... hope it loves me back... | https://www.kvraudio.com/product/i-just-f-cking-love-spectral-delay-hope-it-loves-me-back-by-rue-blose?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43457
 - news | KVR new plugins & apps | 2026-12-27 | Matari Audio KORRELATE | https://www.kvraudio.com/product/korrelate-by-matari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43458
+- news | KVR new plugins & apps | 2026-12-27 | ProsperAudio Magnifr | https://www.kvraudio.com/product/magnifr-by-prosperaudio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43459
+- news | KVR new plugins & apps | 2026-12-27 | BorealSound CAUSALITY | https://www.kvraudio.com/product/causality-by-borealsound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43460
+- news | KVR new plugins & apps | 2026-12-27 | Egowaves Bass Station II Manager | https://www.kvraudio.com/product/bass-station-ii-manager-by-egowaves?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43461
+- news | KVR new plugins & apps | 2026-12-27 | AeryFX WrenFX | https://www.kvraudio.com/product/wrenfx-by-aeryfx?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43462
+- news | KVR new plugins & apps | 2026-12-27 | THE DESTROYER The Crocker Super Pwm | https://www.kvraudio.com/product/the-crocker-super-pwm-by-the-destroyer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43464
+- news | KVR new plugins & apps | 2026-12-27 | THE DESTROYER The Destroyer's Pixel Preamp | https://www.kvraudio.com/product/the-destroyers-pixel-preamp-by-the-destroyer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43465
 - news | MusicRadar | 2026-12-27 | We speak to Bernard Butler and David McAlmont about writing one of the most uplifting songs of the 1990s | https://www.musicradar.com/artists/best-of-2026-people-have-it-played-at-their-wedding-and-im-like-why-we-speak-to-the-duo-behind-one-of-the-most-uplifting-songs-of-the-1990s-clone
 - news | MusicRadar | 2026-12-27 | Replicate the sonic magic of the Human League’s defining synth-pop anthem | https://www.musicradar.com/artists/best-of-2026-our-music-was-so-simple-wed-all-laugh-when-adrian-wright-moved-just-one-finger-on-the-synthesizer-and-it-sounded-great-replicate-the-sonic-magic-of-the-human-leagues-defining-synth-pop-anthem-clone
+- news | Synth Anatomy | 2026-12-27 | Morphoice Polymorph: a Formanta Polivoks emulation free for a limited time | https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html
