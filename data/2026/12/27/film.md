@@ -1,4 +1,4 @@
-# film — 2026-12-27 (Tokyo) — 16 items
+# film — 2026-12-27 (Tokyo) — 20 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-26 | ‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’ | https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/
@@ -7,6 +7,9 @@
 - news | The Hollywood Reporter | 2026-12-26 | ‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top | https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/
 - news | The Hollywood Reporter | 2026-12-26 | Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/
 - news | The Hollywood Reporter | 2026-12-26 | J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal” | https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/
+- news | The Hollywood Reporter | 2026-12-27 | ‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation | https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/
+- news | The Hollywood Reporter | 2026-12-27 | Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later | https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/
+- news | The Hollywood Reporter | 2026-12-27 | Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free | https://www.hollywoodreporter.com/tv/tv-news/watch-kennedy-center-honors-2026-ceremony-stream-online-free-1236781575/
 - news | Variety | 2026-12-26 | Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks | https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/
 - news | Variety | 2026-12-26 | Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day | https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/
 - news | Variety | 2026-12-26 | ‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb | https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/
@@ -17,3 +20,4 @@
 - news | Variety | 2026-12-26 | Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks | https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/
 - news | Variety | 2026-12-26 | Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines | https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/
 - news | Variety | 2026-12-26 | Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’ | https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/
+- news | Variety | 2026-12-27 | ‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’ | https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/

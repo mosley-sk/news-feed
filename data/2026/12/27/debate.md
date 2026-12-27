@@ -1,4 +1,4 @@
-# debate — 2026-12-27 (Tokyo) — 26 items
+# debate — 2026-12-27 (Tokyo) — 29 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-26 | What’s Causing America’s Murder Decline? | https://www.city-journal.org/article/bleeding-out-thomas-abt-american-way-of-killing-malcolm-gladwell
@@ -13,13 +13,16 @@
 - news | National Review via Google News | 2026-12-26 | George Washington’s Bold Crossing of the Delaware - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTE9vZWVUVFljTDdNUlhIcm5kY3c4NEV0TW1NMUY1VzVvd01ianB3SU56aTg5Z1N1cDdqM1RaSzNDWjNZWDR3ME9uVmdXNmlVcy1QaV81dHFySVJ1Skg4N0lRMmFrd0NlemNXUFRaZk00YkVmcEtHZWpZMXdpWnJudw?oc=5
 - news | National Review via Google News | 2026-12-26 | A Federal Judge’s Failure to Impose Life Sentence on Luigi Mangione - National Review | https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM2F2a0J0QzJqX2dHMFJHRURhaUJTVmdFNXBMbDFLVUJjUWw2UG5ZZDNFRzhSbkdQYk1PMFVOeTNzUUo1STVmS2REekRMdGhHekVJXzdnWHpOdVVOQ2paS25neF8ybmJ1UWp4X3pxQlg0SWk1WUIyV0dmc01zQ0FVck9Yd09xTXNMeEdqY0dkYVphRWl4TUZZWUg1c0NFNVJCU3NSUUs4Tkx1dw?oc=5
 - news | National Review via Google News | 2026-12-26 | Tolkien and Lewis Were Rebels with a Cause - National Review | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0FMV2c0UXJlTmRsM3VKQXhxUHVTbjI2d241akRYRjJ4ZVRfWXRIWlVwWFZSbHVENmJ2ejlNdmhDVVU3aEFtQU1ZZlFvaU5xN0o1ZkR5cXA5eHB5aGs2MGtGUm0yRE1FYXNEZGR3REhtWmVNd2lQelIzVk56TFpha0NGcmY4TlpQ?oc=5
+- news | Quillette | 2026-12-26 | Quillette’s Most Read—2026 | https://quillette.com/2026/12/26/quillettes-most-read-2026/
 - news | Reason | 2026-12-26 | Open Thread | https://reason.com/volokh/2026/12/26/open-thread-430/
 - news | Reason | 2026-12-26 | Archives: January 2027 | https://reason.com/2026/12/26/archives-january-2027/
 - news | Reason | 2026-12-26 | Today in Supreme Court History: December 26, 1907 | https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/
 - news | Reason | 2026-12-26 | The 1st Amendment Right To Record Police Had 1 of Its Most Significant Years Ever in 2026 | https://reason.com/2026/12/26/the-1st-amendment-right-to-record-police-had-1-of-its-most-significant-years-ever-in-2026/
 - news | Spiked | 2026-12-26 | The year the left’s lies about Israel finally fell apart | https://www.spiked-online.com/2026/12/26/the-year-the-lefts-lies-about-israel-finally-fell-apart/
 - news | Spiked | 2026-12-26 | There’s still time to get a signed Brendan O’Neill book | https://www.spiked-online.com/2026/12/26/theres-still-time-to-get-a-signed-brendan-oneill-book/
+- news | Spiked | 2026-12-27 | Why young people are so terrified of sex | https://www.spiked-online.com/2026/12/27/why-young-people-are-so-terrified-of-sex/
 - news | The Dispatch | 2026-12-26 | Of Actors and Movie Stars | Ruminant | https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/
+- news | The Dispatch | 2026-12-27 | John Milton’s Answer to Helen Andrews: Don’t Blame Women | https://thedispatch.com/article/milton-paradise-lost-helen-andrews-masculinity/
 - news | The Free Press | 2026-12-26 | Could Japan Have Survived 1945? With James M. Scott | https://www.thefp.com/p/could-japan-have-survived-1945-with
 - news | The Free Press | 2026-12-26 | They Became Symbols This Year | https://www.thefp.com/p/they-became-symbols-this-year
 - news | The Free Press | 2026-12-26 | The New ‘Harry Potter’ Show Is for the Readers | https://www.thefp.com/p/the-new-harry-potter-show-is-for-the-readers

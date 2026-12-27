@@ -1,4 +1,4 @@
-# world — 2026-12-27 (Tokyo) — 106 items
+# world — 2026-12-27 (Tokyo) — 136 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-26 | What’s happening along the Sudan-Ethiopia border? | https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss
@@ -43,6 +43,20 @@
 - news | Al Jazeera | 2026-12-27 | Iran war live: Israel claims killing Hezbollah official; Iraq on high alert | https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | Dominican Republic seizes Cuba-bound fuel shipment | https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | Arab bus driver attacked by group of yeshiva Jews | https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Clashes erupt at anti-government protests in Israel | https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Hezbollah suspends longest sit-in after Beirut airport halts flights | https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Could Sudan’s eastern front draw Ethiopia into a wider conflict? | https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut | https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Israeli strike targeting Hezbollah commander threatens “fragile” truce | https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Protesters tear down posters of Shah Rukh Khan’s latest film | https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Serbia heads to presidential polls in shadow of deadly factory blasts | https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Israel releases footage of deadly airstrike in southern Syria | https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | US ambassador says Cuba is the ‘most isolated’ it has ever been | https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Panic inside New Jersey shopping mall amid reports of active shooter | https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide | https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | One killed as two trains collide in northern Egypt | https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Trump has not lost his power to shape US politics | https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Why Sheikh Hasina wants to return to Bangladesh despite a death sentence | https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss
 - news | BBC World | 2026-12-25 | Bruce Willis' wife calls for US dementia registry | https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Love Is Blind South Africa fuels debate over paying bride prices | https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Finland accuses Russia of new airspace violation, days after shooting down suspected missile | https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss
@@ -56,6 +70,8 @@
 - news | BBC World | 2026-12-26 | Watch: Korean food is disappearing across the country - the BBC cooks some to find out why | https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured | https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes | https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | US ambassador says Cuba's regime is 'shaky' as military activity draws attention | https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | Nine people killed in crush at Cameroon stadium before Tiakola concert | https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-26 | Sudan: Rival armies clash near Ethiopian border, both claim victory | https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | DR Congo: Ebola outbreak death toll tops 7,000 | https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | Far right in power: How Europe's parties compare to AfD | https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf
@@ -77,10 +93,12 @@
 - news | France 24 | 2026-12-26 | Israeli strikes on Gaza kill at least 11, including child | https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
 - news | France 24 | 2026-12-26 | Hezbollah supporters keep up Beirut airport roads blockade in fresh protests | https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests
 - news | France 24 | 2026-12-26 | Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends | https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends
+- news | France 24 | 2026-12-27 | Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut | https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut
 - news | NPR World | 2026-12-26 | Boko Haram attack kills dozens of Chadian soldiers | https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers
 - news | NPR World | 2026-12-26 | UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list | https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list
 - news | NPR World | 2026-12-26 | Israeli fire kills at least 4 people in Gaza, and other Mideast news | https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news
 - news | NPR World | 2026-12-26 | A temporary Secretary-General to lead the U.N. at the start of 2027 | https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027
+- news | NPR World | 2026-12-27 | Israeli protest against new government turns violent as Eisenkot warns against incitement | https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement
 - news | New York Times World | 2026-12-26 | To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong | https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 - news | New York Times World | 2026-12-26 | Pakistan Shuts Down Al Jazeera’s Islamabad Bureau | https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
 - news | New York Times World | 2026-12-26 | Best of 2026, Canada Edition | https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
@@ -91,6 +109,9 @@
 - news | New York Times World | 2026-12-26 | Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate | https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html
 - news | New York Times World | 2026-12-26 | Two Killed in Houthi Attack on Saudi Capital, Authorities Say | https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html
 - news | New York Times World | 2026-12-26 | Israel Targets Senior Hezbollah Leader in Lebanon | https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html
+- news | New York Times World | 2026-12-27 | In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache | https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html
+- news | New York Times World | 2026-12-27 | Pope Leo Is Still Sometimes Just Bob Prevost | https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html
+- news | New York Times World | 2026-12-27 | Will Serbia’s New Government Take On Russia? | https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html
 - news | The Guardian World | 2026-12-26 | China hopes boosting childcare will address looming demographic crisis | https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline
 - news | The Guardian World | 2026-12-26 | Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run | https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio
 - news | The Guardian World | 2026-12-26 | Pass the brine! Pickle juice drinks prove popular this Christmas | https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas
@@ -106,4 +127,13 @@
 - news | The Guardian World | 2026-12-26 | Flood warnings announced after one of UK’s warmest Christmas Days on record | https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record
 - news | The Guardian World | 2026-12-26 | Israel hits ‘military target’ near Beirut in worst breach of June ceasefire | https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire
 - news | The Guardian World | 2026-12-26 | Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack | https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack
+- news | The Guardian World | 2026-12-27 | Large protest against new government in Israel erupts into ‘severe violence’ | https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent
+- news | The Guardian World | 2026-12-27 | ‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop | https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop
+- news | The Guardian World | 2026-12-27 | Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost | https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost
+- news | The Guardian World | 2026-12-27 | Deadlock, denial and disowning war: how international law was undermined in 2026 | https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026
+- news | The Guardian World | 2026-12-27 | First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger | https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger
+- news | The Guardian World | 2026-12-27 | UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’ | https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa
+- news | The Guardian World | 2026-12-27 | The ‘problem-solving court’ that looks for ways to keep women out of prison | https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice
+- news | The Guardian World | 2026-12-27 | Pig farrowing crates to be phased out in EU after outcry over animals in cages | https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages
+- news | The Guardian World | 2026-12-27 | Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns, prosecutor warns | https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor
 - official | UN News | 2026-12-26 | ‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub | https://news.un.org/feed/view/en/story/2026/12/1169068

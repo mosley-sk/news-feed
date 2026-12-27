@@ -1,11 +1,13 @@
-# tech — 2026-12-27 (Tokyo) — 33 items
+# tech — 2026-12-27 (Tokyo) — 43 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-26 | Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe | https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/
 - news | Hacker News (200+ points) | 2026-12-25 | A proposal for a new KDE design system | https://thelibre.news/a-proposal-for-a-new-kde-styling-system/
 - news | Hacker News (200+ points) | 2026-12-25 | Challenging projects every programmer should try (2019) | https://austinhenley.com/blog/challengingprojects.html
 - news | Hacker News (200+ points) | 2026-12-25 | Astronauts conduct Christmas Eve spacewalk to repair ISS | https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/
+- news | Hacker News (200+ points) | 2026-12-25 | Roughly Here: Finds where you are from network delay alone | https://roughlyhere.com/
 - news | Hacker News (200+ points) | 2026-12-26 | Pill designed to remove radioactive metals well tolerated in first human trial | https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
+- news | Hacker News (200+ points) | 2026-12-26 | Pebble mosaic found at the school where Aristotle taught Alexander the Great | https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/
 - news | Hacker News (200+ points) | 2026-12-26 | Show HN: Touch screens for Home Assistant – esphome / lvgl | https://github.com/MaxGramser/homeassistant_espscreen
 - news | Hacker News (200+ points) | 2026-12-26 | Lost our home in Georgia to eminent domain for a data center | https://twitter.com/Ansleysgarden/status/2135831753877016946
 - news | Hacker News (200+ points) | 2026-12-26 | Simpler, Faster, Alternative to Nix | https://namios.dev/#
@@ -13,6 +15,7 @@
 - news | Hacker News (200+ points) | 2026-12-26 | Everyone is building something and no one is using anything | https://news.ycombinator.com/item?id=51061881
 - news | Hacker News (200+ points) | 2026-12-26 | If using Opus 5.6, check your projects and skills with a different provider | https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
 - news | Hacker News (200+ points) | 2026-12-26 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap
+- news | Hacker News (200+ points) | 2026-12-26 | Filling arbitrary shapes with non-overlapping procedural floral patterns | https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
 - blog | Simon Willison | 2026-12-25 | datasette-sparklines 0.1 | https://simonwillison.net/2026/Dec/25/datasette-sparklines/
 - news | TechCrunch | 2026-12-26 | The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-26 | The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
@@ -23,6 +26,13 @@
 - news | Techmeme | 2026-12-26 | Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian) | https://www.techmeme.com/261226/p7#a261226p7
 - news | Techmeme | 2026-12-26 | Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times) | https://www.techmeme.com/261226/p8#a261226p8
 - news | Techmeme | 2026-12-26 | AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...) | https://www.techmeme.com/261226/p9#a261226p9
+- news | Techmeme | 2026-12-27 | A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times) | https://www.techmeme.com/261226/p10#a261226p10
+- news | Techmeme | 2026-12-27 | SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg) | https://www.techmeme.com/261227/p1#a261227p1
+- news | Techmeme | 2026-12-27 | Kawasaki Heavy Industries' CEO calls humanoids "almost meaningless" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times) | https://www.techmeme.com/261227/p2#a261227p2
+- news | Techmeme | 2026-12-27 | Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg) | https://www.techmeme.com/261227/p3#a261227p3
+- news | Techmeme | 2026-12-27 | USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (Mike Masnick/Techdirt) | https://www.techmeme.com/261227/p4#a261227p4
+- news | Techmeme | 2026-12-27 | Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg) | https://www.techmeme.com/261227/p5#a261227p5
+- news | Techmeme | 2026-12-27 | A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times) | https://www.techmeme.com/261227/p6#a261227p6
 - news | The Verge | 2026-12-26 | Europe finally builds world-class EVs — but will Americans pay the price? | https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
 - news | The Verge | 2026-12-26 | One company says Congress just gave it a green light for deep-sea mining | https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
 - news | Wired | 2026-12-26 | AT&T vs. T-Mobile: Unlimited Plans Compared | https://www.wired.com/story/att-vs-tmobile/

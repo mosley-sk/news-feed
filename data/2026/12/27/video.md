@@ -1,4 +1,4 @@
-# video — 2026-12-27 (Tokyo) — 24 items
+# video — 2026-12-27 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-26 | FCC Bans Import and Sale of XTRA Cameras and WaveGo Drones | https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/
@@ -14,6 +14,17 @@
 - news | Digital Camera World | 2026-12-26 | My camera died after a shoot in heavy rain – here's how I brought it back from the dead! | https://www.digitalcameraworld.com/cameras/my-camera-died-after-a-shoot-in-heavy-rain-heres-how-i-brought-it-back-from-the-dead
 - news | Digital Camera World | 2026-12-26 | From a crane with the supermoon to a turtle photographed with a compact camera, these top 5 wildlife photos of the week are scroll-stopping good | https://www.digitalcameraworld.com/photography/nature-and-wildlife-photography/from-a-crane-with-the-full-moon-to-a-turtle-photographed-with-a-compact-camera-these-top-5-wildlife-photos-of-the-week-are-scroll-stopping-good
 - news | Digital Camera World | 2026-12-26 | 9 award-winning compact cameras of 2026 – and why this 102MP model takes the #1 spot | https://www.digitalcameraworld.com/cameras/compact-cameras/9-award-winning-compact-cameras-of-2026-and-why-this-102mp-model-takes-the-1-spot
+- news | Digital Camera World | 2026-12-27 | Why does this award-winning minimalist snowscape photo look so good? Atmosphere –not awe | https://www.digitalcameraworld.com/photography/landscape-photography/why-does-this-award-winning-minimalist-snowscape-photo-look-so-good-atmosphere-not-awe
+- news | Digital Camera World | 2026-12-27 | Sometimes in photography, "technical failure becomes an unexpected creative doorway" | https://www.digitalcameraworld.com/photography/travel-photography/sometimes-in-photography-technical-failure-becomes-an-unexpected-creative-doorway
+- news | Digital Camera World | 2026-12-27 | Fujifilm's biggest photographic successes of 2026 were… mostly from Instax | https://www.digitalcameraworld.com/cameras/fujifilms-biggest-photographic-successes-of-2026-were-mostly-from-instax
+- news | Newsshooter | 2026-12-26 | 3D Film Parts 13-inch iPad holder with a built-in can holder | https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder/
+- news | Newsshooter | 2026-12-26 | Bright Tangerine Cheese Cube | https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube/
+- news | Newsshooter | 2026-12-27 | SmallRig RM 06B Macro Photography LED Light (2-Light Kit) | https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit/
+- news | Newsshooter | 2026-12-27 | Azden SGM-PX Compact Cardioid Shotgun Microphone | https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/
+- news | Newsshooter | 2026-12-27 | Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card | https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/
+- news | Newsshooter | 2026-12-27 | Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor | https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/
+- news | PRONEWS | 2026-12-27 | ローランド、Google Playとコラボした「BRIDGE CAST」限定モデルを提供開始 BEAMS DESIGNが監修 | https://jp.pronews.com/news/202612271040811554.html
+- news | PRONEWS | 2026-12-27 | TASCAM、放送向けミキサー「Sonicview Rack」とN-1マトリクスアプリ「Sonicview Matrix App」を発売 | https://jp.pronews.com/news/202612271212811587.html
 - news | PetaPixel | 2026-12-26 | How a 19th-Century Farmer Photographed the First-Ever Snowflake | https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/
 - news | PetaPixel | 2026-12-26 | Photography Deals Are the Gift That Keeps Giving | https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving/
 - news | PetaPixel | 2026-12-26 | Photographer Captures the Tensions and Contradictions of Human Relationships | https://petapixel.com/2026/12/26/photographer-captures-the-tensions-and-contradictions-of-human-relationships/
@@ -22,6 +33,11 @@
 - news | ProVideo Coalition | 2026-12-26 | ASUS Announces ROG OLED Monitors for CES 2027 With Refresh Modes Up to 750Hz | https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027/
 - news | ProVideo Coalition | 2026-12-26 | Adobe Camera Raw 19.1 Adds Analog Film Negative Conversion and Lighting Masks | https://www.provideocoalition.com/adobe-camera-raw-19-1-update/
 - news | ProVideo Coalition | 2026-12-26 | AI is changing Adobe’s Creative Cloud | https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/
+- news | RedShark News | 2026-12-27 | ASUS ROG OLED monitors for CES 2027: specs | https://www.redsharknews.com/asus-rog-oled-monitors-ces-2027
+- news | VIDEO SALON via Google News | 2026-05-19 | 映画『木挽町のあだ討ち』で紐解く特殊メイク最前線 - VIDEO SALON | https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EdXVBWXQ1ajlSV0F0S1dwXzRVWjZFRWZ5bU9ObTVzbUx5aktvOWhVX2I5d1Ftb3paV21KSzJLTmJ0MTFQc05FTTRuMTAwZw?oc=5
 - news | VIDEO SALON via Google News | 2026-12-07 | 【CREATORS EDGE2026セミナーレポート】現地と配信、ふたつの世界をどうつなぐか？ REZ&ディレクター カゾエノブアキが語る「xRライブの作り方」 - VIDEO SALON | https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZT3c5dHB2bFpNbHBxZmE3QkZ4UFFWem8tYVM2aW56UUpGQWZta3lvZm9fMDhRc2lPVVlfNnMyeTF5YWN5WU1Hb0hoSnppRHJnOGNKY2h6bENka0Z1TW8wMA?oc=5
 - news | Y.M.Cinema | 2026-12-26 | ARRI Clears Inventory Ahead of New Products in 2027 | https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027/
 - news | デジカメ Watch | 2026-12-26 | 岡嶋和幸の「あとで買う」 2,067点目：小さく折りたためて携行しやすいレインカバー - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168361.html
+- news | デジカメ Watch | 2026-12-27 | 私はこれを買いました！：まるで紙に描く感覚のタブレット MovinkPad 11（飯田ともき） | https://dc.watch.impress.co.jp/docs/review/buy/2168128.html
+- news | デジカメ Watch | 2026-12-27 | 交換レンズレビュー：高いビルドクオリティと安定した画質・AF性能 Sigma FP2に似合う小型レンズその1——Sigma 45mm F2.8 DG DN｜Contemporary | https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168365.html
+- news | デジカメ Watch | 2026-12-27 | 私はこれを買いました！：ピットでのポートレート撮影に新しい距離感をくれた1本 RF135mm F1.8 L IS USM（小林稔） | https://dc.watch.impress.co.jp/docs/review/buy/2167908.html

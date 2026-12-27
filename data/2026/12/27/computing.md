@@ -1,9 +1,10 @@
-# computing — 2026-12-27 (Tokyo) — 27 items
+# computing — 2026-12-27 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-26 | How to Collect Christmas Photos From iPhone and Android Users | https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users/
 - news | MacRumors | 2026-12-26 | Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More | https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/
 - news | MacRumors | 2026-12-26 | Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low | https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/
+- news | PC Watch | 2026-12-27 | 年始の買い物、1月3日9時まで待つ？Amazon 初売りは福袋やPCの特集も | https://pc.watch.impress.co.jp/docs/news/2168389.html
 - blog | The Eclectic Light Company | 2026-12-26 | PDF metadata and preservation | https://eclecticlight.co/2026/12/26/pdf-metadata-and-preservation/
 - blog | The Eclectic Light Company | 2026-12-26 | Saturday Mac riddles 392 | https://eclecticlight.co/2026/12/26/saturday-mac-riddles-392/
 - blog | The Eclectic Light Company | 2026-12-26 | Christmas Paintings: Adorations | https://eclecticlight.co/2026/12/26/christmas-paintings-adorations/

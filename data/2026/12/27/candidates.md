@@ -1,10 +1,10 @@
 # Candidates — 2026-12-27 (Tokyo) — last 24h
-# 785 eligible items, 777 after mutes, 599 distinct stories; top stories per section below.
+# 886 eligible items, 877 after mutes, 675 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (137 stories)
+## world (155 stories)
 - 9.5 | news | 4 sources: Al Jazeera; DW World; France 24; Medical Xpress | 2026-12-26 | Ebola death toll tops 7,000 in record outbreak, government data shows | https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows
   > Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment.
   also: https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf
@@ -16,15 +16,18 @@
   also: https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss
 - 6.0 | news | 1 sources: The Guardian World | 2026-12-26 | Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run | https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio
   > Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump…
-- 6.0 | news | 3 sources: France 24; Al Jazeera; The Guardian World | 2026-12-26 | Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor | https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
-  > At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters. The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm…
-  also: https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss
+- 6.0 | news | 3 sources: Japan Today; Al Jazeera; NPR World | 2026-12-26 | Russia hits Kyiv with missiles one hour after Christmas truce ends | https://japantoday.com/category/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13
+  > Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said. Meanwhile, Finland said a Russian…
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends
 - 4.5 | news | 2 sources: Al Jazeera; France 24 | 2026-12-26 | Israeli strikes on Gaza kill at least 11, including child | https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
   > Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi…
   also: https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-26 | US warship spotted off Cuban coast | https://www.france24.com/en/us-warship-spotted-off-cuban-coast
   > A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel,…
   also: https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss
+- 4.5 | news | 2 sources: France 24; The Guardian World | 2026-12-26 | Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor | https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia
+  > At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The…
+  also: https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends
 - 3.0 | news | 1 sources: BBC World | 2026-12-26 | Finland accuses Russia of new airspace violation, days after shooting down suspected missile | https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss
   > Finland's defence minister said it took the "suspected territorial violation" seriously and an investigation has been launched.
 - 3.0 | news | 1 sources: BBC World | 2026-12-25 | Bruce Willis' wife calls for US dementia registry | https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss
@@ -33,40 +36,34 @@
   > Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.
 - 3.0 | news | 1 sources: DW World | 2026-12-26 | Russians snap up new homes built on Ukraine 'graveyard' | https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf
   > Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these…
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-26 | Missile debris kills two women in Riyadh as Yemen fighting intensifies | https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss
-  > First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
 
-## japan (233 stories)
-- 7.5 | news | 4 sources: Japan Today; The Japan Times; Al Jazeera; NPR World | 2026-12-26 | Russia hits Kyiv with missiles one hour after Christmas truce ends | https://japantoday.com/category/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13
-  > Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said. Meanwhile, Finland said a Russian…
-  also: https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/ https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss
-- 4.5 | news | 2 sources: The Japan Times; France 24 | 2026-12-26 | Suspected Russian plane near Porvoo | https://www.france24.com/en/suspected-russian-plane-near-porvoo
-  > Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo. The incident came hours after President Alexander Stubb said an object shot down over central Finland on Wednesday was believed to be a Russian missile carrying explosives.
-  also: https://www.japantimes.co.jp/news/2026/12/26/world/finland-russian-plane-violation/
+## japan (260 stories)
+- 4.0 | news | 3 sources: 時事通信 via Google News; NHK ニュース 主要; 共同通信 | 2026-12-27 | 有馬記念 クロワデュノールが優勝 競馬 | https://news.web.nhk/newsweb/na/nd-20261227de98558
+  > 年末恒例の競馬のG1レース「有馬記念」が行われ、1番人気のクロワデュノールが優勝しました。
+  also: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YZmdSRExHWGtKZktPdmhjX0FWRWtTbnJpV3dHTW80UVYtM1owQ2RTMjRtVzJXdWpMOUhBdFN2dTJWLTlpTkhVc2I2amFWejB4UmlkaWxDbVpPZFAwMUJTSlVwMA?oc=5 https://news.jp/i/1509813700943773853
 - 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-26 | 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iZG1NdnhuWmh6bVh2UWMwQ2FKc3NCa1F2Slg1dy1FZm5UbmFzRE1ERmlTLWNzOEp2aklxanplWnRqdW9rSmMxMW42NFhsRXlvWk1uYnRfbGJES185RXlqbHFkbw?oc=5
   > 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） 時事ドットコム
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-25 | Experts avoid opinion on controlling number of foreign residents | https://www.japantimes.co.jp/news/2026/12/26/japan/society/experts-number-foreign-residents/
-  > The experts noted the need to accept foreign residents in a way that prevents their number from rapidly increasing beyond what is socially acceptable.
-- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-25 | マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分 - 時事ドットコム | https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzZ6NWR6U1FCSDlaZ1R1YVJFM0dhNmhoVk1peGpRdFRZRFFwRF9FdFZVWG1IMmJPV0V4TWpRbDc0UlBRSmg0cldwRW45MksxVzhWMTVyc2VVQVRzbExBTEc4eHdsMl9pNVpfWkVaMVVVUUVzMFpTdjZiTDJCaU1PTA?oc=5
-  > マイナポータル、３０万人分の情報流出か 不正アクセス、マイナンバー９０００人分 時事ドットコム
+  also: https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0RqUGhUXzdpOTlBYW51ZU5OZXNLZUt0ZEVrcTlLTkVFdmtIS2hSaW94X0xjUnd6X2JuNVI3R0E5M0lRR3RWSUJ6LWRFYUtNZlBqcllmcGVmcmhiM1NTMDNNVTljSGFfMGh2UzBkeVNqNUlCVWJRc0JVLU8wUEhoa2VB?oc=5
+- 4.0 | news | 1 sources: Nikkei Asia |  | Japan must have immigration debate, not close its doors | https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors
+- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-26 | 外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２） - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRmNONTRUSDJWZTZSZGd5UWJRWDFsWG53T2NXMEJqYk9RbkJsa3h5dk5LcWlMY2pmWDduN2x2OG1aS1ZlZTFtakdHc052SjdZaWJLY2VoVkh6VEl3eWhoSGM5TQ?oc=5
+  > 外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２） 時事ドットコム
+- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-27 | 外国人労働者257万人、前年比11.7％増。TorchUp、寮・レジデンス事業の商圏と法人需要を見極める実務レポートを公開 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTFB5dmU1dlY2TVQyWXdKY1Q4OG04dVRJUlpJazB5aHpnN2tEa0ZvaVdGZk5kQmllQkthdE9YZDNGUDFiMjdJT2k0dGpKSDhGTW1kZmpncVdrdUFfY3lGR2xfdlhoRklNdGNkVmQ0?oc=5
+  > 外国人労働者257万人、前年比11.7％増。TorchUp、寮・レジデンス事業の商圏と法人需要を見極める実務レポートを公開 時事ドットコム
 - 3.0 | news | 1 sources: Japan Today | 2026-12-26 | Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed | https://japantoday.com/category/world/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile
   > Debris from an intercepted missile killed two women in the Saudi capital on Saturday, the kingdom said, blaming the attack on Iran-backed Houthi rebels in…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-26 | Girl under 6 declared brain dead in Japan; organs transplanted | https://japantoday.com/category/national/update1-girl-under-6-declared-brain-dead-in-japan-organs-transplanted
   > A girl under 6 has been declared brain dead at a hospital in southwestern Japan, with her family consenting to organ donation, the Japan Organ Transplant…
+- 3.0 | news | 1 sources: Japan Today | 2026-12-26 | Fed minutes dominate holiday-shortened week, providing insight into inflation fight in U.S. | https://japantoday.com/category/business/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight
+  > The final week of the year will be light on economic updates and will also be a holiday-shortened week for the stock market. The minutes from the latest…
 - 3.0 | news | 1 sources: Nikkei Asia |  | In Focus: Thai-Cambodian border, a year after latest ceasefire | https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-26 | The quest to achieve affordability in an age of shocks is a treacherous one | https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/
-  > An important lesson from this era of shocks is that while central banks are focused on the inflation rate, most people are fixated on the price level.
-- 3.0 | news | 1 sources: The Japan Times | 2026-12-26 | States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says | https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/
-  > Court members must urgently establish a central, euro-based financing system to ensure it can fund war crimes and genocide work after U.S. sanctions.
+- 3.0 | news | 1 sources: The Japan Times | 2026-12-27 | Mizuho seeks to bring more U.S. stock deals to Japan households | https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan/
+  > The bank is look to build on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic and SpaceX.
 
-## markets (10 stories)
+## markets (14 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-26 | Russia attacks Kyiv after Christmas ceasefire, one person killed | https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
   > The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-26 | The S&P 500’s earnings growth runs through Nvidia and Micron — for now | https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories
   > Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.
-- 2.5 | news | 2 sources: CNBC Top News; The Japan Times | 2026-12-26 | U.S. warship spotted off Cuba as fears of military strike mount | https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/
-  > The sighting comes amid mounting tensions between Washington and Havana, with rumors of potential U.S. strikes unsettling Cubans ahead of Christmas.
-  also: https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-26 | Buffett's children remain in control at Berkshire... for now | https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html
   > The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.
 - 1.0 | news | 1 sources: CNBC Top News | 2026-12-26 | Goldman Sachs says these stocks are too attractive to ignore in 2027 | https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html
@@ -75,8 +72,12 @@
   > Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-26 | 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love | https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories
   > Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.
+- 1.0 | news | 1 sources: WSJ Markets | 2026-12-27 | Your Home Insurance Claim Was Denied. Here’s What to Do Next. | https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main
+  > Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.
+- 1.0 | news | 1 sources: WSJ Markets | 2026-12-27 | Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs. | https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main
+  > Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.
 
-## tech (43 stories)
+## tech (49 stories)
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-25 | datasette-sparklines 0.1 | https://simonwillison.net/2026/Dec/25/datasette-sparklines/
   > Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette
 - 3.0 | news | 1 sources: Wired | 2026-12-26 | Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use | https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/
@@ -87,10 +88,8 @@
   > Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 274 # Comments: 98
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-26 | Everyone is building something and no one is using anything | https://news.ycombinator.com/item?id=51061881
   > We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try…
-- 3.0 | news | 1 sources: Techmeme | 2026-12-26 | Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal) | https://www.techmeme.com/261225/p16#a261225p16
-  > Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write…
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-25 | Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails | https://twitter.com/_sholtodouglas/status/2136543791209455758
-  > Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 238 # Comments:…
+- 3.0 | news | 1 sources: Techmeme | 2026-12-27 | A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times) | https://www.techmeme.com/261227/p6#a261227p6
+  > Dylan Freedman / New York Times : A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to…
 - 3.0 | blog | 1 sources: Simon Willison | 2026-12-26 | Quoting Sholto Douglas, Anthropic | https://simonwillison.net/2026/Dec/26/sholto-douglas/
   > 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing…
 - 1.0 | news | 1 sources: The Verge | 2026-12-26 | One company says Congress just gave it a green light for deep-sea mining | https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
@@ -106,8 +105,10 @@
   > Our favorite down puffer jackets will keep you warm in the backcountry and around town.
 - 1.0 | news | 1 sources: 404 Media | 2026-12-26 | Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe | https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/
   > Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications…
+- 1.0 | news | 1 sources: Techmeme | 2026-12-26 | An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg) | https://www.techmeme.com/261226/p6#a261226p6
+  > Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI…
 
-## science (13 stories)
+## science (14 stories)
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-26 | James Webb spots a monster black hole from the dawn of time | https://www.sciencedaily.com/releases/2026/12/261214215237.htm
   > Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.
 - 2.5 | news | 2 sources: Phys.org; CNBC Top News | 2026-12-26 | El Niño–linked flooding, landslides kill 17 in Ecuador | https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html
@@ -121,8 +122,10 @@
   > What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.
 - 1.0 | news | 1 sources: Phys.org | 2026-12-26 | Computer simulations challenge the idea that the womb is completely dark | https://phys.org/news/2026-12-simulations-idea-womb-dark.html
   > The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to…
+- 1.0 | news | 1 sources: New Scientist | 2026-12-27 | AI vs encryption – will our data be safe in 2027? | https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+  > Artificial intelligence has made massive strides in cracking the encryption that keeps the internet secure
 
-## biology (18 stories)
+## biology (20 stories)
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-26 | Astrocytic aconitase 1 (ACO1) expression declines with the progression of Alzheimer's disease neuropathology across ten regions of the human cerebral cortex | https://www.biorxiv.org/content/10.64898/2026.12.19.775465v1?rss=1
   > We previously found that astrocytic expression of ACO1, the gene encoding cytosolic aconitase, which converts citrate into isocitrate, declines with the progression of Alzheimer's disease (AD) neuropathology in the middle temporal gyrus (MTG). Here, we asked whether this decline extends across the cerebral cortex. To this end, we used the Seattle Alzheimer's Disease Brain Cell Atlas (SEA-AD)…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-26 | A causal spatiotemporal atlas of speech production | https://www.biorxiv.org/content/10.64898/2026.12.20.774397v1?rss=1
@@ -131,6 +134,8 @@
   > Individuals with autism vary profoundly in symptom severity, co-occurring psychiatric symptoms, and underlying neurobiology. This heterogeneity persists among autistic youth with IQ above 70, underscoring the value of subtyping this population independently of intellectual disability. Prior subtyping studies have largely integrated one or two modalities and focused on core autism traits,…
 - 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-25 | Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae | https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1?rss=1
   > Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors. While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of…
+- 1.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-26 | DeepRoot: Deep learning reveals 3D root architecture and environmental signatures in soil using low-field MRI | https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1?rss=1
+  > Root architecture controls how plants explore soil for water and nutrients, but its three-dimensional (3D) structure remains difficult to quantify in soil. Here we present DeepRoot, a deep-learning framework combining low-field magnetic resonance imaging with a super-resolution model trained using stochastic degradation and topology-preserving segmentation. DeepRoot improved voxel overlap, branch…
 
 ## health (33 stories)
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-25 | Inversion of the therapeutic ladder in Escherichia coli: falling extended-spectrum cephalosporin non-susceptibility with rising carbapenem non-susceptibility and difficult-to-treat resistance across 13 years at a Saudi tertiary hospital | https://www.medrxiv.org/content/10.64898/2026.12.23.26371380v1?rss=1
@@ -158,7 +163,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-26 | On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit | https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026
   > On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.
 
-## music (55 stories)
+## music (64 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-26 | Audio Alchemist (Elite Audio Records) Azo Delay | https://www.kvraudio.com/product/azo-delay-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43096
   > Azo Delay is a stereo delay for Mac that does two things well: fast, musical echoes, and deep, playful sound design. Simple mode is for fast echoes: set the time, feedback, and mix, and the delay sits in the mix without a lot of fiddling. Forge mode is for moving a single repeat around: move it, pan it across the room, or play it backwards, for repeats that feel like they are alive in the space.…
   also: https://www.kvraudio.com/product/rubedo-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43097 https://www.kvraudio.com/product/omega-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43095
@@ -181,12 +186,12 @@
   > FreQtik has released Tape Stop , a free VST3 effect combining classic tape slowdowns with integrated sidechain control, editable rhythmic patterns and a…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-26 | Faderfox Christa: a fully customizable 82-knob MIDI controller | https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html
   > Faderfox Christa is a new, flagship MIDI controller with 82 fully-customizable potentiometer knobs with flexible assignements. The German one-man company…
+- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-27 | Surge Synth Team OB-Xf: free open-source OB-X emulation gets MPE (update 1.1) | https://synthanatomy.com/2026/12/surge-synth-team-ob-xf.html
+  > Surge Synth Team OB-Xf: the continuation of the open-source, free OB-X emulation: update 1.1 brings MPE support. In 2025, the Surge Team continued the free,…
 - 1.0 | news | 1 sources: MusicRadar | 2026-12-26 | “I don’t know whether my voice is coming back”: Barry Manilow says he doesn’t “sound like me” after cancer surgery | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-i-looked-at-my-band-and-they-were-all-looking-at-the-floor-so-that-was-the-first-hint-that-something-was-not-right-barry-manilow-says-that-he-doesnt-sound-like-me-after-cancer-surgery-clone
   > Does he know he has a UK tour starting next week?
-- 1.0 | news | 1 sources: MusicRadar | 2026-12-26 | “It was John’s original inspiration, I think my melody, I think my guitar riff”: The story of one of The Beatles’ most poignant songs | https://www.musicradar.com/artists/best-of-2026-it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs-clone
-  > It was unique in its musical and lyrical sensibilities
 
-## culture (35 stories)
+## culture (40 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-26 | Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97 | https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription
   > Get lifetime access to 1min.AI’s Advanced Business Plan for $64.97 (reg. $540) through Jan. 3.
 - 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-26 | Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks | https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/
@@ -202,7 +207,7 @@
 - 1.0 | news | 1 sources: Rolling Stone | 2026-12-26 | Charley Crockett Gifts New Song ‘Amarillo Slim’ on Christmas | https://www.rollingstone.com/music/music-country/charley-crockett-new-song-amarillo-slim-christmas-1235683547/
   > Following move to Montana, singer recorded new album Raw Deal with producer Shooter Jennings
 
-## film (18 stories)
+## film (22 stories)
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-26 | Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day | https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/
   > Christmas Day releases “Jumanji: Open World,” “Werwulf” and “Mr. Irrelevant” were no match for the superhero strength of “Avengers: Doomsday,” which, unsurprisingly, defended its top spot at the box office for a second Friday in a row. Marvel and Disney’s blockbuster remained at No. 1 on Friday with $40 million from 4,020 North American locations. […]
   also: https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/

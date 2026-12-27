@@ -1,4 +1,4 @@
-# culture — 2026-12-27 (Tokyo) — 29 items
+# culture — 2026-12-27 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-26 | Your piano era can start with a one-time $99.97 Skoove Premium buy | https://mashable.com/life/dec-26-skoove-premium-lifetime-subscription
@@ -9,6 +9,12 @@
 - news | Mashable | 2026-12-26 | The internet reacts to a new era of Harry Potter | https://mashable.com/life/harry-potter-show-reactions
 - news | Mashable | 2026-12-26 | Geronimo Stilton fans are upset over an AI-generated Christmas special | https://mashable.com/life/geronimo-stilton-ai-generated-christmas-special-backlash
 - news | Mashable | 2026-12-26 | So did we all get AI slop for Christmas? | https://mashable.com/life/ai-slop-christmas-gift-social-media-reactions
+- news | Mashable | 2026-12-26 | Put MS Office 2024 Pro Plus lifetime license on your PC for just $39.97 | https://mashable.com/tech/dec-26-microsoft-office-2024-professional
+- news | Mashable | 2026-12-27 | Hurdle hints and answers for December 27, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-27-2026
+- news | Mashable | 2026-12-27 | NYT Connections hints today: Meanings for each word for Dec. 27, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-27-2026
+- news | Mashable | 2026-12-27 | NYT Connections hints today: Clues, answers for December 27, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-27-2026
+- news | Mashable | 2026-12-27 | NYT Strands hints, answers for December 27, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-27-2026
+- news | Mashable | 2026-12-27 | Wordle today: Answer, hints for December 27, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-27-2026
 - news | Polygon | 2026-12-26 | Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends | https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/
 - news | Polygon | 2026-12-26 | Every Free Game on Steam Right Now (Dec. 25-Jan. 1) | https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/
 - news | Polygon | 2026-12-26 | The Key To Elden Ring's Near-Perfect Open World Isn't What You Think | https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/
@@ -23,6 +29,10 @@
 - news | Polygon | 2026-12-26 | Marvel is Officially Rebooting The Hulk in 2027 | https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/
 - news | Polygon | 2026-12-26 | 'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom | https://www.polygon.com/avengers-doomsday-director-on-female-x-men/
 - news | Polygon | 2026-12-26 | Batman's New Movie Makes a (Very) R-Rated Change from the Comics | https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/
+- news | Polygon | 2026-12-26 | Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now | https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/
+- news | Polygon | 2026-12-27 | 11 Ways Star Wars Proved It’s Far From Dead in 2026 | https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/
+- news | Polygon | 2026-12-27 | Netflix Officially Confirms New Twilight Series for Two Seasons | https://www.polygon.com/twilight-netflix-new-series-midnight-sun/
+- news | Polygon | 2026-12-27 | 3 Elite Movies To Watch on Netflix This Weekend | https://www.polygon.com/elite-movies-watch-netflix-weekend/
 - news | Rolling Stone | 2026-12-26 | Dirty Harry Was a Pre-Fox News Hero for an Uneasy Nation | https://www.rollingstone.com/tv-movies/tv-movie-features/dirty-harry-conservative-values-police-1235683452/
 - news | Rolling Stone | 2026-12-26 | ‘There’s a Mental Health Crisis in the Music Industry’: How Nashville Is Trying to Right the Ship | https://www.rollingstone.com/music/music-features/mental-health-care-country-music-nashville-1235682170/
 - news | Rolling Stone | 2026-12-26 | This Key West Festival Has Turned Red Dirt Music into a Destination | https://www.rollingstone.com/music/music-features/2027-mile0-festival-lineup-preview-1235681680/

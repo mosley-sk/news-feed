@@ -1,9 +1,10 @@
-# proaudio — 2026-12-27 (Tokyo) — 13 items
+# proaudio — 2026-12-27 (Tokyo) — 14 items
 # kind | source | published | title | link
 
 - news | Attack Magazine | 2026-12-26 | Mostra Barcelona 2027 Full Line-Up Confirmed | https://www.attackmagazine.com/news/mostra-barcelona-2027-full-line-up-confirmed/
 - news | DTMステーション | 2026-12-26 | 14種類の木管楽器を物理モデリングで再現して1,500円！Mac/iPhone/iPad対応の音源、KQ Phonelle Woodsが登場 | https://www.dtmstation.com/archives/83017.html
 - news | FOH | 2026-12-26 | Philipp Kreuter Named d&b audiotechnik VP Research & Development | https://fohonline.com/newsroom/on-the-move/philipp-kreuter-named-db-audiotechnik-vp-research-development/
+- news | FOH | 2026-12-26 | CES 2027 Kicks Off Jan 6 in Las Vegas | https://fohonline.com/newsroom/news/ces-2027-60-years-of-innovation/
 - news | Production Expert | 2026-12-26 | Over 700 Free Plugins For Pro Tools And Other DAWs In Our Searchable Database | https://www.production-expert.com/production-expert-1/over-700-free-plugins-for-pro-tools-and-other-daws-in-our-searchable-database
 - news | Sound On Sound | 2026-12-26 | Zebra 3 Expressive Suite from Expressive E | https://www.soundonsound.com/news/zebra-3-expressive-suite-expressive-e
 - news | Synthtopia | 2026-12-26 | EXVOTO Seeks Community Support To Bring Its First Eurorack Module, Écorché, Into Production | https://www.synthtopia.com/content/2026/12/26/exvoto-seeks-community-support-to-bring-its-first-eurorack-module-ecorche-into-production/
