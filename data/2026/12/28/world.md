@@ -1,4 +1,4 @@
-# world — 2026-12-28 (Tokyo) — 49 items
+# world — 2026-12-28 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-27 | Stampede kills concertgoers at french rapper Tiakola’s Cameroon show | https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss
@@ -22,18 +22,28 @@
 - news | Al Jazeera | 2026-12-27 | CARICOM offers to mediate between Cuba and the US amid rising tensions | https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | Sudan declares Ethiopia an aggressor state over alleged attacks | https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | Can Iraq’s PM bring armed factions under government control? | https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz | https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Trump threatens US remittance ban to stop alleged Somali ‘scammers’ | https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Serbia’s student-backed Saicic projected to win presidential election | https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Gaza doctor Hussam Abu Safia enters third year in Israeli detention | https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss
 - news | BBC World | 2026-12-27 | Record Himalayan snow and rain raises threat of avalanches and landslides | https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Historic Paris BHV department store closes after 170 years | https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession | https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Astronauts complete six-hour spacewalk to fix faulty pump on ISS | https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Polls close in Serbia's election for new president weeks after Vučić ousted | https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-27 | Serbia: Student List's Radomir Saicic set to win presidential election | https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-27 | Serbia's student movement declares victory in presidential election | https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
+- news | France 24 | 2026-12-27 | Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region | https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences
 - news | France 24 | 2026-12-27 | France designates de Gaulle home a historic monument | https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument
 - news | France 24 | 2026-12-27 | Hasina faces arrest threat from Bangladeshi government | https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government
 - news | France 24 | 2026-12-27 | Inside the student movement reshaping Serbia | https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia
 - news | France 24 | 2026-12-27 | Serbia's student movement declares victory of candidate Radomir Saicic in presidential election | https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite
+- news | France 24 | 2026-12-27 | Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions | https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions
+- news | France 24 | 2026-12-27 | Trump says he will not sign bill tightening AI chip export restrictions | https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions
 - news | NPR World | 2026-12-27 | Israel kills Hezbollah military chief in major attack in Lebanon | https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon
 - news | NPR World | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
+- news | NPR World | 2026-12-27 | Lawmakers warn Trump not to attack Cuba as US flexes its muscle | https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle
+- news | NPR World | 2026-12-27 | Indian nun who accused a bishop of rape launches a clothing brand | https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand
 - news | New York Times World | 2026-12-27 | Netanyahu-Led Unrest Poses Early Test for Israel’s New Government | https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
 - news | New York Times World | 2026-12-27 | At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon | https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
 - news | New York Times World | 2026-12-27 | Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone | https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
@@ -48,5 +58,6 @@
 - news | The Guardian World | 2026-12-27 | Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah | https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah
 - news | The Guardian World | 2026-12-27 | Man charged with racially aggravated criminal damage over incidents at east London mosque | https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford
 - news | The Guardian World | 2026-12-27 | Caribbean countries offer to mediate talks between Cuba and the US | https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us
+- news | The Guardian World | 2026-12-27 | Political newcomer Saičić declares victory in Serbia’s presidential election | https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest
 - official | UN News | 2026-12-27 | Escalating violence forces thousands to flee in Sudan | https://news.un.org/feed/view/en/story/2026/12/1169076
 - official | UN News | 2026-12-27 | ‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan | https://news.un.org/feed/view/en/story/2026/12/1169072

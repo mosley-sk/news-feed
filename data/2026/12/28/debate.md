@@ -1,0 +1,9 @@
+# debate — 2026-12-28 (Tokyo) — 6 items
+# kind | source | published | title | link
+
+- news | City Journal | 2026-12-27 | David Foster Wallace’s Infinite Scroll | https://www.city-journal.org/article/david-foster-wallace-infinite-jest
+- news | Mother Jones via Google News | 2026-11-27 | The Books We Loved Most in 2026 - Mother Jones | https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnhqMFpmdDE5UWEzY3ZiZDdqNENLRU9iMUFheXNvTnpfS09pb29EbXpGMEViMVctU0YxeUZ0dmNUV0FlSldaRXl1UHlWZnZQNTZuQjhzRjhrZWRoREtCaXJIVGNVRkxwRGEwRWtDYjZMNDVZVklwejZPT3JWd0ZqUnZ5R1h6dXVkMTRZZHN3UDFCUlZ0eG5vek50Z1I0bUpmM1A3VlEzZzk0eHNzMThXSk81RE1sZkRUWi1IUWFnV0VVdw?oc=5
+- news | Mother Jones via Google News | 2026-12-27 | Hero of 2026: Ivermectin (Really!) - Mother Jones | https://news.google.com/rss/articles/CBMid0FVX3lxTE1GNWtsSFUtak9Mc01taEFKVkNfOHVCcmIzMnBhOXJZdDFTX2FhaXZFa1BTcjN3WTFhZ1F2bDVZai1DbTdTMGVYZm5NVDRBNkIwWWdBS092U1p1aFpteDhxOG1KQmRQUG5EWmtUSTVQaWh4QlJUV0Fv?oc=5
+- news | National Review via Google News | 2026-12-27 | What Christmas Reminds Us About Family and Love - National Review | https://news.google.com/rss/articles/CBMisgFBVV95cUxNdER1NTUyRGhvM0VQcGZ2cUNWb3kzazhudmRzbmI0N3F0NWNNX2tMVGRpLUM4NkgzdnZoWGdWWjFYR1ZKMGZwTlVzSVN1NlVnM3h5NkwxbC01bTdQeF9PNmllWlk5U1BPalJZcmhsa2dFekN0N0wwTTF5SlFmdGF3Rk9iR0JfRklTVnc1SUF4R2FqbC1aY0lVQ3Juang4REE4V2NabHNEWGJVWUhNRXMyeUJR?oc=5
+- news | National Review via Google News | 2026-12-27 | Mitch McConnell’s Judicial Legacy - National Review | https://news.google.com/rss/articles/CBMifEFVX3lxTE03YXhVNGYwcmxxOHN1eTM2cTJkM01DSGpJZWRoN3hySHZHakluUFpQUnVxRExpOG9yVW9mUmliYV9vTU9EbC1yVmR2T003clhjem5LZnVZR2NNb3NCYWo1eWVsNTVPbm1VaXMwZk1xR2JsZXI1aGt3LXZVdUg?oc=5
+- news | Reason | 2026-12-27 | What AI Can Now Do in Law: The Example of Case Summary Videos | https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/

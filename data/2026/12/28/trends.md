@@ -1,0 +1,56 @@
+# trends — 2026-12-28 (Tokyo) — 53 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2026-12-27 | Rare copy of The Hobbit donated to thrift store fetches £5,200 at auction | https://boingboing.net/2026/12/27/rare-copy-of-the-hobbit-donated-to-thrift-store-fetches-5200-at-auction.html
+- news | Boing Boing | 2026-12-27 | 1700 rave tapes uploaded to the Internet Archive | https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html
+- news | Boing Boing | 2026-12-27 | The British Library's digitised manuscripts | https://boingboing.net/2026/12/27/the-british-librarys-digitised-manuscripts.html
+- news | Boing Boing | 2026-12-27 | Vast trove of UK pirate radio station tapes and records | https://boingboing.net/2026/12/27/vast-trove-of-uk-pirate-radio-station-tapes-and-records.html
+- news | Boing Boing | 2026-12-27 | Windows 3.1 source code found lurking on 1997 IBM CD | https://boingboing.net/2026/12/27/windows-3-1-source-code-found-lurking-on-1997-ibm-cd.html
+- news | Boing Boing | 2026-12-27 | Wikipedia but it's a walking simulator in a dark fantasy library | https://boingboing.net/2026/12/27/wikipedia-as-a-walking-simulator-set-in-a-dark-fantasy-library.html
+- news | GIGAZINE | 2026-12-27 | DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘 | https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/
+- news | Google Trends Japan | 2026-12-27 | ジャンプフェスタ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | 日刊スポーツ映画大賞石原裕次郎賞 | https://trends.google.com/trends/explore?geo=JP&q=%E6%97%A5%E5%88%8A%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%98%A0%E7%94%BB%E5%A4%A7%E8%B3%9E%E7%9F%B3%E5%8E%9F%E8%A3%95%E6%AC%A1%E9%83%8E%E8%B3%9E&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | 曽我ひとみ | https://trends.google.com/trends/explore?geo=JP&q=%E6%9B%BD%E6%88%91%E3%81%B2%E3%81%A8%E3%81%BF&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | テレビドラマ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%86%E3%83%AC%E3%83%93%E3%83%89%E3%83%A9%E3%83%9E&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | スキー | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B9%E3%82%AD%E3%83%BC&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | 渋野日向子 | https://trends.google.com/trends/explore?geo=JP&q=%E6%B8%8B%E9%87%8E%E6%97%A5%E5%90%91%E5%AD%90&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | キャプテン福田 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3%E7%A6%8F%E7%94%B0&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | グアム | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B0%E3%82%A2%E3%83%A0&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | 無印良品 福缶 | https://trends.google.com/trends/explore?geo=JP&q=%E7%84%A1%E5%8D%B0%E8%89%AF%E5%93%81+%E7%A6%8F%E7%BC%B6&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-27 | ジョイフル本田 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%95%E3%83%AB%E6%9C%AC%E7%94%B0&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | nbc news | https://trends.google.com/trends/explore?geo=US&q=nbc+news&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | cuba donald trump | https://trends.google.com/trends/explore?geo=US&q=cuba+donald+trump&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | nakobe dean | https://trends.google.com/trends/explore?geo=US&q=nakobe+dean&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | mr. irrelevant | https://trends.google.com/trends/explore?geo=US&q=mr.+irrelevant&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | gervonta davis | https://trends.google.com/trends/explore?geo=US&q=gervonta+davis&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | star wars: knights of the old republic remake | https://trends.google.com/trends/explore?geo=US&q=star+wars%3A+knights+of+the+old+republic+remake&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | mike washington jr | https://trends.google.com/trends/explore?geo=US&q=mike+washington+jr&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | dólar estadounidense | https://trends.google.com/trends/explore?geo=US&q=d%C3%B3lar+estadounidense&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | josh downs | https://trends.google.com/trends/explore?geo=US&q=josh+downs&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-27 | pacheco | https://trends.google.com/trends/explore?geo=US&q=pacheco&date=2026-12-28+2026-12-28
+- news | Hypebeast | 2026-12-27 | Porsche Could Bring Back the 911 Turbo’s “Whale Tail” With a Simulated Manual | https://hypebeast.com/2026/12/porsche-911-turbo-930-whale-tail-simulated-manual-2027-report
+- news | Hypebeast | 2026-12-27 | Kiko Kostadinov Puts His ASICS Projects on Pause After a Decade | https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement
+- news | Kotaku | 2026-12-27 | Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’ | https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923
+- news | Kotaku | 2026-12-27 | Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’ | https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934
+- news | Kotaku | 2026-12-27 | Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’ | https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938
+- news | Kotaku | 2026-12-27 | Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’ | https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949
+- news | Memebase | 2026-12-27 | 25+ of the Freshest and Funniest Tweets of the Week (December 27, 2026) | https://cheezburger.com/47775493/25-of-the-freshest-and-funniest-tweets-of-the-week-december-27-2026
+- news | Memebase | 2026-12-27 | 31+ Timothée Chalamet Memes for His 31st Birthday (December 27, 2026) | https://cheezburger.com/47777797/31-timothe-chalamet-memes-for-his-31st-birthday-december-27-2026
+- news | Memebase | 2026-12-27 | 21 Microwave Memes for Midnight Snackers Who Stop the Timer With One Second Left | https://cheezburger.com/47745029/21-microwave-memes-for-midnight-snackers-who-stop-the-timer-with-one-second-left
+- news | Memebase | 2026-12-27 | 21 Commuting Memes for The Traveling Workers Out There | https://cheezburger.com/47729925/21-commuting-memes-for-the-traveling-workers-out-there
+- news | Memebase | 2026-12-27 | Parents Share the Christmas Gifts They Absolutely Refused to Buy Their Kids | https://cheezburger.com/47782149/parents-share-the-christmas-gifts-they-absolutely-refused-to-buy-their-kids
+- news | Real Sound | 2026-12-28 | 稲垣吾郎＆草彅剛＆香取慎吾、3人が私たちの生活に“必要不可欠”な理由とは？ 今の大切さを教えてくれた1年を振り返って | https://realsound.jp/2026/12/post-2629684.html
+- news | Real Sound | 2026-12-28 | Number_i、激動の2026年 数々の記録、iLYs＝ファンの愛、音楽的探究心……全て背負って開いた“世界”への扉 | https://realsound.jp/2026/12/post-2629824.html
+- news | SoraNews24 | 2026-12-27 | 7-Eleven Japan’s New Year’s lucky bag literally gives away the store with awesome mini shop clock | https://soranews24.com/2026/12/28/7-eleven-japans-new-years-lucky-bag-literally-gives-away-the-store-with-awesome-mini-shop-clock/
+- news | SoraNews24 | 2026-12-27 | Suntory releases new canned Yamazaki whisky cocktail in Japan, but is it worth its high price? | https://soranews24.com/2026/12/28/suntory-releases-new-canned-yamazaki-whisky-cocktail-in-japan-but-is-it-worth-its-high-price/
+- news | Togetter | 2026-12-27 | 母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？ | https://togetter.com/li/2790734
+- news | Togetter | 2026-12-27 | 神田で飲んでいたら女子大生が「生活に困ってる女子大生を助けてくれませんか？」としじみエキスを売りに来たので「女子大生を助けるとか興味ない」と返したら鬼の形相で去った | https://togetter.com/li/2790759
+- news | Togetter | 2026-12-27 | 道後温泉で、着席してもおしぼりも貰えず「すみません」と声かけたら「今忙しいから無理」とキレられ、その後もひどい対応だった居酒屋にあたってから、個人経営の店がトラウマ | https://togetter.com/li/2790766
+- news | Togetter | 2026-12-27 | 海外の人が「日本は今まで行った国の中で一番きれいな国だ。マジでヤバいくらいすごい」と投稿した街の写真に、日本人から「そこは日本の中で一番汚いとこだよ」 | https://togetter.com/li/2790768
+- news | Togetter | 2026-12-27 | 農水省による『動物用医薬品の個人輸入のリスク』についてのポスター、かなりパンチが効いている「ホラーすぎる」「やばいページ踏んだかと思ったら公式」 | https://togetter.com/li/2790787
+- news | Togetter | 2026-12-27 | 「引越前に写真撮っとかなあかん」手際よく仕事をしてくれたサカイ引越センターだが、終わったらデスクトップPCがスゴイことに→とはいえその後の対応は良かった？ | https://togetter.com/li/2790793
+- news | Togetter | 2026-12-27 | 「後世への記録として残したい」便器を舐めるよう強要、女性社員の前で股間を露出……氷河期世代の採用面接、その体験談を募集する投稿に過酷な話が続々と寄せられる | https://togetter.com/li/2790794
+- news | Togetter | 2026-12-27 | 既婚者との性行為に嫌々応じていた女が、好意に気づき始める古文の文章がひどかった→継母と不倫、さらにはグルーミングもしている話を考えたのは誰なのか…… | https://togetter.com/li/2790798
+- news | Togetter | 2026-12-27 | 歌舞伎町のど真ん中でスマホなくして絶望→何とか発見したけれどあり得ない場所でまた絶望「何でそんな所に」 | https://togetter.com/li/2790803
+- news | ロケットニュース24 | 2026-12-27 | 本当に好きなんか!? 映画通が度々口にするあのセリフ！ 四コマサボタージュFB第161回「記憶を消してもう一度…」 | https://rocketnews24.com/2026/12/28/2881291/
+- news | ロケットニュース24 | 2026-12-27 | 世にも珍しい『柿の葉寿司』のガチャを見つけたので回してみた / 柿の葉すし本舗たなか | https://rocketnews24.com/2026/12/28/2884351/
