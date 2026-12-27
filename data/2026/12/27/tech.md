@@ -1,4 +1,4 @@
-# tech — 2026-12-27 (Tokyo) — 43 items
+# tech — 2026-12-27 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-26 | Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe | https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/
@@ -16,7 +16,13 @@
 - news | Hacker News (200+ points) | 2026-12-26 | If using Opus 5.6, check your projects and skills with a different provider | https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
 - news | Hacker News (200+ points) | 2026-12-26 | Frontier AI arrives in laptop-sized open models approximately 11 months later | https://epoch.ai/data-insights/laptop-open-models-eci-gap
 - news | Hacker News (200+ points) | 2026-12-26 | Filling arbitrary shapes with non-overlapping procedural floral patterns | https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
+- news | Hacker News (200+ points) | 2026-12-26 | UK Pirate Radio – Archive of British pirate radio stations | https://ukpirateradio.co.uk/
+- news | Hacker News (200+ points) | 2026-12-27 | Japan's word of the year is 'gyurareru', a term for losing your job to AI | https://www.nippon.com/en/articles/-/58275
+- news | Hacker News (200+ points) | 2026-12-27 | New Collision Attacks on SHA-512 (37- and 38-step practical collisions) | https://eprint.iacr.org/2026/3595
 - blog | Simon Willison | 2026-12-25 | datasette-sparklines 0.1 | https://simonwillison.net/2026/Dec/25/datasette-sparklines/
+- blog | Simon Willison | 2026-12-27 | You Can't Force People to Fix Things: An Interview with Colin Percival | https://simonwillison.net/2026/Dec/27/hn-51072289/
+- blog | Simon Willison | 2026-12-27 | Endings and Beginnings | https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+- blog | Simon Willison | 2026-12-27 | Publishing Git repos with a static site generator | https://simonwillison.net/2026/Dec/27/git-repos-static/
 - news | TechCrunch | 2026-12-26 | The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-26 | The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-26 | Study finds AI chatbots abandon safe medical advice when users push back | https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
@@ -33,8 +39,12 @@
 - news | Techmeme | 2026-12-27 | USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (Mike Masnick/Techdirt) | https://www.techmeme.com/261227/p4#a261227p4
 - news | Techmeme | 2026-12-27 | Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg) | https://www.techmeme.com/261227/p5#a261227p5
 - news | Techmeme | 2026-12-27 | A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times) | https://www.techmeme.com/261227/p6#a261227p6
+- news | Techmeme | 2026-12-27 | Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times) | https://www.techmeme.com/261227/p7#a261227p7
+- news | Techmeme | 2026-12-27 | Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times) | https://www.techmeme.com/261227/p8#a261227p8
 - news | The Verge | 2026-12-26 | Europe finally builds world-class EVs — but will Americans pay the price? | https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
 - news | The Verge | 2026-12-26 | One company says Congress just gave it a green light for deep-sea mining | https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
+- news | The Verge | 2026-12-27 | How China’s EVs became an existential threat to the US | https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit
+- news | The Verge | 2026-12-27 | The latest Yoto Mini is my kid’s favorite (and only) gadget | https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on
 - news | Wired | 2026-12-26 | AT&T vs. T-Mobile: Unlimited Plans Compared | https://www.wired.com/story/att-vs-tmobile/
 - news | Wired | 2026-12-26 | You’ll Need to Update Your Phone More Often Now | https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/
 - news | Wired | 2026-12-26 | Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use | https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/
@@ -44,3 +54,11 @@
 - news | Wired | 2026-12-26 | Prediction Markets Are Ruining Reality TV | https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/
 - news | Wired | 2026-12-26 | Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI | https://www.wired.com/gallery/the-best-puffer-jacket/
 - news | Wired | 2026-12-26 | Do You Need the Apple Pencil for Your iPhone Duo? | https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/
+- news | Wired | 2026-12-27 | AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans | https://www.wired.com/story/att-vs-verizon/
+- news | Wired | 2026-12-27 | Climate Change Is Coming for Your Cup of Coffee | https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/
+- news | Wired | 2026-12-27 | It’s Official. I’m a Widget Guy Now | https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/
+- news | Wired | 2026-12-27 | Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn | https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/
+- news | Wired | 2026-12-27 | Vibe Printing Is the Future of Manufacturing | https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/
+- news | Wired | 2026-12-27 | The Best Air Quality Monitor for Outdoors and Indoors in 2026 | https://www.wired.com/story/best-air-quality-monitors/
+- news | Wired | 2026-12-27 | The Dream of Cold Fusion Is Trying to Rise From the Dead | https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/
+- news | Wired | 2026-12-27 | XGody Gimbal N8 Projector Review: Outclassed by the Competition | https://www.wired.com/review/xgody-gimbal-n8-projector/

@@ -1,4 +1,4 @@
-# markets — 2026-12-27 (Tokyo) — 13 items
+# markets — 2026-12-27 (Tokyo) — 21 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-26 | Russia attacks Kyiv after Christmas ceasefire, one person killed | https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
@@ -9,8 +9,16 @@
 - news | CNBC Top News | 2026-12-27 | China's lookalike cars are forcing Western automakers into a fight on two fronts | https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html
 - news | CNBC Top News | 2026-12-27 | Pro-Netanyahu protesters clash with Israeli police, set fires | https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html
 - news | CNBC Top News | 2026-12-27 | Israeli military kills Hezbollah commander, group says | https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html
+- news | CNBC Top News | 2026-12-27 | Iran's nuclear activities are 'stronger than before,' atomic energy chief says | https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html
+- news | CNBC Top News | 2026-12-27 | I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age | https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html
+- news | CNBC Top News | 2026-12-27 | Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio | https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html
 - news | MarketWatch Top Stories | 2026-12-26 | These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries | https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-26 | The S&P 500’s earnings growth runs through Nvidia and Micron — for now | https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-26 | 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love | https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-27 | Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story. | https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-27 | Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? | https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-27 | Your Home Insurance Claim Was Denied. Here’s What to Do Next. | https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-27 | Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs. | https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-27 | Luxury’s Hottest Growth Trend Is Off-Limits to Investors | https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-27 | Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey | https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-27 | An Affordable Youth Sport Becomes a Gold Rush for Private Equity | https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main

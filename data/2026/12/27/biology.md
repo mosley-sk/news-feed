@@ -1,4 +1,4 @@
-# biology — 2026-12-27 (Tokyo) — 19 items
+# biology — 2026-12-27 (Tokyo) — 28 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-26 | DeepRoot: Deep learning reveals 3D root architecture and environmental signatures in soil using low-field MRI | https://www.biorxiv.org/content/10.64898/2026.12.17.774796v1?rss=1
@@ -20,3 +20,12 @@
 - preprint | bioRxiv neuroscience | 2026-12-26 | Distinct cardiac influences on visual and somatosensory detection in humans | https://www.biorxiv.org/content/10.64898/2026.12.22.775806v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-26 | MDMA activates an amygdala ensemble that enhances social approach and fear extinction but not reward | https://www.biorxiv.org/content/10.64898/2026.12.21.775750v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-26 | Normative Modeling of Neuroimaging Summary Scores in Individuals at Clinical High Risk for Psychosis | https://www.biorxiv.org/content/10.64898/2026.12.22.774225v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | Bottom-up input robustly drives cortical burst firing | https://www.biorxiv.org/content/10.64898/2026.12.21.775914v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons | https://www.biorxiv.org/content/10.64898/2026.12.22.775802v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice | https://www.biorxiv.org/content/10.64898/2026.12.24.776683v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain | https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice | https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster | https://www.biorxiv.org/content/10.64898/2026.12.22.776101v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation | https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | What do neuronal engulfment sites reveal about individual microglia in the developing brain? | https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-27 | SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons | https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1?rss=1

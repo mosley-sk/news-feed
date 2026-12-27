@@ -1,4 +1,4 @@
-# media — 2026-12-27 (Tokyo) — 30 items
+# media — 2026-12-27 (Tokyo) — 32 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-26 | Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time | https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/
@@ -7,6 +7,7 @@
 - news | Billboard | 2026-12-26 | Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here | https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/
 - news | Billboard | 2026-12-26 | Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration | https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/
 - news | Billboard | 2026-12-27 | Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve | https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/
+- news | Billboard | 2026-12-27 | Meek Mill Releases DJ Akademiks Diss Track ‘AK47’ | https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/
 - news | Deadline | 2026-12-26 | 2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable | https://deadline.com/feature/2026-tv-premiere-dates-1236391902/
 - news | Deadline | 2026-12-26 | The Biggest Stories Set To Dominate The International Film & TV Biz In 2027 | https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/
 - news | Deadline | 2026-12-26 | 2026-27 Awards Season Calendar: Oscars, Emmys, Grammys, Tonys, Guilds & More | https://deadline.com/feature/awards-season-calendar-oscars-emmys-golden-globes-list-1234814076/
@@ -19,6 +20,7 @@
 - news | Deadline | 2026-12-27 | ‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death | https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/
 - news | Deadline | 2026-12-27 | ‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post | https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/
 - news | Deadline | 2026-12-27 | Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It” | https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/
+- news | Deadline | 2026-12-27 | Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs | https://deadline.com/2026/12/international-disruptors-2026-jo-nesbo-mercedes-ron-1237257486/
 - news | The Ankler | 2026-12-26 | A24’s Bidding War Bust; Ellison’s True Believer; 10 Funds Chasing Creators | https://theankler.com/hollywood-news-recap-david-ellison-a24-harry-potter/
 - news | TheWrap | 2026-12-26 | ‘Avengers: Doomsday’ Rules Over Xmas Box Office With $122 Million 2nd Weekend | https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/
 - news | TheWrap | 2026-12-26 | The Best Action Movies of 2026 | https://www.thewrap.com/creative-content/movies/the-best-action-movies-of-2026/

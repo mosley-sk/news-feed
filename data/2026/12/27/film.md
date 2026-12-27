@@ -1,4 +1,4 @@
-# film — 2026-12-27 (Tokyo) — 20 items
+# film — 2026-12-27 (Tokyo) — 21 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-26 | ‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’ | https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/
@@ -21,3 +21,4 @@
 - news | Variety | 2026-12-26 | Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines | https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/
 - news | Variety | 2026-12-26 | Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’ | https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/
 - news | Variety | 2026-12-27 | ‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’ | https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/
+- news | Variety | 2026-12-27 | ‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams | https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/

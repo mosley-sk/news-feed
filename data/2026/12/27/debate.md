@@ -1,13 +1,18 @@
-# debate — 2026-12-27 (Tokyo) — 29 items
+# debate — 2026-12-27 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-26 | What’s Causing America’s Murder Decline? | https://www.city-journal.org/article/bleeding-out-thomas-abt-american-way-of-killing-malcolm-gladwell
 - news | Jacobin | 2026-12-26 | The Collapse of Industrial Europe | https://jacobin.com/2026/12/europe-china-manufacturing-auto-tech
 - news | Jacobin | 2026-12-26 | Who Owns Brazil’s Yellow Jersey? | https://jacobin.com/2026/12/the-ugly-side-of-the-beautiful-game
 - news | Jacobin | 2026-12-26 | Solidarity Isn’t the Same as Being an “Ally” | https://jacobin.com/2026/12/solidarity-labor-organizing-individualism-allyship
+- news | Jacobin | 2026-12-27 | Class Politics Is Vital for Struggles Against Oppression | https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism
+- news | Jacobin | 2026-12-27 | West Papua Has Never Accepted Indonesia’s Colonial Rule | https://jacobin.com/2026/12/west-papua-indonesia-colonialism-repression
+- news | Jacobin | 2026-12-27 | How Equality Became Egalitarian | https://jacobin.com/2026/12/how-equality-became-egalitarian
 - news | Mother Jones via Google News | 2026-11-20 | My Estranged Mother Died Unhoused and Alone. Then I Retraced Her Steps. - Mother Jones | https://news.google.com/rss/articles/CBMitgFBVV95cUxQcnRQZ05vRy1OVUI0UHBvcldWSmZfNDBUR0FvZzlpYU1QeWhpZWtDemZ5WmZTQ0xSeS1EV01HdDJ2MXlvQ0VIcGtieDlCZURnR3BlVFNsZEIxeXh1bkdtT3E1S205VjlFUVNkZXlBeVJtSmlrSGgzUjRMczF5c1hHLU9hTGJoS2FFM2YydXl0ckZQbnhVUmpuNHA3Rm1TemlPWnFGVi02NXl2NWtKYWQxUEoyX0U5Zw?oc=5
 - news | Mother Jones via Google News | 2026-12-26 | Reveal’s smallest, most meaningful investigations yet - Mother Jones | https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWVlsVTRkQWIyOGlaRVFUVm1YYjJjaGh0Q1F6djN4Z29FN0E2S0dLNHhxU25lMThXMFNLYmZVdHoyQWwwSzVReFZWVWUxd3RUeHJGTnRHMHRoZlNWLWNDM3h4b25UYTFQdzBtUEtWXy1kOVNWa205RUFENGdkZEJ1LTFQNGlhT1VCb2xVOUt1bHN1VHA2bXlCS0lVaDNWSzhBTU1jME9SS2QwUGlrSndtQ3dYRmsxenlVNHY4VjdvSEEtMWZNUnRnY1AxZzZYcklfSDFDQ0d4aTc2MFU?oc=5
+- news | Mother Jones via Google News | 2026-12-26 | Hero of 2026: André Janones - Mother Jones | https://news.google.com/rss/articles/CBMifEFVX3lxTFBnVE04VjV1dGVCSlFrZFlveHo3QU1hTE5sTDg5SEZQdXhPaEpNZjlhY0NIMmhwaXhZREdnanF0X3BVejlMNUZEQmZsRy1nRmpxbFhiVXBIeWJHc2tUV3E2UkJJS0RwVHRfMUREZGlSNDJMVkRlejNQTXpqVTY?oc=5
 - news | Mother Jones via Google News | 2026-12-26 | Hero of 2026: Resale Platforms - Mother Jones | https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXJQamE1WUVMTnpocXpocGFIbjQ5OC1fNVF6bDRnbzROM3hfako1VFdycUpXR3JQZ29hYk94NVF0QWJaZTlfMzR6eTV2eFY2VEZlYkZ3X3A1ekgxSEFNMllucE9wYVZ1ZHpNbWxOSkdHU00wR1JldW01Wk1TY1NHWQ?oc=5
+- news | Mother Jones via Google News | 2026-12-27 | I Tried to Figure Out Why Soy Milk Is So Expensive. It Nearly Broke Me. - Mother Jones | https://news.google.com/rss/articles/CBMiugFBVV95cUxNY01fWlhtanptV1Y1dV9ZWkFSYi10UU0yMHBlRXpNekthVEgwLVRaUTQyUFhoLV9ybW9YQmo2MFZUYk5NaDE0QmtfWGZtclRrOXpVZlFmRUZTYnlsTEVNcG9pUDZVdW5HV2F6R2VYSmVENXp3MXd4MThvZmlZd2RjZWpXZS1kMkhMYjdNaHA1ZHBMeGpzN3F4Q1Z4X1BBZFJZXzV1Q0g0dEF0ZzBkZVhqNTF3VmUxM29jWkE?oc=5
 - news | National Review via Google News | 2026-12-22 | Howard Lutnick’s Disgrace and Donald Trump’s Political Grievances - National Review | https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1pzeU0tNmo5Z2QybWhRdlNUQmtwRHZrM3ZKeTZaSVRjSE1ZcnNaaGc4VUVGSFkwdm80bzBrdVVNMllFSXFjQjd2bGViaGVobFVHSDJvdXBUWTVwVXc3aFVkSXpnZklTQUpKel94eG5HeVYtWVhaMTU3SlBtYlB5ZFRJVVVHXzNwa1pLMFJQQjdqUEZxcWdCVTAwWGQ?oc=5
 - news | National Review via Google News | 2026-12-26 | How Trump Accounts Are Reshaping Philanthropy - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUdoZFlReGhFTU1VVUx2RXdiVVF0X1NOLWw2MzRvdUlRdmxPV1M5YURRcDltZVg4TDZlV2p3SHJ3dVI1UjVRMzFlbjRja25FNkcxLXprX1RZX0hGMGJUa25rU190MkFJLWlNUnQ2dU82bTlEc1BGRXFLMzRKbHY5RF9rbTdPcDQ1ZlR6NGhn?oc=5
 - news | National Review via Google News | 2026-12-26 | George Washington’s Bold Crossing of the Delaware - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTE9vZWVUVFljTDdNUlhIcm5kY3c4NEV0TW1NMUY1VzVvd01ianB3SU56aTg5Z1N1cDdqM1RaSzNDWjNZWDR3ME9uVmdXNmlVcy1QaV81dHFySVJ1Skg4N0lRMmFrd0NlemNXUFRaZk00YkVmcEtHZWpZMXdpWnJudw?oc=5
@@ -18,15 +23,25 @@
 - news | Reason | 2026-12-26 | Archives: January 2027 | https://reason.com/2026/12/26/archives-january-2027/
 - news | Reason | 2026-12-26 | Today in Supreme Court History: December 26, 1907 | https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/
 - news | Reason | 2026-12-26 | The 1st Amendment Right To Record Police Had 1 of Its Most Significant Years Ever in 2026 | https://reason.com/2026/12/26/the-1st-amendment-right-to-record-police-had-1-of-its-most-significant-years-ever-in-2026/
+- news | Reason | 2026-12-27 | Open Thread | https://reason.com/volokh/2026/12/27/open-thread-431/
+- news | Reason | 2026-12-27 | Licensing Laws Protect Doctors From Competition. Patients Pay the Price. | https://reason.com/2026/12/27/free-the-pharmacists-and-nurse-practitioners/
+- news | Reason | 2026-12-27 | Today in Supreme Court History: December 27, 1771 | https://reason.com/volokh/2026/12/27/today-in-supreme-court-history-december-27-1771-9/
+- news | Reason | 2026-12-27 | 5 Unexpected Ways Nationalism Made Your Life Worse This Year | https://reason.com/2026/12/27/5-unexpected-ways-nationalism-made-your-life-worse-this-year/
 - news | Spiked | 2026-12-26 | The year the left’s lies about Israel finally fell apart | https://www.spiked-online.com/2026/12/26/the-year-the-lefts-lies-about-israel-finally-fell-apart/
 - news | Spiked | 2026-12-26 | There’s still time to get a signed Brendan O’Neill book | https://www.spiked-online.com/2026/12/26/theres-still-time-to-get-a-signed-brendan-oneill-book/
 - news | Spiked | 2026-12-27 | Why young people are so terrified of sex | https://www.spiked-online.com/2026/12/27/why-young-people-are-so-terrified-of-sex/
+- news | Spiked | 2026-12-27 | The woke betrayal of the Iranian protesters | https://www.spiked-online.com/2026/12/27/the-woke-betrayal-of-the-iranian-protesters/
 - news | The Dispatch | 2026-12-26 | Of Actors and Movie Stars | Ruminant | https://thedispatch.com/podcast/remnant/of-actors-and-movie-stars-ruminant/
 - news | The Dispatch | 2026-12-27 | John Milton’s Answer to Helen Andrews: Don’t Blame Women | https://thedispatch.com/article/milton-paradise-lost-helen-andrews-masculinity/
+- news | The Dispatch | 2026-12-27 | Pagans Are Having a Revival Too | https://thedispatch.com/newsletter/dispatch-faith/pagan-revival-gen-z-christianity/
 - news | The Free Press | 2026-12-26 | Could Japan Have Survived 1945? With James M. Scott | https://www.thefp.com/p/could-japan-have-survived-1945-with
 - news | The Free Press | 2026-12-26 | They Became Symbols This Year | https://www.thefp.com/p/they-became-symbols-this-year
 - news | The Free Press | 2026-12-26 | The New ‘Harry Potter’ Show Is for the Readers | https://www.thefp.com/p/the-new-harry-potter-show-is-for-the-readers
 - news | The New Republic | 2026-12-26 | Kash Patel Keeps Hitting New Lows | https://newrepublic.com/article/219294/kash-patel-idiot-year-2026-new-lows
 - news | The New Republic | 2026-12-26 | How Hinojosa and Talarico Broke Republicans’ Stranglehold in Texas | https://newrepublic.com/article/219122/hinojosa-talarico-broke-republicans-stranglehold-texas
+- news | The New Republic | 2026-12-27 | The Ignominious End of Ken Paxton | https://newrepublic.com/article/219226/ken-paxton-worst-candidate-2026-ignominious-end
+- news | The New Republic | 2026-12-27 | A Year of Extraordinary ICE Resistance in Minneapolis | https://newrepublic.com/article/219162/minneapolis-ice-resistance-2026-extraordinary
 - news | Vox | 2026-12-26 | How Germany’s far-right party is winning power | https://www.vox.com/podcasts/514767/germany-far-right-afd-ulrich-siegmund
 - news | Vox | 2026-12-26 | The dreaded Pap smear is on the verge of a major transformation | https://www.vox.com/future-perfect/511795/rethinking-pap-smear-and-speculum
+- news | Vox | 2026-12-27 | The future of foreign aid puts the countries that need help the most in charge | https://www.vox.com/future-perfect/511495/usaid-collapse-new-foreign-aid
+- news | Vox | 2026-12-27 | The spiritual life calls out to me. But is it self-indulgent? | https://www.vox.com/future-perfect/417866/meditation-spirituality-altruism-doing-good-selfishness

@@ -1,7 +1,8 @@
-# science — 2026-12-27 (Tokyo) — 14 items
+# science — 2026-12-27 (Tokyo) — 15 items
 # kind | source | published | title | link
 
 - news | New Scientist | 2026-12-27 | AI vs encryption – will our data be safe in 2027? | https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-27 | John Scalzi chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-26 | Honeybees maintain cooling behavior even when some workers are impaired | https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html
 - news | Phys.org | 2026-12-26 | Computer simulations challenge the idea that the womb is completely dark | https://phys.org/news/2026-12-simulations-idea-womb-dark.html
 - news | Phys.org | 2026-12-26 | People give up money for a chance at feedback that challenges their self-image, study finds | https://phys.org/news/2026-12-people-money-chance-feedback-image.html

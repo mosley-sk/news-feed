@@ -1,4 +1,4 @@
-# culture — 2026-12-27 (Tokyo) — 39 items
+# culture — 2026-12-27 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-26 | Your piano era can start with a one-time $99.97 Skoove Premium buy | https://mashable.com/life/dec-26-skoove-premium-lifetime-subscription
@@ -15,6 +15,12 @@
 - news | Mashable | 2026-12-27 | NYT Connections hints today: Clues, answers for December 27, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-27-2026
 - news | Mashable | 2026-12-27 | NYT Strands hints, answers for December 27, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-27-2026
 - news | Mashable | 2026-12-27 | Wordle today: Answer, hints for December 27, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-27-2026
+- news | Mashable | 2026-12-27 | Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97 | https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions
+- news | Mashable | 2026-12-27 | Krillion answers today: One in a Krillion questions, answers for Dec. 27, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-27-2026
+- news | Mashable | 2026-12-27 | Head into 2027 with 20TB of lifetime cloud storage and no more monthly fees | https://mashable.com/tech/dec-27-scramble-cloud-cloud-storage-lifetime-subscription-20tb
+- news | Mashable | 2026-12-27 | Become a more discerning AI user in 2027 with this $27.97 tool | https://mashable.com/tech/dec-27-askanymodel-ai-pro-plan-lifetime-subscription
+- news | Mashable | 2026-12-27 | The 15 best Netflix TV shows of 2026 | https://mashable.com/entertainment/best-netflix-tv-shows-2026
+- news | Mashable | 2026-12-27 | Can Kindle Mode turn your Amazon Alexa Tablet into an e-reader? We tried it. | https://mashable.com/tech/kindle-mode-alexa-tablet
 - news | Polygon | 2026-12-26 | Gamers Are Increasingly Rejecting One of the Industry’s Biggest Trends | https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/
 - news | Polygon | 2026-12-26 | Every Free Game on Steam Right Now (Dec. 25-Jan. 1) | https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-25-jan-1/
 - news | Polygon | 2026-12-26 | The Key To Elden Ring's Near-Perfect Open World Isn't What You Think | https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/
@@ -33,6 +39,15 @@
 - news | Polygon | 2026-12-27 | 11 Ways Star Wars Proved It’s Far From Dead in 2026 | https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/
 - news | Polygon | 2026-12-27 | Netflix Officially Confirms New Twilight Series for Two Seasons | https://www.polygon.com/twilight-netflix-new-series-midnight-sun/
 - news | Polygon | 2026-12-27 | 3 Elite Movies To Watch on Netflix This Weekend | https://www.polygon.com/elite-movies-watch-netflix-weekend/
+- news | Polygon | 2026-12-27 | James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix | https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/
+- news | Polygon | 2026-12-27 | 'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History | https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/
+- news | Polygon | 2026-12-27 | The 10 Best Sci-Fi Movies Not Set in Space, Ranked | https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/
+- news | Polygon | 2026-12-27 | 10 Stephen King Books That Are Page-Turners From Start to Finish | https://www.polygon.com/stephen-king-books-page-turners/
+- news | Polygon | 2026-12-27 | 26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever | https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/
+- news | Polygon | 2026-12-27 | The Best Video Game Music of 2026, Ranked | https://www.polygon.com/best-video-game-music-2026/
+- news | Polygon | 2026-12-27 | Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors | https://www.polygon.com/russo-brothers-avengers-doomsday-directors-cut/
+- news | Polygon | 2026-12-27 | The 9 Biggest Gaming Disappointments of 2026 | https://www.polygon.com/biggest-gaming-disappointments-2026/
+- news | Polygon | 2026-12-27 | Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon | https://www.polygon.com/metaphor-refantazio-director-new-project/
 - news | Rolling Stone | 2026-12-26 | Dirty Harry Was a Pre-Fox News Hero for an Uneasy Nation | https://www.rollingstone.com/tv-movies/tv-movie-features/dirty-harry-conservative-values-police-1235683452/
 - news | Rolling Stone | 2026-12-26 | ‘There’s a Mental Health Crisis in the Music Industry’: How Nashville Is Trying to Right the Ship | https://www.rollingstone.com/music/music-features/mental-health-care-country-music-nashville-1235682170/
 - news | Rolling Stone | 2026-12-26 | This Key West Festival Has Turned Red Dirt Music into a Destination | https://www.rollingstone.com/music/music-features/2027-mile0-festival-lineup-preview-1235681680/
@@ -40,3 +55,5 @@
 - news | Rolling Stone | 2026-12-26 | Charley Crockett Gifts New Song ‘Amarillo Slim’ on Christmas | https://www.rollingstone.com/music/music-country/charley-crockett-new-song-amarillo-slim-christmas-1235683547/
 - news | Rolling Stone | 2026-12-26 | Everything We Know About Lana Del Rey’s Tenth Album | https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/
 - news | Rolling Stone | 2026-12-26 | Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs | https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/
+- news | Rolling Stone | 2026-12-27 | Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell | https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/
+- news | Rolling Stone | 2026-12-27 | Troubadour Jesse Ahern Wants Other Artists to Stand With the Working Class | https://www.rollingstone.com/music/music-features/jesse-ahern-protest-songs-dropkick-murphys-1235682800/
