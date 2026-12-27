@@ -1,4 +1,4 @@
-# japan — 2026-12-27 (Tokyo) — 273 items
+# japan — 2026-12-27 (Tokyo) — 301 items
 # kind | source | published | title | link
 
 - news | Japan Today | 2026-12-26 | Israeli strikes in Gaza kill nine, including child; Hamas says official killed | https://japantoday.com/category/world/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed
@@ -50,6 +50,8 @@
 - news | NHK ニュース 主要 | 2026-12-27 | 「寒いというか 痛い」北海道 陸別町で-32.1度 | https://news.web.nhk/newsweb/na/nd-20261227de98548
 - news | NHK ニュース 主要 | 2026-12-27 | 有馬記念 クロワデュノールが優勝 競馬 | https://news.web.nhk/newsweb/na/nd-20261227de98558
 - news | NHK ニュース 主要 | 2026-12-27 | フィギュア全日本 アイスダンス 紀平梨花・西山真瑚組が初優勝 | https://news.web.nhk/newsweb/na/nd-20261227de98562
+- news | NHK ニュース 主要 | 2026-12-27 | 【新年を前に各地では】干支の引き継ぎ式 餅つき大会 | https://news.web.nhk/newsweb/na/nd-20261227de98537
+- news | NHK ニュース 主要 | 2026-12-27 | 能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域 | https://news.web.nhk/newsweb/na/nd-20261227de98478
 - news | NHK ニュース 経済 | 2026-12-26 | 旅行会社に予約システム提供の会社 個人情報約235万件漏えいか | https://news.web.nhk/newsweb/na/nd-20261226de98257
 - news | Nikkei Asia |  | NATO sounds out Japan on joint procurement pact for defense equipment | https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment
 - news | Nikkei Asia |  | Foreign buyers snap up Japan companies at record pace in 2026 | https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026
@@ -82,8 +84,12 @@
 - news | The Japan Times | 2026-12-27 | Japan agrees to 57% spending hike for hosting U.S. troops | https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops/
 - news | The Japan Times | 2026-12-27 | Yayoi Kusama was in a league of her own. Who comes next? | https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori/
 - news | The Japan Times | 2026-12-27 | Trumpian turmoil will continue into 2027 | https://www.japantimes.co.jp/commentary/2026/12/27/world/trump-turmoil-continue/
+- news | The Japan Times | 2026-12-27 | The best year-end gifts for the world’s poorest children | https://www.japantimes.co.jp/commentary/2026/12/27/world/gifts-worlds-poorest-children/
 - news | The Japan Times | 2026-12-27 | Mizuho seeks to bring more U.S. stock deals to Japan households | https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan/
 - news | The Japan Times | 2026-12-27 | Japan automakers to roll out AI-powered driving systems | https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/
+- news | The Japan Times | 2026-12-27 | The Dutertes face a reckoning. Will the Marcos clan be next? | https://www.japantimes.co.jp/commentary/2026/12/27/world/dutertes-marcos-face-reckonings/
+- news | The Japan Times | 2026-12-27 | As prices rise, Japanese households rethink how they spend | https://www.japantimes.co.jp/news/2026/12/27/japan/society/japan-household-spending-prices/
+- news | The Japan Times | 2026-12-27 | Visiting the jikka : Making the most of New Year’s holidays at your in-laws’ | https://www.japantimes.co.jp/community/2026/12/27/how-tos/japan-holidays-visiting-jikka/
 - news | 共同通信 | 2026-12-26 | インドネシア移転報道を否定 トルコのロシア製ミサイル | https://news.jp/i/1509493698242036315
 - news | 共同通信 | 2026-12-26 | 新潟で男児意識不明、雪遊びの活動中か | https://news.jp/i/1509497595552219631
 - news | 共同通信 | 2026-12-26 | 「全件録音・録画を」 取り調べ可視化法制10年シンポ | https://news.jp/i/1509499860973814641
@@ -141,6 +147,17 @@
 - news | 共同通信 | 2026-12-27 | 有馬記念はクロワデュノールが優勝 | https://news.jp/i/1509813700943773853
 - news | 共同通信 | 2026-12-27 | 奥能登の金属盗認知、前年の2倍 仏具・銅板など、地震後に急増 | https://news.jp/i/1509814979535536892
 - news | 共同通信 | 2026-12-27 | 7千メートル級登山の写真展開催 落石事故に遭った岩手日報記者 | https://news.jp/i/1509820459377099265
+- news | 共同通信 | 2026-12-27 | 京都・知恩院で除夜の鐘試し突き 重厚な音が一足先に境内に響く | https://news.jp/i/1509821364000145629
+- news | 共同通信 | 2026-12-27 | 渡辺柚乃や松本紗季ら8強入り 全日本バドミントン第3日 | https://news.jp/i/1509821859092054128
+- news | 共同通信 | 2026-12-27 | 八角理事長、涙の弔辞 元琴ケ梅、葬儀で最後の別れ | https://news.jp/i/1509822363564786465
+- news | 共同通信 | 2026-12-27 | 今年の個人情報漏えい6億件に 過去最多、昨年の19倍に激増 | https://news.jp/i/1509824439202480472
+- news | 共同通信 | 2026-12-27 | 大阪Bが15勝目 バレーボールSVリーグ | https://news.jp/i/1509828931724165145
+- news | 共同通信 | 2026-12-27 | 蔵内前議長、業者の選定関与か 福岡県議会海外視察、宿泊先にも | https://news.jp/i/1509829632986824890
+- news | 共同通信 | 2026-12-27 | サッカー天皇杯、元日決勝は鹿島―G大阪 | https://news.jp/i/1509831421643375439
+- news | 共同通信 | 2026-12-27 | 皇居の「儀仗」に初の女性起用 新年一般参賀でデビュー | https://news.jp/i/1509833940677722124
+- news | 共同通信 | 2026-12-27 | 大の里「来年はいい思いを」 師匠とともにトークショー | https://news.jp/i/1509834663216824970
+- news | 共同通信 | 2026-12-27 | イスラエルのデモで約100人逮捕と報道 | https://news.jp/i/1509834946907521567
+- news | 共同通信 | 2026-12-27 | 石見智翠館、最多183点 全国高校ラグビー開幕 | https://news.jp/i/1509838217336619040
 - official | 出入国在留管理庁 via Google News | 2026-12-07 | 001475868.docx - 法務省 | https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lTkdOOGRmVGNJTzJ5SmFER041MjNCeDNrcGVwakIzZk1SUTdPVGlZbzRlaEdlaEV4bXNFQ1NVVFZVMmZ2S2pHTDFnYWlqZEJaNWhzWGNNQ2x3U1Yz?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 政府、「陰謀論者」の動画公開 有名俳優、放送作家を起用 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPT01NV19HXzRUSThLWlYxVF9NWDhoV05FY3I2NFJGTC1lR0I3S3hmSElqR1hNZUdGdzVoekp0QnN0LVdVcTAtSnNXNm9CQ3d4UW1qeW0yVVpkMXVQNGxjUVhENFFDMHdrRVpvWVlLbVR1anZQcy1jODV6WTVoTTdpbUVn?oc=5
 - news | 時事通信 via Google News | 2026-12-25 | 画像・写真：高校生の大石夢陽ら本戦へ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GUVdBOGlYajYtNGQzRGFRc2U0MWlNQ0stZnhOV2lrMDNFdzUzUjZLWU1MMU1TR2pXcld3cXpOMEtlMzNwR1dsdTh2TGFSaXVabmt2N01CZHlURnZJSmMxSFF1a24?oc=5
@@ -246,6 +263,7 @@
 - news | 時事通信 via Google News | 2026-12-26 | 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iZG1NdnhuWmh6bVh2UWMwQ2FKc3NCa1F2Slg1dy1FZm5UbmFzRE1ERmlTLWNzOEp2aklxanplWnRqdW9rSmMxMW42NFhsRXlvWk1uYnRfbGJES185RXlqbHFkbw?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２） - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRmNONTRUSDJWZTZSZGd5UWJRWDFsWG53T2NXMEJqYk9RbkJsa3h5dk5LcWlMY2pmWDduN2x2OG1aS1ZlZTFtakdHc052SjdZaWJLY2VoVkh6VEl3eWhoSGM5TQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0RqUGhUXzdpOTlBYW51ZU5OZXNLZUt0ZEVrcTlLTkVFdmtIS2hSaW94X0xjUnd6X2JuNVI3R0E5M0lRR3RWSUJ6LWRFYUtNZlBqcllmcGVmcmhiM1NTMDNNVTljSGFfMGh2UzBkeVNqNUlCVWJRc0JVLU8wUEhoa2VB?oc=5
+- news | 時事通信 via Google News | 2026-12-26 | 外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２） - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjcyTFdMVTJRLVVpZXJVZXB5b3I1bHFkcGtMWnpHdklyRWdzTHNMNHlLNUcxYzFoU25QUkdiZFNIVzhxakM3bmgzaDZQc044MXVQOEFkVzJVQTFxemhUSzhBci1IeEtCYlZPa0drX2hpUnZVWDdIaEM1VnI5SFpGWnZR?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 韓国与党、弾劾巡り深まるジレンマ ８０年代民主化勢力、窮地に―学生抗議拡大も大統領沈黙 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPQWJfcGFvMUluYVNsX2NnUjVEMzJYcnhjU0pZZWw4T3pSandNd19xeDZ6bWhYSjZDQy1UWGhUSXFON3VibGVxWE9qSkJZNk1SUjVuei03MExQZENnTDhhLTdOZlV1VmRTanpWa3RBSV9GNnR5cjdvc0NKbl8wMUt3U2xR?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | 韓国与党、弾劾巡り深まるジレンマ ８０年代民主化勢力、窮地に―学生抗議拡大も大統領沈黙 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KUkFDVGhjQ3drNTFjYVR2NnFBdFZ1cUx5ZXRPRE9MSjBoS0lyeFlWTG1zeW9aVlk0SzQxTEctaXczcTVVTVZyVmZsNk8xU2QtNzhhNnhPanVseTliN2h1czlpWQ?oc=5
 - news | 時事通信 via Google News | 2026-12-26 | ＩＴバブル？ＡＩ相場で乱高下 「今回は違う」指摘も―２６年の東京株式市場 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aWTl1NFNWMGNpYm1FbmFHNFZfSXFPRHNRRTNRQWt4aDVicXNOVlg4NGpRZ1E3ZkpYT0tOcy1jRVNaeW1pQllSeFY0Vk03cWJaYVdVQ3JNNUZYaUdRYzFMM3ExZw?oc=5
@@ -260,6 +278,7 @@
 - news | 時事通信 via Google News | 2026-12-27 | ＡＩ相場で乱高下した２６年 ＩＴバブル？「今回は違う」指摘も―東京株式市場 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1ZtdGJnMFFfR05SNEZwRnZ0WTVCZHNrVkJFMUlCVS10V0p2bkRsa01DNFloUVRFbVZFU05KQlZJeFVZRnE0YzVYeWlzZkt6a2dGSUsyejRBRTJUd0xmVncxd2QyVzJJaDdESVNDVjRGQ0JIVFZBZmJFdE16YjdIYXln?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 【やさしく解説】性暴力から子どもを守れるか 注目の「日本版ＤＢＳ」とは？ 教員らの性犯罪歴確認、対象は学校・保育所など - 時事ドットコム | https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNcEtRZ0oyX09LdkVVVy02VFhoOXdpYXJxVmRDTUFxQzlwcS1qU3NlLUxDQWJUUnZNMzQ0TVlmcUhTRHRXTjdzUlZkc1pRNlVDdTVNVzJ4TGVveGp2SXhyY0xB?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | ＡＩでいつでも悩み相談、自殺予防へ活用検証 厚労省、来年度から民間とモデル事業 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDQWdjTTJfcnlQUnpncDhJUnBPdnBCZUdGRXROTHJZSjBFNEtmellTNnU4TGhHQktPNnByTGNqazd2cjYxcmt6RzZXZHE4OGR4RmJHVHJlNUxvR25TY0lyaFJDSQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 「ABEMA」で独占配信中『RAPSTAR 2026』Spotifyの視聴者投票で5人目のファイナリストが決定 12月29日（火）開催『STARZ 2026』のタイムテーブルを公開 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE14eEVBZ0xEWm5KZFBYUWtrTmRlcnctLWJvbHl3blpQSW5zQ0phYURwYXMzLUpZTzNqSEpDQlN0RElIeVBBd0RtWnlWYUZpQVQ4c29BQ1M4azAxVWlRc1NwQk1UY0ZfMWFsUnUw?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 松竹芸能公式YouTube新企画「芸人深掘りラボ」始動！ アメリカザリガニ柳原が若手芸人の魅力を発掘 初回ゲストはおもしろ荘出演・おむかいの葉っぱ洋食店 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE9qOVQwZW1GMThoYVBmR1RfVDNkSTRKUXdCYklNN3R3WU1ZM2swMFU4R2s5X25iUzdpS1Q0ZFBQY1lUTkNjakYxNjNNcFhRNDBzY045eW5DRHEwTEtZU2w2Z1E3WjI1a2E0UWlJ?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 【速報】北海道岩内町（いわないちょう）の住宅から出火し、消防によると２人が死亡した。他に複数の逃げ遅れがあるもよう - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxXzBDX052akFZVUdrWHNmNldvUTVLbDNrRWdMMGw2V3BOaXBtcjRGV2F1eXRqTXB2RVRRRE9RY0pYb3c0cTAzVUozSnNoM3BrSkxxYzVrampfdWR4VkFOLXVMTzgzdw?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 【求人30万件以上突破】人材紹介の副業「SCOUTIA（スカウティア）」、4つの求人データベースと契約し、紹介できる求人を拡大 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE4teXFzLVhyUHpwUExEZVVQWFU2NGZGZ0k5dFhVYk1ndHIwOWNNQ3BPNnU4SDU3czhVNTFvNWNsbHdQRjRJLTZWSjctZEhqN1U2RjlBN1I3ek9xSno4cnlPMjJ6dVBmeFJYbEpJ?oc=5
@@ -272,5 +291,14 @@
 - news | 時事通信 via Google News | 2026-12-27 | 新聞販売店で火災、２人死亡 ３人安否不明、計６棟焼く―北海道岩内町 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wN0N5TUZjZm43VGVPM1ZLS2tkM0JnX3hKcTdlYld6OTZRMUJXZDdqel9ubm5UZ3RlZXg3VDVQNU1DdjB6Q2tiRHdpWmREeU1pVlZjTXNSZ095UzhWcFZoU2ZKOA?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 新聞販売店で火災、２人死亡 ３人安否不明、計６棟焼く―北海道岩内町 - 時事ドットコム | https://news.google.com/rss/articles/CBMigAFBVV95cUxPTU9qUUl2cVhHQmdSQm02eHRVdXFsLWNzV1h0WEtFYmtQalh6SDdRMmVMby1NeTNaU3JHQk1JcVI3VVVYNmQwdnp0M05FSUtvYzNTbGtNdE1jaVVmTWlZTUF0bFRCWjdMWnRKdDFXMlZTVDZmZjNpU1ZfZ1M0cEdxWg?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 画像・写真：攻め込むヒュメット 天皇杯サッカー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IM3A1MHdwdjl5dGpXaUk1QzN6Nkg0ZnpoeDJkdEVDMFc2OHZGZFUyajhOanBEcUEyR1BuWVZPQ1pBcnZvVk1LUkNtbzg1Z0RPUXhWZFN6cnVvaTctSnNldmg1VUY?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 画像・写真：決勝進出のＧ大阪 天皇杯サッカー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xRk96ZURsdld5QWFNcjJKemZtTFpFNERLYWJxS0ZOajhZV2Uxc2hWTmdxN3ByYjRKMF9LanNkQTdGaFJHeGM2eGpSSTdpclpJclhwVkYzOFNpWFZpOHNLMjJ1MGE?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | Ｇ大阪が決勝進出 鹿島は横浜Ｃと対戦―天皇杯サッカー - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iS1dwa1lLbDUzLW1oRVk2cngzNjFXVGlTdnBzSHhTSy1mNWQxTjVnY0Q1WlNXVHV3d05lamtEeEFTTUk2RGIxb3FONlBVdmEzLW9Qdk1WZmZqeVRCSWlOckl2UQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 画像・写真：一足早く除夜の鐘：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFcjJtSHZkYnNfZUU1TnVhcUtQSjF6UVFoOVVTNUNwZjRnSkhDUjU5ZVhIcnBQX1BXb2FTbEJCQkdteE5uWnBIXzRlb2t3UXRkTW0wM0sxMHhUQlhuQTFvZ0FYM24?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | イスラエル軍、ヒズボラ軍事部門トップを殺害 政権交代後も攻撃継続 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMazVvZ0FLcVdkWGQ5OVRaS0ZyUy1YdUxhNDBWNUlVQVQzb1ZpOUlkdmdpYThPZ0VGeGhLTVNmTl9QTVo3UDdyV0RZUjBQS3NPUy04REpsRDdGWmdkeE52dllRcw?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 画像・写真：Ｇ大阪が決勝進出 天皇杯サッカー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDa1ZoamdDeXlGLW5aaV84X0JFUURtNEg5SkRLTDIxWXNJUWxFRXdTT1lnLTd4dTdjZkFXb2lUTTYwZE9MMmZWVG9XclJqMlJYZFQ5anlwMENpbTlpbDVlQW1SaDk?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 山口茜、奈良岡功大ら８強 全日本バドミントン：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tUjRURTViOWlKQm5wSDZKVEpJMWVqZG5sMDg1WGJoVmhncFNUa3dIeWNoclpPRngwaFdZblRyYWxuQ1gwdUdHUEFuV1NEZE1KRVFoUDdEODRwUlMtcmNtMVp0NA?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 画像・写真：ぷよぷよで飛躍した一年：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vSHJlSWdUcjQ4eHFCRUlIbW5ZUFhNdk11ZW9hWGk1a1lvQVVMUmoxdFcyVEUycUw0LTQzaXVxTERyaDk4a3F6c3VIY0Z5NE1EUnVxSG1LcGJ6ekdaay1LUzdnQzU?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | クロワデュノールが優勝 競馬有馬記念：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JbEJCU3IxZXEyazUwZXZmemlPWFFzU3cwMEV4MVQxekZnaHhpa0lfMi0wZ2NfWi1hdlByQldjNUp4TUZBdGk4N2NpVUFOclBsbG05MWFFVEN2UjlqRDJvWHRzbw?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 藤波朱理が女子５７キロ級連覇 元木咲良、須崎優衣も優勝―全日本レスリング - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE04QWxWbEZlUjdneFlGSE1RUmZqM1VneWY1Zk12WDhudmNPSkVQOVI3Sjd1dmJxZENFdUJWWjVnTndVaWRraVI2UWpHWkZ5bzRLU3VrTkRxaV9FU3NJbGpVTUNTSQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 東京ディズニーリゾート(R)のお正月 本日、新春を彩る門松が東京ディズニーシー(R)に登場！ - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVndPY1BkTzNja21Pc1hsTURXSVdtaWJyMTdKQ0poRk5JT2dDQldReFdIQjRZWFJzY3ZNd0I4b0w4SjlXMUNJTWMyMGhvSlFiLUZjSDV0OUU5cTNxWDZUbGc4Q2JEMzh2bW9N?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 「NPBジュニアトーナメント KONAMI CUP 2026」プロスピ賞は阪神タイガースJr.が受賞 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTFBJQnB1V1hITU9IbU1kTmJ1ckNqX3FIanY0OVFPZklEeFh6OHE3UGx2SXRIVldlS2E2b3hoMFJRZGQ5c1RFRGx6SmgtcFdGZHFiUEhfTmxKOVBuaHpWQ0hLZncwSXdheGhKcG80?oc=5

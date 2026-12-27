@@ -1,4 +1,4 @@
-# markets — 2026-12-27 (Tokyo) — 12 items
+# markets — 2026-12-27 (Tokyo) — 13 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-26 | Russia attacks Kyiv after Christmas ceasefire, one person killed | https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
@@ -8,6 +8,7 @@
 - news | CNBC Top News | 2026-12-26 | U.S. Navy warship spotted off Cuba as fears of a strike grow | https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html
 - news | CNBC Top News | 2026-12-27 | China's lookalike cars are forcing Western automakers into a fight on two fronts | https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html
 - news | CNBC Top News | 2026-12-27 | Pro-Netanyahu protesters clash with Israeli police, set fires | https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html
+- news | CNBC Top News | 2026-12-27 | Israeli military kills Hezbollah commander, group says | https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html
 - news | MarketWatch Top Stories | 2026-12-26 | These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries | https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-26 | The S&P 500’s earnings growth runs through Nvidia and Micron — for now | https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-26 | 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love | https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories

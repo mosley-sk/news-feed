@@ -1,4 +1,4 @@
-# music — 2026-12-27 (Tokyo) — 85 items
+# music — 2026-12-27 (Tokyo) — 87 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-26 | Bloom Ensemble Strings Lite is FREE again at Plugin Boutique | https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/
@@ -77,7 +77,9 @@
 - news | KVR new plugins & apps | 2026-12-27 | RequalityDSP HarmDrive | https://www.kvraudio.com/product/harmdrive-by-requalitydsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43444
 - news | KVR new plugins & apps | 2026-12-27 | RequalityDSP HarmFret | https://www.kvraudio.com/product/harmfret-by-requalitydsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43445
 - news | KVR new plugins & apps | 2026-12-27 | HarmonyDraft HarmonyDraft | https://www.kvraudio.com/product/harmonydraft-by-harmonydraft?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43446
+- news | KVR new plugins & apps | 2026-12-27 | travisisgood DI Tube Lab | https://www.kvraudio.com/product/di-tube-lab-by-travisisgood?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43447
 - news | KVR new plugins & apps | 2026-12-27 | MAVOOI Plugins PHATA BOOM | https://www.kvraudio.com/product/phata-boom-by-mavooi-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43448
+- news | KVR new plugins & apps | 2026-12-27 | travisisgood DI Cab Lab | https://www.kvraudio.com/product/di-cab-lab-by-travisisgood?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43449
 - news | MusicRadar | 2026-12-26 | Giles Martin on the overwhelming talent of Brian Wilson | https://www.musicradar.com/artists/best-of-2026-i-said-dad-what-you-did-with-the-beatles-was-kind-of-amazing-wasnt-it-he-looked-at-me-and-said-not-as-amazing-as-brian-wilson-giles-martin-on-the-overwhelming-talent-of-brian-wilson
 - news | MusicRadar | 2026-12-26 | The song John Lennon called “the best I've ever written” – and Yoko Ono’s uncredited contribution | https://www.musicradar.com/artists/best-of-2026-anti-religious-anti-nationalistic-anti-conventional-anti-capitalistic-but-because-it-is-sugarcoated-it-is-accepted-the-song-john-lennon-called-the-best-ive-ever-written-and-yoko-onos-uncredited-contribution-clone
 - news | MusicRadar | 2026-12-26 | “It was John’s original inspiration, I think my melody, I think my guitar riff”: The story of one of The Beatles’ most poignant songs | https://www.musicradar.com/artists/best-of-2026-it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs-clone

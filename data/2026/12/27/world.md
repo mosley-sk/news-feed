@@ -1,4 +1,4 @@
-# world — 2026-12-27 (Tokyo) — 136 items
+# world — 2026-12-27 (Tokyo) — 140 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-26 | What’s happening along the Sudan-Ethiopia border? | https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss
@@ -93,12 +93,15 @@
 - news | France 24 | 2026-12-26 | Israeli strikes on Gaza kill at least 11, including child | https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
 - news | France 24 | 2026-12-26 | Hezbollah supporters keep up Beirut airport roads blockade in fresh protests | https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests
 - news | France 24 | 2026-12-26 | Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends | https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends
+- news | France 24 | 2026-12-26 | Wave of US military aircrafts deploy near Cuba as fears of a strike grow | https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis
 - news | France 24 | 2026-12-27 | Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut | https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut
+- news | France 24 | 2026-12-27 | Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign | https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign
 - news | NPR World | 2026-12-26 | Boko Haram attack kills dozens of Chadian soldiers | https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers
 - news | NPR World | 2026-12-26 | UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list | https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list
 - news | NPR World | 2026-12-26 | Israeli fire kills at least 4 people in Gaza, and other Mideast news | https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news
 - news | NPR World | 2026-12-26 | A temporary Secretary-General to lead the U.N. at the start of 2027 | https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027
 - news | NPR World | 2026-12-27 | Israeli protest against new government turns violent as Eisenkot warns against incitement | https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement
+- news | NPR World | 2026-12-27 | Serbia votes in presidential election in the wake of deadly factory blasts | https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts
 - news | New York Times World | 2026-12-26 | To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong | https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html
 - news | New York Times World | 2026-12-26 | Pakistan Shuts Down Al Jazeera’s Islamabad Bureau | https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html
 - news | New York Times World | 2026-12-26 | Best of 2026, Canada Edition | https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html
@@ -136,4 +139,5 @@
 - news | The Guardian World | 2026-12-27 | The ‘problem-solving court’ that looks for ways to keep women out of prison | https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice
 - news | The Guardian World | 2026-12-27 | Pig farrowing crates to be phased out in EU after outcry over animals in cages | https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages
 - news | The Guardian World | 2026-12-27 | Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns, prosecutor warns | https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor
+- news | The Guardian World | 2026-12-27 | Vinyl revival: UK record sales on track to have risen by up to 10% this year | https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format
 - official | UN News | 2026-12-26 | ‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub | https://news.un.org/feed/view/en/story/2026/12/1169068
