@@ -1,10 +1,10 @@
 # Candidates — 2026-12-27 (Tokyo) — last 24h
-# 780 eligible items, 773 after mutes, 595 distinct stories; top stories per section below.
+# 785 eligible items, 777 after mutes, 599 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (128 stories)
+## world (137 stories)
 - 9.5 | news | 4 sources: Al Jazeera; DW World; France 24; Medical Xpress | 2026-12-26 | Ebola death toll tops 7,000 in record outbreak, government data shows | https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows
   > Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a species of Ebola for which there is as yet no approved vaccine or treatment.
   also: https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf
@@ -36,7 +36,7 @@
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-26 | Missile debris kills two women in Riyadh as Yemen fighting intensifies | https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss
   > First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.
 
-## japan (215 stories)
+## japan (233 stories)
 - 7.5 | news | 4 sources: Japan Today; The Japan Times; Al Jazeera; NPR World | 2026-12-26 | Russia hits Kyiv with missiles one hour after Christmas truce ends | https://japantoday.com/category/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13
   > Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said. Meanwhile, Finland said a Russian…
   also: https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/ https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss
@@ -53,11 +53,11 @@
   > Debris from an intercepted missile killed two women in the Saudi capital on Saturday, the kingdom said, blaming the attack on Iran-backed Houthi rebels in…
 - 3.0 | news | 1 sources: Japan Today | 2026-12-26 | Girl under 6 declared brain dead in Japan; organs transplanted | https://japantoday.com/category/national/update1-girl-under-6-declared-brain-dead-in-japan-organs-transplanted
   > A girl under 6 has been declared brain dead at a hospital in southwestern Japan, with her family consenting to organ donation, the Japan Organ Transplant…
+- 3.0 | news | 1 sources: Nikkei Asia |  | In Focus: Thai-Cambodian border, a year after latest ceasefire | https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-26 | The quest to achieve affordability in an age of shocks is a treacherous one | https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/
   > An important lesson from this era of shocks is that while central banks are focused on the inflation rate, most people are fixated on the price level.
 - 3.0 | news | 1 sources: The Japan Times | 2026-12-26 | States must act ‘right now’ to protect ICC from U.S. sanctions, top court official says | https://www.japantimes.co.jp/news/2026/12/26/world/politics/states-protect-icc-us-sanctions/
   > Court members must urgently establish a central, euro-based financing system to ensure it can fund war crimes and genocide work after U.S. sanctions.
-- 3.0 | news | 1 sources: Nikkei Asia |  | Stronger cryptography is key to building US alliances in Asia and beyond | https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond
 
 ## markets (10 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-26 | Russia attacks Kyiv after Christmas ceasefire, one person killed | https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html
@@ -76,7 +76,7 @@
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-26 | 3 reasons this is a great time to buy stocks — and 3 stocks that insiders love | https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories
   > Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.
 
-## tech (44 stories)
+## tech (43 stories)
 - 4.0 | blog | 1 sources: Simon Willison | 2026-12-25 | datasette-sparklines 0.1 | https://simonwillison.net/2026/Dec/25/datasette-sparklines/
   > Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette
 - 3.0 | news | 1 sources: Wired | 2026-12-26 | Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use | https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/
@@ -107,7 +107,7 @@
 - 1.0 | news | 1 sources: 404 Media | 2026-12-26 | Scientists Discover ‘Giant Ring’ In Space That Defies the Laws of the Universe | https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/
   > Scientists have spotted a “Giant Ring” of matter in space that stretches across hundreds of millions of light years, a discovery with “profound implications…
 
-## science (14 stories)
+## science (13 stories)
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-26 | James Webb spots a monster black hole from the dawn of time | https://www.sciencedaily.com/releases/2026/12/261214215237.htm
   > Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.
 - 2.5 | news | 2 sources: Phys.org; CNBC Top News | 2026-12-26 | El Niño–linked flooding, landslides kill 17 in Ecuador | https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html
@@ -158,7 +158,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-26 | On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit | https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026
   > On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.
 
-## music (57 stories)
+## music (55 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-26 | Audio Alchemist (Elite Audio Records) Azo Delay | https://www.kvraudio.com/product/azo-delay-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43096
   > Azo Delay is a stereo delay for Mac that does two things well: fast, musical echoes, and deep, playful sound design. Simple mode is for fast echoes: set the time, feedback, and mix, and the delay sits in the mix without a lot of fiddling. Forge mode is for moving a single repeat around: move it, pan it across the room, or play it backwards, for repeats that feel like they are alive in the space.…
   also: https://www.kvraudio.com/product/rubedo-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43097 https://www.kvraudio.com/product/omega-by-audio-alchemist-elite-audio-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43095
@@ -181,20 +181,17 @@
   > FreQtik has released Tape Stop , a free VST3 effect combining classic tape slowdowns with integrated sidechain control, editable rhythmic patterns and a…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-26 | Faderfox Christa: a fully customizable 82-knob MIDI controller | https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html
   > Faderfox Christa is a new, flagship MIDI controller with 82 fully-customizable potentiometer knobs with flexible assignements. The German one-man company…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-25 | Jesús Gómez Calero releases "Channel Time Delayer" for Windows | https://www.kvraudio.com/news/jesus-gomez-calero-releases-channel-time-delayer-for-windows-70839?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70839
-  > Jesús Gómez Calero has released Channel Time Delayer , a linear-phase multiband channel delay and stereo imaging VST3 plugin for Windows x64. Key features : 1…
 - 1.0 | news | 1 sources: MusicRadar | 2026-12-26 | “I don’t know whether my voice is coming back”: Barry Manilow says he doesn’t “sound like me” after cancer surgery | https://www.musicradar.com/artists/singers-songwriters/best-of-2026-i-looked-at-my-band-and-they-were-all-looking-at-the-floor-so-that-was-the-first-hint-that-something-was-not-right-barry-manilow-says-that-he-doesnt-sound-like-me-after-cancer-surgery-clone
   > Does he know he has a UK tour starting next week?
+- 1.0 | news | 1 sources: MusicRadar | 2026-12-26 | “It was John’s original inspiration, I think my melody, I think my guitar riff”: The story of one of The Beatles’ most poignant songs | https://www.musicradar.com/artists/best-of-2026-it-was-johns-original-inspiration-i-think-my-melody-i-think-my-guitar-riff-thats-my-recollection-lennon-might-have-written-the-lyrics-but-as-mccartney-remembers-it-he-wrote-the-tune-to-one-of-the-beatles-greatest-and-most-poignant-songs-clone
+  > It was unique in its musical and lyrical sensibilities
 
-## culture (45 stories)
+## culture (35 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-26 | Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97 | https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription
   > Get lifetime access to 1min.AI’s Advanced Business Plan for $64.97 (reg. $540) through Jan. 3.
 - 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-26 | Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks | https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/
   > Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social media. “Enjoy my mixtape or don’t but i hope you do,” she wrote on Instagram. “GIRLJUNK. these are all […]
   also: https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/
-- 2.5 | news | 2 sources: Rolling Stone; Mashable | 2026-12-25 | Pope Leo XIV Again Warns of AI in Christmas Day Message | https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/
-  > "The wars being fought in our world, the injustices that the poor continue to endure, and the violence inflicted on the least among us all have their roots in the failure to recognize the human face"
-  also: https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026
 - 1.0 | news | 1 sources: Polygon | 2026-12-26 | Heath Ledger’s 132-Minute Medieval Adventure Is Officially Back on Netflix | https://www.polygon.com/a-knights-tale-heath-ledger-netflix/
   > Now back on Netflix, Heath Ledger’s A Knight’s Tale remains an irresistible blend of medieval adventure, romance, comedy, and classic rock.
 - 1.0 | news | 1 sources: Polygon | 2026-12-26 | 'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge | https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/
@@ -202,17 +199,17 @@
 - 1.0 | news | 1 sources: Polygon | 2026-12-26 | 8 Must-Play JRPGs For People With Real-Life Schedules | https://www.polygon.com/low-commitment-jrpgs/
   > Busy schedule, long JRPG backlog? These eight games fit short sessions with chapter breaks, adjustable battles, and easy saves.
   also: https://www.polygon.com/low-commitment-open-world-rpgs/
+- 1.0 | news | 1 sources: Rolling Stone | 2026-12-26 | Charley Crockett Gifts New Song ‘Amarillo Slim’ on Christmas | https://www.rollingstone.com/music/music-country/charley-crockett-new-song-amarillo-slim-christmas-1235683547/
+  > Following move to Montana, singer recorded new album Raw Deal with producer Shooter Jennings
 
-## film (27 stories)
+## film (18 stories)
 - 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-26 | Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day | https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/
   > Christmas Day releases “Jumanji: Open World,” “Werwulf” and “Mr. Irrelevant” were no match for the superhero strength of “Avengers: Doomsday,” which, unsurprisingly, defended its top spot at the box office for a second Friday in a row. Marvel and Disney’s blockbuster remained at No. 1 on Friday with $40 million from 4,020 North American locations. […]
   also: https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/
-- 2.5 | news | 2 sources: The Hollywood Reporter; Variety | 2026-12-25 | J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’ | https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/
-  > “Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed play: ‘This time, we did it right,'” she wrote in an X reply to a viewer who […]
-  also: https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/
-- 2.5 | news | 2 sources: Variety; The Hollywood Reporter | 2026-12-25 | Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’ | https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/
-  > Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime anchor of NBC News’ “Today,” anchor has endured nearly a yearlong ordeal that began […]
-  also: https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/
+- 1.0 | news | 1 sources: Variety | 2026-12-26 | Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie | https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/
+  > If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer Christine Blundell explains their approach: “We wanted to almost make this like a scratch-and-sniff film. You want people to feel an emotion when watching it […]
+- 1.0 | news | 1 sources: Variety | 2026-12-26 | ‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb | https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/
+  > SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with fans now able to see Dominic McLaughlin in action as the J.K. Rowling’s boy wizard, […]
 - 1.0 | news | 1 sources: IndieWire | 2026-12-26 | ‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’ | https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/
   > Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.
 - 1.0 | news | 1 sources: The Hollywood Reporter | 2026-12-26 | Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/

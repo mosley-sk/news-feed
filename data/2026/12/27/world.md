@@ -1,4 +1,4 @@
-# world — 2026-12-27 (Tokyo) — 94 items
+# world — 2026-12-27 (Tokyo) — 106 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-26 | What’s happening along the Sudan-Ethiopia border? | https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss
@@ -36,6 +36,13 @@
 - news | Al Jazeera | 2026-12-26 | Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon | https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss
 - news | Al Jazeera | 2026-12-26 | Halal butchery in France faces online Islamophobic attacks | https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss
 - news | Al Jazeera | 2026-12-26 | Who are Manchester United’s top five January transfer window targets? | https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | How Europe’s security organisation narrowly avoided a breakdown | https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Man City beat Newcastle despite Donnarumma howler, while Brighton win again | https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Netanyahu rallies thousands against Israel’s new government in Tel Aviv | https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss
+- news | Al Jazeera | 2026-12-26 | Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know | https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Iran war live: Israel claims killing Hezbollah official; Iraq on high alert | https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Dominican Republic seizes Cuba-bound fuel shipment | https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Arab bus driver attacked by group of yeshiva Jews | https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss
 - news | BBC World | 2026-12-25 | Bruce Willis' wife calls for US dementia registry | https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Love Is Blind South Africa fuels debate over paying bride prices | https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Finland accuses Russia of new airspace violation, days after shooting down suspected missile | https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss
@@ -45,6 +52,10 @@
 - news | BBC World | 2026-12-26 | Watch: Landslide captured on CCTV in Indonesia | https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria | https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-26 | Hezbollah's top military commander targeted in air strike, Israel says | https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Korean food is having a global moment - but is struggling at home | https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Watch: Korean food is disappearing across the country - the BBC cooks some to find out why | https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-26 | Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured | https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes | https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-26 | Sudan: Rival armies clash near Ethiopian border, both claim victory | https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | DR Congo: Ebola outbreak death toll tops 7,000 | https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-26 | Far right in power: How Europe's parties compare to AfD | https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf
@@ -94,4 +105,5 @@
 - news | The Guardian World | 2026-12-26 | Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK | https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting
 - news | The Guardian World | 2026-12-26 | Flood warnings announced after one of UK’s warmest Christmas Days on record | https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record
 - news | The Guardian World | 2026-12-26 | Israel hits ‘military target’ near Beirut in worst breach of June ceasefire | https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire
+- news | The Guardian World | 2026-12-26 | Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack | https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack
 - official | UN News | 2026-12-26 | ‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub | https://news.un.org/feed/view/en/story/2026/12/1169068
