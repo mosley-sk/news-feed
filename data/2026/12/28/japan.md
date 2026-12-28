@@ -1,6 +1,7 @@
-# japan — 2026-12-28 (Tokyo) — 69 items
+# japan — 2026-12-28 (Tokyo) — 106 items
 # kind | source | published | title | link
 
+- official | Bank of Japan | 2026-12-27 | Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026 | http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf
 - news | Japan Today | 2026-12-27 | Year-end market | https://japantoday.com/category/picture-of-the-day/year-end-market
 - news | Japan Today | 2026-12-27 | Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions | https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says
 - news | Japan Today | 2026-12-27 | Democrats, some Republicans warn against Trump attack on Cuba | https://japantoday.com/category/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba
@@ -29,13 +30,22 @@
 - news | NHK ニュース 主要 | 2026-12-27 | 再生プラスチック製造拠点の事業者に5年で1000億円支援 環境省 | https://news.web.nhk/newsweb/na/nd-20261227de98660
 - news | NHK ニュース 主要 | 2026-12-27 | 曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え | https://news.web.nhk/newsweb/na/nd-20261227de98682
 - news | NHK ニュース 主要 | 2026-12-27 | 経済安全保障上 重要な技術の国外提供に事前届け出制を検討 | https://news.web.nhk/newsweb/na/nd-20261227de98664
+- news | NHK ニュース 主要 | 2026-12-28 | 【速報】関文科相 高市首相に辞表提出 | https://news.web.nhk/newsweb/na/nd-20261228de98720
+- news | NHK ニュース 主要 | 2026-12-28 | 相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 | https://news.web.nhk/newsweb/na/nd-20261228de98730
 - news | NHK ニュース 国際 | 2026-12-27 | ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功” | https://news.web.nhk/newsweb/na/nd-20261228de98722
 - news | NHK ニュース 国際 | 2026-12-27 | 米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表 | https://news.web.nhk/newsweb/na/nd-20261228de98729
+- news | NHK ニュース 政治 | 2026-12-27 | 高市首相動静 2026年12月25日～27日 | https://news.web.nhk/newsweb/na/nd-20261228de98734
+- news | NHK ニュース 経済 | 2026-12-28 | 11月の鉱工業生産指数 前月を0.2％上回る | https://news.web.nhk/newsweb/na/nd-20261228de98712
 - news | Nikkei Asia |  | A year since truce, Thai cluster bombs still threaten Cambodia | https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia
 - news | Nikkei Asia |  | US popularity among Japanese falls to record low amid Iran war | https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war
 - news | Nikkei Asia |  | China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance | https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance
 - news | Nikkei Asia |  | Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027 | https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027
 - news | The Japan Times | 2026-12-27 | Why Sanae Takaichi remains Japan’s Teflon prime minister | https://www.japantimes.co.jp/news/2026/12/28/japan/politics/japan-sanae-takaichi-scandal/
+- news | The Japan Times | 2026-12-27 | ‘Extraordinary Attorney Minami’ is a remake done right | https://www.japantimes.co.jp/culture/2026/12/28/tv-streaming/extraordinary-attorney-minami/
+- news | The Japan Times | 2026-12-28 | Trump says he won’t sign chip export control bill, but will allow it to become law | https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/
+- news | The Japan Times | 2026-12-28 | Mauricio Pochettino thinks Marcus Rashford can help Manchester United avoid relegation | https://www.japantimes.co.jp/sports/2026/12/28/soccer/manchester-united-marcus-rashford-win/
+- news | The Japan Times | 2026-12-28 | Will AI vindicate Karl Marx? | https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx/
+- news | The Japan Times | 2026-12-28 | Embattled education minister Yoshihiro Seki submits resignation | https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/
 - news | 共同通信 | 2026-12-27 | ＜あのころ＞「西武・松坂」が誕生 28年前の12月28日 | https://news.jp/i/1509934863582200815
 - news | 共同通信 | 2026-12-27 | ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開 | https://news.jp/i/1510011481700286964
 - news | 共同通信 | 2026-12-27 | 米民主、キューバ攻撃「反対」 共和もけん制、緊張続く | https://news.jp/i/1510013246902977488
@@ -54,6 +64,25 @@
 - news | 共同通信 | 2026-12-27 | トランプ氏、米半導体規制法案の署名拒否 | https://news.jp/i/1510040687184937587
 - news | 共同通信 | 2026-12-27 | 「アイヌやめるのやーめた！」 差別と対抗、エッセー集で半生つづる | https://news.jp/i/1510055309001999165
 - news | 共同通信 | 2026-12-27 | 半導体規制法案、署名せず トランプ氏、中国との関係を優先 | https://news.jp/i/1510055787467146237
+- news | 共同通信 | 2026-12-27 | 「キューバ解放の機会」とトランプ米大統領 | https://news.jp/i/1510061574141820958
+- news | 共同通信 | 2026-12-27 | イエメン南部で民間人18人死亡 サウジが攻撃とフーシ派 | https://news.jp/i/1510061812737262391
+- news | 共同通信 | 2026-12-27 | 金正恩体制への忠誠宣誓 憲法記念日で党幹部ら | https://news.jp/i/1510064834485452886
+- news | 共同通信 | 2026-12-27 | 鎌田アシスト、坂元フル出場 イングランド・プレミアリーグ | https://news.jp/i/1510066473624011178
+- news | 共同通信 | 2026-12-27 | 11月の鉱工業生産0.2％上昇 | https://news.jp/i/1510070119236485461
+- news | 共同通信 | 2026-12-28 | 東証、続落して始まる | https://news.jp/i/1510071631750086801
+- news | 共同通信 | 2026-12-28 | 東証、一時値上がりに転じる | https://news.jp/i/1510072760949555721
+- news | 共同通信 | 2026-12-28 | 関文科相が官邸入り | https://news.jp/i/1510073013952233825
+- news | 共同通信 | 2026-12-28 | 金融引き締めには「相当な距離」と日銀委員 | https://news.jp/i/1510074019686121941
+- news | 共同通信 | 2026-12-28 | 東京株式 28日09時15分 | https://news.jp/i/1510074525309600288
+- news | 共同通信 | 2026-12-28 | 東証、72円安 | https://news.jp/i/1510075225627427678
+- news | 共同通信 | 2026-12-28 | 鉱工業生産0.2％上昇 11月、2カ月ぶりプラス | https://news.jp/i/1510076413284663642
+- news | 共同通信 | 2026-12-28 | 東証、72円安 午前9時15分現在 | https://news.jp/i/1510076535906959555
+- news | 共同通信 | 2026-12-28 | 関文部科学相が辞任 官僚呼び政治資金パーティー | https://news.jp/i/1510078805959050058
+- news | 共同通信 | 2026-12-28 | 後任の文科相、高階恵美子氏で調整 | https://news.jp/i/1510080688170614815
+- news | 共同通信 | 2026-12-28 | 金融引き締め「まだ距離」 日銀委員、12月会合意見 | https://news.jp/i/1510082074879492716
+- news | 共同通信 | 2026-12-28 | 植松聖死刑囚の刑執行 相模原殺傷事件 | https://news.jp/i/1510082127373500449
+- news | 共同通信 | 2026-12-28 | 法相が午前11時から会見 | https://news.jp/i/1510082579401507306
+- news | 共同通信 | 2026-12-28 | 死刑執行は2人 | https://news.jp/i/1510082831446163907
 - news | 時事通信 via Google News | 2026-12-27 | 米攻撃に備えるキューバ、空襲警報と校内避難訓練の日々 - 時事ドットコム | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xOHA3N1lUTlNPd3d6QjhDUVZyV09RUXkwWWFYaUxBbzlDanJWWmtobVBkR3lSc3h6T3I0QS04STNoX0hTcjh6QU5rM2pnaDd3c0R5SkdNQ3ZjNHI3ZnVXelRzaVJ3WDQ?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 新聞販売店で火災、２人死亡 ３人安否不明、計６棟焼く―北海道岩内町 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFYzdGpBSHhYTmJjY0pOZ0hNaHZ1NGxNWHZMdGI4aE1NS2haZHdfcERVVWJZaW9kMnhUZ0tuRXJ6dWQ1My1IMWljazhCdS1uNGQxelNmZ19zbFF2TkRaajBwQmJTUzU3eVdXbVZPUDZRVjhRLUx4dHhPUzVWLUwyYnFn?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | Ｇ大阪、守備から主導権 我慢実り、決勝到達―天皇杯サッカー - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwVTNqdTEzaXVMcGJXZC1adXQ3MlNUa3A2NGZtbkExWkgxUnE0QnZqN1pUbW1JUHppbldoOWxxXzV3RVJHR1ZuZXNFZFRUMHp6T1RaLVk0SXY0WFFCMlBGMWl2OA?oc=5
@@ -63,10 +92,18 @@
 - news | 時事通信 via Google News | 2026-12-27 | 画像・写真：祝福される東国原氏：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zc09MMDlubDlmWk56c2lRT3FGYWlGVnZuRTBDTE4xYUl1RDNmbzB1Q3NISkoxYXp6RUlFMFlRY1g2aUtFQkxGTVNxNWpkZm5LLWZDOU1WRWZ4RExnMHVHWUc4NkY?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 画像・写真：取材に答える東国原氏：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE56NkwtV3FIV3JYMDc4RnEwZmZmNGYxX0FaSG95a0Yza01TTEtMaGExaHg3SFRhallkS1g2b0dhdkFYTTc1NWNNYldmV0w5ZHk2ZTVDZ2o0S19aODJBeHhrUkdJeUE?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 首相動静（１２月２７日）：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LMWIxYmcyeU5vTUdxZUtsVUptQ0p4LW5EX3BrRUFMOEF6cm5wTTFraEFDZm84VnFEd3djclAtYlBJa0FaUzhvMFprY2I0QWdTNVYzSllPM256ZHdMeTN3S0RWQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | スピードと心整え 三浦佳生、念願の全日本Ｖ―フィギュア：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wVWRuNW8xNjdaM1VGUVExYXhLb2lsY3I2R0EyMTNydXQ5LXdMYkxBWWJ4Vl8ybWFEVnNhT283bHEzQ0Q4NFVSUXFrcnpGS2dkZlBRSEJ1M1dER0QtY3B6NWhiaw?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | タラソワさん死去、７９歳 フィギュア、荒川さんら指導：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSYUV2MzlWRkQ5YmR6SDNOeFFkcFNMRjRERWNNWFZsX3ZGY1Jlai1rQjJka3k2RFBlOU1SMzNZYUZ0dmdfYktjRVZBYjVWWXlnY3FLV25mb2VrRFZmbHo1VFRUQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 三浦佳生、中井亜美ら世界選手権代表 フィギュアスケート：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE04RU1FWS0xUjdwN0UzZ0NyMXFCYkF1M19GcmJybjBuVm5OWFhMWUlMRTNFMkNWQ2ZCNGppQzVSQU5JTXVLY0RkWGY1YjVlTmZpLWx2VXFYbUxpMHY3WEtCRkg0Yw?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 三浦佳生「メダルを毎日眺めながら寝たい」 男子で念願の初優勝―全日本フィギュア・発言詳報 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jbGMwTktxeWUtWXZSUEhNcG1OOXNhamdYRjVBTi0xNGZwTjJFTmtLUTFkT2xUNV8tdzVyd2lzZWZXUDlRbEtoYVBHLXpBU2VyQWd2OVEtWXd1MEdMUTNYME1fOA?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 画像・写真：タラソワさん死去、７９歳：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE44RklLMmFwMXBqUFpnZnczckxBRmR6Vndub1BwMXdWcTJwY3R2d3RUb1VWU1pfQmxrRGZwNWJYUTZfZF9FdzhTbXdPU2xaTnMwWUlsTWNSZzRkSWhLT2x5eFlGcXQ?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 画像・写真：世界選手権代表に決まった中井ら：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GZ29XZFY0NTRTdG5VTUtWajdKSzNtRldmZ1lWdk9kWElzWlc1VUplWVNqNEpYU0Z6R0dvQnExOVYwN1pYZnJHQlF3Z09MN1pSdFhXSGRYLWEzV2VUNWFybXhULVM?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 画像・写真：頭を下げる河野氏：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CTlBfX1FBclU4SU5iTVYxVDB0NE1TbTRLMHE2YjdBUEJGTXVLaUYxNXZsend3OC1LWkRDSjZ1UnFDLUFNQWZ2cVlZUHZqUUR6V3l2NE85dGVQbTB4VUZwbUNySXc?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 【速報】米大統領は、半導体の輸出規制を強化する法案に署名しないと表明した：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sOFA1bDF5WTFRMEd6ZkhPZld3Y21ldVBfZ01QZWVLNXFxblFfRVJjU1JGU0dNTUxWbE5qZ05oVHRGeWdLN0hZME43eXdmT0dYN095QXlsRlhKaDJJZlBDb3JfdWhpQQ?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 半導体の輸出規制法案「署名しない」 トランプ米大統領：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE83UUNzUzVQdlh6UlczMVJVZjJFWVhQcU4ySzctejBSdG1rdWo3TFRsSWZLMEZURTJwZTA0SXhjdnU3SHl2anZsdEh0OXJGZ1ZDZFkzMzZINms5WUFsd21HVDdkSQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | 脳死下の臓器提供、２年連続最多 １６０件超、海外には及ばず - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPMGJ2RzBiQS15RHJ4bElOekl3R0ZOa2NaUEdkcWU4NkxiSmpES2FGc3Fjd1pOcjdDYS10YTJhYUx5a0ozbWpvOEVPaERrR1VCeXpQWnVPaEsxY3pybWlQdlRQWFdmeWNKRXRONm9RVUN6eVRNd1A4MWsxN1RWdmxnT1pn?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 民主改革、３カ月で崩壊 立民か公明か、溝埋まらず - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nTTVzbnRPOHJGdnU5cWYtdDh5QlhoOFUxbTJLRG1wMjRsNlVObTNmT0x6cXF5bVA1dVVQMlZfT01WLVBpSzVuZDJrQjRObk5lc2poTXFKbF9BUFMzbEIxcjhYaw?oc=5
 - news | 時事通信 via Google News | 2026-12-27 | 【速報】米大統領は、法案の成立自体は容認する考えを示した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrVlI3MnhvdVR6UUF3ak9xaExUSDZta1BJenZfemhkLVVoTHVYQVZDTXpHaVR6ZzJ4R0FucDZfQ2JQOTVZOURtMFRBVjBHZW56YVpUVE5xbU9hUjVZNVhwVzRzbGxoQQ?oc=5
+- news | 時事通信 via Google News | 2026-12-27 | １１月鉱工業生産、０．２％上昇 経産省：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWVHZvWTJ5RmtpUGo1ckY2TXRNQXdFUGlxLUd1MHBKQmE4NnppMFZPVlNnTkJHR1hUMWZPNnJKT3ZrU08zVi1oRHNnaUR0TDJvb3NIeEM3cmtSdlNYckVCVzRUNA?oc=5
+- news | 時事通信 via Google News | 2026-12-28 | 関文科相が官邸入り：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zd19WcFgxV1RSTDNDV2dlOFpINWRtOTI3eVJVNHQ3MExncFQ3bkNJb20tQlNRRGZwMVc1cTRwdDhGX3diMmp2ZjAtV25JOUtjR0xPTUNaaWVTQlRxRDN1R1Etcw?oc=5
+- news | 時事通信 via Google News | 2026-12-28 | 画像・写真：米大統領、半導体規制法案「署名せぬ」：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtai1YbHJmRjdnOGUzM3ZTcmFiSVF3YzRDNEQ3TUF3cHdtVWpXcjBUeEtKZDhVR3A1dEthb1lIUHFDVXNCYnVMU1JCRGpGcWZpQXJKQkF0aUxqaDl4SnVUdnVpNU8?oc=5

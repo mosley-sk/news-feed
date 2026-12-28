@@ -1,4 +1,4 @@
-# world — 2026-12-28 (Tokyo) — 60 items
+# world — 2026-12-28 (Tokyo) — 75 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-27 | Stampede kills concertgoers at french rapper Tiakola’s Cameroon show | https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss
@@ -26,6 +26,14 @@
 - news | Al Jazeera | 2026-12-27 | Trump threatens US remittance ban to stop alleged Somali ‘scammers’ | https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | Serbia’s student-backed Saicic projected to win presidential election | https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss
 - news | Al Jazeera | 2026-12-27 | Gaza doctor Hussam Abu Safia enters third year in Israeli detention | https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Arsenal draw at relegation-threated Crystal Palace as Disasi levels late | https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Boat accident in Ecuador kills at least six during El Nino-fuelled storms | https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss
+- news | Al Jazeera | 2026-12-27 | Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return | https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Iran war live: Tehran to boost defence spending, claims to down US drone | https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Trump refuses to sign US Congress’s effort to restrict chip sales to China | https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | How Trump’s fuel embargo is devastating healthcare in Cuba | https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | After France, who will shape the Sahel? | https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Serbia’s Saicic set to win presidential vote | https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss
 - news | BBC World | 2026-12-27 | Record Himalayan snow and rain raises threat of avalanches and landslides | https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Historic Paris BHV department store closes after 170 years | https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession | https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss
@@ -40,6 +48,8 @@
 - news | France 24 | 2026-12-27 | Serbia's student movement declares victory of candidate Radomir Saicic in presidential election | https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite
 - news | France 24 | 2026-12-27 | Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions | https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions
 - news | France 24 | 2026-12-27 | Trump says he will not sign bill tightening AI chip export restrictions | https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions
+- news | France 24 | 2026-12-27 | Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence | https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence
+- news | France 24 | 2026-12-28 | US lawmakers warn against military action in Cuba as fears of attack grow | https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action
 - news | NPR World | 2026-12-27 | Israel kills Hezbollah military chief in major attack in Lebanon | https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon
 - news | NPR World | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
 - news | NPR World | 2026-12-27 | Lawmakers warn Trump not to attack Cuba as US flexes its muscle | https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle
@@ -59,5 +69,10 @@
 - news | The Guardian World | 2026-12-27 | Man charged with racially aggravated criminal damage over incidents at east London mosque | https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford
 - news | The Guardian World | 2026-12-27 | Caribbean countries offer to mediate talks between Cuba and the US | https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us
 - news | The Guardian World | 2026-12-27 | Political newcomer Saičić declares victory in Serbia’s presidential election | https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest
+- news | The Guardian World | 2026-12-27 | Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season | https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather
+- news | The Guardian World | 2026-12-28 | Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal | https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal
+- news | The Guardian World | 2026-12-28 | Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says | https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor
+- news | The Guardian World | 2026-12-28 | TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’ | https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts
 - official | UN News | 2026-12-27 | Escalating violence forces thousands to flee in Sudan | https://news.un.org/feed/view/en/story/2026/12/1169076
 - official | UN News | 2026-12-27 | ‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan | https://news.un.org/feed/view/en/story/2026/12/1169072
+- official | UN News | 2026-12-27 | Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill | https://news.un.org/feed/view/en/story/2026/12/1169077

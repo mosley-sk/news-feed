@@ -1,28 +1,28 @@
 # Candidates — 2026-12-28 (Tokyo) — last 24h
-# 751 eligible items, 746 after mutes, 591 distinct stories; top stories per section below.
+# 772 eligible items, 766 after mutes, 603 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (130 stories)
+## world (129 stories)
 - 7.0 | news | 5 sources: Al Jazeera; Japan Today; NPR World; France 24 +1 | 2026-12-27 | Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign | https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign
   > Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen little visible campaigning since the deadly blasts on December 12 in town of Baric, that killed at least 20, injured nearly 1,800 and left hundreds homeless.
   also: https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss https://japantoday.com/category/world/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts
+- 5.5 | news | 4 sources: CNBC Top News; BBC World; DW World; France 24 | 2026-12-27 | Pro-Netanyahu supporters clash with police, set fires | https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires
+  > Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his…
+  also: https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss
 - 4.5 | news | 2 sources: NPR World; Al Jazeera | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
   > On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.
   also: https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss
+- 4.5 | news | 2 sources: France 24; Al Jazeera | 2026-12-27 | Trump says he will not sign bill tightening AI chip export restrictions | https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions
+  > US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.
+  also: https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss
 - 4.0 | news | 3 sources: Al Jazeera; The Guardian World; Japan Today | 2026-12-27 | At least 21 die in Cameroon stadium crush before show by French rapper Tiakola | https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon
   > Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the…
   also: https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss https://japantoday.com/category/world/several-killed-in-stampede-ahead-of-french-rapper-tiakola%27s-concert-in-cameroon
-- 4.0 | news | 3 sources: Al Jazeera; The Japan Times; France 24 | 2026-12-26 | Thousands rally against Israel's new government, sparking clashes with police | https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police
-  > Thousands took part in protests that led to clashes with police in Tel Aviv on Saturday night during demonstrations called by former Israeli premier Benjamin Netanyahu against his successor Gadi Eisenkot's government.
-  also: https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/
 - 4.0 | news | 3 sources: The Guardian World; NPR World; Japan Today | 2026-12-27 | Large protest against new government in Israel erupts into ‘severe violence’ | https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent
-  > Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and…
+  > Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police…
   also: https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement https://japantoday.com/category/world/israeli-leader-warns-against-%27immediate-threat%27-as-latest-anti-government-protest-begins
-- 4.0 | news | 3 sources: Al Jazeera; CNBC Top News; France 24 | 2026-12-27 | Hezbollah commander killed near Beirut | https://www.france24.com/en/hezbollah-commander-killed-near-beirut
-  > The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the…
-  also: https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss
 - 4.0 | news | 1 sources: The Guardian World | 2026-12-27 | Reform UK reported to watchdog amid claims of data harvesting from petitions | https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions
   > No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-27 | Wartime budget leaves Iranian workers facing runaway inflation | https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss
@@ -31,12 +31,14 @@
   > Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.
 - 3.0 | news | 1 sources: NPR World | 2026-12-27 | Lawmakers warn Trump not to attack Cuba as US flexes its muscle | https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle
   > The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-28 | How Trump’s fuel embargo is devastating healthcare in Cuba | https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss
+  > UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.
 - 3.0 | news | 1 sources: BBC World | 2026-12-27 | Two women killed by intercepted Houthi missile debris in Riyadh, officials say | https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss
   > The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.
-- 3.0 | news | 1 sources: Al Jazeera | 2026-12-27 | Cuba approves homegrown Alzheimer’s drug | https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss
-  > NeuralCIM is approved as health system struggles under US fuel blockade.
 
-## japan (232 stories)
+## japan (240 stories)
+- 5.0 | news | 1 sources: The Japan Times | 2026-12-28 | Trump says he won’t sign chip export control bill, but will allow it to become law | https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/
+  > Trump reportedly warned GOP lawmakers that signing the bill would kick off a feud with Beijing that could escalate to an invasion of Taiwan.
 - 4.0 | news | 3 sources: NHK ニュース 主要; 時事通信 via Google News; 共同通信 | 2026-12-27 | タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導 | https://news.web.nhk/newsweb/na/nd-20261227de98696
   > フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。79歳でした。
   also: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSYUV2MzlWRkQ5YmR6SDNOeFFkcFNMRjRERWNNWFZsX3ZGY1Jlai1rQjJka3k2RFBlOU1SMzNZYUZ0dmdfYktjRVZBYjVWWXlnY3FLV25mb2VrRFZmbHo1VFRUQQ?oc=5 https://news.jp/i/1509905283985326839
@@ -45,6 +47,12 @@
   also: https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss
 - 4.0 | news | 1 sources: Japan Today | 2026-12-27 | Bank employee dismissed for embezzling ¥5.8 million in deposits | https://japantoday.com/category/crime/bank-employee-dismissed-for-embezzling-%C2%A55.8-million-in-deposits
   > Hiroshima Bank has dismissed a 40-year-old male employee for embezzling approximately 5.8 million yen from customer accounts. The employee, who was the deputy manager at the Kure branch,…
+- 4.0 | news | 1 sources: 共同通信 | 2026-12-28 | 金融引き締め「まだ距離」 日銀委員、12月会合意見 | https://news.jp/i/1510082074879492716
+  > 金融引き締め「まだ距離」 日銀が28日公表した17、18日の金融政策決定会合の主な意見で、政策委員から「（金融）引き締めゾーン...
+  also: https://news.jp/i/1510074019686121941
+- 4.0 | news | 1 sources: 共同通信 | 2026-12-28 | 東証、72円安 午前9時15分現在 | https://news.jp/i/1510076535906959555
+  > 東証、72円安
+  also: https://news.jp/i/1510075225627427678
 - 4.0 | news | 1 sources: Nikkei Asia |  | Japan must have immigration debate, not close its doors | https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors
 - 4.0 | news | 3 sources: NHK ニュース 主要; 共同通信; 時事通信 via Google News | 2026-12-27 | フィギュア全日本 アイスダンス 紀平梨花・西山真瑚組が初優勝 | https://news.web.nhk/newsweb/na/nd-20261227de98562
   > フィギュアスケートの全日本選手権は大会最終日の27日、アイスダンス後半のフリーダンスが行われ、前半首位の紀平梨花選手と西山真瑚選手のカップルが102.96をマークして合計で172.59として、いずれも…
@@ -55,14 +63,8 @@
 - 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-26 | 外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２） - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRmNONTRUSDJWZTZSZGd5UWJRWDFsWG53T2NXMEJqYk9RbkJsa3h5dk5LcWlMY2pmWDduN2x2OG1aS1ZlZTFtakdHc052SjdZaWJLY2VoVkh6VEl3eWhoSGM5TQ?oc=5
   > 外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２） 時事ドットコム
   also: https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjcyTFdMVTJRLVVpZXJVZXB5b3I1bHFkcGtMWnpHdklyRWdzTHNMNHlLNUcxYzFoU25QUkdiZFNIVzhxakM3bmgzaDZQc044MXVQOEFkVzJVQTFxemhUSzhBci1IeEtCYlZPa0drX2hpUnZVWDdIaEM1VnI5SFpGWnZR?oc=5
-- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-26 | 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0RqUGhUXzdpOTlBYW51ZU5OZXNLZUt0ZEVrcTlLTkVFdmtIS2hSaW94X0xjUnd6X2JuNVI3R0E5M0lRR3RWSUJ6LWRFYUtNZlBqcllmcGVmcmhiM1NTMDNNVTljSGFfMGh2UzBkeVNqNUlCVWJRc0JVLU8wUEhoa2VB?oc=5
-  > 外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１） 時事ドットコム
-- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-27 | 外国人労働者257万人、前年比11.7％増。TorchUp、寮・レジデンス事業の商圏と法人需要を見極める実務レポートを公開 - 時事ドットコム | https://news.google.com/rss/articles/CBMia0FVX3lxTFB5dmU1dlY2TVQyWXdKY1Q4OG04dVRJUlpJazB5aHpnN2tEa0ZvaVdGZk5kQmllQkthdE9YZDNGUDFiMjdJT2k0dGpKSDhGTW1kZmpncVdrdUFfY3lGR2xfdlhoRklNdGNkVmQ0?oc=5
-  > 外国人労働者257万人、前年比11.7％増。TorchUp、寮・レジデンス事業の商圏と法人需要を見極める実務レポートを公開 時事ドットコム
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-27 | Japan’s language schools: Educators or immigration enforcers? | https://www.japantimes.co.jp/commentary/2026/12/27/japan/japan-language-educators-immigration/
-  > If Tokyo expects schools to uphold education standards and immigration rules, it must recognize educators' workloads and fund proper support.
 
-## markets (20 stories)
+## markets (23 stories)
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-27 | Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven. | https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main
   > Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-27 | Opinion | Rhode Island’s Pension Reform Success | https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main
@@ -82,7 +84,7 @@
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-27 | Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story. | https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories
   > Oil and gold industries look particularly vulnerable to crashing, according to this research
 
-## tech (47 stories)
+## tech (49 stories)
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-27 | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ | https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
   > A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
 - 5.0 | news | 1 sources: Techmeme | 2026-12-27 | Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan "inevitable", days after he said he'd sign it (Alex Isenstadt/Axios) | https://www.techmeme.com/261227/p12#a261227p12

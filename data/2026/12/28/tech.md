@@ -1,4 +1,4 @@
-# tech — 2026-12-28 (Tokyo) — 27 items
+# tech — 2026-12-28 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - blog | Google DeepMind blog | 2026-12-27 | Dedicated cryptanalysis safeguards for Gemini | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
@@ -11,6 +11,7 @@
 - news | Hacker News (200+ points) | 2026-12-27 | Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 | https://epoch.ai/data-insights/nvidia-euv-capacity-share
 - news | Hacker News (200+ points) | 2026-12-27 | Tinyapps.org: catalog of <1.44MB software for Windows and Mac | https://tinyapps.org/
 - news | Hacker News (200+ points) | 2026-12-27 | Pulling Up the Ladder, Locking Down the Future | https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+- news | Hacker News (200+ points) | 2026-12-27 | Model_Citizens: 40th Chaos Communication Congress | https://events.ccc.de/congress/2026/infos/startpage.html
 - news | Hacker News (200+ points) | 2026-12-27 | JSON Huang: an algorithm for parsing JSON on GPUs | http://chunkofcoal.com/posts/gpu-json/
 - news | IEEE Spectrum | 2026-12-26 | Power-Hungry Data Centers Welcome Analog Chips in 2027 | https://spectrum.ieee.org/analog-ai-chips
 - news | TechCrunch | 2026-12-27 | The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/
@@ -26,5 +27,7 @@
 - news | Techmeme | 2026-12-27 | Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times) | https://www.techmeme.com/261227/p11#a261227p11
 - news | Techmeme | 2026-12-27 | Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan "inevitable", days after he said he'd sign it (Alex Isenstadt/Axios) | https://www.techmeme.com/261227/p12#a261227p12
 - news | Techmeme | 2026-12-27 | Trump says he won't sign the chip export bill, which passed unanimously, because it does "serious damage" to US-China ties, but will let it move forward (Kevin Liptak/CNN) | https://www.techmeme.com/261227/p13#a261227p13
+- news | Techmeme | 2026-12-27 | Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg) | https://www.techmeme.com/261227/p14#a261227p14
+- news | Techmeme | 2026-12-28 | A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal) | https://www.techmeme.com/261227/p15#a261227p15
 - news | The Register | 2026-12-27 | Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades | https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276
 - news | The Register | 2026-12-27 | Former Microsoft tester recalls the bugs that kept Windows printing on hold | https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834
