@@ -1,4 +1,4 @@
-# media — 2026-12-28 (Tokyo) — 24 items
+# media — 2026-12-28 (Tokyo) — 37 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-27 | Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell | https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/
@@ -7,6 +7,8 @@
 - news | Billboard | 2026-12-27 | ‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List | https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/
 - news | Billboard | 2026-12-27 | Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori | https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/
 - news | Billboard | 2026-12-27 | Here’s Where to Watch 2026 Kennedy Center Honors Online for Free | https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/
+- news | Billboard | 2026-12-27 | Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos | https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/
+- news | Billboard | 2026-12-28 | Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video | https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/
 - news | Deadline | 2026-12-27 | Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office | https://deadline.com/2026/12/box-office-2026-walt-disney-1237258971/
 - news | Deadline | 2026-12-27 | ‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig | https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/
 - news | Deadline | 2026-12-27 | Deadline’s Top 10 Broadway Breakout Performances Of 2026 | https://deadline.com/2026/12/broadway-breakout-performances-2026-1237253659/
@@ -18,6 +20,14 @@
 - news | Deadline | 2026-12-27 | David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service” | https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065/
 - news | Deadline | 2026-12-27 | Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts | https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/
 - news | Deadline | 2026-12-27 | Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack | https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/
+- news | Deadline | 2026-12-28 | Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her | https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/
+- news | Deadline | 2026-12-28 | Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy” | https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/
+- news | Deadline | 2026-12-28 | Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84 | https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/
+- news | Deadline | 2026-12-28 | Trump Declares “Precision Strike Against Cuba”; BBC First With News, As POTUS Promises More To Come If Island State “Makes Any Offensive Moves” | https://deadline.com/2026/12/trump-cuba-attack-cable-news-1237259149/
+- news | Digiday | 2026-12-28 | A timeline of the major deals between publishers and AI tech companies in 2026 | https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-28 | Publicis investment vet John Muszynski finally goes on the record before stepping down | https://digiday.com/media-buying/publicis-investment-vet-john-muszynski-finally-goes-on-the-record-before-stepping-down/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Podnews | 2026-12-28 | Hot in OP3 - podcast discovery goes local | https://podnews.net/update/hot-in-op3
+- news | The Ankler | 2026-12-28 | ☀️ ‘Jumanji’ Shows Life, ‘Avengers’ Trails ‘Spidey’ | https://theankler.com/avenegers-doomsday-christmas-box-office/
 - news | TheWrap | 2026-12-27 | ‘Avengers: Doomsday’ Crosses $1.5 Billion Worldwide as Xmas Box Office Jumps 59% Over 2025 | https://www.thewrap.com/creative-content/movies/avengers-doomsday-crosses-1-5-billion/
 - news | TheWrap | 2026-12-27 | The 3 Best Movies to Watch on Paramount+ This Week | https://www.thewrap.com/creative-content/movies/best-movies-to-watch-on-paramount-this-week-dec-27-jan-2/
 - news | TheWrap | 2026-12-27 | Billie Lourd Shares Emotional Message on 10th Anniversary of Carrie Fisher’s Death: ‘There is no Time Limit on Grief’ | https://www.thewrap.com/culture-lifestyle/culture/billie-lourd-carrie-fisher-10th-anniversary-death-tribute/
@@ -25,3 +35,6 @@
 - news | TheWrap | 2026-12-27 | ‘Artificial’ Scores $91,000 Per Theater Average After Moving From Amazon to Neon | https://www.thewrap.com/creative-content/movies/artificial-scores-91000-per-theater-average-after-moving-from-amazon-to-neon/
 - news | TheWrap | 2026-12-27 | Mark Levin Deletes Misidentified Lady Gaga Concert Video Clip He Thought Was Israeli Protests | https://www.thewrap.com/media-platforms/politics/mark-levin-deletes-lady-gaga-concert-video-israel-protests/
 - news | TheWrap | 2026-12-27 | Macaulay Culkin Reveals What Actually Happened Behind-the-Scenes With Donald Trump’s ‘Home Alone 2’ Cameo | https://www.thewrap.com/creative-content/movies/macaulay-culkin-trump-home-alone-2-set-cameo/
+- news | TheWrap | 2026-12-27 | Emma Watson Charts a New Course Beyond Hollywood as She Earns a Master’s Degree From Oxford | https://www.thewrap.com/culture-lifestyle/culture/emma-watson-masters-from-oxford-writing-education/
+- news | TheWrap | 2026-12-28 | How to Watch the 2026 Kennedy Center Honors on TV and Streaming | https://www.thewrap.com/creative-content/what-to-watch/how-to-watch-kennedy-center-honors-2026-tv-streaming/
+- news | TheWrap | 2026-12-28 | Savannah Guthrie’s Sister Details Harassment After Mother’s Disappearance: ‘There’s No End in Sight’ | https://www.thewrap.com/culture-lifestyle/culture/annie-guthrie-harassment-nancy-guthrie-case/

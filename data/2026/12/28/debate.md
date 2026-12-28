@@ -1,9 +1,25 @@
-# debate — 2026-12-28 (Tokyo) — 6 items
+# debate — 2026-12-28 (Tokyo) — 22 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-27 | David Foster Wallace’s Infinite Scroll | https://www.city-journal.org/article/david-foster-wallace-infinite-jest
+- news | Mother Jones via Google News | 2026-09-24 | ChatGPT helped the Tumbler Ridge school shooter focus on guns, tactics, and terror, our investigation reveals - Mother Jones | https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUhaZ0NFcXdqSnZ1SG9ubTgzTF9yX3FOblphZTJUYnUwckhMNEszN09CMVVrdE40aFJwbS1jUWFWeWsxWWJoWGhZQTg0bGNEME1jeFZYVkRWS2g3TU16amFjNnBadDFqVWlyRWRMR2pGblBVZ1RSVE5xNllYVkVxemhiZ3FkYVE2UjBwZQ?oc=5
 - news | Mother Jones via Google News | 2026-11-27 | The Books We Loved Most in 2026 - Mother Jones | https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTnhqMFpmdDE5UWEzY3ZiZDdqNENLRU9iMUFheXNvTnpfS09pb29EbXpGMEViMVctU0YxeUZ0dmNUV0FlSldaRXl1UHlWZnZQNTZuQjhzRjhrZWRoREtCaXJIVGNVRkxwRGEwRWtDYjZMNDVZVklwejZPT3JWd0ZqUnZ5R1h6dXVkMTRZZHN3UDFCUlZ0eG5vek50Z1I0bUpmM1A3VlEzZzk0eHNzMThXSk81RE1sZkRUWi1IUWFnV0VVdw?oc=5
 - news | Mother Jones via Google News | 2026-12-27 | Hero of 2026: Ivermectin (Really!) - Mother Jones | https://news.google.com/rss/articles/CBMid0FVX3lxTE1GNWtsSFUtak9Mc01taEFKVkNfOHVCcmIzMnBhOXJZdDFTX2FhaXZFa1BTcjN3WTFhZ1F2bDVZai1DbTdTMGVYZm5NVDRBNkIwWWdBS092U1p1aFpteDhxOG1KQmRQUG5EWmtUSTVQaWh4QlJUV0Fv?oc=5
+- news | National Review via Google News | 2023-02-10 | ‘The White Lotus’ Fools Conservatives with ‘Ugly American’ Cliches - National Review | https://news.google.com/rss/articles/CBMihwFBVV95cUxNVkxZdzJPaFVNeEMyc3FWR25TR3lBT1pwMkxSbzRnY19CeVdzX3ZsQjFTWnNzZE8xZkRIQVgzT2hDYUZUSUp5QXBaNnYtSkptckhERG9wQlpRbXkzSFU0UmkyWl9ETHZxMDZJYm1RQkdxZ19ScFNpbm1oUGdrNUp6UGJnTGdwazQ?oc=5
 - news | National Review via Google News | 2026-12-27 | What Christmas Reminds Us About Family and Love - National Review | https://news.google.com/rss/articles/CBMisgFBVV95cUxNdER1NTUyRGhvM0VQcGZ2cUNWb3kzazhudmRzbmI0N3F0NWNNX2tMVGRpLUM4NkgzdnZoWGdWWjFYR1ZKMGZwTlVzSVN1NlVnM3h5NkwxbC01bTdQeF9PNmllWlk5U1BPalJZcmhsa2dFekN0N0wwTTF5SlFmdGF3Rk9iR0JfRklTVnc1SUF4R2FqbC1aY0lVQ3Juang4REE4V2NabHNEWGJVWUhNRXMyeUJR?oc=5
 - news | National Review via Google News | 2026-12-27 | Mitch McConnell’s Judicial Legacy - National Review | https://news.google.com/rss/articles/CBMifEFVX3lxTE03YXhVNGYwcmxxOHN1eTM2cTJkM01DSGpJZWRoN3hySHZHakluUFpQUnVxRExpOG9yVW9mUmliYV9vTU9EbC1yVmR2T003clhjem5LZnVZR2NNb3NCYWo1eWVsNTVPbm1VaXMwZk1xR2JsZXI1aGt3LXZVdUg?oc=5
+- news | National Review via Google News | 2026-12-27 | Clint Eastwood’s Independent Spirit and Libertarian Legacy - National Review | https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmWU9JenRCa004Y183bmFRMjNkLU8yeVE2enNob1pjbWNxRkhudWhycjlKbzRDSDY3UHhFRVZmMDNwS3JQWnFPWE03ZTdQZW12TE83TG51UnBlQWlhMHc3UVZB?oc=5
+- news | National Review via Google News | 2026-12-28 | The Strategic Case for Ending Cuba’s Communist Regime - National Review | https://news.google.com/rss/articles/CBMidkFVX3lxTE1uMVpPZTVuQ0VUU1gzcnlGT2liTnNPZTk0WkxINS1Gd2gxVHBNTWZzRFdJZ2s1VnRpVFJYYTg4emVnc2t2eU9Zb0toNTlocGh2OEg3REN2WDlabVBBVkpFWU9QM1VHZUU0ZkNQTWFwWC1DaXFHSUE?oc=5
+- news | Quillette | 2026-12-27 | Exquisite Scenes of Ecclesiastical Depravity | https://quillette.com/2026/12/27/exquisite-scenes-of-ecclesiastical-depravity-the-devils-ken-russell-mark-kermode/
 - news | Reason | 2026-12-27 | What AI Can Now Do in Law: The Example of Case Summary Videos | https://reason.com/volokh/2026/12/27/what-ai-can-now-do-in-law-the-example-of-case-summaries/
+- news | Reason | 2026-12-28 | Open Thread | https://reason.com/volokh/2026/12/28/open-thread-432/
+- news | Spiked | 2026-12-28 | The age of forever wars | https://www.spiked-online.com/2026/12/28/the-age-of-forever-wars/
+- news | The Advocate | 2026-12-26 | ‘There is nothing to appeal’: Judge rejects Pentagon bid to force trans troops to serve in their birth sex | https://www.advocate.com/politics/national/ana-reyes-rebukes-doj-talbott
+- news | The Advocate | 2026-12-28 | Trump-appointed judge joins unanimous appeals court ruling against Pentagon as trans troops return to work | https://www.advocate.com/politics/national/trans-troops-return-duty
+- news | The Dispatch | 2026-12-28 | Can Gen Z Fall in Love? | https://thedispatch.com/article/gen-z-love-marriage/
+- news | The Dispatch | 2026-12-28 | What Mattered in National Security in 2026 | https://thedispatch.com/article/national-security-2026-year-in-review/
+- news | The Dispatch | 2026-12-28 | The Czars Were Very Lenient, Actually | Interview: Charles C. W. Cooke | https://thedispatch.com/podcast/remnant/the-czars-were-very-lenient-actually-interview-charles-c-w-cooke/
+- news | UnHerd | 2026-12-28 | Why the English still love port | https://unherd.com/2026/12/why-the-english-still-love-port/?edition=us
+- news | UnHerd | 2026-12-28 | The two faces of JD Vance | https://unherd.com/2026/12/the-two-faces-of-jd-vance/?edition=us
+- news | UnHerd | 2026-12-28 | We are wrong about humanity’s origins | https://unherd.com/2026/12/we-are-wrong-about-humanitys-origins/?edition=us
+- news | UnHerd | 2026-12-28 | Should we bring back the woolly mammoth? | https://unherd.com/2026/12/should-we-bring-back-the-woolly-mammoth/?edition=us

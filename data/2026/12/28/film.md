@@ -1,4 +1,4 @@
-# film — 2026-12-28 (Tokyo) — 15 items
+# film — 2026-12-28 (Tokyo) — 23 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-27 | Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming | https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/
@@ -7,6 +7,8 @@
 - news | The Hollywood Reporter | 2026-12-27 | Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death | https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/
 - news | The Hollywood Reporter | 2026-12-27 | Disney Becomes First Studio to Cross $6B at 2026 Global Box Office | https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/
 - news | The Hollywood Reporter | 2026-12-27 | Savannah Guthrie’s Sister Opens Up About “Relentless” Harassment Since Mother Nancy Guthrie Went Missing | https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-sister-tommaso-cioni-nancy-guthrie-interview-1236786153/
+- news | The Hollywood Reporter | 2026-12-28 | Bing Crosby Earns First No. 1 Album Since 1958 With ‘Ultimate Christmas’ | https://www.hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156/
+- news | The Hollywood Reporter | 2026-12-28 | How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series | https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184/
 - news | Variety | 2026-12-27 | Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years | https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/
 - news | Variety | 2026-12-27 | Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million | https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/
 - news | Variety | 2026-12-27 | Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’ | https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/
@@ -16,3 +18,9 @@
 - news | Variety | 2026-12-27 | Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’ | https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/
 - news | Variety | 2026-12-27 | Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84 | https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/
 - news | Variety | 2026-12-27 | David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’ | https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/
+- news | Variety | 2026-12-27 | Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76 | https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/
+- news | Variety | 2026-12-28 | Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’ | https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/
+- news | Variety | 2026-12-28 | Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’ | https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/
+- news | Variety | 2026-12-28 | Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE) | https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/
+- news | Variety | 2026-12-28 | China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame | https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/
+- news | Variety | 2026-12-28 | Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises | https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/

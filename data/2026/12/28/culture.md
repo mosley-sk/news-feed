@@ -1,9 +1,15 @@
-# culture — 2026-12-28 (Tokyo) — 17 items
+# culture — 2026-12-28 (Tokyo) — 31 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-27 | New poll finds U.S., Europe are pessimistic about AI | https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe
 - news | Mashable | 2026-12-27 | Elon Musks X may soon fill your feed with AI-generated articles thanks to this platform change | https://mashable.com/tech/elon-musk-x-articles-all-users-ai-generated-content-problem
 - news | Mashable | 2026-12-27 | A slang term meaning AI took my job is word of the year in Japan | https://mashable.com/tech/gyurareru-japan-word-of-the-year-2026
+- news | Mashable | 2026-12-28 | Hurdle hints and answers for December 28, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-28-2026
+- news | Mashable | 2026-12-28 | NYT Connections hints today: Meanings for each word for Dec. 28, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-28-2026
+- news | Mashable | 2026-12-28 | NYT Connections hints today: Clues, answers for December 28, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-28-2026
+- news | Mashable | 2026-12-28 | NYT Strands hints, answers for December 28, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-28-2026
+- news | Mashable | 2026-12-28 | Wordle today: Answer, hints for December 28, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-28-2026
+- news | Mashable | 2026-12-28 | Make 2027 your year of better home cooking with this handcrafted knife set | https://mashable.com/life/dec-28-seido-tengoku-10-piece-damascus-chef-knife-set
 - news | Polygon | 2026-12-27 | 2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game | https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/
 - news | Polygon | 2026-12-27 | 5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV | https://www.polygon.com/best-x-files-episodes-leaving-pluto-tv/
 - news | Polygon | 2026-12-27 | Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters | https://www.polygon.com/vindictus-defying-fate-global-approach/
@@ -14,7 +20,15 @@
 - news | Polygon | 2026-12-27 | ‘Avengers: Doomsday’ Is Marvel’s Most Devastating Movie if You’re a Parent | https://www.polygon.com/avengers-doomsday-sad-dad-cinema/
 - news | Polygon | 2026-12-27 | Sylvester Stallone’s Rocky Biopic Just Vanished From Most Theaters — Here’s Where to Watch It At Home | https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/
 - news | Polygon | 2026-12-27 | A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream | https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv/
+- news | Polygon | 2026-12-28 | Baldur's Gate 3 Prequel Officially Announced for June 2027 Release | https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/
+- news | Polygon | 2026-12-28 | Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream | https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/
+- news | Polygon | 2026-12-28 | Robert Pattinson's James Bond Officially Has a New Role in Bond 26 | https://www.polygon.com/james-bond-26-robert-pattinson-007-changes/
+- news | Polygon | 2026-12-28 | Steven Spielberg Officially Taking on New Genre for Next Movie | https://www.polygon.com/steven-spielberg-new-movie-western-heart-in-winter/
+- news | Polygon | 2026-12-28 | 32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming | https://www.polygon.com/star-trek-generations-streaming-free-december-2026/
 - news | Rolling Stone | 2026-12-27 | Nancy Guthrie’s Daughter Criticizes ‘Relentless’ Conspiracy Theorists in First Interview | https://www.rollingstone.com/culture/culture-news/nancy-guthrie-daughter-conspiracy-theorists-first-interview-1235683640/
 - news | Rolling Stone | 2026-12-27 | The 26 Best Live Performances of 2026 | https://www.rollingstone.com/music/music-lists/best-live-performances-of-2026-1235677850/
 - news | Rolling Stone | 2026-12-27 | Greg Roberts, Big Audio Dynamite’s Original Drummer, Dead at 70 | https://www.rollingstone.com/music/music-news/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead-obit-1235683743/
 - news | Rolling Stone | 2026-12-27 | Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’ | https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/
+- news | Rolling Stone | 2026-12-28 | Billie Lourd Marks Carrie Fisher’s 10-Year Death Anniversary With Emotional Note on Grief: ‘There Is No Time Limit’ | https://www.rollingstone.com/tv-movies/tv-movie-news/billie-lourd-carrie-fishers-10-year-death-anniversary-grief-1235683920/
+- news | Rolling Stone | 2026-12-28 | At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon | https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/
+- news | Rolling Stone | 2026-12-28 | Donald Trump Says U.S. Launched ‘Precision Strike’ Against Cuba | https://www.rollingstone.com/politics/politics-news/donald-trump-cuba-precision-strike-port-of-havana-1235683954/

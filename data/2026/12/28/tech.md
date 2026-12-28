@@ -1,4 +1,4 @@
-# tech — 2026-12-28 (Tokyo) — 30 items
+# tech — 2026-12-28 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - blog | Google DeepMind blog | 2026-12-27 | Dedicated cryptanalysis safeguards for Gemini | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
@@ -13,6 +13,10 @@
 - news | Hacker News (200+ points) | 2026-12-27 | Pulling Up the Ladder, Locking Down the Future | https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
 - news | Hacker News (200+ points) | 2026-12-27 | Model_Citizens: 40th Chaos Communication Congress | https://events.ccc.de/congress/2026/infos/startpage.html
 - news | Hacker News (200+ points) | 2026-12-27 | JSON Huang: an algorithm for parsing JSON on GPUs | http://chunkofcoal.com/posts/gpu-json/
+- news | Hacker News (200+ points) | 2026-12-27 | Anthropic engineer: "Claude should be allowed to kill in some circumstances" | https://twitter.com/nicodalporto/status/2137242152950452287
+- news | Hacker News (200+ points) | 2026-12-28 | M4 Max on Linux: up to 2.8× the battery life | https://axxzywastaken.github.io/aurora-feed/
+- news | Hacker News (200+ points) | 2026-12-28 | Anthropic engineer confirms putting a trojan in Claude Desktop | https://twitter.com/addyosmani/status/2137276318526148657
+- news | Hacker News (200+ points) | 2026-12-28 | Writing Leads to Thinking | https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
 - news | IEEE Spectrum | 2026-12-26 | Power-Hungry Data Centers Welcome Analog Chips in 2027 | https://spectrum.ieee.org/analog-ai-chips
 - news | TechCrunch | 2026-12-27 | The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-27 | The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/
@@ -29,5 +33,15 @@
 - news | Techmeme | 2026-12-27 | Trump says he won't sign the chip export bill, which passed unanimously, because it does "serious damage" to US-China ties, but will let it move forward (Kevin Liptak/CNN) | https://www.techmeme.com/261227/p13#a261227p13
 - news | Techmeme | 2026-12-27 | Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg) | https://www.techmeme.com/261227/p14#a261227p14
 - news | Techmeme | 2026-12-28 | A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal) | https://www.techmeme.com/261227/p15#a261227p15
+- news | Techmeme | 2026-12-28 | A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk) | https://www.techmeme.com/261227/p16#a261227p16
+- news | Techmeme | 2026-12-28 | YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian) | https://www.techmeme.com/261227/p17#a261227p17
+- news | Techmeme | 2026-12-28 | Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC) | https://www.techmeme.com/261227/p18#a261227p18
+- news | Techmeme | 2026-12-28 | ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information) | https://www.techmeme.com/261227/p19#a261227p19
+- news | Techmeme | 2026-12-28 | How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN) | https://www.techmeme.com/261227/p20#a261227p20
+- news | Techmeme | 2026-12-28 | Hong Kong's $52.8B IPO boom is losing steam as AI exuberance fades and regulatory scrutiny grows; nine of this year's 10 largest listings are trading underwater (Sangmi Cha/Bloomberg) | https://www.techmeme.com/261228/p1#a261228p1
+- news | Techmeme | 2026-12-28 | Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC) | https://www.techmeme.com/261228/p2#a261228p2
+- news | Techmeme | 2026-12-28 | AppMagic estimates players have spent $1B+ on Chinese "otome" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots (K. Oanh Ha/Bloomberg) | https://www.techmeme.com/261228/p3#a261228p3
+- news | Techmeme | 2026-12-28 | AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise (Stephen Council/Business Insider) | https://www.techmeme.com/261228/p4#a261228p4
 - news | The Register | 2026-12-27 | Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades | https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276
 - news | The Register | 2026-12-27 | Former Microsoft tester recalls the bugs that kept Windows printing on hold | https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834
+- news | The Register | 2026-12-28 | What evil lurks in the hearts of LLMs? AI forensics is on the case | https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953

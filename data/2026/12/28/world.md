@@ -1,4 +1,4 @@
-# world — 2026-12-28 (Tokyo) — 75 items
+# world — 2026-12-28 (Tokyo) — 125 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-27 | Stampede kills concertgoers at french rapper Tiakola’s Cameroon show | https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss
@@ -34,11 +34,37 @@
 - news | Al Jazeera | 2026-12-28 | How Trump’s fuel embargo is devastating healthcare in Cuba | https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss
 - news | Al Jazeera | 2026-12-28 | After France, who will shape the Sahel? | https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss
 - news | Al Jazeera | 2026-12-28 | Serbia’s Saicic set to win presidential vote | https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Key Malaysian political coalition heeds king, agrees to stay in government | https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Third Christmas stampede in Nigeria kills 12 | https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Three blasts rock Lebanon’s Beirut suburbs | https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | LIVE: Sheikh Hasina says ‘not allowed’ to enter Bangladesh | https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | China’s economy is entering 2027 burdened by consumers who won’t spend | https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Three explosions in Beirut’s southern suburbs | https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Singapore charges Megaspeed with illegally transferring Nvidia chips | https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Japan executes two death-row inmates | https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia | https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Red rebellion: Fans protest as United climb off bottom of table | https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Residents flee flooded homes in Paraguay as river rises to a record level | https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | 2026 was the year of protest; 2027 can be the year of solutions | https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Glimmer of hope for Manchester United amid fan protests | https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border | https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Israeli air strike interrupts live report in eastern Lebanon | https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Trump says US launched strike against Cuba | https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | US strikes Cuba live: Trump announces Havana port attacks | https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Hezbollah MP says Beirut shoe factory blast was caused by chemical fire | https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Why Netanyahu needs chaos | https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Political earthquake: Serbia elects student-backed professor as president | https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss
+- news | BBC Asia | 2026-12-28 | Indian courts have more than 50 million pending cases - can AI help? | https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Record Himalayan snow and rain raises threat of avalanches and landslides | https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Historic Paris BHV department store closes after 170 years | https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession | https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Astronauts complete six-hour spacewalk to fix faulty pump on ISS | https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Polls close in Serbia's election for new president weeks after Vučić ousted | https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-27 | Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles | https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-28 | Organisers detained after 21 die at Tiakola concert crush in Cameroon | https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-28 | Singapore becomes first country to charge Megaspeed in Nvidia chip scandal | https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-28 | Japan executes man who stabbed 19 people in a care home | https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-28 | Trump says he will not sign bill that puts tight limits on AI chip exports | https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-27 | Serbia: Student List's Radomir Saicic set to win presidential election | https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-27 | Serbia's student movement declares victory in presidential election | https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-27 | Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region | https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences
@@ -50,15 +76,30 @@
 - news | France 24 | 2026-12-27 | Trump says he will not sign bill tightening AI chip export restrictions | https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions
 - news | France 24 | 2026-12-27 | Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence | https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence
 - news | France 24 | 2026-12-28 | US lawmakers warn against military action in Cuba as fears of attack grow | https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action
+- news | France 24 | 2026-12-28 | Explosions in south Beirut caused by factory chemical reaction, Hezbollah says | https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says
+- news | France 24 | 2026-12-28 | Haiti bars two former presidents and slain leader’s widow from 2027 elections | https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred
+- news | France 24 | 2026-12-28 | Ousted PM Hasina says she was denied entry into Bangladesh | https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home
+- news | France 24 | 2026-12-28 | Arsenal held to another draw as Premier League lead continues to shrink | https://www.france24.com/en/tv-shows/sports/20261228-arsenal-held-to-another-draw-as-premier-league-lead-continues-to-shrink
+- news | France 24 | 2026-12-28 | 🔴 Trump announces US military launched 'precision' strike against Cuba | https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces
 - news | NPR World | 2026-12-27 | Israel kills Hezbollah military chief in major attack in Lebanon | https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon
 - news | NPR World | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
 - news | NPR World | 2026-12-27 | Lawmakers warn Trump not to attack Cuba as US flexes its muscle | https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle
 - news | NPR World | 2026-12-27 | Indian nun who accused a bishop of rape launches a clothing brand | https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand
+- news | NPR World | 2026-12-28 | Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips | https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips
+- news | NPR World | 2026-12-28 | Trump says U.S. launched 'precision strike' against Cuba | https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
 - news | New York Times World | 2026-12-27 | Netanyahu-Led Unrest Poses Early Test for Israel’s New Government | https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html
 - news | New York Times World | 2026-12-27 | At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon | https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html
 - news | New York Times World | 2026-12-27 | Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone | https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html
 - news | New York Times World | 2026-12-27 | Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia | https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html
 - news | New York Times World | 2026-12-27 | A Quest to Undo Extinction | https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html
+- news | New York Times World | 2026-12-28 | France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret. | https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html
+- news | New York Times World | 2026-12-28 | Russia Frees Beach Soccer Star to Return to Brazil | https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html
+- news | New York Times World | 2026-12-28 | Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says | https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html
+- news | New York Times World | 2026-12-28 | The U.S. takeover of Cuba’s economy has been underway for months. | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months
+- news | New York Times World | 2026-12-28 | Trump officials have been pressuring Cuba’s leaders to go into exile. | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile
+- news | New York Times World | 2026-12-28 | Key Moments in Trump’s Pressure Campaign Against Cuba | https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
+- news | New York Times World | 2026-12-28 | Here’s the latest. | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest
+- news | New York Times World | 2026-12-28 | Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
 - news | The Guardian World | 2026-12-27 | Scene cut from Bollywood blockbuster after protests from Hindu nationalists | https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists
 - news | The Guardian World | 2026-12-27 | Vodafone says ‘limited information about some customers’ accessed in cyber-attack | https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack
 - news | The Guardian World | 2026-12-27 | ‘No basis’ to suggest majority in Northern Ireland wish to leave UK, says NIO | https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification
@@ -73,6 +114,15 @@
 - news | The Guardian World | 2026-12-28 | Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal | https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal
 - news | The Guardian World | 2026-12-28 | Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says | https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor
 - news | The Guardian World | 2026-12-28 | TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’ | https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts
+- news | The Guardian World | 2026-12-28 | VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia | https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights
+- news | The Guardian World | 2026-12-28 | ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’ | https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage
+- news | The Guardian World | 2026-12-28 | ‘Controlled chaos’: the South African spinners looking to take motorsport to new heights | https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport
+- news | The Guardian World | 2026-12-28 | Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death | https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis
+- news | The Guardian World | 2026-12-28 | Land of fire and drought: how extreme weather affected UK wildlife in 2026 | https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust
+- news | The Guardian World | 2026-12-28 | Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C | https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia
+- news | The Guardian World | 2026-12-28 | Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh | https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return
+- news | The Guardian World | 2026-12-28 | Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza | https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza
+- news | The Guardian World | 2026-12-28 | Popularity of Japanese anime and manga surges among British teenagers | https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers
 - official | UN News | 2026-12-27 | Escalating violence forces thousands to flee in Sudan | https://news.un.org/feed/view/en/story/2026/12/1169076
 - official | UN News | 2026-12-27 | ‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan | https://news.un.org/feed/view/en/story/2026/12/1169072
 - official | UN News | 2026-12-27 | Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill | https://news.un.org/feed/view/en/story/2026/12/1169077

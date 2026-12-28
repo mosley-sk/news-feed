@@ -1,4 +1,4 @@
-# opinion — 2026-12-28 (Tokyo) — 6 items
+# opinion — 2026-12-28 (Tokyo) — 7 items
 # kind | source | published | title | link
 
 - news | Gallup via Google News | 2025-07-19 | CliftonStrengths Top 5 - Gallup Store | https://news.google.com/rss/articles/CBMihwFBVV95cUxQUU1LYlZJZExESlZQSlJKd0huVEhZNVlXdFdwMTY2Nm9JM1dUVFZPTTZZRVNLSi14d2pZdVd1bWhuWVkyVzRKemhDemF4WmNFRW5BVms3NUNRZno5ZTNQS0RoaWZNZHVlbGhXRnBCb2w4RTg5OTJLZVMyamlQaGctRzUxMHpya28?oc=5
@@ -7,3 +7,4 @@
 - news | More in Common polling coverage via Google News | 2026-12-27 | Poll movements: about a quarter reversed in the next poll - The Week in Polls | https://news.google.com/rss/articles/CBMiggFBVV95cUxNeThPaDFyV2lQNzFvSTJDeDQ0WXhmR3F6b21fanNIM2U3VUFKelI3dVVHSzI2V0cyTEdVR3VZOEhuTmdueC1wLVR0azhZOTdjMFRENHZYLV81eW9WUTczZkxVa3dqM25ScjVXa3lJMTR2SFlNai10clBIN1RJeVpVUUFn?oc=5
 - news | More in Common polling coverage via Google News | 2026-12-27 | Shows How New PM Turned Labour's Fortunes Around - NewsCord | https://news.google.com/rss/articles/CBMif0FVX3lxTFBsV0lsVFIxT29sekFZQjFkVHBKZHdUalljN1E1SDdVcGhhNjVXQlNXdHZwVUdTNThmT0EzU0FlYVlLS183dlRXVVhYV1pHLWdRSHZNZlBhNmVtclAxZ180dHY3elBCelV5bU13UTFPemdYT2hyRmFHYmpGZGxGQWc?oc=5
 - news | More in Common polling coverage via Google News | 2026-12-27 | New Year poll nightmare for John Swinney with Tories and Reform both winning seats - Scottish Daily Express | https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDFnbWc3cE5PY1VseTk4QVRpM19GTWZhTnJRY1Z5bFpKVkJwNVdqMjJvSUlSazZKLTJ5UUcwV2VvNjJmVWxKOWk4Z3JNVFRDeHFyNjRmNmszSExyQjNqdnFNbEt0Q1ZwaW9LVHNYWGhmYjlSbUJnNE5Id21obG9yM3ZNRVp3RGwzUmhaNV9fMFRRb0V3?oc=5
+- news | More in Common polling coverage via Google News | 2026-12-28 | When will the Burnham bubble pop? - The Critic | https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSTDFKX21LUGluMFVtaHBfeGFSc2JJTlRzRjFYc2VPQkVkMXRuR2FyaDZJRnI5M3RjQVFudmRhOE5ZNzMtcWpYQUticEFQUW1MSTdyMW1EV01jWlNNQ0JUWGg4VW1PNEhD?oc=5

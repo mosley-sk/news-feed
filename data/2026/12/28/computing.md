@@ -1,4 +1,4 @@
-# computing — 2026-12-28 (Tokyo) — 29 items
+# computing — 2026-12-28 (Tokyo) — 48 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-27 | 詐欺師が狙うスマホユーザーの“心の隙”、トレンドマイクロ「詐欺バスター」はAIの力でシニアも子供も守る！[Sponsored] | https://internet.watch.impress.co.jp/docs/topic/special/2162289.html
@@ -6,6 +6,12 @@
 - news | INTERNET Watch | 2026-12-27 | 「やじうまWatch」が伝えた“サ終”ネタで2026年を振り返る……jigブラウザ、Yahoo!きっず、uploader.jp、ベッコアメなど全32記事 - INTERNET Watch | https://internet.watch.impress.co.jp/docs/yajiuma/2165559.html
 - news | INTERNET Watch | 2026-12-27 | 大掃除シーズン、家の中に眠っているモバイルバッテリーやリチウムイオン電池使用製品の確認を。環境省が呼び掛け | https://internet.watch.impress.co.jp/docs/news/2168151.html
 - news | INTERNET Watch | 2026-12-27 | マウスコンピューター、全国の店舗で「2027年の初売り」。期間は1月2日～21日 3種の「ゲーミングデバイス福袋」を発売 | https://internet.watch.impress.co.jp/docs/news/2168032.html
+- news | INTERNET Watch | 2026-12-28 | 【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――「CEATEC 2026」展示ブースレポートで振り返る | https://internet.watch.impress.co.jp/docs/readitnow/2168251.html
+- news | INTERNET Watch | 2026-12-28 | 遠隔操作や自動制御ができるSwitchBotのスマートホーム機器が安い 最新スマートロックからハブ、CO2センサーなどがAmazonでセール中 | https://internet.watch.impress.co.jp/docs/shopping/2168475.html
+- news | INTERNET Watch | 2026-12-28 | 【注目記事】この年末年始、万が一のネット停止も想定した対策を！ 手元に予約情報を持っておく、多めに現金を用意するなど | https://internet.watch.impress.co.jp/docs/readitnow/2168125.html
+- news | INTERNET Watch | 2026-12-28 | Anker「Soundcore」の完全ワイヤレスイヤホンがAmazonでお買い得！ ウルトラノイズキャンセリング対応の「Soundcore P42i」が7490円 | https://internet.watch.impress.co.jp/docs/shopping/2168470.html
+- news | INTERNET Watch | 2026-12-28 | 12月29日から開催の「コミケ109」に向け携帯4社が通信対策、待機列周辺などに基地局を設置 | https://internet.watch.impress.co.jp/docs/news/2168514.html
+- news | INTERNET Watch | 2026-12-28 | 【注目記事】特殊詐欺から家族を守ろう！ 年末年始の帰省時に入れておきたい無料の「警察庁推奨アプリ」 実家の固定電話は大丈夫？ 国際電話の利用休止も忘れずに | https://internet.watch.impress.co.jp/docs/readitnow/2168162.html
 - news | MacRumors | 2026-12-27 | Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes' | https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/
 - news | MacRumors | 2026-12-27 | iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries | https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/
 - news | MacRumors | 2026-12-27 | Gmail to Lose Two Features in January | https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/
@@ -15,6 +21,10 @@
 - news | PC Watch | 2026-12-27 | 【AIこんな感じで使ってます】大原はあんまり使ってません……いえ、控えめにAIを使ってます | https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html
 - news | PC Watch | 2026-12-27 | ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた | https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html
 - news | PC Watch | 2026-12-27 | 駅のホームで30分会議してもクリア、デルに聞くAI時代の周辺機器 [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2165093.html
+- news | PC Watch | 2026-12-27 | 3万円台前半で買える！PentiumのミニPCがAmazonで期間限定セール [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2167531.html
+- news | PC Watch | 2026-12-28 | 容量0GBのメモリに1万2,000円!?PCのプロ4人が2026年に買ったモノを見せ合ったら、金銭感覚がバラバラだった | https://pc.watch.impress.co.jp/docs/news/2168458.html
+- news | PC Watch | 2026-12-28 | 国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え | https://pc.watch.impress.co.jp/docs/news/2168552.html
+- blog | The Eclectic Light Company | 2026-12-28 | PDF reader Podofyllin 1.5 has thorough metadata support | https://eclecticlight.co/2026/12/28/pdf-reader-podofyllin-1-5-has-thorough-metadata-support/
 - news | Tom's Hardware | 2026-12-27 | Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI | https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds
 - news | Tom's Hardware | 2026-12-27 | Asus server motherboard ditches onboard PCIe slots entirely for copper cables | https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead
 - news | Tom's Hardware | 2026-12-27 | PS5 homebrew unlocks DisplayPort output on the front USB-C port | https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets
@@ -25,8 +35,17 @@
 - news | Tom's Hardware | 2026-12-27 | 'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables | https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing
 - news | Tom's Hardware | 2026-12-27 | Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser | https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync
 - news | Tom's Hardware | 2026-12-27 | MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy | https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199
+- news | Tom's Hardware | 2026-12-27 | Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III | https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress
 - news | gHacks | 2026-12-27 | Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity | https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/
 - news | 窓の杜 | 2026-12-27 | あの老舗アプリがAIの力で復活！ 2026年、久しぶりに更新されたアプリを振り返る／15年ぶりの「チューチューマウス」、26年ぶりの「jcode.pl」など18本【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168193.html
 - news | 窓の杜 | 2026-12-27 | 音声を字幕化＆リアルタイム翻訳するAIツール「OverlaySubs」【生成AIストリーム】 | https://forest.watch.impress.co.jp/docs/serial/aistream/2168268.html
 - news | 窓の杜 | 2026-12-27 | 「Kindle本 年末年始セール」で最大75％オフ！プログラミング関連書籍が安い！／「Visual Studio Codeで学ぶ！GitHub Copilot入門」などが半額セール中【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2168436.html
 - news | 窓の杜 | 2026-12-27 | 【アップデート情報】窓の杜収録ソフト 12月28日 ～「CrystalDiskInfo」「HWiNFO64」「LibreOffice」など | https://forest.watch.impress.co.jp/docs/update/library/2168317.html
+- news | 窓の杜 | 2026-12-27 | 中古整備済みのiPhone多数が販売中！iPhone SE（第2世代）が14,000円前後から【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168437.html
+- news | 窓の杜 | 2026-12-28 | GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】 | https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html
+- news | 窓の杜 | 2026-12-28 | iOSの脆弱性更新に注目が集まる、標的型攻撃に悪用か ～窓の杜アクセスランキング［2026/12/21～2026/12/27]【記事アクセスランキング】 | https://forest.watch.impress.co.jp/docs/serial/accessranking/2168439.html
+- news | 窓の杜 | 2026-12-28 | 「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も | https://forest.watch.impress.co.jp/docs/news/2168356.html
+- news | 窓の杜 | 2026-12-28 | 外付けUSBドライブの「安全な取り外し」でエラー、でもそのまま抜いて問題なし【再掲】【今すぐ読みたい！人気記事】 | https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167582.html
+- news | 窓の杜 | 2026-12-28 | マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】 | https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html
+- news | 窓の杜 | 2026-12-28 | Office文書を上書き保存する前の状態に戻す方法が今年のトップ！ Office連載人気記事【残業を減らす！Officeテクニック】 | https://forest.watch.impress.co.jp/docs/serial/offitech/2168586.html
+- news | 窓の杜 | 2026-12-28 | IMEの状態を確認するのに画面右下を見る必要なし！ 地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】 | https://forest.watch.impress.co.jp/docs/review/2167852.html

@@ -1,6 +1,7 @@
-# science — 2026-12-28 (Tokyo) — 8 items
+# science — 2026-12-28 (Tokyo) — 9 items
 # kind | source | published | title | link
 
+- news | New Scientist | 2026-12-28 | Landmark approvals of psychedelic drugs expected in 2027 | https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-27 | Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian | https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html
 - news | Phys.org | 2026-12-27 | Sex change could protect anemonefish populations against extinction risk, study finds | https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html
 - news | Phys.org | 2026-12-27 | Kea parrots and dolphins may use play calls to express joy beyond play | https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html

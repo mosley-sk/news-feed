@@ -1,4 +1,4 @@
-# trends — 2026-12-28 (Tokyo) — 53 items
+# trends — 2026-12-28 (Tokyo) — 143 items
 # kind | source | published | title | link
 
 - news | Boing Boing | 2026-12-27 | Rare copy of The Hobbit donated to thrift store fetches £5,200 at auction | https://boingboing.net/2026/12/27/rare-copy-of-the-hobbit-donated-to-thrift-store-fetches-5200-at-auction.html
@@ -8,6 +8,25 @@
 - news | Boing Boing | 2026-12-27 | Windows 3.1 source code found lurking on 1997 IBM CD | https://boingboing.net/2026/12/27/windows-3-1-source-code-found-lurking-on-1997-ibm-cd.html
 - news | Boing Boing | 2026-12-27 | Wikipedia but it's a walking simulator in a dark fantasy library | https://boingboing.net/2026/12/27/wikipedia-as-a-walking-simulator-set-in-a-dark-fantasy-library.html
 - news | GIGAZINE | 2026-12-27 | DeepSeekなどの格安オープンモデルに脅かされるAnthropicがロビー活動によるAI規制で競争を封じようとしているとの指摘 | https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/
+- news | GIGAZINE | 2026-12-28 | 広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 | https://gigazine.net/news/20261228-adguard-vpn-windows-mac/
+- news | GIGAZINE | 2026-12-28 | AIは患者が反論を繰り返すと安全な医療アドバイスを撤回して危険な回答をすることが判明 | https://gigazine.net/news/20261228-chatbot-drop-safe-health-recommendations/
+- news | GIGAZINE | 2026-12-28 | 日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み | https://gigazine.net/news/20261228-llm-jp-live-v1/
+- news | GIGAZINE | 2026-12-28 | ソニーのプライバシーポリシーに「PlayStationのデータを使ってAIをトレーニングする」と明記されていることが判明 | https://gigazine.net/news/20261228-sony-ai-train/
+- news | GIGAZINE | 2026-12-28 | 「Grok 4.8」のリリース前にイーロン・マスクがベンチマークスコアを公開 | https://gigazine.net/news/20261228-grok-4-8-benchmark-score/
+- news | GIGAZINE | 2026-12-28 | わずか2795バイトの音声合成AI「sanoTTS」を1枚のQRコードに収めることに成功 | https://gigazine.net/news/20261228-sanotts-qr-code/
+- news | GIGAZINE | 2026-12-28 | クリスマスから年末年始にかけて飲酒量と二日酔いが急増して睡眠の質や思考力にも悪影響が及ぶ | https://gigazine.net/news/20261228-rise-drinking-alcohol-holiday-season/
+- news | GIGAZINE | 2026-12-28 | わずか4.1MBのPNG画像の拡張子を「.html」に変更するとLinuxが起動してDOOMまで遊べる「Dope OS」 | https://gigazine.net/news/20261228-dope-os-linux-doom-png/
+- news | GIGAZINE | 2026-12-28 | 2027年に起こる「AIに関する4つのトレンド」を専門家が予想 | https://gigazine.net/news/20261228-ai-2027-trends/
+- news | GIGAZINE | 2026-12-28 | トランプ大統領が輸出規制近代化法案の成立を容認、ただし「見当違いで悪質・危険」と批判し署名はせず | https://gigazine.net/news/20261228-export-control-bill-without-president-signature/
+- news | GIGAZINE | 2026-12-28 | GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止 | https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/
+- news | GIGAZINE | 2026-12-28 | AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇 | https://gigazine.net/news/20261228-arc-agi-3/
+- news | GIGAZINE | 2026-12-28 | Linuxの「Anacron」に1年前から仕込まれていたバックドアをGoogleが発見、Debian・Ubuntu・Kali Linuxに影響 | https://gigazine.net/news/20261228-year-old-backdoor-anacron/
+- news | GIGAZINE | 2026-12-28 | Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例 | https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/
+- news | GIGAZINE | 2026-12-28 | AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減 | https://gigazine.net/news/20261228-t3os-ai-agent-os/
+- news | GIGAZINE | 2026-12-28 | 北朝鮮の仮想通貨窃盗計画「FaceStealer」の恐るべき実態が明らかに、ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す | https://gigazine.net/news/20261228-facestealer/
+- news | GIGAZINE | 2026-12-28 | 血液検査で分かる「生物学的年齢」は採血する時間帯だけで7歳以上も変わることが判明 | https://gigazine.net/news/20261228-biological-age-change/
+- news | GIGAZINE | 2026-12-28 | わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」 | https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/
+- news | GIGAZINE | 2026-12-28 | ガッツリ系だがわかめ風味が上回るエースコックの「タテロング わかめ番長 にんにくしょうゆ味ラーメン」試食レビュー | https://gigazine.net/news/20261228-acecook-wakame-bancho/
 - news | Google Trends Japan | 2026-12-27 | ジャンプフェスタ | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF&date=2026-12-28+2026-12-28
 - news | Google Trends Japan | 2026-12-27 | 日刊スポーツ映画大賞石原裕次郎賞 | https://trends.google.com/trends/explore?geo=JP&q=%E6%97%A5%E5%88%8A%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%98%A0%E7%94%BB%E5%A4%A7%E8%B3%9E%E7%9F%B3%E5%8E%9F%E8%A3%95%E6%AC%A1%E9%83%8E%E8%B3%9E&date=2026-12-28+2026-12-28
 - news | Google Trends Japan | 2026-12-27 | 曽我ひとみ | https://trends.google.com/trends/explore?geo=JP&q=%E6%9B%BD%E6%88%91%E3%81%B2%E3%81%A8%E3%81%BF&date=2026-12-28+2026-12-28
@@ -18,6 +37,16 @@
 - news | Google Trends Japan | 2026-12-27 | グアム | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B0%E3%82%A2%E3%83%A0&date=2026-12-28+2026-12-28
 - news | Google Trends Japan | 2026-12-27 | 無印良品 福缶 | https://trends.google.com/trends/explore?geo=JP&q=%E7%84%A1%E5%8D%B0%E8%89%AF%E5%93%81+%E7%A6%8F%E7%BC%B6&date=2026-12-28+2026-12-28
 - news | Google Trends Japan | 2026-12-27 | ジョイフル本田 | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B8%E3%83%A7%E3%82%A4%E3%83%95%E3%83%AB%E6%9C%AC%E7%94%B0&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | 秋田 大学 医学部 附属 病院 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A7%8B%E7%94%B0+%E5%A4%A7%E5%AD%A6+%E5%8C%BB%E5%AD%A6%E9%83%A8+%E9%99%84%E5%B1%9E+%E7%97%85%E9%99%A2&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | 今年イチバン聴いた歌 タイム テーブル | https://trends.google.com/trends/explore?geo=JP&q=%E4%BB%8A%E5%B9%B4%E3%82%A4%E3%83%81%E3%83%90%E3%83%B3%E8%81%B4%E3%81%84%E3%81%9F%E6%AD%8C+%E3%82%BF%E3%82%A4%E3%83%A0+%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | ドル円 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%89%E3%83%AB%E5%86%86&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | 速水もこみち | https://trends.google.com/trends/explore?geo=JP&q=%E9%80%9F%E6%B0%B4%E3%82%82%E3%81%93%E3%81%BF%E3%81%A1&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | sareee | https://trends.google.com/trends/explore?geo=JP&q=sareee&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | ボートレース住之江 | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%9C%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9%E4%BD%8F%E4%B9%8B%E6%B1%9F&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | フィギュアスケート | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%88&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | 錦織圭 | https://trends.google.com/trends/explore?geo=JP&q=%E9%8C%A6%E7%B9%94%E5%9C%AD&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | 橋本愛 | https://trends.google.com/trends/explore?geo=JP&q=%E6%A9%8B%E6%9C%AC%E6%84%9B&date=2026-12-28+2026-12-28
+- news | Google Trends Japan | 2026-12-28 | オートレース | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AA%E3%83%BC%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B9&date=2026-12-28+2026-12-28
 - news | Google Trends US | 2026-12-27 | nbc news | https://trends.google.com/trends/explore?geo=US&q=nbc+news&date=2026-12-28+2026-12-28
 - news | Google Trends US | 2026-12-27 | cuba donald trump | https://trends.google.com/trends/explore?geo=US&q=cuba+donald+trump&date=2026-12-28+2026-12-28
 - news | Google Trends US | 2026-12-27 | nakobe dean | https://trends.google.com/trends/explore?geo=US&q=nakobe+dean&date=2026-12-28+2026-12-28
@@ -28,12 +57,37 @@
 - news | Google Trends US | 2026-12-27 | dólar estadounidense | https://trends.google.com/trends/explore?geo=US&q=d%C3%B3lar+estadounidense&date=2026-12-28+2026-12-28
 - news | Google Trends US | 2026-12-27 | josh downs | https://trends.google.com/trends/explore?geo=US&q=josh+downs&date=2026-12-28+2026-12-28
 - news | Google Trends US | 2026-12-27 | pacheco | https://trends.google.com/trends/explore?geo=US&q=pacheco&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | nbc | https://trends.google.com/trends/explore?geo=US&q=nbc&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | npr | https://trends.google.com/trends/explore?geo=US&q=npr&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | new | https://trends.google.com/trends/explore?geo=US&q=new&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | 美国打击古巴 | https://trends.google.com/trends/explore?geo=US&q=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | raul castro | https://trends.google.com/trends/explore?geo=US&q=raul+castro&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | ataque a cuba | https://trends.google.com/trends/explore?geo=US&q=ataque+a+cuba&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | firefly wedding | https://trends.google.com/trends/explore?geo=US&q=firefly+wedding&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | ozempic | https://trends.google.com/trends/explore?geo=US&q=ozempic&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | politico | https://trends.google.com/trends/explore?geo=US&q=politico&date=2026-12-28+2026-12-28
+- news | Google Trends US | 2026-12-28 | 微博 | https://trends.google.com/trends/explore?geo=US&q=%E5%BE%AE%E5%8D%9A&date=2026-12-28+2026-12-28
 - news | Hypebeast | 2026-12-27 | Porsche Could Bring Back the 911 Turbo’s “Whale Tail” With a Simulated Manual | https://hypebeast.com/2026/12/porsche-911-turbo-930-whale-tail-simulated-manual-2027-report
 - news | Hypebeast | 2026-12-27 | Kiko Kostadinov Puts His ASICS Projects on Pause After a Decade | https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement
+- news | Hypebeast | 2026-12-27 | Ye and Bianca Censori Share Their Wedding Film | https://hypebeast.com/2026/12/ye-kanye-west-bianca-censori-our-wedding-film
+- news | Hypebeast | 2026-12-27 | Shaq’s “Most Dominant Ever” Pendant Opens To Reveal Four NBA Trophies | https://hypebeast.com/2026/12/shaq-mde-pendant-four-nba-championships
+- news | Hypebeast | 2026-12-27 | A Closer Look at the Nike Air Flightposite 3 in “Black/Royal Blue” | https://hypebeast.com/2026/12/nike-air-flightposite-3-black-royal-blue-io9202-001-release-info
+- news | Hypebeast | 2026-12-28 | nonnative, Artist Proof, fragment and Ramidus Update the (Not Mirage) Tote Bag ver.2 | https://hypebeast.com/2026/12/nonnative-ramidus-artist-proof-frgmt-collabo-bag-release-info
+- news | Hypebeast | 2026-12-28 | Mizuno and BEAMS Unveil the Collaborative MORELIA LS BEAMS | https://hypebeast.com/2026/12/mizuno-x-beams-morelia-ls-beams
+- news | Hypebeast | 2026-12-28 | BEAMS F and Hunting World Debut New All-Black Bespoke Bags | https://hypebeast.com/2026/12/beams-f-hunting-world-exclusive-black-bag-release-info
+- news | Hypebeast | 2026-12-28 | ASICS Strips Back the GEL-KAYANO 14 in "Linen/Stone" | https://hypebeast.com/2026/12/asics-gel-kayano-14-linen-stone-1203b248-020-release-info
+- news | Hypebeast | 2026-12-28 | New ‘Gundam RG XARX-ZERO’ Trailer Offers a Closer Look at the Gundam Peacemaker and Zaku Zenith | https://hypebeast.com/2026/12/gundam-rg-xarx-zero-anime-teaser-video-cast-mobile-suits-release-info
+- news | Hypebeast | 2026-12-28 | Viktor&Rolf Bring 30 Years of Surrealist Haute Couture to Paris | https://hypebeast.com/2026/12/the-world-of-viktor-and-rolf-30-years-of-haute-couture-paris-exhibition-info
+- news | Hypebeast | 2026-12-28 | Nike Turns Up the Contrast on the Mind 001 "Racer Blue/Volt" | https://hypebeast.com/2026/12/nike-mind-001-racer-blue-volt-ja7753-489-release-info
+- news | Hypebeast | 2026-12-28 | Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover | https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info
+- news | Hypebeast | 2026-12-28 | ‘Black Clove’ Final Season Is Officially in Production | https://hypebeast.com/2026/12/black-clover-final-season-anime-in-production-studio-pierrot-info
+- news | Hypebeast | 2026-12-28 | ‘Avengers: Doomsday’ Makes Disney the First Studio To Hit $6 Billion USD at the 2026 Global Box Office | https://hypebeast.com/2026/12/avengers-doomsday-makes-disney-the-first-studio-to-hit-6-billion-usd-at-the-2026-global-box-office
+- news | Hypebeast | 2026-12-28 | The Nike Zoom Vomero 5 "Pink Spell" Doesn't Even Spare the Midsole | https://hypebeast.com/2026/12/nike-zoom-vomero-5-pink-spell-ir4327-600-release-info
 - news | Kotaku | 2026-12-27 | Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’ | https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923
 - news | Kotaku | 2026-12-27 | Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’ | https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934
 - news | Kotaku | 2026-12-27 | Yuji Naka Responds To Alleged Sonic The Hedgehog Source Code Leak: ‘So Embarrassing’ | https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938
 - news | Kotaku | 2026-12-27 | Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’ | https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949
+- news | Kotaku | 2026-12-27 | YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’ | https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952
 - news | Memebase | 2026-12-27 | 25+ of the Freshest and Funniest Tweets of the Week (December 27, 2026) | https://cheezburger.com/47775493/25-of-the-freshest-and-funniest-tweets-of-the-week-december-27-2026
 - news | Memebase | 2026-12-27 | 31+ Timothée Chalamet Memes for His 31st Birthday (December 27, 2026) | https://cheezburger.com/47777797/31-timothe-chalamet-memes-for-his-31st-birthday-december-27-2026
 - news | Memebase | 2026-12-27 | 21 Microwave Memes for Midnight Snackers Who Stop the Timer With One Second Left | https://cheezburger.com/47745029/21-microwave-memes-for-midnight-snackers-who-stop-the-timer-with-one-second-left
@@ -41,8 +95,22 @@
 - news | Memebase | 2026-12-27 | Parents Share the Christmas Gifts They Absolutely Refused to Buy Their Kids | https://cheezburger.com/47782149/parents-share-the-christmas-gifts-they-absolutely-refused-to-buy-their-kids
 - news | Real Sound | 2026-12-28 | 稲垣吾郎＆草彅剛＆香取慎吾、3人が私たちの生活に“必要不可欠”な理由とは？ 今の大切さを教えてくれた1年を振り返って | https://realsound.jp/2026/12/post-2629684.html
 - news | Real Sound | 2026-12-28 | Number_i、激動の2026年 数々の記録、iLYs＝ファンの愛、音楽的探究心……全て背負って開いた“世界”への扉 | https://realsound.jp/2026/12/post-2629824.html
+- news | Real Sound | 2026-12-28 | 清水翔太、関西6府県をめぐる2027年ライブツアー開催 日本武道館公演を収めた映像作品も | https://realsound.jp/2026/12/post-2630313.html
+- news | Real Sound | 2026-12-28 | 『発表！今年イチバン聴いた歌』タイムテーブル公開 増田貴久×松田元太×松倉海斗のSPコラボも | https://realsound.jp/2026/12/post-2630414.html
+- news | Real Sound | 2026-12-28 | 宇崎竜童、和田静男迎えてビルボードライブ大阪に登場 ダウン・タウン・ブギウギ・バンドの楽曲披露 | https://realsound.jp/2026/12/post-2630452.html
+- news | Real Sound | 2026-12-28 | マカロニえんぴつ「あなたが大好きです」 アリーナワンマンで示した“求め／求められる”ロックバンドとファンの関係 | https://realsound.jp/2026/12/post-2629919.html
+- news | Real Sound | 2026-12-28 | 玉置浩二、『第77回NHK紅白歌合戦』出演 盟友 須藤晃への思いを込めて「カリント工場の煙突の上に」弾き語り | https://realsound.jp/2026/12/post-2630554.html
+- news | Real Sound | 2026-12-28 | SM ENTERTAINMENTから新人ボーイズグループ XTNSがデビュー “SMTR25”メンバー含む9人組 | https://realsound.jp/2026/12/post-2630459.html
+- news | Real Sound | 2026-12-28 | 『RAPSTAR 2026』ファイナリスト5名が決定 決勝戦含むイベント『STARZ 2026』タイムテーブルも公開 | https://realsound.jp/2026/12/post-2630481.html
+- news | Real Sound | 2026-12-28 | THE RAMPAGE 武知海青、プロレスラーとして年間23試合出場 アーティストとの“二刀流”で一年を駆け抜ける | https://realsound.jp/2026/12/post-2630508.html
+- news | Real Sound | 2026-12-28 | MXV、メジャー1stアルバム『Primary Colors』リリース 最新アーティスト写真＆ジャケット写真公開も | https://realsound.jp/2026/12/post-2630517.html
+- news | Real Sound | 2026-12-28 | 王林、レーストップスのクリスマスコーデで友人たちと豪華パーティ 「可愛いくて綺麗です」「美人のサンタさん達」 | https://realsound.jp/2026/12/post-2630559.html
+- news | Real Sound | 2026-12-28 | Mr.Children、「終わりなき旅」がサッポロビール箱根駅伝CM起用 青学、國學院、法政の現役選手が出演 | https://realsound.jp/2026/12/post-2630588.html
+- news | Real Sound | 2026-12-28 | EXILE TETSUYAプロデュースのAMAZING COFFEE、新春限定のドリンク＆和風スイーツを発売 | https://realsound.jp/2026/12/post-2630718.html
 - news | SoraNews24 | 2026-12-27 | 7-Eleven Japan’s New Year’s lucky bag literally gives away the store with awesome mini shop clock | https://soranews24.com/2026/12/28/7-eleven-japans-new-years-lucky-bag-literally-gives-away-the-store-with-awesome-mini-shop-clock/
 - news | SoraNews24 | 2026-12-27 | Suntory releases new canned Yamazaki whisky cocktail in Japan, but is it worth its high price? | https://soranews24.com/2026/12/28/suntory-releases-new-canned-yamazaki-whisky-cocktail-in-japan-but-is-it-worth-its-high-price/
+- news | SoraNews24 | 2026-12-28 | Japan’s “Cyber Village” project from the ’90s has a complicated legacy | https://soranews24.com/2026/12/28/japans-cyber-village-project-from-the-90s-has-a-complicated-legacy/
+- news | SoraNews24 | 2026-12-28 | Spirited Away’s many bathhouse gods have become many cool Studio Ghibli figures [Photos] | https://soranews24.com/2026/12/28/spirited-aways-many-bathhouse-gods-have-become-many-cool-studio-ghibli-figures-photos/
 - news | Togetter | 2026-12-27 | 母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？ | https://togetter.com/li/2790734
 - news | Togetter | 2026-12-27 | 神田で飲んでいたら女子大生が「生活に困ってる女子大生を助けてくれませんか？」としじみエキスを売りに来たので「女子大生を助けるとか興味ない」と返したら鬼の形相で去った | https://togetter.com/li/2790759
 - news | Togetter | 2026-12-27 | 道後温泉で、着席してもおしぼりも貰えず「すみません」と声かけたら「今忙しいから無理」とキレられ、その後もひどい対応だった居酒屋にあたってから、個人経営の店がトラウマ | https://togetter.com/li/2790766
@@ -52,5 +120,27 @@
 - news | Togetter | 2026-12-27 | 「後世への記録として残したい」便器を舐めるよう強要、女性社員の前で股間を露出……氷河期世代の採用面接、その体験談を募集する投稿に過酷な話が続々と寄せられる | https://togetter.com/li/2790794
 - news | Togetter | 2026-12-27 | 既婚者との性行為に嫌々応じていた女が、好意に気づき始める古文の文章がひどかった→継母と不倫、さらにはグルーミングもしている話を考えたのは誰なのか…… | https://togetter.com/li/2790798
 - news | Togetter | 2026-12-27 | 歌舞伎町のど真ん中でスマホなくして絶望→何とか発見したけれどあり得ない場所でまた絶望「何でそんな所に」 | https://togetter.com/li/2790803
+- news | Togetter | 2026-12-28 | 「謝罪や反省の言葉を聞きたかった」障害者施設「津久井やまゆり園」の入所者45人殺傷事件の犯人・植松聖死刑囚が執行されたが、これでいいのか？ともやもやしたものが残る | https://togetter.com/li/2790951
+- news | Togetter | 2026-12-28 | 「田中聖の囚人番号いくつだっけ…どっかで見たのに」という問いに４分で「598」と答える人物が現る…それがなんと田中聖本人でおもしろすぎた | https://togetter.com/li/2790977
+- news | Togetter | 2026-12-28 | 父の親戚に「2人目はいつ？最近いつしたの？」と言われ、横から父が「教養ない奴は冗談のレパートリーがセクハラとパワハラと下ネタしかなくなるの典型的な奴だな」と一喝 | https://togetter.com/li/2790979
+- news | Togetter | 2026-12-28 | 俺も小2の甥にRobloxに14万くらい無断で課金されて一切甥に構わなくなったよーん→経緯と親の対応含めて酷すぎる話に同情集まる | https://togetter.com/li/2790983
+- news | Togetter | 2026-12-28 | 甥が任天堂カードを使おうとしたら、友達に「それホントに使えるの？」と聞かれQRコードを勝手に読み込まれ使えなくなる→甥に9000円のカードを3枚買い、友達とは縁切らせた | https://togetter.com/li/2790988
+- news | Togetter | 2026-12-28 | 以前話題になった「3日で無になった」豚汁、作ってみた人の感想がこちら→「訳わからんくらい美味い。」 | https://togetter.com/li/2790992
+- news | Togetter | 2026-12-28 | 「赤ちゃんが離乳食を食べないのは不味いから」というポストに腹が立ち、鍋で米を炊いて丁寧に出汁を取り、「ほら〜食べないじゃん」って言おうとしたら完食された | https://togetter.com/li/2790997
+- news | Togetter | 2026-12-28 | 30代で妻を亡くして再婚を勧められたが、娘から「再婚したら、私来た人のこと虐めるからね」と言われ、子供の気持ちが分かってしまった話→子供にとっては異分子では？ | https://togetter.com/li/2791001
+- news | Togetter | 2026-12-28 | 北海道に引っ越してきたばかりのとき「雪なんてお湯かけて溶かしたらええやん」と旭川出身の夫に言ったら鼻で笑われたが、この目で確認してみることにした | https://togetter.com/li/2791009
+- news | Togetter | 2026-12-28 | 「年末に読んでいい文章じゃない」あるnote、創作だから読めたもののリアルに感じられて辛くなってくる | https://togetter.com/li/2791010
+- news | オモコロ | 2026-12-28 | 2026年のオモコロで最もバズった記事はこれだ！【ベスト20】 | https://omocoro.jp/kiji/603779/
 - news | ロケットニュース24 | 2026-12-27 | 本当に好きなんか!? 映画通が度々口にするあのセリフ！ 四コマサボタージュFB第161回「記憶を消してもう一度…」 | https://rocketnews24.com/2026/12/28/2881291/
 - news | ロケットニュース24 | 2026-12-27 | 世にも珍しい『柿の葉寿司』のガチャを見つけたので回してみた / 柿の葉すし本舗たなか | https://rocketnews24.com/2026/12/28/2884351/
+- news | ロケットニュース24 | 2026-12-28 | 【視覚障害者の日常】上野公園に私を何度もだます階段がある | https://rocketnews24.com/2026/12/28/2882389/
+- news | ロケットニュース24 | 2026-12-28 | イメージに反してかなり攻めてる！「ANAの福袋」は密かに面白い / 福袋2027 | https://rocketnews24.com/2026/12/28/2878258/
+- news | ロケットニュース24 | 2026-12-28 | 【新横浜駅限定】老舗名店の「焼き鳥弁当」を朝ごはんにしようとしたら見事に空振りした話 / ただし味はマジで大勝利だった | https://rocketnews24.com/2026/12/28/2884289/
+- news | ロケットニュース24 | 2026-12-28 | 豊洲市場で定食が全品800円！ 築地時代から続く洋食屋「禄明軒」を知っておいて損はないかも | https://rocketnews24.com/2026/12/28/2883976/
+- news | ロケットニュース24 | 2026-12-28 | 【一同驚愕】上司主催の「かつや」貸切忘年会！ 11人で飲み食いした合計金額もスゴかったけど、かつやの本気がヤバかった!! | https://rocketnews24.com/2026/12/28/2885881/
+- news | ロケットニュース24 | 2026-12-28 | 【半額】Championの定番スウェットが2700円！ Amazonタイムセールで見つけた目玉商品31選 | https://rocketnews24.com/2026/12/28/2893433/
+- news | ロケットニュース24 | 2026-12-28 | 吉野家の新商品「鰻ひつまぶし」は「鰻重」より安いぞ！ 2度食べてわかった“イートインを全力推しする理由” | https://rocketnews24.com/2026/12/28/2893162/
+- news | ロケットニュース24 | 2026-12-28 | 【4コマ】サチコと神ねこ様 第2776回「2026終」 | https://rocketnews24.com/2026/12/28/2892804/
+- news | ロケットニュース24 | 2026-12-28 | 【福袋2027】ぬいぐるみがシリーズのようにコレクションされていく！ ドトール×シナモロールの破壊力 | https://rocketnews24.com/2026/12/28/2893577/
+- news | ロケットニュース24 | 2026-12-28 | 天下一品『創業55周年福袋』の中身が「超あっさり系」でビックリ！ でも…満足感は凄い / 福袋2027 | https://rocketnews24.com/2026/12/28/2893013/
+- news | ロケットニュース24 | 2026-12-28 | 無印良品「2027福缶」の抽選券をもらいに行ったら会員登録不要で拍子抜け。転売対策は大丈夫なのか？ | https://rocketnews24.com/2026/12/28/2893660/

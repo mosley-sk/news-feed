@@ -1,7 +1,9 @@
-# music — 2026-12-28 (Tokyo) — 35 items
+# music — 2026-12-28 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-27 | 2026 in Review: The Year Vibe-Coding Broke the Software Industry | https://www.gearnews.com/2026-in-review-the-year-vibe-coding-synth/
+- news | Gearnews | 2026-12-28 | Get Your Hands on Kai Tracid’s TB-303 as a Free Plugin | https://www.gearnews.com/kai-tracids-tb-303-synth/
+- news | Gearnews | 2026-12-28 | Best-Selling Audio Interfaces of 2026 | https://www.gearnews.com/best-selling-audio-interfaces-studio/
 - news | KVR Audio effects news | 2026-12-27 | Jaws Sound updates Punch The Monkey, Kick Elephant and four other plug-ins | https://www.kvraudio.com/news/jaws-sound-updates-punch-the-monkey-kick-elephant-and-four-other-plug-ins-70833?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70833
 - news | KVR new plugins & apps | 2026-12-27 | Rue Blose i just f*cking love spectral delay... hope it loves me back... | https://www.kvraudio.com/product/i-just-f-cking-love-spectral-delay-hope-it-loves-me-back-by-rue-blose?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43457
 - news | KVR new plugins & apps | 2026-12-27 | Matari Audio KORRELATE | https://www.kvraudio.com/product/korrelate-by-matari-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43458
@@ -32,7 +34,16 @@
 - news | KVR new plugins & apps | 2026-12-27 | Home Records Label 99 Presets for Moog Little Phatty and Slim Phatty | https://www.kvraudio.com/product/99-presets-for-moog-little-phatty-and-slim-phatty-by-home-records-label?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43484
 - news | KVR new plugins & apps | 2026-12-27 | Home Records Label Moog Little Phatty Sample Pack | https://www.kvraudio.com/product/moog-little-phatty-sample-pack-by-home-records-label?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43485
 - news | KVR new plugins & apps | 2026-12-27 | Lowkey Instruments Cortex Pro | https://www.kvraudio.com/product/cortex-pro-by-lowkey-instruments?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43486
+- news | KVR new plugins & apps | 2026-12-28 | Shape of Sound Buttercream Audio | https://www.kvraudio.com/product/buttercream-audio-by-shape-of-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43487
+- news | KVR new plugins & apps | 2026-12-28 | Shape of Sound Sketch Synth FX | https://www.kvraudio.com/product/sketch-synth-fx-by-shape-of-sound?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43488
+- news | KVR new plugins & apps | 2026-12-28 | Main St Audio Labs Main St PreBass 1 | https://www.kvraudio.com/product/main-st-prebass-1-by-main-st-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43490
+- news | KVR new plugins & apps | 2026-12-28 | Main St Audio Labs Zonk '65 | https://www.kvraudio.com/product/zonk-65-by-main-st-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43491
 - news | MusicRadar | 2026-12-27 | We speak to Bernard Butler and David McAlmont about writing one of the most uplifting songs of the 1990s | https://www.musicradar.com/artists/best-of-2026-people-have-it-played-at-their-wedding-and-im-like-why-we-speak-to-the-duo-behind-one-of-the-most-uplifting-songs-of-the-1990s-clone
 - news | MusicRadar | 2026-12-27 | Replicate the sonic magic of the Human League’s defining synth-pop anthem | https://www.musicradar.com/artists/best-of-2026-our-music-was-so-simple-wed-all-laugh-when-adrian-wright-moved-just-one-finger-on-the-synthesizer-and-it-sounded-great-replicate-the-sonic-magic-of-the-human-leagues-defining-synth-pop-anthem-clone
+- news | Pitchfork album reviews | 2026-12-28 | hotel room | https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/
+- news | Rekkerd | 2026-12-28 | FREE: Creative Producer Christmas Bundle by W.A. Production (limited time) | https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/
+- news | Rekkerd | 2026-12-28 | Liquid Sky D-vices releases Sonic Weather Machine for desktop & iPad | https://rekkerd.org/liquid-sky-d-vices-releases-sonic-weather-machine-for-desktop-ipad/
+- news | Rekkerd | 2026-12-28 | Generate unique kick drum sounds with Just 4 Drums, on sale at 50% OFF | https://rekkerd.org/generate-unique-kick-drum-sounds-with-just-4-drums-vst3-au/
+- news | Rekkerd | 2026-12-28 | Save 75% on Model 77 Dual Layer Synth by Softube | https://rekkerd.org/model-77-dual-layer-synthesizer-by-softube-sale/
 - news | Synth Anatomy | 2026-12-27 | Morphoice Polymorph: a Formanta Polivoks emulation free for a limited time | https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html
 - news | Synth Anatomy | 2026-12-27 | Befaco ARK: major update 1.1 with new engines for Eurorack groovebox and now open-source | https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html

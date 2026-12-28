@@ -1,4 +1,4 @@
-# video — 2026-12-28 (Tokyo) — 13 items
+# video — 2026-12-28 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | Digital Camera World | 2026-12-27 | Why landscape photography sucks – and it’s probably not the reason you think | https://www.digitalcameraworld.com/photography/landscape-photography/why-landscape-photography-sucks-and-its-probably-not-the-reason-you-think
@@ -6,6 +6,19 @@
 - news | Digital Camera World | 2026-12-27 | 3 Legged Thing Punks 3 Travis review: an especially feature-rich but budget-friendly tripod that’s good to go | https://www.digitalcameraworld.com/cameras/tripods/3-legged-thing-punks-3-travis-review
 - news | Digital Camera World | 2026-12-27 | "You don’t need to be a photographer to have a career in the photo industry" | https://www.digitalcameraworld.com/photography/commercial-photography/you-dont-need-to-be-a-photographer-to-have-a-career-in-the-photo-industry
 - news | Digital Camera World | 2026-12-27 | The OM System PEN, Ricoh GR IV and Fujifilm X-T30 III are smashing camera sales in Japan. Here’s why bigger sensors are no longer the biggest draw | https://www.digitalcameraworld.com/cameras/the-om-system-pen-ricoh-gr-iv-and-fujifilm-x-t30-iii-are-smashing-camera-sales-in-japan-heres-why-bigger-sensors-are-no-longer-the-biggest-draw
+- news | Digital Camera World | 2026-12-28 | This photographer "found about a hundred people who’d had the same idea to watch the aurora light up the sky" –so she climbed down onto rocks and captured this awe-inspiring image | https://www.digitalcameraworld.com/photography/awards-and-competitions/this-photographer-found-about-a-hundred-people-whod-had-the-same-idea-to-watch-the-aurora-light-up-the-sky-so-she-climbed-down-onto-rocks-and-captured-this-awe-inspiring-image
+- news | Digital Camera World | 2026-12-28 | "Sometimes the most important camera ‘setting’ is simply refusing to give up" | https://www.digitalcameraworld.com/photography/travel-photography/sometimes-the-most-important-camera-setting-is-simply-refusing-to-give-up
+- news | Digital Camera World | 2026-12-28 | Panasonic revealed a svelte new lens for the highly popular Lumix S9 camera just in time for spring | https://www.digitalcameraworld.com/cameras/lenses/panasonic-revealed-a-svelte-new-lens-for-the-highly-popular-lumix-s9-camera-just-in-time-for-spring
+- news | Digital Camera World | 2026-12-28 | Computer specs used to be the biggest factor for fast photo editing, in the age of AI it's my broadband speed that's now holding me back | https://www.digitalcameraworld.com/photography/photo-editing/computer-specs-used-to-be-the-biggest-factor-for-fast-photo-editing-in-the-age-of-ai-its-my-broadband-speed-thats-now-holding-me-back
+- news | Newsshooter | 2026-12-27 | Bolo BoloTie– a digitally controlled motor for Bolex cameras | https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/
+- news | Newsshooter | 2026-12-28 | The process of remastering The Sopranos in 4K | https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/
+- news | Newsshooter | 2026-12-28 | Save $2,500 USD on the SmallHD ULTRA 7 Bolt 6 RX 1500 Monitor | https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor/
+- news | Newsshooter | 2026-12-28 | Save $910 USD on the COLBOR CL600 Bi-Color LED Monolight | https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight/
+- news | PRONEWS | 2026-12-26 | パナソニックLUMIX「SHX1」で自主映画を撮る。大川祥吾監督に聞く [OnGoingReView] | https://jp.pronews.com/review/202612261119811000.html
+- news | PRONEWS | 2026-12-28 | 中一光学、中判用「SPEEDMASTER 45mm F1.4」発売 | https://jp.pronews.com/news/202612281511812124.html
+- news | PRONEWS | 2026-12-28 | ディリゲント、撮影用品ブランド「Sakk Gear」国内取扱開始 | https://jp.pronews.com/news/202612281526812191.html
+- news | PRONEWS | 2026-12-28 | DJI、第12回SkyPixelフォト＆ビデオコンテスト応募受付開始 | https://jp.pronews.com/news/202612281536812209.html
+- news | PRONEWS | 2026-12-28 | Nextorage「N/U」、約240gのモバイルモニターなど5製品発売 | https://jp.pronews.com/all/202612281546812240.html
 - news | PetaPixel | 2026-12-27 | The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI | https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/
 - news | PetaPixel | 2026-12-27 | This Custom, Limited Edition Rehoused Leica Lens Looks Amazing | https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/
 - news | PetaPixel | 2026-12-27 | AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling | https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/
@@ -14,3 +27,13 @@
 - news | デジカメ Watch | 2026-12-27 | 岡嶋和幸の「あとで買う」 2,068点目：進化し続けるニコンZシリーズの魅力を再発見 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168393.html
 - news | デジカメ Watch | 2026-12-27 | 私はこれを買いました！：撮影現場の雰囲気をつくるスピーカー Beosound A5（吉村永） | https://dc.watch.impress.co.jp/docs/review/buy/2168209.html
 - news | デジカメ Watch | 2026-12-27 | 週刊アンケート：【質問】メインのカメラ、いつ買った？ | https://dc.watch.impress.co.jp/docs/enquete/2168249.html
+- news | デジカメ Watch | 2026-12-28 | 交換レンズレビュー：順光と逆光で描写が変わる2万円以下の超広角パンケーキ Sigma FP2に似合う小型レンズその2——7Artisans 18mm F5.6 | https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168408.html
+- news | デジカメ Watch | 2026-12-28 | 「Coleman」のカメラ用ショルダーバッグにXLサイズ 保温・保冷が可能なペットボトルポケットを装備 | https://dc.watch.impress.co.jp/docs/news/2167758.html
+- news | デジカメ Watch | 2026-12-28 | 国宝・五重塔と数万個の竹あかりが魅せる「東寺月回廊」 人気を博した京都のライトアップイベントが再び | https://dc.watch.impress.co.jp/docs/news/event/2168442.html
+- news | デジカメ Watch | 2026-12-28 | ダイハツ「タント」「タフト」のコンセプトカーが東京オートサロンに | https://dc.watch.impress.co.jp/docs/news/2167867.html
+- news | デジカメ Watch | 2026-12-28 | 結果発表！「デジカメ Watch アワード 2026」 - 名機の名を受け継ぐ「あのモデル」が大差で1位に | https://dc.watch.impress.co.jp/docs/special/dcaward/2168203.html
+- news | デジカメ Watch | 2026-12-28 | 三脚OKのカメラエリアも…第2回「貝塚EXPO花火大会」が2027年4月に開催 | https://dc.watch.impress.co.jp/docs/news/event/2168533.html
+- news | デジカメ Watch | 2026-12-28 | 新宿 北村写真機店「2027年 初売り・福袋・新春イベント」が1月2日（土）から | https://dc.watch.impress.co.jp/docs/news/event/2168554.html
+- news | デジカメ Watch | 2026-12-28 | 富士スピードウェイにF1マシンや旧車、D1車両が集結 「モーターファンフェスタ 2027」開催 | https://dc.watch.impress.co.jp/docs/news/event/2168565.html
+- news | デジカメ Watch | 2026-12-28 | 本日のお買い得商品 メリノウールを使った登山用ソックスが10%OFF | https://dc.watch.impress.co.jp/docs/news/saleitem/2168600.html
+- news | デジカメ Watch | 2026-12-28 | 銀座十字屋、オーストラリア発の撮影用品ブランド「Sakk Gear」の国内代理店に カメラを載せて安定させる「カメラサドル」など | https://dc.watch.impress.co.jp/docs/news/2168620.html
