@@ -1,0 +1,49 @@
+# video — 2026-12-29 (Tokyo) — 46 items
+# kind | source | published | title | link
+
+- news | CineD | 2026-12-28 | Delight iPhone App Recreates 35mm Film Looks – For Photos Only | https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/
+- news | CineD | 2026-12-28 | ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66% | https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/
+- news | DPReview | 2026-12-28 | The camera gear DPReview editors have loved most over the past decade | https://www.dpreview.com/articles/the-camera-gear-dpreview-editors-have-loved-most-over-the-past-decade/
+- news | DPReview | 2026-12-28 | The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions? | https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/
+- news | DPReview | 2026-12-28 | Leica says it was working on a mirrorless camera years before the Panasonic G1 | https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/
+- news | DaVinci Resolve coverage via Google News | 2026-12-28 | Multitrack Switcher 1.1.0: Free automatic multicam editing in DaVinci Resolve - PTTL.gr | https://news.google.com/rss/articles/CBMic0FVX3lxTE1zZmVORHhXUkJsY3dMS2RaQzVoR3dMRXlsODhEYUNScTZCZGhCUDE4RGg2OTlWMjg0SmhMdUlKUWZQYm9FZ3FRdUp2bXNDZkxpMkp6MkE0SWtlOGNSZEJqY0JUcHdRSVllU1c5ajhDTDI3NVk?oc=5
+- news | Digital Camera World | 2026-12-28 | Nikon in 2026: A quiet year, but one that ended on a real high! | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/nikon-in-2026-a-quiet-year-but-one-that-ended-on-a-real-high
+- news | Digital Camera World | 2026-12-28 | Why the social media ban for under-16s in the UK and elsewhere could be great news for digital cameras | https://www.digitalcameraworld.com/cameras/why-the-social-media-ban-for-under-16s-in-the-uk-and-elsewhere-could-be-great-news-for-digital-cameras
+- news | Digital Camera World | 2026-12-28 | Who REALLY invented photography? It may well not be who you are thinking of! | https://www.digitalcameraworld.com/cameras/who-really-invented-photography-it-may-well-not-be-who-you-are-thinking-of
+- news | Digital Camera World | 2026-12-28 | Nikon Z70: Is 41MP APS-C a true flagship? | https://www.digitalcameraworld.com/cameras/nikon-z70-is-41mp-aps-c-a-true-flagship
+- news | Digital Camera World | 2026-12-28 | How far back can you stand? The 5 defining space photos of 2026 | https://www.digitalcameraworld.com/photography/astrophotography/how-far-back-can-you-stand-the-5-defining-space-photos-of-2026
+- news | Digital Camera World | 2026-12-28 | He spent 14 years looking for the America he saw on TV with his sheet film camera. His photos show what he found instead | https://www.digitalcameraworld.com/photography/books/he-spent-14-years-looking-for-the-america-he-saw-on-tv-with-his-sheet-film-camera-his-photos-show-what-he-found-instead
+- news | Digital Camera World | 2026-12-28 | Two award-winning APS-C cameras – and what they have in common | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/two-award-winning-aps-c-cameras-and-what-they-have-in-common
+- news | Digital Camera World | 2026-12-28 | "You don’t need to be a photographer to have a career in the photo industry" – here's how to teach photography | https://www.digitalcameraworld.com/photography/commercial-photography/you-dont-need-to-be-a-photographer-to-have-a-career-in-the-photo-industry-heres-how-to-teach-photography
+- news | Digital Camera World | 2026-12-28 | Long-term projects are a great way of giving purpose to your photography – and an excuse to ask people if you can take their picture | https://www.digitalcameraworld.com/photography/travel-photography/long-term-projects-are-a-great-way-of-giving-purpose-to-your-photography-and-an-excuse-to-ask-people-if-you-can-take-their-picture
+- news | No Film School | 2026-12-28 | Azden SGM-PX Compact Cardioid Shotgun Microphone | https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun-microphone
+- news | No Film School | 2026-12-28 | Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates | https://nofilmschool.com/vegas-pro-update-2027-0-2
+- news | No Film School | 2026-12-28 | How to Light a Scene with Nothing but Christmas Lights | https://nofilmschool.com/light-scene-christmas-lights
+- news | No Film School | 2026-12-28 | Uh-Oh: The FCC Adds More Drones and Cameras to Its Effective Ban List in the US | https://nofilmschool.com/more-fcc-bans-coming-down
+- news | No Film School | 2026-12-28 | SmallRig RM 06B Macro Photography LED Light | https://nofilmschool.com/smallrig-rm-06b-macro-photography-led-light
+- news | No Film School | 2026-12-28 | What Is Spielberg Face? | https://nofilmschool.com/spielberg-face
+- news | No Film School | 2026-12-28 | How a Simple Prop Can Make Your Screenplay More Dynamic | https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic
+- news | PRONEWS | 2026-12-28 | パナソニック、CVCファンドを通じてYoyogi Animation Groupへ出資。ライブや撮影・配信分野の事業機会を探る | https://jp.pronews.com/news/202612281910812268.html
+- news | PRONEWS | 2026-12-28 | 大賞は? 手持ちの一台で、どこまで画をつくり込めるかが決め手 Vol.06 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612282015809857.html
+- news | PetaPixel | 2026-12-28 | Younger People Are Increasingly Rejecting AI-Generated Content | https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/
+- news | PetaPixel | 2026-12-28 | Photojournalists Reflect on the Most Powerful Images They Took in 2026 | https://petapixel.com/2026/12/28/photojournalists-reflect-on-the-most-powerful-images-they-took-in-2026/
+- news | PetaPixel | 2026-12-28 | Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws | https://petapixel.com/2026/12/28/photographer-captures-heart-stopping-moment-leopard-leaps-over-crocodile-to-escape-its-jaws/
+- news | PetaPixel | 2026-12-28 | You Can Build This Open-Source Film Processor at Home | https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/
+- news | PetaPixel | 2026-12-28 | How ‘Werewulf’ Got its Unique, Bone-Chilling Look and Feel | https://petapixel.com/2026/12/28/how-werewulf-got-its-unique-bone-chilling-look-and-feel/
+- news | PetaPixel | 2026-12-28 | Kim Jong Un Poses With Over 5,000 Soldiers in Potentially Record-Breaking Group Photo | https://petapixel.com/2026/12/28/kim-jong-un-poses-with-over-5000-soldiers-in-potentially-record-breaking-group-photo/
+- news | PetaPixel | 2026-12-28 | Researcher Used an iPhone Camera and AI to Reconstruct Sound From a Vinyl Record | https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/
+- news | PetaPixel | 2026-12-28 | FCC Finalizes Import and Sales Ban On Rebranded DJI Products, Including Xtra | https://petapixel.com/2026/12/28/fcc-finalizes-import-and-sales-ban-on-rebranded-dji-products-including-xtra/
+- news | PetaPixel | 2026-12-28 | Haida’s New Kit Lets You Use Filters With Sony’s 8-14mm Fisheye Zoom | https://petapixel.com/2026/12/28/haidas-new-kit-lets-you-use-filters-with-sonys-8-14mm-fisheye-zoom/
+- news | PetaPixel | 2026-12-28 | NFL QB Bryce Young Gave His O-Line Fujifilm X-T30 III Kits for Christmas | https://petapixel.com/2026/12/28/nfl-qb-bryce-young-gave-his-o-line-fujifilm-x-t30-iii-kits-for-christmas/
+- news | PetaPixel | 2026-12-28 | Songdian Shows Off Its First Micro Four Thirds Lens, a 14-100mm f/2.8-4.5 Zoom | https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom/
+- news | PetaPixel | 2026-12-28 | ‘The Sopranos’ Has Been Remastered in 4K Using The Original 35mm Camera Negatives | https://petapixel.com/2026/12/28/the-sopranos-has-been-remastered-in-4k-using-the-original-35mm-camera-negatives/
+- news | ProVideo Coalition | 2026-12-28 | FUJIFILM X RAW STUDIO 1.29.0 Adds X-T6 Support | https://www.provideocoalition.com/fujifilm-x-raw-studio-1-29-x-t6-support/
+- news | ProVideo Coalition | 2026-12-28 | Chris Gunn’s NASA Photography Documented Webb’s Construction | https://www.provideocoalition.com/chris-gunn-nasa-webb-roman-telescope-photography/
+- news | ProVideo Coalition | 2026-12-28 | Osmo Film Set MCP Launches With Tested Support for AMIRA, KOMODO 6K and FX3 | https://www.provideocoalition.com/osmo-film-set-mcp-ai-camera-control/
+- news | ProVideo Coalition | 2026-12-28 | New 200MP ISOCELL HPU: the biggest sensor from Samsung | https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung/
+- news | ProVideo Coalition | 2026-12-28 | The new MotionVFX tools in Final Cut Pro 13 | https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13/
+- news | RedShark News | 2026-12-28 | New filmmaking apps and plug-ins: 68 tools to try | https://www.redsharknews.com/new-filmmaking-apps-plugins-tools-roundup-2026
+- news | Y.M.Cinema | 2026-12-28 | Nikon’s Latest BSI Sensor Patent Targets More Accurate On-Sensor Autofocus | https://ymcinema.com/2026/12/28/nikon-bsi-sensor-patent-autofocus/
+- news | デジカメ Watch | 2026-12-28 | 中一光学、中判用大口径MFレンズ「SPEEDMASTER 45mm F1.4」 | https://dc.watch.impress.co.jp/docs/news/2168651.html
+- news | デジカメ Watch | 2026-12-28 | 戦国武将の藍染めに由来する「褐色」のカメラストラップ | https://dc.watch.impress.co.jp/docs/news/2168649.html
+- news | デジカメ Watch | 2026-12-28 | 岡嶋和幸の「あとで買う」 2,069点目：足元の蒸れや冷えに対応するフットレスト - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168451.html

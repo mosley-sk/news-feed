@@ -1,0 +1,44 @@
+# media — 2026-12-29 (Tokyo) — 41 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-28 | 7 Agency Deals That Mattered in 2026 | https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/
+- news | Adweek | 2026-12-28 | How AI Agents Took Over Ad Buying and Shopping | https://www.adweek.com/media/how-ai-agents-took-over-ad-buying-and-shopping/
+- news | Adweek | 2026-12-28 | Week of Dec 14 Cable News Ratings: All News Networks Hold or Gain Viewers | https://www.adweek.com/tvnewser/week-of-dec-14-2026-cable-news-ratings/
+- news | Adweek | 2026-12-28 | Week of Dec. 14 Evening News Ratings: CBS Evening News Grows in Both Categories | https://www.adweek.com/tvnewser/week-of-dec-14-2026-evening-news-ratings-cbs/
+- news | Adweek | 2026-12-28 | How News Networks Covered the Military Strikes in Cuba | https://www.adweek.com/tvnewser/how-news-networks-covered-the-military-strikes-in-cuba/
+- news | Adweek | 2026-12-28 | Keep the Messy Middle Human ft. Ollie’s Allison Stadd | https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/
+- news | Billboard | 2026-12-28 | NFL Star CeeDee Lamb Shuts Down Rumors He’s Dating Kehlani | https://www.billboard.com/music/rb-hip-hop/ceedee-lamb-kehlani-dating-rumors-shut-down-1236413790/
+- news | Billboard | 2026-12-28 | Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time | https://www.billboard.com/music/chart-beat/stevie-wonder-elton-john-hot-100-debuts-holiday-classics-1236414044/
+- news | Billboard | 2026-12-28 | Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support | https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/
+- news | Billboard | 2026-12-28 | Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59 | https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039/
+- news | Billboard | 2026-12-28 | Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News | https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/
+- news | Billboard | 2026-12-28 | Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony | https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/
+- news | Billboard | 2026-12-28 | Riley Green Looks Back on an ‘Epic’ 2026 Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance | https://www.billboard.com/music/country/riley-green-new-years-eve-1236414227/
+- news | Billboard | 2026-12-28 | Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart | https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/
+- news | Billboard | 2026-12-28 | Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley | https://www.billboard.com/music/pop/miley-cyrus-christmas-billy-ray-cyrus-elizabeth-hurley-1236414223/
+- news | Deadline | 2026-12-28 | ‘Rose’: Read The Screenplay That Transforms Sandra Hüller Into A 17th Century Soldier Defying Gender Conventions | https://deadline.com/2026/12/rose-script-read-the-screenplay-sandra-huller-movie-1237258881/
+- news | Deadline | 2026-12-28 | Sony Music Entertainment Japan Pulls Down AI Fan-Made ‘Demon Slayer’ Pic; Creator Cops To Borrowing “Characters That Aren’t Mine” | https://deadline.com/2026/12/demon-slayer-ai-fan-film-sony-pulled-1237259291/
+- news | Deadline | 2026-12-28 | ‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days | https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/
+- news | Deadline | 2026-12-28 | NBC News Anchor Tom Llamas Talks About Covering U.S. Attack On Havana & How His Cuban Background Prepared Him: “I’ve Lived It My Entire Life” | https://deadline.com/2026/12/tom-llamas-nbc-news-u-s-cuba-attack-1237259222/
+- news | Deadline | 2026-12-28 | Everything We Know About ‘Bridgerton’ Season 5 So Far | https://deadline.com/feature/bridgerton-season-5-news-updates-everything-we-know-1236867592/
+- news | Deadline | 2026-12-28 | BondIt Media Capital Closes $50 Million Credit Facility With East West Bank | https://deadline.com/2026/12/bondit-media-capital-credit-facility-east-west-bank-1237259232/
+- news | Deadline | 2026-12-28 | Everything We Know About ‘One Piece’ Season 3 So Far | https://deadline.com/feature/one-piece-season-3-news-updates-everything-we-know-1236864762/
+- news | Deadline | 2026-12-28 | Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101 | https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/
+- news | Deadline | 2026-12-28 | How ‘The Liberation’ Filmmaker Guy Nattiv Investigated His Grandmother’s Life Inside A Cult | https://deadline.com/2026/12/the-liberation-guy-nattiv-carrie-coon-interview-1237252594/
+- news | Deadline | 2026-12-28 | Everything We Know About ‘Wednesday’ Season 3 So Far | https://deadline.com/feature/wednesday-season-3-news-updates-everything-we-know-1236859744/
+- news | Deadline | 2026-12-28 | Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’ | https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/
+- news | Deadline | 2026-12-28 | ‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple | https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/
+- news | The Ankler | 2026-12-28 | Anonymous Execs Unload: Agency Agony, Apple’s ‘Hobby,’ Ellison Angst | https://theankler.com/anonymous-hollywood-executives-thoughts-on-2026-apple-david-ellison/
+- news | The Ankler | 2026-12-28 | Need Florence Pugh for Rehearsals? Try FaceTime | https://theankler.com/east-of-eden-garth-davis-interview/
+- news | The Ankler | 2026-12-28 | All Hail Robert Eggers, King of Feel-Bad Christmas Movies | https://theankler.com/all-hail-robert-eggers-king-of-feel-bad-christmas-movies/
+- news | TheWrap | 2026-12-28 | The 15 Best Directorial Debuts of 2026 | https://www.thewrap.com/creative-content/movies/best-directorial-debuts-2026/
+- news | TheWrap | 2026-12-28 | The 13 Best Villains in the MCU, Ranked | https://www.thewrap.com/creative-content/movies/best-marvel-villains-in-the-mcu/
+- news | TheWrap | 2026-12-28 | Amy Poehler’s ‘Dig’ Renewed for Season 2 at Peacock | https://www.thewrap.com/creative-content/tv-shows/dig-season-2-renewed-amy-poehler-peacock/
+- news | TheWrap | 2026-12-28 | ‘Harry Potter’ Star Envisions Alan Rickman ‘Holding My Hand’ Through New Snape: ‘Vibrations Are Coming From Beyond’ | https://www.thewrap.com/creative-content/tv-shows/harry-potter-paapa-essiedu-alan-rickman-support-hbo/
+- news | TheWrap | 2026-12-28 | Kit Harington Slammed for Dodging J.K. Rowling’s ‘Trans Hate’ Ahead of ‘Harry Potter’ Season 2 | https://www.thewrap.com/media-platforms/tv/kit-harington-jk-rowling-trans-views-comments-harry-potter-hbo/
+- news | TheWrap | 2026-12-28 | HBO’s ‘Harry Potter’ Summons Nearly 47 Million Global Viewers With Record-Breaking Christmas Release | https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/
+- news | TheWrap | 2026-12-28 | AI-Generated ‘Demon Slayer’ Movie Taken Down for Copyright Infringement by Sony | https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown/
+- news | TheWrap | 2026-12-28 | Joyce Carol Oates Takes Personal Dig at Seth Rogen in ‘The Invite’ Review | https://www.thewrap.com/creative-content/movies/joyce-carol-oates-insults-seth-rogen-the-invite/
+- news | TheWrap | 2026-12-28 | Kit Harington Laments James Bond Star Shortlist as ‘Shockingly White’ | https://www.thewrap.com/creative-content/movies/kit-harington-laments-james-bond-star-shortlist-as-shockingly-white/
+- news | TheWrap | 2026-12-28 | Trump Corrected After Repeatedly Calling GOP Congressman the Wrong Name | https://www.thewrap.com/media-platforms/politics/trump-corrected-after-repeatedly-calling-gop-congressman-the-wrong-name/
+- news | Tubefilter | 2026-12-28 | Night just scored its first athlete client | https://www.tubefilter.com/2026/12/28/night-jaylen-brown-digital-content-athlete-client-signing-sports-management/

@@ -1,0 +1,42 @@
+# science — 2026-12-29 (Tokyo) — 39 items
+# kind | source | published | title | link
+
+- news | New Scientist | 2026-12-28 | How white and pink noise really affect your sleep and your brain | https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-28 | The ambitious plan to catalogue all life on Earth through DNA barcoding | https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-28 | Researchers propose a new method for detecting quantum coherence | https://phys.org/news/2026-12-method-quantum-coherence.html
+- news | Phys.org | 2026-12-28 | A guessing game hints at when children's pattern predictions become more adultlike | https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html
+- news | Phys.org | 2026-12-28 | Researchers identify protein switch in early human embryonic development | https://phys.org/news/2026-12-protein-early-human-embryonic.html
+- news | Phys.org | 2026-12-28 | A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells | https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html
+- news | Phys.org | 2026-12-28 | Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites | https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html
+- news | Phys.org | 2026-12-28 | New technology enables gut bacteria to record environmental changes in their DNA | https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html
+- news | Phys.org | 2026-12-28 | Linking imaging data of lab-grown 3D tissues with their mechanical properties | https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html
+- news | Phys.org | 2026-12-28 | New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules | https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html
+- news | Phys.org | 2026-12-28 | Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry | https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html
+- news | Phys.org | 2026-12-28 | Researchers visualize for the first time how essential cellular machinery recovers after stalling | https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html
+- news | Phys.org | 2026-12-28 | Some house paints can release airborne 'forever chemicals,' small study finds | https://phys.org/news/2026-12-house-airborne-chemicals-small.html
+- news | Phys.org | 2026-12-28 | First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars | https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html
+- news | Phys.org | 2026-12-28 | Open global sound library captures the buzz of 53 mosquito species | https://phys.org/news/2026-12-global-library-captures-mosquito-species.html
+- news | Phys.org | 2026-12-28 | A complete tRNA modification atlas reveals stress responses in yeast mitochondria | https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html
+- news | Phys.org | 2026-12-28 | Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia | https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html
+- news | Phys.org | 2026-12-28 | Color by numbers: A simple formula predicts how dyes absorb light | https://phys.org/news/2026-12-simple-formula-dyes-absorb.html
+- news | Phys.org | 2026-12-28 | Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion | https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html
+- news | Phys.org | 2026-12-28 | Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings | https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html
+- news | Phys.org | 2026-12-28 | Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials | https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html
+- news | Phys.org | 2026-12-28 | New bioink balances printing stability and cellular dynamics | https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html
+- news | Phys.org | 2026-12-28 | Scientists build a nickel-based Prussian blue analog once thought impossible | https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html
+- news | Phys.org | 2026-12-28 | New study reveals masses of both stars in HD 70510 | https://phys.org/news/2026-12-reveals-masses-stars-hd.html
+- news | Phys.org | 2026-12-28 | Researchers uncover host–guest structures in the amorphous regions of a polymer | https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html
+- news | Phys.org | 2026-12-28 | Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative | https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html
+- news | Phys.org | 2026-12-28 | New framework guides responsible use of generative AI in online higher education | https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html
+- news | Phys.org | 2026-12-28 | Surveillance cameras more focused on diverse communities, study reveals | https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html
+- news | Phys.org | 2026-12-28 | The moon and sun team up for another banner year of space spectaculars in 2027 | https://phys.org/news/2026-12-moon-sun-team-banner-year.html
+- news | Phys.org | 2026-12-28 | Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time | https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html
+- news | Phys.org | 2026-12-28 | Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins | https://phys.org/news/2026-12-blending-storm-motion-deep-short.html
+- news | Phys.org | 2026-12-28 | The Double Cluster in Perseus isn't a true binary after all | https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html
+- news | Science (news) | 2026-12-28 | El Niño brings severe drought to the Amazon, sparking thousands of fires | https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires
+- news | Science (news) | 2026-12-28 | Springer Nature websites offline for days after cyberattack | https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack
+- news | Science (news) | 2026-12-28 | The most compelling Science News stories of 2026—as picked by our editors | https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors
+- news | ScienceDaily top science | 2026-12-28 | Rare 140,000-year-old bone reveals new secrets of a mysterious human relative | https://www.sciencedaily.com/releases/2026/12/261220235624.htm
+- news | ScienceDaily top science | 2026-12-28 | A common eye health supplement could supercharge cancer treatments | https://www.sciencedaily.com/releases/2026/12/261221080453.htm
+- news | ScienceDaily top science | 2026-12-28 | Strange distortions in cosmic light could unmask dark matter | https://www.sciencedaily.com/releases/2026/12/261222065127.htm
+- news | ScienceDaily top technology | 2026-12-28 | Scientists discover a strange form of magnetism that exists in just one dimension | https://www.sciencedaily.com/releases/2026/12/261223070414.htm

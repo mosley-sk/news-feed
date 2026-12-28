@@ -1,4 +1,4 @@
-# markets — 2026-12-29 (Tokyo) — 35 items
+# markets — 2026-12-29 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-21 | CNBC Points Pro: Which credit cards offer Delta lounge access? | https://www.cnbc.com/select/which-credit-cards-offer-delta-lounge-access/
@@ -18,6 +18,7 @@
 - news | CNBC Top News | 2026-12-28 | The housing market is still struggling, but prices keep rising. Here's why | https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html
 - news | CNBC Top News | 2026-12-28 | Stocks are hit with a double-whammy — plus, our Anthropic investment case | https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html
 - news | CNBC Top News | 2026-12-28 | Oil prices edge lower, shaking off U.S. strike on Cuba | https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html
+- news | CNBC Top News | 2026-12-28 | S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates | https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html
 - news | MarketWatch Top Stories | 2026-12-28 | Markets face two new threats as a wild year draws to a close | https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | The retirement cost families aren’t talking about | https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life | https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories
@@ -25,6 +26,7 @@
 - news | MarketWatch Top Stories | 2026-12-28 | My brother took in our father — now he’s evicting my sisters from our family home. What can I do? | https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | This map shows why the strike on Cuba is rattling the natural-gas market | https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better. | https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-28 | Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. | https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-28 | Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead | https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | These Chip Stocks Offer AI Rewards Without All the Risk | https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main
@@ -32,7 +34,10 @@
 - news | WSJ Markets | 2026-12-28 | Trump’s Military Attack on Cuba | https://www.wsj.com/finance/investing/trumps-military-attack-on-cuba-e0fd3336?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | Profiting From Wild Swings in Asian Markets | https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | U.S. Treasury Yields Higher as Investors Seek Safer Assets | https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-28 | Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal | https://www.wsj.com/pro/private-equity/trivest-partners-sells-linebridge-stake-to-gryphon-investors-as-part-of-835-million-deal-7418f8c0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven | https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | Basic Materials Roundup: Market Talk | https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | Coinbase Loses Estimated $86 Million in Christmas Day Hack | https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-28 | Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers | https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-28 | U.S. Stocks Decline Slightly After Cuba Strike | https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main

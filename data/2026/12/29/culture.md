@@ -1,0 +1,46 @@
+# culture — 2026-12-29 (Tokyo) — 43 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-28 | Krillion answers today: One in a Krillion questions, answers for Dec. 28, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-28-2026
+- news | Mashable | 2026-12-28 | Moon phase today: What the Moon will look like on December 28, 2026 | https://mashable.com/science/moon-phase-today-dec-28-2026
+- news | Mashable | 2026-12-28 | How to watch the Lenovo keynote at CES 2027 | https://mashable.com/tech/lenovo-tech-world-ces-2027-how-to-watch
+- news | Mashable | 2026-12-28 | This AI lifetime subscription organizes your scans for you, and it’s only $40 for life | https://mashable.com/tech/dec-28-files-magic-ai-lifetime-subscription
+- news | Mashable | 2026-12-28 | Get a Windows 11 Pro license plus expert training for just $15 | https://mashable.com/tech/dec-28-microsoft-windows-11-pro-the-essential-windows-11-pro
+- news | Mashable | 2026-12-28 | Best Netflix movies of 2026, now streaming | https://mashable.com/entertainment/best-netflix-movies-2026
+- news | Mashable | 2026-12-28 | We tested the 7 best tablets of 2026: Compare iPad, Samsung, Lenovo, and more | https://mashable.com/tech/best-tablets-2026-tested-apple-amazon-samsung-lenovo
+- news | Mashable | 2026-12-28 | What kinks youll see more of in 2027, according to Feeld | https://mashable.com/life/feeld-raw-2026-report-popular-kinks
+- news | Mashable | 2026-12-28 | Skip the smartwatch glare in 2027: Googles screenless Fitbit Air is 10% off at Amazon | https://mashable.com/tech/dec-28-fitbit-air-google-deal
+- news | Mashable | 2026-12-28 | Whoops screenless 5.0/MG tracker with a 12-month membership drops to $305 — save 15% | https://mashable.com/life/dec-28-whoop-5-mg-screenless-fitness-tracker-deal
+- news | Mashable | 2026-12-28 | A bomb cyclone, explained | https://mashable.com/article/what-is-a-bomb-cyclone-weather-bomb
+- news | Mashable | 2026-12-28 | Skip the January gym crowds with this folding NordicTrack T6.5S treadmill — now 25% off | https://mashable.com/life/dec-28-nordictrack-t-series-treadmill-deal
+- news | Mashable | 2026-12-28 | Track your 2027 runs without your phone: The Fitbit Charge 6 is down to $99.95 at Amazon | https://mashable.com/life/dec-28-google-fitbit-charge-6-fitness-tracker-deal
+- news | Mashable | 2026-12-28 | Looking for an Apple Watch upgrade? The 46mm Series 12 is $100 off right now. | https://mashable.com/tech/dec-28-apple-watch-series-12-deal
+- news | Mashable | 2026-12-28 | The best post-holiday clearance deals at Target and Amazon | https://mashable.com/life/dec-28-post-holiday-clearance-deals-2026
+- news | Mashable | 2026-12-28 | Health and wellness deals are popping off before the new year — grab a red light mask and a massage gun while theyre on sale | https://mashable.com/life/dec-28-health-and-wellness-deals
+- news | Mashable | 2026-12-28 | Missed Barnes & Nobles in-person sale? Select hardcovers are 50% off online. | https://mashable.com/life/dec-28-barnes-and-noble-hardcover-sale
+- news | Mashable | 2026-12-28 | The Anker Solix C2000 Gen 2 portable power station is $549 off at Amazon | https://mashable.com/tech/dec-28-anker-solix-c2000-gen-2-deal
+- news | Mashable | 2026-12-28 | Target has hundreds of board and card games included in a BOGO 50% off sale | https://mashable.com/life/dec-28-target-board-game-deals
+- news | Mashable | 2026-12-28 | Get 4 months of Audible Standard for $0.99/month, plus a $20 bonus | https://mashable.com/tech/dec-28-audible-standard-deal-4-months
+- news | Mashable | 2026-12-28 | Streaming deals alert: Prime Video add-ons for Starz, AMC+, and more are as low as 99 cents | https://mashable.com/entertainment/dec-28-prime-video-add-on-streaming-deals
+- news | Mashable | 2026-12-28 | Internet reacts to U.S. strikes on Cuba | https://mashable.com/life/internet-reacts-to-us-invasion-of-cuba
+- news | Mashable | 2026-12-28 | GTA 6 could soon fix one of players biggest visual complaints | https://mashable.com/tech/gta-6-vignette-effect-update
+- news | Mashable | 2026-12-28 | Disney+ subscribers are furious after being locked out of their own accounts over Christmas | https://mashable.com/life/disney-plus-away-from-home-streaming-limit-backlash
+- news | Polygon | 2026-12-28 | GTA 6's Chapter 4 Comes With A Ragebaiting Catch | https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/
+- news | Polygon | 2026-12-28 | PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI | https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/
+- news | Polygon | 2026-12-28 | Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline | https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/
+- news | Polygon | 2026-12-28 | Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies' | https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/
+- news | Polygon | 2026-12-28 | How to hunt animals in GTA 6 | https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/
+- news | Polygon | 2026-12-28 | One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL | https://www.polygon.com/gta-6-hospital-violence-acep-letter/
+- news | Polygon | 2026-12-28 | 8 Near-Perfect Thriller Miniseries That Hook You in the First Episode | https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/
+- news | Polygon | 2026-12-28 | One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments | https://www.polygon.com/titanium-court-ap-thomson-interview/
+- news | Polygon | 2026-12-28 | Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones | https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/
+- news | Rolling Stone | 2026-12-28 | The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke | https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/
+- news | Rolling Stone | 2026-12-28 | Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’ | https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/
+- news | Rolling Stone | 2026-12-28 | Did Trump Just Trade Cuba for Taiwan? | https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/
+- news | Rolling Stone | 2026-12-28 | The 50 Best Latin Songs of 2026 | https://www.rollingstone.com/music/music-latin-lists/best-latin-songs-of-2026-1235677767/
+- news | Rolling Stone | 2026-12-28 | SANTOS BRAVOS Are the New Kings of Latin Pop | https://www.rollingstone.com/music/music-latin/santos-bravos-new-ep-interview-1235682188/
+- news | Rolling Stone | 2026-12-28 | Future’s Ex-Girlfriend Accuses Him of Rape and Domestic Violence in Lawsuit | https://www.rollingstone.com/music/music-news/future-ex-girlfriend-rape-domestic-violence-lawsuit-1235684149/
+- news | Rolling Stone | 2026-12-28 | Netflix Hasn’t Offered a Free Option in Six Years, but We Found Two Ways to Get It Without Paying | https://www.rollingstone.com/product-recommendations/lifestyle/netflix-free-subscription-hack-1235553467/
+- news | Rolling Stone | 2026-12-28 | Zac Brown and Kendra Scott Announce Split 7 Months After Wedding | https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/
+- news | Rolling Stone | 2026-12-28 | Noah Kahan Pens Heartfelt Letter to Fans and 2026: ‘I Feel Like the Luckiest Man Alive’ | https://www.rollingstone.com/music/music-news/noah-kahan-thanks-fans-letter-2026-1235684326/
+- news | Rolling Stone | 2026-12-28 | Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’ | https://www.rollingstone.com/music/music-news/frankie-valli-brother-bobby-final-conversation-1235684284/

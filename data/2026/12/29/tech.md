@@ -1,4 +1,4 @@
-# tech — 2026-12-29 (Tokyo) — 60 items
+# tech — 2026-12-29 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-28 | How We Made a Riso-Printed Zine | https://www.404media.co/how-we-made-a-riso-printed-zine/
@@ -8,6 +8,8 @@
 - news | Ars Technica | 2026-12-28 | Big scientific publisher down for five days due to cybersecurity incident | https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/
 - news | Ars Technica | 2026-12-28 | Why zombie-ant corpses linger longer | https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/
 - news | Ars Technica | 2026-12-28 | Scientists turned fish cells into lasers | https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
+- news | Ars Technica | 2026-12-28 | Trump's attempts to prop up coal aren't working | https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/
+- news | Hacker News (200+ points) | 2026-12-24 | A new A.I. find in a 1968 photo from space: The flash of a nuclear test | https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html
 - news | Hacker News (200+ points) | 2026-12-28 | University of Arizona Systems Down After Cybersecurity Incident | https://it.arizona.edu/incident
 - news | Hacker News (200+ points) | 2026-12-28 | US launches airstrikes on Cuba | https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
 - news | Hacker News (200+ points) | 2026-12-28 | NetHack 5.0.1 | https://www.nethack.org/common/index.html
@@ -16,6 +18,10 @@
 - news | Hacker News (200+ points) | 2026-12-28 | OpenSSH 10.7 | https://www.openssh.org/releasenotes.html
 - news | Hacker News (200+ points) | 2026-12-28 | Claymation with Three.js | https://github.com/fournarin/claymation
 - news | Hacker News (200+ points) | 2026-12-28 | Major breach of Ansible's official registry | https://lava.security/blog/ansible-galaxy-compromise
+- news | Hacker News (200+ points) | 2026-12-28 | What will enter the public domain in 2027? | https://publicdomainreview.org/features/entering-the-public-domain/2027/
+- news | Hacker News (200+ points) | 2026-12-28 | Linux man-pages are no longer maintained due to lack of funding | https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
+- news | Hacker News (200+ points) | 2026-12-28 | Time to DeClaude | https://de-claude.net/
+- news | Hacker News (200+ points) | 2026-12-28 | Check if Claude's trojan ran on your device | https://github.com/LayoutXML/Umber-Finch-check
 - news | IEEE Spectrum | 2026-12-27 | A Flying Wing Jet Speeds Toward a 2027 First Flight | https://spectrum.ieee.org/jetzero-blended-wing-body
 - news | IEEE Spectrum | 2026-12-28 | Brain-Like Computing Is Coming to Consumers in 2027 | https://spectrum.ieee.org/neuromorphic-gadgets
 - news | MIT Technology Review | 2026-12-28 | This invisible light could make indoor air safer | https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
@@ -26,6 +32,9 @@
 - news | TechCrunch | 2026-12-28 | How Hinge is courting an AI-wary Gen Z | https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/
 - news | TechCrunch | 2026-12-28 | Talk softly and carry a smart ring? Six dictation gadgets for the new year | https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/
 - news | TechCrunch | 2026-12-28 | When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+- news | TechCrunch | 2026-12-28 | Megaspeed now faces criminal charges in Singapore | https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
+- news | TechCrunch | 2026-12-28 | Can a word-guessing game keep AI under control? | https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+- news | TechCrunch | 2026-12-28 | AI’s gift to workers in 2027 could be more security holes to patch | https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
 - news | Techmeme | 2026-12-28 | Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters) | https://www.techmeme.com/261228/p7#a261228p7
 - news | Techmeme | 2026-12-28 | Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg) | https://www.techmeme.com/261228/p8#a261228p8
 - news | Techmeme | 2026-12-28 | Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information) | https://www.techmeme.com/261228/p9#a261228p9
@@ -43,6 +52,7 @@
 - news | Techmeme | 2026-12-28 | An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava) | https://www.techmeme.com/261228/p21#a261228p21
 - news | The Register | 2026-12-28 | Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud | https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
 - news | The Register | 2026-12-28 | Hollywood-style cyberattacks became a reality in 2026, thanks to AI | https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
+- news | The Register | 2026-12-28 | Starlink praised for quick patch of RCE vuln in Dishy terminal | https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495
 - news | The Verge | 2026-12-28 | The Pixel Tag is almost the best Android tracker around | https://www.theverge.com/tech/1059189/google-pixel-tag-review
 - news | The Verge | 2026-12-28 | The AI race to where? | https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win
 - news | The Verge | 2026-12-28 | The year AI broke our faith in the written world | https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
