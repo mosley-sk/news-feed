@@ -1,19 +1,19 @@
 # Candidates — 2026-12-28 (Tokyo) — last 24h
-# 907 eligible items, 898 after mutes, 703 distinct stories; top stories per section below.
+# 951 eligible items, 941 after mutes, 741 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (144 stories)
+## world (146 stories)
+- 7.0 | news | 5 sources: France 24; New York Times World; Al Jazeera; Japan Today +1 | 2026-12-27 | Hasina faces arrest threat from Bangladeshi government | https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government
+  > Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she rejects. Security has been tightened at the Benapole border…
+  also: https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss
 - 7.0 | news | 5 sources: NPR World; Al Jazeera; France 24; CNBC Top News +1 | 2026-12-28 | Trump says U.S. launched 'precision strike' against Cuba | https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
   > Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba "was completely successful" and that "all offensive weapons" were destroyed.
   also: https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces
 - 6.0 | news | 3 sources: France 24; Al Jazeera; BBC World | 2026-12-27 | Trump says he will not sign bill tightening AI chip export restrictions | https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions
   > US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.
   also: https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss
-- 5.5 | news | 4 sources: France 24; New York Times World; Al Jazeera; Japan Today | 2026-12-27 | Hasina faces arrest threat from Bangladeshi government | https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government
-  > Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she rejects. Security has been tightened at the Benapole border…
-  also: https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss
 - 4.5 | news | 2 sources: NPR World; Al Jazeera | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
   > On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.
   also: https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss
@@ -26,9 +26,9 @@
 - 4.5 | news | 2 sources: Al Jazeera; CNBC Top News | 2026-12-28 | The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates | https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
   > "The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump
   also: https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss
-- 4.0 | news | 3 sources: NPR World; CNBC Top News; DW World | 2026-12-27 | Israel hits east Lebanon after strike kills Hezbollah leader | https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf
-  > Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed…
-  also: https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html
+- 4.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-28 | Taiwan Rejects Trump’s Claim that Island is Part of China | https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
+  > President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be…
+  also: https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss
 - 4.0 | news | 3 sources: Al Jazeera; New York Times World; Rolling Stone | 2026-12-27 | Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon | https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss
   > Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.
   also: https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/
@@ -42,7 +42,7 @@
   > Serbia’s student movement declared on Sunday that its candidate, 65-year-old chemistry professor Radomir Saicic, had won the country’s presidential election…
   also: https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
 
-## japan (320 stories)
+## japan (347 stories)
 - 6.5 | news | 2 sources: The Japan Times; Japan Today | 2026-12-28 | Trump says he won’t sign chips export control bill but it can become law without him | https://japantoday.com/category/world/trump-says-he-won%E2%80%99t-sign-chips-export-control-bill-but-it-can-become-law-without-him
   > A package of new export controls including tougher requirements for highly advanced computer chips leaving the country will become law on Jan. 1 after President Donald Trump said…
   also: https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/
@@ -69,16 +69,17 @@
 - 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-28 | アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む | https://news.web.nhk/newsweb/na/nd-20261228de98980
   > アメリカのトランプ大統領がキューバの軍事施設などに攻撃を行ったと明らかにしたことを受けて、外国為替市場では地政学リスクが高まるという見方からいわゆる“有事のドル買い”が強まっていて、円相場は1ドル＝1…
 
-## markets (25 stories)
+## markets (26 stories)
 - 4.5 | news | 2 sources: CNBC Top News; Nikkei Asia | 2026-12-27 | Trump says he will let export-control bill become law without his signature | https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html
   > If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.
   also: https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it
+- 4.5 | news | 2 sources: BBC World; WSJ Markets | 2026-12-28 | Stock Futures Fall After Trump Says U.S. Struck Cuba | https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main
+  > U.S. stock futures fell after Trump said the U.S. launched a strike against Cuba to eliminate its drone and missile program.
+  also: https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-27 | Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven. | https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main
   > Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage
 - 4.0 | news | 1 sources: WSJ Markets | 2026-12-27 | Opinion | Rhode Island’s Pension Reform Success | https://www.wsj.com/opinion/rhode-island-pension-reform-02ab2e89?mod=rss_markets_main
   > Gina Raimondo dared to make changes that helped workers and taxpayers.
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-27 | An Affordable Youth Sport Becomes a Gold Rush for Private Equity | https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main
-  > Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-27 | 2 big things we're watching in the stock market in the week ahead | https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html
   > The Federal Reserve's December meeting minutes are the main event.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-28 | Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds | https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
@@ -90,7 +91,7 @@
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-27 | Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story. | https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories
   > Oil and gold industries look particularly vulnerable to crashing, according to this research
 
-## tech (51 stories)
+## tech (53 stories)
 - 5.0 | news | 1 sources: TechCrunch | 2026-12-27 | Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ | https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
   > A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
 - 5.0 | news | 1 sources: Techmeme | 2026-12-27 | Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan "inevitable", days after he said he'd sign it (Alex Isenstadt/Axios) | https://www.techmeme.com/261227/p12#a261227p12
@@ -184,7 +185,7 @@
 - 1.0 | news | 1 sources: Space.com | 2026-12-27 | Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today | https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today
   > Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.
 
-## music (43 stories)
+## music (49 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-28 | Main St Audio Labs Zonk '65 | https://www.kvraudio.com/product/zonk-65-by-main-st-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43491
   > Zonk '65 is a free germanium fuzz plugin modeled on the 1965 John Hornby Skewes Zonk Machine, one of the first British fuzz pedals. It's simulated part by part and solved in real time, with no captures. The controls : SWELL : output level. FUZZ : from gritty drive to thick, velcro-like fuzz. BIAS : from a long, smooth sustain to a gated, sputtering "dying battery" sound. The circuit : Three…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-27 | Kulshan Studios Kulshan Studios Laid Back Roland JP-8000 & JP-8080 Bundle | https://www.kvraudio.com/product/kulshan-studios-laid-back-roland-jp-8000-and-jp-8080-bundle-by-kulshan-studios?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43452
@@ -209,8 +210,8 @@
   > Liquid Sky D-vices has introduced a new experimental ambient effect, sound transformation tool and performance instrument that lives somewhere between an…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-28 | FREE: Creative Producer Christmas Bundle by W.A. Production (limited time) | https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/
   > W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered…
-- 4.0 | news | 1 sources: MusicRadar | 2026-12-27 | "He was an absolute hero”: Howard Jones on the synth legend who inspired him | https://www.musicradar.com/artists/best-of-2026-he-was-a-brilliant-concert-level-classical-pianist-and-also-the-best-rocker-you-could-get-for-keyboards-so-he-was-an-absolute-hero-howard-jones-on-the-synth-legend-who-inspired-him-and-the-influence-he-had-on-one-of-his-biggest-hits
-  > “I saw the classical music as my way to get good at playing the pop and rock stuff,” he says
+- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-28 | Behringer Pro-800 is open-source and custom PRO-8000 multi-timbral MPE firmware | https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html
+  > Behringer Pro-800 is now open-source, with new PRO-8000 custom firmware from Klaine that turns it into a multi-timbral, MPE-compatible polyphonic analog…
 
 ## culture (41 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-27 | Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97 | https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions

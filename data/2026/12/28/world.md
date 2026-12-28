@@ -1,4 +1,4 @@
-# world — 2026-12-28 (Tokyo) — 125 items
+# world — 2026-12-28 (Tokyo) — 134 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-27 | Stampede kills concertgoers at french rapper Tiakola’s Cameroon show | https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss
@@ -54,6 +54,9 @@
 - news | Al Jazeera | 2026-12-28 | Hezbollah MP says Beirut shoe factory blast was caused by chemical fire | https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss
 - news | Al Jazeera | 2026-12-28 | Why Netanyahu needs chaos | https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss
 - news | Al Jazeera | 2026-12-28 | Political earthquake: Serbia elects student-backed professor as president | https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Smoke rises and explosions heard above Cuba after US strikes | https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Sudan recalls ambassador to Ethiopia as border tensions escalate | https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China | https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss
 - news | BBC Asia | 2026-12-28 | Indian courts have more than 50 million pending cases - can AI help? | https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Record Himalayan snow and rain raises threat of avalanches and landslides | https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-27 | Historic Paris BHV department store closes after 170 years | https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss
@@ -65,6 +68,8 @@
 - news | BBC World | 2026-12-28 | Singapore becomes first country to charge Megaspeed in Nvidia chip scandal | https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Japan executes man who stabbed 19 people in a care home | https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Trump says he will not sign bill that puts tight limits on AI chip exports | https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-28 | Why has the US struck Cuba and what do we know so far? | https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss
+- news | DW World | 2026-12-26 | Hezbollah blocks roads to Beirut airport, flights canceled | https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-27 | Serbia: Student List's Radomir Saicic set to win presidential election | https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-27 | Serbia's student movement declares victory in presidential election | https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-27 | Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region | https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences
@@ -81,6 +86,8 @@
 - news | France 24 | 2026-12-28 | Ousted PM Hasina says she was denied entry into Bangladesh | https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home
 - news | France 24 | 2026-12-28 | Arsenal held to another draw as Premier League lead continues to shrink | https://www.france24.com/en/tv-shows/sports/20261228-arsenal-held-to-another-draw-as-premier-league-lead-continues-to-shrink
 - news | France 24 | 2026-12-28 | 🔴 Trump announces US military launched 'precision' strike against Cuba | https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces
+- news | France 24 | 2026-12-28 | 'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana | https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana
+- news | France 24 | 2026-12-28 | Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots | https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots
 - news | NPR World | 2026-12-27 | Israel kills Hezbollah military chief in major attack in Lebanon | https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon
 - news | NPR World | 2026-12-27 | The number of confirmed Ebola cases in Congo tops 14,000, government says | https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says
 - news | NPR World | 2026-12-27 | Lawmakers warn Trump not to attack Cuba as US flexes its muscle | https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle
@@ -100,6 +107,7 @@
 - news | New York Times World | 2026-12-28 | Key Moments in Trump’s Pressure Campaign Against Cuba | https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html
 - news | New York Times World | 2026-12-28 | Here’s the latest. | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest
 - news | New York Times World | 2026-12-28 | Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military
+- news | New York Times World | 2026-12-28 | Taiwan Rejects Trump’s Claim that Island is Part of China | https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
 - news | The Guardian World | 2026-12-27 | Scene cut from Bollywood blockbuster after protests from Hindu nationalists | https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists
 - news | The Guardian World | 2026-12-27 | Vodafone says ‘limited information about some customers’ accessed in cyber-attack | https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack
 - news | The Guardian World | 2026-12-27 | ‘No basis’ to suggest majority in Northern Ireland wish to leave UK, says NIO | https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification
@@ -123,6 +131,7 @@
 - news | The Guardian World | 2026-12-28 | Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh | https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return
 - news | The Guardian World | 2026-12-28 | Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza | https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza
 - news | The Guardian World | 2026-12-28 | Popularity of Japanese anime and manga surges among British teenagers | https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers
+- news | The Guardian World | 2026-12-28 | Ousted prime minister Sheikh Hasina denied entry into Bangladesh | https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh
 - official | UN News | 2026-12-27 | Escalating violence forces thousands to flee in Sudan | https://news.un.org/feed/view/en/story/2026/12/1169076
 - official | UN News | 2026-12-27 | ‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan | https://news.un.org/feed/view/en/story/2026/12/1169072
 - official | UN News | 2026-12-27 | Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill | https://news.un.org/feed/view/en/story/2026/12/1169077

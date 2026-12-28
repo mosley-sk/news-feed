@@ -1,4 +1,4 @@
-# tech — 2026-12-28 (Tokyo) — 44 items
+# tech — 2026-12-28 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - blog | Google DeepMind blog | 2026-12-27 | Dedicated cryptanalysis safeguards for Gemini | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
@@ -17,6 +17,7 @@
 - news | Hacker News (200+ points) | 2026-12-28 | M4 Max on Linux: up to 2.8× the battery life | https://axxzywastaken.github.io/aurora-feed/
 - news | Hacker News (200+ points) | 2026-12-28 | Anthropic engineer confirms putting a trojan in Claude Desktop | https://twitter.com/addyosmani/status/2137276318526148657
 - news | Hacker News (200+ points) | 2026-12-28 | Writing Leads to Thinking | https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+- news | Hacker News (200+ points) | 2026-12-28 | I'm Exhausted | https://news.ycombinator.com/item?id=51083345
 - news | IEEE Spectrum | 2026-12-26 | Power-Hungry Data Centers Welcome Analog Chips in 2027 | https://spectrum.ieee.org/analog-ai-chips
 - news | TechCrunch | 2026-12-27 | The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-27 | The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/
@@ -42,6 +43,7 @@
 - news | Techmeme | 2026-12-28 | Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC) | https://www.techmeme.com/261228/p2#a261228p2
 - news | Techmeme | 2026-12-28 | AppMagic estimates players have spent $1B+ on Chinese "otome" romance game Love and Deepspace, as some women turn such games' characters into custom AI chatbots (K. Oanh Ha/Bloomberg) | https://www.techmeme.com/261228/p3#a261228p3
 - news | Techmeme | 2026-12-28 | AI safety companies and nonprofits are facing talent constraints despite surging job applications, as groups like METR battle frontier labs for scarce expertise (Stephen Council/Business Insider) | https://www.techmeme.com/261228/p4#a261228p4
+- news | Techmeme | 2026-12-28 | Activate Consulting: adults' daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use (Julie Jargon/Wall Street Journal) | https://www.techmeme.com/261228/p5#a261228p5
 - news | The Register | 2026-12-27 | Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades | https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276
 - news | The Register | 2026-12-27 | Former Microsoft tester recalls the bugs that kept Windows printing on hold | https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834
 - news | The Register | 2026-12-28 | What evil lurks in the hearts of LLMs? AI forensics is on the case | https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953

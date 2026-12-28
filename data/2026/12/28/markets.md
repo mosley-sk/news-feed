@@ -1,4 +1,4 @@
-# markets — 2026-12-28 (Tokyo) — 20 items
+# markets — 2026-12-28 (Tokyo) — 22 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-27 | 2 big things we're watching in the stock market in the week ahead | https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html
@@ -21,3 +21,5 @@
 - news | WSJ Markets | 2026-12-28 | Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment | https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | Gold Falls Amid Expectations for More Rate Hikes | https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | Asian Stocks Fall as U.S. Chip-Export Curbs Loom | https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-28 | Oil Rises After Trump Says U.S. Struck Cuba | https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-28 | Stock Futures Fall After Trump Says U.S. Struck Cuba | https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main
