@@ -1,0 +1,63 @@
+# tech — 2026-12-29 (Tokyo) — 60 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-28 | How We Made a Riso-Printed Zine | https://www.404media.co/how-we-made-a-riso-printed-zine/
+- news | Ars Technica | 2026-12-28 | TV Technica: Our picks for best 2026 shows | https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/
+- news | Ars Technica | 2026-12-28 | 2026 was the year that AI changed security forever | https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/
+- news | Ars Technica | 2026-12-28 | Pigeons in mo-cap gear show how attention spreads predator alerts | https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/
+- news | Ars Technica | 2026-12-28 | Big scientific publisher down for five days due to cybersecurity incident | https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/
+- news | Ars Technica | 2026-12-28 | Why zombie-ant corpses linger longer | https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/
+- news | Ars Technica | 2026-12-28 | Scientists turned fish cells into lasers | https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
+- news | Hacker News (200+ points) | 2026-12-28 | University of Arizona Systems Down After Cybersecurity Incident | https://it.arizona.edu/incident
+- news | Hacker News (200+ points) | 2026-12-28 | US launches airstrikes on Cuba | https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
+- news | Hacker News (200+ points) | 2026-12-28 | NetHack 5.0.1 | https://www.nethack.org/common/index.html
+- news | Hacker News (200+ points) | 2026-12-28 | Anthropic is stealing researchers' work and banning their accounts? | https://twitter.com/centendwiz/status/2137249654743941211
+- news | Hacker News (200+ points) | 2026-12-28 | A SpaceX Odyssey: Hacking the Starlink User Terminal | https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
+- news | Hacker News (200+ points) | 2026-12-28 | OpenSSH 10.7 | https://www.openssh.org/releasenotes.html
+- news | Hacker News (200+ points) | 2026-12-28 | Claymation with Three.js | https://github.com/fournarin/claymation
+- news | Hacker News (200+ points) | 2026-12-28 | Major breach of Ansible's official registry | https://lava.security/blog/ansible-galaxy-compromise
+- news | IEEE Spectrum | 2026-12-27 | A Flying Wing Jet Speeds Toward a 2027 First Flight | https://spectrum.ieee.org/jetzero-blended-wing-body
+- news | IEEE Spectrum | 2026-12-28 | Brain-Like Computing Is Coming to Consumers in 2027 | https://spectrum.ieee.org/neuromorphic-gadgets
+- news | MIT Technology Review | 2026-12-28 | This invisible light could make indoor air safer | https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
+- news | MIT Technology Review | 2026-12-28 | What’s next in space for 2027 | https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/
+- news | TechCrunch | 2026-12-28 | Energy storage had a big 2026. Its future looks even brighter. | https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/
+- news | TechCrunch | 2026-12-28 | The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/
+- news | TechCrunch | 2026-12-28 | The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/
+- news | TechCrunch | 2026-12-28 | How Hinge is courting an AI-wary Gen Z | https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/
+- news | TechCrunch | 2026-12-28 | Talk softly and carry a smart ring? Six dictation gadgets for the new year | https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/
+- news | TechCrunch | 2026-12-28 | When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+- news | Techmeme | 2026-12-28 | Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters) | https://www.techmeme.com/261228/p7#a261228p7
+- news | Techmeme | 2026-12-28 | Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg) | https://www.techmeme.com/261228/p8#a261228p8
+- news | Techmeme | 2026-12-28 | Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information) | https://www.techmeme.com/261228/p9#a261228p9
+- news | Techmeme | 2026-12-28 | Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's "no evidence that research records have been impacted" (Victoria Forster/Forbes) | https://www.techmeme.com/261228/p10#a261228p10
+- news | Techmeme | 2026-12-28 | Source: earlier this month, Nvidia restructured its System Level Test group, which tests chips to identify issues, as its AI chip designs grow more complex (Geoff Weiss/Business Insider) | https://www.techmeme.com/261228/p11#a261228p11
+- news | Techmeme | 2026-12-28 | A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post) | https://www.techmeme.com/261228/p12#a261228p12
+- news | Techmeme | 2026-12-28 | Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times) | https://www.techmeme.com/261228/p13#a261228p13
+- news | Techmeme | 2026-12-28 | Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times) | https://www.techmeme.com/261228/p14#a261228p14
+- news | Techmeme | 2026-12-28 | Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls "a serious alignment issue" (Zvi Mowshowitz/Don't Worry About the Vase) | https://www.techmeme.com/261228/p15#a261228p15
+- news | Techmeme | 2026-12-28 | China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal) | https://www.techmeme.com/261228/p16#a261228p16
+- news | Techmeme | 2026-12-28 | The US removes CXMT from the Pentagon's "Chinese military companies" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters) | https://www.techmeme.com/261228/p17#a261228p17
+- news | Techmeme | 2026-12-28 | Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most counters and pricey (Jennifer Pattison Tuohy/The Verge) | https://www.techmeme.com/261228/p18#a261228p18
+- news | Techmeme | 2026-12-28 | Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico) | https://www.techmeme.com/261228/p19#a261228p19
+- news | Techmeme | 2026-12-28 | OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac) | https://www.techmeme.com/261228/p20#a261228p20
+- news | Techmeme | 2026-12-28 | An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava) | https://www.techmeme.com/261228/p21#a261228p21
+- news | The Register | 2026-12-28 | Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud | https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
+- news | The Register | 2026-12-28 | Hollywood-style cyberattacks became a reality in 2026, thanks to AI | https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
+- news | The Verge | 2026-12-28 | The Pixel Tag is almost the best Android tracker around | https://www.theverge.com/tech/1059189/google-pixel-tag-review
+- news | The Verge | 2026-12-28 | The AI race to where? | https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win
+- news | The Verge | 2026-12-28 | The year AI broke our faith in the written world | https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
+- news | The Verge | 2026-12-28 | I’m ready to hand my inbox over to AI | https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents
+- news | The Verge | 2026-12-28 | With the Echo Show 16, Amazon finally put a computer in my kitchen | https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display
+- news | The Verge | 2026-12-28 | Trump refuses to sign tougher AI export control bill — but will let it become law | https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+- news | The Verge | 2026-12-28 | Springer Nature’s websites have been offline for days after a cyberattack | https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack
+- news | The Verge | 2026-12-28 | The Apple Watch Series 12 is back to its best price ahead of the new year | https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale
+- news | Wired | 2026-12-28 | The Most Dangerous People on the Internet in 2026 | https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/
+- news | Wired | 2026-12-28 | The Best Cheap Phone Plans for Calling on a Budget | https://www.wired.com/story/best-cheap-phone-plans/
+- news | Wired | 2026-12-28 | Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station | https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/
+- news | Wired | 2026-12-28 | Math Drama Is Officially the Sexiest Drama | https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/
+- news | Wired | 2026-12-28 | Carbon Removal’s New Hero? Big Oil | https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/
+- news | Wired | 2026-12-28 | Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers | https://www.wired.com/review/review-klipsch-the-sevens-ii/
+- news | Wired | 2026-12-28 | The 6 Best Laptops for Battery Life | https://www.wired.com/story/best-laptops-for-battery-life/
+- news | Wired | 2026-12-28 | How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You | https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/
+- news | Wired | 2026-12-28 | Everything We Know About the US Attack on Cuba | https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/
+- news | Wired | 2026-12-28 | The Truth About Cuba’s ‘Dangerous’ Drone Program | https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/
