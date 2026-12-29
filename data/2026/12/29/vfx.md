@@ -1,4 +1,4 @@
-# vfx — 2026-12-29 (Tokyo) — 14 items
+# vfx — 2026-12-29 (Tokyo) — 15 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-28 | AWN Studio Jobs Roundup, December 28: 7 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-studio-jobs-roundup-december-28-7-animation-and-vfx-openings-worldwide
@@ -15,3 +15,4 @@
 - news | Cartoon Brew | 2026-12-28 | Oscar Shortlist Interviews: Directors Paulo Garcia And Natalia Gouvea’s Favorite Shot From ‘18 Months’ (EXCLUSIVE) | https://www.cartoonbrew.com/awards/paulo-garcia-natalia-gouvea-favorite-shot-18-months-271202.html
 - news | Stash | 2026-12-28 | Best of Stash 2026: Passion Projects! | https://www.stashmedia.tv/best-of-stash-2026-passion-projects/
 - news | befores & afters | 2026-12-28 | On the run | https://beforesandafters.com/2026/12/28/on-the-run/
+- news | befores & afters | 2026-12-29 | Official ‘Rings of Power’ VFX breakdown is here | https://beforesandafters.com/2026/12/29/official-rings-of-power-vfx-breakdown-is-here/

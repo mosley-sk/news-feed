@@ -1,4 +1,4 @@
-# science — 2026-12-29 (Tokyo) — 39 items
+# science — 2026-12-29 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | New Scientist | 2026-12-28 | How white and pink noise really affect your sleep and your brain | https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -33,6 +33,8 @@
 - news | Phys.org | 2026-12-28 | Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time | https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html
 - news | Phys.org | 2026-12-28 | Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins | https://phys.org/news/2026-12-blending-storm-motion-deep-short.html
 - news | Phys.org | 2026-12-28 | The Double Cluster in Perseus isn't a true binary after all | https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html
+- news | Phys.org | 2026-12-28 | Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots | https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html
+- news | Phys.org | 2026-12-29 | AI models boost early warning of grasshopper plagues | https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html
 - news | Science (news) | 2026-12-28 | El Niño brings severe drought to the Amazon, sparking thousands of fires | https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires
 - news | Science (news) | 2026-12-28 | Springer Nature websites offline for days after cyberattack | https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack
 - news | Science (news) | 2026-12-28 | The most compelling Science News stories of 2026—as picked by our editors | https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors

@@ -1,4 +1,4 @@
-# energy — 2026-12-29 (Tokyo) — 16 items
+# energy — 2026-12-29 (Tokyo) — 17 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-28 | In 2026, Americans soured on data centers and their energy demands | https://www.canarymedia.com/articles/data-centers/americans-soured-on-data-centers
@@ -16,4 +16,5 @@
 - news | Electrek | 2026-12-28 | Ireland just broke its wind power record – but there’s a catch | https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/
 - news | Electrek | 2026-12-28 | Chevy’s bigger electric SUV could be running out of time | https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/
 - news | Electrek | 2026-12-28 | The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals? | https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/
+- news | Electrek | 2026-12-29 | Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce | https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/
 - journal | Joule | 2026-12-28 | Three techno-economic scopes of orbital data centers | https://www.cell.com/joule/fulltext/S2542-4351(26)00475-7?rss=yes

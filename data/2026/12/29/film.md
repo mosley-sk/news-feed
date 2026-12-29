@@ -1,4 +1,4 @@
-# film — 2026-12-29 (Tokyo) — 23 items
+# film — 2026-12-29 (Tokyo) — 34 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-28 | ‘Artificial’ and ‘The Debut’ Highlight a Different Way Box Office Success Impacts the Awards Race | https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/
@@ -8,12 +8,15 @@
 - news | The Hollywood Reporter | 2026-12-28 | Former Variety Editor and Paramount Exec Peter Bart Working on Hollywood Memoir | https://www.hollywoodreporter.com/business/business-news/peter-bart-memoir-future-in-hollywood-1236786421/
 - news | The Hollywood Reporter | 2026-12-28 | ‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max | https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/
 - news | The Hollywood Reporter | 2026-12-28 | Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/la-bola-criterion-collection-1236781032/
+- news | The Hollywood Reporter | 2026-12-28 | Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/
 - news | The Hollywood Reporter | 2026-12-28 | Marlin “Boots” Southerland, ‘Yellowstone’ Actor, Dies at 80 | https://www.hollywoodreporter.com/tv/tv-news/marlin-boots-southerland-dead-yellowstone-actor-1236786491/
 - news | The Hollywood Reporter | 2026-12-28 | My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440/
 - news | The Hollywood Reporter | 2026-12-28 | Where to Watch ‘One Night in Idaho’ Season Two: Stream ‘Catching a Killer’ Online for Free | https://www.hollywoodreporter.com/tv/tv-news/watch-one-night-in-idaho-catching-a-killer-stream-online-free-1236786459/
 - news | The Hollywood Reporter | 2026-12-28 | Craig Baldwin, Influential Collage Filmmaker, Dies at 74 | https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/
 - news | The Hollywood Reporter | 2026-12-28 | Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies | https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/
 - news | The Hollywood Reporter | 2026-12-28 | 30 After-Christmas Sales That Beat Black Friday, From Streaming to Designer Fashion | https://www.hollywoodreporter.com/lifestyle/shopping/best-after-christmas-sales-2026-end-of-year-clearance-1236786465/
+- news | The Hollywood Reporter | 2026-12-29 | David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History | https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574/
+- news | The Hollywood Reporter | 2026-12-29 | THR’s Most Anticipated Books of 2027 | https://www.hollywoodreporter.com/lifestyle/arts/most-anticipated-books-2027-1236780395/
 - news | Variety | 2026-12-28 | ‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’ | https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091/
 - news | Variety | 2026-12-28 | Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’ | https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/
 - news | Variety | 2026-12-28 | Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80 | https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137/
@@ -24,3 +27,11 @@
 - news | Variety | 2026-12-28 | ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days | https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/
 - news | Variety | 2026-12-28 | Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101 | https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/
 - news | Variety | 2026-12-28 | ‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’ | https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/
+- news | Variety | 2026-12-28 | Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74 | https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/
+- news | Variety | 2026-12-29 | ‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’ | https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/
+- news | Variety | 2026-12-29 | Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE) | https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/
+- news | Variety | 2026-12-29 | Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade | https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/
+- news | Variety | 2026-12-29 | David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World | https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/
+- news | Variety | 2026-12-29 | New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’ | https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/
+- news | Variety | 2026-12-29 | ‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’ | https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/
+- news | Variety | 2026-12-29 | Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him | https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/

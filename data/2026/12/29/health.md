@@ -1,4 +1,4 @@
-# health — 2026-12-29 (Tokyo) — 50 items
+# health — 2026-12-29 (Tokyo) — 55 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-28 | People booze more during the holidays and have the hangovers to show for it | https://medicalxpress.com/news/2026-12-people-booze-holidays-hangovers.html
@@ -16,6 +16,7 @@
 - news | STAT News | 2026-12-28 | California extending genetic privacy protections to life and disability insurance on Jan. 1 | https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss
 - news | STAT News | 2026-12-28 | STAT+: 3 major trends to watch in telehealth | https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss
 - news | STAT News | 2026-12-28 | We wish we’d written that: STAT staffers share their favorite stories of 2026 | https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss
+- news | STAT News | 2026-12-29 | Opinion: STAT+: Why I’m so hopeful about the future of dementia | https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-28 | Vitamin D could cut cancer deaths by 13%, but only for certain people | https://www.sciencedaily.com/releases/2026/12/261220235612.htm
 - news | ScienceDaily top health | 2026-12-28 | A common mineral may hold the key to shutting down gut inflammation | https://www.sciencedaily.com/releases/2026/12/261222065119.htm
 - news | ScienceDaily top health | 2026-12-28 | How just 20 minutes of meditation could help you make fewer mistakes | https://www.sciencedaily.com/releases/2026/12/261221234333.htm
@@ -51,3 +52,7 @@
 - preprint | medRxiv (all) | 2026-12-28 | Organ-specific vulnerability precedes the clinical onset of type 2 diabetes | https://www.medrxiv.org/content/10.64898/2026.12.25.26371484v1?rss=1
 - preprint | medRxiv (all) | 2026-12-28 | Blood Pressure Variability, Visit Intensity, and Mortality Prediction in Patients with Hypertension | https://www.medrxiv.org/content/10.64898/2026.12.26.26371530v1?rss=1
 - preprint | medRxiv (all) | 2026-12-28 | Reliability limits of infiltration-corrected residual immune scores: an analytic boundary and a multi-cohort cautionary audit in acute myeloid leukemia | https://www.medrxiv.org/content/10.64898/2026.12.26.26371512v1?rss=1
+- preprint | medRxiv (all) | 2026-12-28 | Perceived self-efficacy, attitudes, and social approval for oral pre-exposure prophylaxis for HIV and exposure to demand creation messaging in two Kenyan counties: a cross-sectional comparative study involving adolescent girls and young women | https://www.medrxiv.org/content/10.64898/2026.12.26.26371510v1?rss=1
+- preprint | medRxiv (all) | 2026-12-28 | Effects of the SAFE Loop on Incident Reporting in Hospital Nursing Units: A Cluster Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.27.26371568v1?rss=1
+- preprint | medRxiv (all) | 2026-12-28 | A framework for post deployment fairness auditing in AI-based clinical decision support systems | https://www.medrxiv.org/content/10.64898/2026.12.27.26371567v1?rss=1
+- preprint | medRxiv (all) | 2026-12-28 | Large language models correct yet defend incorrect advice attributed to physicians | https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1

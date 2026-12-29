@@ -1,4 +1,4 @@
-# debate — 2026-12-29 (Tokyo) — 87 items
+# debate — 2026-12-29 (Tokyo) — 107 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-28 | Surviving Captivity in Gaza | https://www.city-journal.org/article/shoshan-haran-mission-in-captivity-gaza-hamas
@@ -10,6 +10,10 @@
 - news | Jacobin | 2026-12-28 | The US Blockade Is Hollowing Out Cuba’s Schools | https://jacobin.com/2026/12/cuba-havana-education-us-blockade
 - news | Jacobin | 2026-12-28 | Search Platforms Have Turned Job Hunting Into a Toxic Game | https://jacobin.com/2026/12/platforms-job-hunting-linkedin-unemployment
 - news | Jacobin | 2026-12-28 | Trump Needed a Win, so He Bombed Cuba | https://jacobin.com/2026/12/cuba-war-trump-rubio-democrats
+- news | Mother Jones via Google News | 2010-02-27 | Daniel Ellsberg on the Limits of Knowledge - Mother Jones | https://news.google.com/rss/articles/CBMijgFBVV95cUxPanM3M2NTNTZEbkFKYy1LTVBpMnZiN2o0R3NqbDBVVkZ6eUFCd21SbGVtdnlSaDU4Z2FVcVU0NHlKMWR1OENiVmxXVWdhdUplUVJxcFU1NGd6WWxCTGFTZG9icXk1NXFBbEo3YWdkMGY2eFdJc1BPalRiWE9oNk1VMmRsclhhTW1STktHaEN3?oc=5
+- news | Mother Jones via Google News | 2013-02-05 | Exposed: The Dark-Money ATM of the Conservative Movement - Mother Jones | https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3d1c0JtT1JTMjFWV1lhQVpMdTIxUGVNWFBQQlBKNWRRSENYY2k4QjFkV0Y3dENINkZEVDRsbHF1WHdKSGRTNGZVcDR0Sm9INEdmSWJQZWJaTUpicThrbDdleDB0S0FEQlVvN1hRVkE1V3YtbklzREFFYXRNbXA5U19EZkxaenI4UjlKSGI2M1BISUJpa3FoN19RbWotLXNjSVZFTThWMC16YWs?oc=5
+- news | Mother Jones via Google News | 2018-01-25 | MotherJones SO93: Leon lays it on the line - Mother Jones | https://news.google.com/rss/articles/CBMihwFBVV95cUxQWFZaT1BWZ0ZnRVRvQVhaMDhiQkNvSWZ1Nk9ZeFB3X2JLaGlXemV5TENRUDJxOG5tY2R2aTZpR0JQR21HaUdZS1E1OEtvLTFnYWlFbGtKczNRcG0ybllIVm1fNGRQN01VVzBBaWtmU19ncnVKQ1RvU29yVkw1ZVNJZXlKQUhESjg?oc=5
+- news | Mother Jones via Google News | 2022-07-12 | Leaked Audio: Before Election Day, Bannon Said Trump Planned to Falsely Claim Victory - Mother Jones | https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUlU3SG5xeEZQeV8zUzhscjVydE5BZWZUaFJ2Z0ppRGFGNjI2SzVTcjdDWElkQWNycElFR01XY0hLZU9kRzg3RmtHOVhDOXMzRlBWS3VjTlRxemdTbDVhcDYxQm5VcC1LMlVPWkppdmJyN1Vtd1E3UEFabTlwY3Z0UFhQb0Q5M1lITnZEV2hTM3RiTXhObF94VGtvYXlVNkNNRFA2NTMtVmVmYTQ?oc=5
 - news | Mother Jones via Google News | 2026-12-28 | Hero of 2026: The Free Speech Defendants - Mother Jones | https://news.google.com/rss/articles/CBMikgFBVV95cUxPYkp2dVlsUkFoMzlUUE5xMlk0MEJYeWZqWDMyUXhuODdtb2hMbmdxSmtlYUVjelNybDlmMGRyUjZjNzhBdF9nMzBqd3R5bU1wRFF1ZmlNczlWMXFtRV9oSXlLRy12MGpIQ1oyRjB3RHk2S1hWdnVDTmJWQWllYjlyLUk3T0lSVVlRZTVGc1MzazJIdw?oc=5
 - news | Mother Jones via Google News | 2026-12-28 | Trump’s War on Cuba: The First Test for the New Congress - Mother Jones | https://news.google.com/rss/articles/CBMijwFBVV95cUxQdVhXSWdTQWhFQkUwekJMX2tuZ2hNUmkzRmpidk1MXy1VLVhGWm4wWHJCS3ZybWRpd2FGc1YyUXpkMHBJeWljMjJGLWhiX3NTY1UyeHhQX0g0WGdidENHc2dLTWNsRWk0YVkyS0JZRDk1Ym41UWxxVHlqeWJpUllGVHdLeTA1Z0NkSTlBWEdVTQ?oc=5
 - news | Mother Jones via Google News | 2026-12-28 | The Little Town That Couldn’t - Mother Jones | https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0loMkstbUFMd2JVYkkwZmo2ZU9QRFltTVhwS0h1dVZRWENXaDhLa3JHRzZtamJ3N2pIQW1UcDk3ckV3Mmt2aURrVW9mZ211UTlucERWVkRjcjdiU2FuTk1JR0ZDQlc0U3l3WkpCejNsalFJNUF1MUd4Tlp6Tm9oYU9Xc3NXMFZKVUxKNHB6YlJRNDRPS2lHQmpJY2Zyc0NZMmQ5SGNybFNtZw?oc=5
@@ -19,6 +23,8 @@
 - news | National Review via Google News | 2026-12-27 | 2026 in Books: The Year of the Conservative Woman - National Review | https://news.google.com/rss/articles/CBMikAFBVV95cUxPSEstLWJzenZZcHFmNnRoNFBPYzRPYl9RVm9KaE4wMGdLQURETEhLazhnMC1kLUVSRWVDbkZsOVUyNzRrWVdmS1ZYZkVFOHZ1LUxPeFJENlpUY1NhYlRJdGV3bElyS2dhUHJmOEdROXpQWldVaGlvczVicXZnRzVFTnp6MXNXNU44RHJNejRqQmg?oc=5
 - news | National Review via Google News | 2026-12-28 | The Havana Strikes: A Message for Cuba’s Regime - National Review | https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Jendkc3VKNFE3dWY1NXBkZXFWclBYVHU0azR5RFVCODRRdWM3el9jNlotUHJLa3F2blcxSF9kZ3BpWEx3V3M0UnQ4RFVkenlVZ2FaWTNPNTROM3RRRjZPMDNSMG9Mcm9U?oc=5
 - news | National Review via Google News | 2026-12-28 | The Economic Evidence Against JD Vance’s Skepticism of GDP Growth - National Review | https://news.google.com/rss/articles/CBMijwFBVV95cUxOY243ZThrVFgtZmowamxudlpabVpMQUN1OFBrY09DMFdPTmFRaWtJbV9jNi1RdnEtU2JteWJQcmtHbmxUeU05MWt3YUY5UlhZWUw0d2V2T0RZM3lGT0lneHl1VktxZU02XzZGaDNnbXhBcm16Nng5TXRKU2pIbkpkMFFkREpwTXJoemxVM3I0WQ?oc=5
+- news | National Review via Google News | 2026-12-28 | The Christian Promise of Forgiveness and Spiritual Renewal - National Review | https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhZWNMVXROdDhRZzVERExJR0x5MWtWTkxBM2hoM2lPU05iZEhhajNGMmM3T0FkZVdFS2NfNGN5VE5nNFZvVnNJbU14YjQ1RDFwTkoxcjB4YU53QlRjbHFEbU9QaVh3c2M?oc=5
+- news | National Review via Google News | 2026-12-28 | The Intellectual History of the Republican Party, Part One - National Review | https://news.google.com/rss/articles/CBMikgFBVV95cUxOLTZIUVUxNl9ISENIRGlaNzB3V3NEQ2Ezc0VhRW1IQUsyazJzUzJIODZ5T19GQ19UWFRDR3lDZ01MbC15SFZZZEVVd0t1VWZucjZNYXVwRjJIR1YxYU5BY0x1ZV9GbUcxS21JU3RYYVhhd3ltZEVPOV9rb29GWnpmRF9Ua01pbmxEUTVCcXdXcWtaQQ?oc=5
 - news | National Review via Google News | 2026-12-28 | America Strikes Cuba’s Military Drone Program - National Review | https://news.google.com/rss/articles/CBMimAFBVV95cUxObXFTQUFLeFA0NUsxTFNzeTc4TXVWT203cWlJaHgxX0Z0dWVDaGx0S2gzSFdSLTE0MlpNNDlVeko1Mk93NS10MTFmQ2tEaVdscnNjZXZremhZR3VzTHVSM280STlpLTk3NkF2UU5qel9RcU1vb0JaWWNEcUkyQ3ZWXy1lT2k4N000NENyLW9ESEZHNEZfV1hKbw?oc=5
 - news | National Review via Google News | 2026-12-28 | Trump’s Cuba Aggression: The China and Russia Connection - National Review | https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTURkTUNGazVxNkFYaHp5d29RVUdwUzNuMkIyTWdDNGVxUkN2U1BNMTAxdTNBQkRpUXFyS3R6X0lScHV0eWpEWHo3N2JkTXNUNVJQUnB1N1VpSUNZMFBEelhwRjAtYjdiM3Y1bjk3dnd5V2pYNmhQNVo1ZE13R1RadFJ5cGd2LUJZbmw1NF9uMy1UUlRxRnRtRHZXaEprLUw4MVE5UW4zNGliakRzX0t4dnA4T3Q2OTRHNlM0?oc=5
 - news | National Review via Google News | 2026-12-28 | AI Personhood Is a Terrible Idea - National Review | https://news.google.com/rss/articles/CBMiekFVX3lxTE5mTTRVd0gtbFM2dU9PczRNNHFCSWZCcGJjYU9pMEk1RnRMS010M20xcU13RkJwTFQ4MFNXQnJ2Sm5xMklDcjk4NGlzc0E5VlFSNVVSUXBhSVZCdzdHUG1wUVpYTmxUWHRIVUM1SlpERjlNdU9yYmJYa0FB?oc=5
@@ -38,9 +44,12 @@
 - news | Reason | 2026-12-28 | Rabbi Shmuley Boteach Ordered to Pay $160K in Attorney Fees for Discovery Violations | https://reason.com/volokh/2026/12/28/rabbi-shmuley-boteach-ordered-to-pay-160k-in-attorney-fees-for-discovery-violations/
 - news | Reason | 2026-12-28 | What the Media Missed in 2026 | https://reason.com/podcast/2026/12/28/what-the-media-missed-in-2026/
 - news | Reason | 2026-12-28 | Misreading Orwell Is Hardly Just a Trumpian Problem | https://reason.com/2026/12/28/misreading-orwell-is-hardly-just-a-trumpian-problem/
+- news | Reason | 2026-12-29 | Open Thread | https://reason.com/volokh/2026/12/29/open-thread-433/
 - news | Spiked | 2026-12-28 | How Britain became a dangerous place to diss Islam | https://www.spiked-online.com/2026/12/28/how-britain-became-a-dangerous-place-to-diss-islam/
 - news | Spiked | 2026-12-28 | Harry Potter and the Lunacy of the Elites | https://www.spiked-online.com/2026/12/28/brendan-harry-potter/
 - news | Spiked | 2026-12-28 | The folly of ‘liberating’ Cuba | https://www.spiked-online.com/2026/12/28/the-folly-of-liberating-cuba/
+- news | Spiked | 2026-12-29 | AI is ushering in a tyranny of the super-nerds | https://www.spiked-online.com/2026/12/29/ai-is-ushering-in-a-tyranny-of-the-super-nerds/
+- news | Spiked | 2026-12-29 | Zack Polanski: a Mad King of Münster for our times | https://www.spiked-online.com/2026/12/29/zack-polanski-a-mad-king-of-munster-for-our-times/
 - news | The Advocate | 2026-12-28 | 2026 was the year of roleplay, edging, and women dropping the ‘straight’ label | https://www.advocate.com/news/culture/roleplay-feeld-dating-app-report
 - news | The Advocate | 2026-12-28 | J.K. Rowling spent ‘Harry Potter’ premiere week joking about the death of trans people | https://www.advocate.com/news/jk-rowling-trans-x-posts
 - news | The Advocate | 2026-12-28 | Ethel Cain responds to Lana Del Rey diss track: ‘I pray for her sake this song is AI’ | https://www.advocate.com/news/people/ethel-cain-lana-del-rey
@@ -49,16 +58,23 @@
 - news | The Advocate | 2026-12-28 | Trans fashion model Frances Coombe's discrimination suit heads to federal court | https://www.advocate.com/transgender/trans-model-frances-coombe-lawsuit
 - news | The Advocate | 2026-12-28 | Trans teens with family support are less likely to face chronic anxiety and depression, study finds | https://www.advocate.com/health/mental-health/family-effects-transgender-mental-health
 - news | The Advocate | 2026-12-28 | Advocate NL 12/28/26 | https://www.advocate.com/newsletter/advocate-nl-12-28-26
+- news | The Advocate | 2026-12-28 | Gay adult star Pierre Yan, 38, dies after hospital fall in Thailand | https://www.advocate.com/obituaries/pierre-yan-dies
+- news | The Advocate | 2026-12-29 | Opinion: ‘Real Housewives’ stars Meredith and Seth Marks don't get a free pass for being allies | https://www.advocate.com/opinion/meredith-seth-marks-lgbtq-allyship
 - news | The Dispatch | 2026-12-28 | Is John McEntee a Real 2028 Contender? | https://thedispatch.com/newsletter/morning/is-john-mcentee-a-real-2028-contender/
 - news | The Dispatch | 2026-12-28 | Against the Juche Boutique | https://thedispatch.com/newsletter/wanderland/curtis-yarvin-j-d-vance-national-socialism-juche-economy/
 - news | The Dispatch | 2026-12-28 | Trump’s Strike on Cuba’s Shipyard | https://thedispatch.com/podcast/dispatch-podcast/trumps-strike-on-cubas-shipyard/
 - news | The Dispatch | 2026-12-28 | How the Cuba Strikes Lower the Bar for Preemptive War | https://thedispatch.com/article/cuba-strikes-china-taiwan-precedent/
 - news | The Dispatch | 2026-12-28 | Fearful Symmetry | https://thedispatch.com/newsletter/boilingfrogs/trump-cuba-attack-taiwan-rogue-state/
+- news | The Dispatch | 2026-12-29 | What Mattered in Politics in 2026 | https://thedispatch.com/article/politics-2026-year-in-review/
+- news | The Dispatch | 2026-12-29 | John Quincy Adams Saw Cuba as an Apple. Trump Is Shaking the Tree. | https://thedispatch.com/article/cuba-monroe-doctrine-john-quincy-adams/
+- news | The Dispatch | 2026-12-29 | Is the Roberts Court Really Overturning Precedent? | https://thedispatch.com/podcast/advisoryopinions/is-the-roberts-court-really-overturning-precedent/
 - news | The Free Press | 2026-12-28 | 2026 in Review: The Crack-Up We Saw Coming | https://www.thefp.com/p/2026-in-review-the-crack-up-we-saw
 - news | The Free Press | 2026-12-28 | Trump Strikes Cuba—and Rolls the Dice Again | https://www.thefp.com/p/trump-strikes-cubaand-rolls-the-dice-military-operation-international-policy
 - news | The Free Press | 2026-12-28 | How to Die Well | https://www.thefp.com/p/how-to-die-well
 - news | The Free Press | 2026-12-28 | Is This the End of Communist Cuba? With Martin Gurri | https://www.thefp.com/p/is-this-the-end-of-communist-cuba
 - news | The Free Press | 2026-12-28 | Will the Cuba Strikes Embolden America’s Rivals? | https://www.thefp.com/p/will-the-cuba-strikes-embolden-americas-trump-foreign-policy
+- news | The Free Press | 2026-12-29 | 2026 in Review: On the Front Lines of a World in Turmoil | https://www.thefp.com/p/2026-in-review-on-the-frontlines-iran-russia-cuba-2026-war-international-affairs
+- news | The Free Press | 2026-12-29 | Cuba Was Simply Trump’s Obvious Next Target | https://www.thefp.com/p/cuba-was-simply-trumps-obvious-next-cuba-foreign-affairs-international
 - news | The Nation | 2026-12-28 | 26 in 2026: Progressives We Lost This Year | https://www.thenation.com/article/activism/progressives-2026-social-justice/
 - news | The Nation | 2026-12-28 | Trump’s Attack on Cuba: The Bombing Has Begun | https://www.thenation.com/article/world/trump-attack-cuba-bombing-donroe-doctrine/
 - news | The Nation | 2026-12-28 | Record-Breaking El Niño Meets an Overheated Planet | https://www.thenation.com/article/politics/record-breaking-el-nino-meets-an-overheated-planet/
@@ -83,8 +99,12 @@
 - news | The New Republic | 2026-12-28 | Dozens of New Polymarket Accounts Cash in on Trump’s Cuba Strikes | https://newrepublic.com/post/219397/new-polymarket-accounts-bet-trump-us-cuba-strikes
 - news | The New Republic | 2026-12-28 | Trump Hints at Bizarre New Legal Case Against Venezuela’s Maduro | https://newrepublic.com/post/219399/trump-hints-bizarre-new-legal-case-venezuela-maduro
 - news | The New Republic | 2026-12-28 | Members of Congress Infuriated After Rubio’s Cuba Briefing | https://newrepublic.com/post/219400/members-congress-democrats-infuriated-rubio-cuba-briefing
+- news | UnHerd | 2026-12-29 | Inside the capture of the BBC | https://unherd.com/2026/12/inside-the-capture-of-the-bbc/?edition=us
+- news | UnHerd | 2026-12-29 | Why film bros hate tech bros | https://unherd.com/2026/12/why-film-bros-hate-tech-bros/?edition=us
+- news | UnHerd | 2026-12-29 | Trump is bungling Cold War II | https://unherd.com/2026/12/trump-is-bungling-cold-war-ii/?edition=us
 - news | Vox | 2026-12-28 | What happened to going out? | https://www.vox.com/podcasts/514295/going-out-third-spaces-expensive-why
 - news | Vox | 2026-12-28 | Want to read more in 2027? Start with this 400-year-old novel. | https://www.vox.com/advice/514669/don-quixote-modern-reading
 - news | Vox | 2026-12-28 | What we know about the US attack on Cuba | https://www.vox.com/politics/515804/us-attack-cuba-trump-congress
 - news | Vox | 2026-12-28 | Expelliarmus! How to enjoy Harry Potter while disarming J.K. Rowling. | https://www.vox.com/future-perfect/464352/harry-potter-jk-rowling-lgbtq
 - news | Vox | 2026-12-28 | An attack 200 years in the making | https://www.vox.com/today-explained-newsletter/514824/2026-cuba-strikes
+- news | Vox | 2026-12-29 | The global stakes of Trump’s Cuba strike | https://www.vox.com/the-logoff-newsletter-trump/515810/trump-cuba-strike-donroe-doctrine-stakes

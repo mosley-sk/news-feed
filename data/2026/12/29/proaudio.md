@@ -1,4 +1,4 @@
-# proaudio — 2026-12-29 (Tokyo) — 20 items
+# proaudio — 2026-12-29 (Tokyo) — 32 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-28 | 「グリッドマン」完全新作アニメプロジェクト始動 | https://av.watch.impress.co.jp/docs/news/2168625.html
@@ -7,8 +7,18 @@
 - news | AV Watch | 2026-12-28 | ウルトラアートレコードの45回転LP『ボヌール』の大事件 by麻倉怜士 | https://av.watch.impress.co.jp/docs/topic/pb2026/2167707.html
 - news | AV Watch | 2026-12-28 | ‘26年紅白初出場アイドル曲の聴きどころはこれだ！EBiDAN・Aぇ!・＝LOVE・きゅーすと(＋モナキ) | https://av.watch.impress.co.jp/docs/topic/2167616.html
 - news | AV Watch | 2026-12-28 | 【】時代を巡り、再び私たちを魅了するレトロヘッドフォン | https://av.watch.impress.co.jp/docs/review/2165754.html
+- news | AV Watch | 2026-12-29 | ブルーレイ3D絶滅危機。高い時に買う羽目になったノートPC、AIエージェントの本格導入 by 西川善司 | https://av.watch.impress.co.jp/docs/topic/pb2026/2167944.html
+- news | AV Watch | 2026-12-29 | 「モンハン」や「ストリートファイター6」など、カプコンゲームの“音”はどのように創られる？final LAB動画公開 | https://av.watch.impress.co.jp/docs/news/2168690.html
+- news | AV Watch | 2026-12-29 | スピーカーの脚部にIsoAcousticsを使ってみた by鳥居一豊 | https://av.watch.impress.co.jp/docs/topic/pb2026/2166587.html
+- news | AV Watch | 2026-12-29 | 中古アンプ買ったらビビるほど発熱するので、業務用の消火器を買った by 編集部 阿部 | https://av.watch.impress.co.jp/docs/topic/pb2026/2168447.html
+- news | AV Watch | 2026-12-29 | 雨とブラインドドールとGMレンズ by 編集部:野澤 | https://av.watch.impress.co.jp/docs/topic/pb2026/2168267.html
+- news | AV Watch | 2026-12-29 | JOJOコラボから銅筐体まで“限定モデル”に狂わされた1年、by野村ケンジ | https://av.watch.impress.co.jp/docs/topic/pb2026/2168584.html
+- news | AV Watch | 2026-12-29 | 【年末特別企画】2026年AV Watchニュース記事 年間アクセスランキング | https://av.watch.impress.co.jp/docs/topic/nenmatu/2168524.html
 - news | Attack Magazine | 2026-12-28 | Erica Synths Razornator Competition Winners Announced | https://www.attackmagazine.com/news/erica-synths-razornator-compeition-winners-announced/
+- news | DTMステーション | 2026-12-29 | スペック表だけではわからない、オーディオインターフェイス選びの新常識 | https://www.dtmstation.com/archives/82957.html
 - news | FOH | 2026-12-28 | FOH Engineer Richard Forte Opts for Violet Audio dMix 128 | https://fohonline.com/newsroom/news/foh-engineer-richard-forte-opts-for-violet-audio-dmix-128/
+- news | FOH | 2026-12-29 | Planning, Infrastructure and Documentation in Touring Audio | https://fohonline.com/blogs/tip-of-the-week/planning-infrastructure-and-documentation-in-touring-audio/
+- news | FOH | 2026-12-29 | DAS Audio System for Kaya Fest Toronto | https://fohonline.com/fohtv/das-audio-system-for-kaya-fest-toronto/
 - news | Mix via Google News | 2026-12-28 | Mix’s Top 20 Articles of 2026, Part 1: 20-17 - Mixonline | https://news.google.com/rss/articles/CBMifEFVX3lxTE9UM1ExWlZsQkE1bkduSFUwOFJ3TmVGQkQxQ2RaZE9aNXBaelBlc3E4cmd2ZEdvRS1WbWdoV1MxN2FuSDd6NzYyYVF2TzMxdlU1YWtxbmtVbHQxZW1FSk14TktSYjJUTWpNejhVcWlqelkwNEs2VjFpYXVYQUE?oc=5
 - news | Production Expert | 2026-12-28 | AAX DSP Plug-ins For Pro Tools HDX: Updated Developer List | https://www.production-expert.com/production-expert-1/aax-dsp-plug-ins-for-pro-tools-hdx-updated-developer-list
 - news | Sound On Sound | 2026-12-28 | JMK Music Pedals update the CLOCKstep: MULTI | https://www.soundonsound.com/news/jmk-music-pedals-update-clockstep-multi
@@ -21,3 +31,5 @@
 - news | Synthtopia | 2026-12-28 | Free Alternative Firmware Brings New Features To Behringer’s PRO-800 Synth | https://www.synthtopia.com/content/2026/12/28/free-alternative-firmware-brings-new-features-to-behringers-pro-800-synth/
 - news | Synthtopia | 2026-12-28 | Behringer PRO-VS MINI 3.0 Adds Four-Oscillator FM, Effects And USB Audio | https://www.synthtopia.com/content/2026/12/28/behringer-pro-vs-mini-3-0-adds-four-operator-fm-new-effects-usb-audio/
 - news | Synthtopia | 2026-12-28 | Free Browser Tool Manages Roland TR-8S Samples, Kits & Patterns Over USB | https://www.synthtopia.com/content/2026/12/28/free-browser-tool-manages-roland-tr-8s-samples-kits-patterns-over-usb/
+- news | Synthtopia | 2026-12-29 | Native Instruments Customer Account Info Leaked; Here’s What You Need To Know | https://www.synthtopia.com/content/2026/12/28/native-instruments-customer-account-info-leaked-heres-what-you-need-to-know/
+- news | Synthtopia | 2026-12-29 | Professor Therenyan, The Theremin-Playing Cat Automaton, Performs “Silent Night” | https://www.synthtopia.com/content/2026/12/28/professor-therenyan-the-theremin-playing-cat-automaton-performs-silent-night/

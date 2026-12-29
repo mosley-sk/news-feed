@@ -1,4 +1,4 @@
-# markets — 2026-12-29 (Tokyo) — 48 items
+# markets — 2026-12-29 (Tokyo) — 51 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-21 | CNBC Points Pro: Which credit cards offer Delta lounge access? | https://www.cnbc.com/select/which-credit-cards-offer-delta-lounge-access/
@@ -20,6 +20,9 @@
 - news | CNBC Top News | 2026-12-28 | Oil prices edge lower, shaking off U.S. strike on Cuba | https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html
 - news | CNBC Top News | 2026-12-28 | S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates | https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html
 - news | CNBC Top News | 2026-12-29 | The Iran war tested crypto. Here's how Dubai and bitcoin fared | https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
+- news | CNBC Top News | 2026-12-29 | Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test | https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
+- news | CNBC Top News | 2026-12-29 | Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks | https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html
+- news | CNBC Top News | 2026-12-29 | From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets | https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html
 - news | MarketWatch Top Stories | 2026-12-28 | Markets face two new threats as a wild year draws to a close | https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | The retirement cost families aren’t talking about | https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life | https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories

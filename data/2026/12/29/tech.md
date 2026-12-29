@@ -1,4 +1,4 @@
-# tech — 2026-12-29 (Tokyo) — 77 items
+# tech — 2026-12-29 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-28 | How We Made a Riso-Printed Zine | https://www.404media.co/how-we-made-a-riso-printed-zine/
@@ -25,6 +25,10 @@
 - news | Hacker News (200+ points) | 2026-12-28 | Time to DeClaude | https://de-claude.net/
 - news | Hacker News (200+ points) | 2026-12-28 | Check if Claude's trojan ran on your device | https://github.com/LayoutXML/Umber-Finch-check
 - news | Hacker News (200+ points) | 2026-12-28 | Fraude – Anthropic Wall of Shame | https://edison-land.github.io/fraude/?lang=en
+- news | Hacker News (200+ points) | 2026-12-28 | The recovery of the Morris Worm's original source code, after 38 years | https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
+- news | Hacker News (200+ points) | 2026-12-29 | Removing a fraud prevention test from Claude | https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+- news | Hacker News (200+ points) | 2026-12-29 | OpenRouter for Uncensored Models | https://openuncensored.com
+- news | Hacker News (200+ points) | 2026-12-29 | Every "rogue AI" incident was prompted to go rogue | https://emeraldbook.org/news/dec-2526-2/
 - news | IEEE Spectrum | 2026-12-27 | A Flying Wing Jet Speeds Toward a 2027 First Flight | https://spectrum.ieee.org/jetzero-blended-wing-body
 - news | IEEE Spectrum | 2026-12-28 | Brain-Like Computing Is Coming to Consumers in 2027 | https://spectrum.ieee.org/neuromorphic-gadgets
 - news | MIT Technology Review | 2026-12-28 | This invisible light could make indoor air safer | https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
@@ -55,6 +59,8 @@
 - news | Techmeme | 2026-12-28 | An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava) | https://www.techmeme.com/261228/p21#a261228p21
 - news | Techmeme | 2026-12-29 | Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times) | https://www.techmeme.com/261228/p22#a261228p22
 - news | Techmeme | 2026-12-29 | Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support) | https://www.techmeme.com/261228/p23#a261228p23
+- news | Techmeme | 2026-12-29 | Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters) | https://www.techmeme.com/261228/p24#a261228p24
+- news | Techmeme | 2026-12-29 | A look at Ohio State's bet on an "AI first" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal) | https://www.techmeme.com/261229/p1#a261229p1
 - news | The Register | 2026-12-28 | Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud | https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
 - news | The Register | 2026-12-28 | Hollywood-style cyberattacks became a reality in 2026, thanks to AI | https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
 - news | The Register | 2026-12-28 | Starlink praised for quick patch of RCE vuln in Dishy terminal | https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495

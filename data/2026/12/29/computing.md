@@ -1,4 +1,4 @@
-# computing — 2026-12-29 (Tokyo) — 45 items
+# computing — 2026-12-29 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-28 | 【注目記事】Wi-Fiより10倍速い!? 筆者の好きな「有線LAN」を移住先の10LDK住宅に構築しました | https://internet.watch.impress.co.jp/docs/readitnow/2168278.html
@@ -14,6 +14,7 @@
 - news | PC Watch | 2026-12-28 | 【簡単なのにすごい! Photoshop 1分講座】「トーンカーブ」と「ワープ」で紙がめくれた表現を簡単に作成！ | https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2168539.html
 - blog | The Eclectic Light Company | 2026-12-28 | Solutions to Saturday Mac riddles 392 | https://eclecticlight.co/2026/12/28/solutions-to-saturday-mac-riddles-392/
 - blog | The Eclectic Light Company | 2026-12-28 | Hero or hooligan: Godfrey of Bouillon | https://eclecticlight.co/2026/12/28/hero-or-hooligan-godfrey-of-bouillon/
+- blog | The Eclectic Light Company | 2026-12-29 | PDFs, versions, redaction and inadvertent disclosure | https://eclecticlight.co/2026/12/29/pdfs-versions-redaction-and-inadvertent-disclosure/
 - news | Tom's Hardware | 2026-12-28 | Portable Commodore 64 "laptop" returns with genuine 40-year-old hardware | https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank
 - news | Tom's Hardware | 2026-12-28 | Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease | https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions
 - news | Tom's Hardware | 2026-12-28 | Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing | https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate
@@ -46,3 +47,7 @@
 - news | gHacks | 2026-12-28 | Gemini Cryptanalysis Safeguards Block Using Google's AI to Break Widely Used Encryption | https://www.ghacks.net/2026/12/28/gemini-cryptanalysis-safeguards-carbon-neon-encryption/
 - news | gHacks | 2026-12-28 | macOS 27 Runs on a Raspberry Pi 5 Without a Virtual Machine in Two Hobby Projects | https://www.ghacks.net/2026/12/28/macos-27-raspberry-pi-5-malum-pectin/
 - news | 窓の杜 | 2026-12-28 | BluetoothやUSBレシーバー接続機器の電池残量をタスクトレイから一覧「BatteryHub」v1.2.0 ほか【ダイジェストニュース】 | https://forest.watch.impress.co.jp/docs/digest/2168653.html
+- news | 窓の杜 | 2026-12-29 | 「Lhaplus」がついに圧縮・解凍ソフトの人気No.1から陥落 ～抜いたのはあの定番ソフト【再掲】【今すぐ読みたい！人気記事】 | https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167574.html
+- news | 窓の杜 | 2026-12-29 | 最安29,800円！Windows/MacノートよりサイフにやさしいChromebookがAmazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168692.html
+- news | 窓の杜 | 2026-12-29 | 動画編集向けのロジクール製左手デバイスが40％OFF！Amazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168694.html
+- news | 窓の杜 | 2026-12-29 | 【Excel】まずはこれだけ覚えよう！ 新入社員が知るべき基本関数と入力のコツ【再掲】【今すぐ読みたい！人気記事】 | https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167578.html

@@ -1,4 +1,4 @@
-# culture — 2026-12-29 (Tokyo) — 43 items
+# culture — 2026-12-29 (Tokyo) — 55 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-28 | Krillion answers today: One in a Krillion questions, answers for Dec. 28, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-28-2026
@@ -25,6 +25,13 @@
 - news | Mashable | 2026-12-28 | Internet reacts to U.S. strikes on Cuba | https://mashable.com/life/internet-reacts-to-us-invasion-of-cuba
 - news | Mashable | 2026-12-28 | GTA 6 could soon fix one of players biggest visual complaints | https://mashable.com/tech/gta-6-vignette-effect-update
 - news | Mashable | 2026-12-28 | Disney+ subscribers are furious after being locked out of their own accounts over Christmas | https://mashable.com/life/disney-plus-away-from-home-streaming-limit-backlash
+- news | Mashable | 2026-12-29 | Hurdle hints and answers for December 29, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-29-2026
+- news | Mashable | 2026-12-29 | NYT Connections hints today: Meanings for each word for Dec. 29, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-29-2026
+- news | Mashable | 2026-12-29 | NYT Connections hints today: Clues, answers for December 29, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-29-2026
+- news | Mashable | 2026-12-29 | NYT Strands hints, answers for December 29, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-29-2026
+- news | Mashable | 2026-12-29 | Wordle today: Answer, hints for December 29, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-29-2026
+- news | Mashable | 2026-12-29 | PlayStation privacy policy update says it may train AI on users personal data | https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out
+- news | Mashable | 2026-12-29 | Moon phase today: What the Moon will look like on December 29, 2026 | https://mashable.com/science/moon-phase-today-dec-29-2026
 - news | Polygon | 2026-12-28 | GTA 6's Chapter 4 Comes With A Ragebaiting Catch | https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/
 - news | Polygon | 2026-12-28 | PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI | https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/
 - news | Polygon | 2026-12-28 | Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline | https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/
@@ -34,6 +41,8 @@
 - news | Polygon | 2026-12-28 | 8 Near-Perfect Thriller Miniseries That Hook You in the First Episode | https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/
 - news | Polygon | 2026-12-28 | One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments | https://www.polygon.com/titanium-court-ap-thomson-interview/
 - news | Polygon | 2026-12-28 | Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones | https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/
+- news | Polygon | 2026-12-28 | Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now | https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/
+- news | Polygon | 2026-12-29 | D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era | https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/
 - news | Rolling Stone | 2026-12-28 | The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke | https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/
 - news | Rolling Stone | 2026-12-28 | Ethel Cain Claps Back at Alleged Lana Del Rey Diss Track: ‘I Will Now Live Forever in Your Discography’ | https://www.rollingstone.com/music/music-news/ethel-cain-lana-del-rey-leaked-song-drama-1235684046/
 - news | Rolling Stone | 2026-12-28 | Did Trump Just Trade Cuba for Taiwan? | https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/
@@ -44,3 +53,6 @@
 - news | Rolling Stone | 2026-12-28 | Zac Brown and Kendra Scott Announce Split 7 Months After Wedding | https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/
 - news | Rolling Stone | 2026-12-28 | Noah Kahan Pens Heartfelt Letter to Fans and 2026: ‘I Feel Like the Luckiest Man Alive’ | https://www.rollingstone.com/music/music-news/noah-kahan-thanks-fans-letter-2026-1235684326/
 - news | Rolling Stone | 2026-12-28 | Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’ | https://www.rollingstone.com/music/music-news/frankie-valli-brother-bobby-final-conversation-1235684284/
+- news | Rolling Stone | 2026-12-29 | The Best Digital Planners to Help Track Your Goals and To-Do Lists for the New Year | https://www.rollingstone.com/product-recommendations/lifestyle/best-digital-planners-1110089/
+- news | Rolling Stone | 2026-12-29 | David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’ | https://www.rollingstone.com/music/music-news/david-bowie-son-shares-interview-least-masking-1235684569/
+- news | Rolling Stone | 2026-12-29 | Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’ | https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/

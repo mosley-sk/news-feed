@@ -1,4 +1,4 @@
-# video — 2026-12-29 (Tokyo) — 46 items
+# video — 2026-12-29 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-28 | Delight iPhone App Recreates 35mm Film Looks – For Photos Only | https://www.cined.com/delight-iphone-app-recreates-35mm-film-looks-for-photos-only/
@@ -6,6 +6,7 @@
 - news | DPReview | 2026-12-28 | The camera gear DPReview editors have loved most over the past decade | https://www.dpreview.com/articles/the-camera-gear-dpreview-editors-have-loved-most-over-the-past-decade/
 - news | DPReview | 2026-12-28 | The Leica Q3 43 Monochrom: incredible sensor, sharp lens. Any questions? | https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions/
 - news | DPReview | 2026-12-28 | Leica says it was working on a mirrorless camera years before the Panasonic G1 | https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1/
+- news | DaVinci Resolve coverage via Google News | 2026-12-28 | REKT Productions Expands Production with Blackmagic Design - FilmInk | https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWUxN2FmcExNLVY4a1BvSnRnQ19ub19neExrcURkeDEwTjRBQlNPbk1ESk1zTVRNR0w3akZrZnk1MGJFdHlzQjFHakpqTVJnRFJTQVVMVHFmTGNnR2VHdDJvS1djeThWSkw1TTR5VHlLdkVIc0tTMElubEZVcjZpc05zU2xSMzVXV0l3UjE4NlZZRV9iQjVfUXVFRVowU2pmQlE?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-28 | Multitrack Switcher 1.1.0: Free automatic multicam editing in DaVinci Resolve - PTTL.gr | https://news.google.com/rss/articles/CBMic0FVX3lxTE1zZmVORHhXUkJsY3dMS2RaQzVoR3dMRXlsODhEYUNScTZCZGhCUDE4RGg2OTlWMjg0SmhMdUlKUWZQYm9FZ3FRdUp2bXNDZkxpMkp6MkE0SWtlOGNSZEJqY0JUcHdRSVllU1c5ajhDTDI3NVk?oc=5
 - news | Digital Camera World | 2026-12-28 | Nikon in 2026: A quiet year, but one that ended on a real high! | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/nikon-in-2026-a-quiet-year-but-one-that-ended-on-a-real-high
 - news | Digital Camera World | 2026-12-28 | Why the social media ban for under-16s in the UK and elsewhere could be great news for digital cameras | https://www.digitalcameraworld.com/cameras/why-the-social-media-ban-for-under-16s-in-the-uk-and-elsewhere-could-be-great-news-for-digital-cameras
@@ -16,6 +17,17 @@
 - news | Digital Camera World | 2026-12-28 | Two award-winning APS-C cameras – and what they have in common | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/two-award-winning-aps-c-cameras-and-what-they-have-in-common
 - news | Digital Camera World | 2026-12-28 | "You don’t need to be a photographer to have a career in the photo industry" – here's how to teach photography | https://www.digitalcameraworld.com/photography/commercial-photography/you-dont-need-to-be-a-photographer-to-have-a-career-in-the-photo-industry-heres-how-to-teach-photography
 - news | Digital Camera World | 2026-12-28 | Long-term projects are a great way of giving purpose to your photography – and an excuse to ask people if you can take their picture | https://www.digitalcameraworld.com/photography/travel-photography/long-term-projects-are-a-great-way-of-giving-purpose-to-your-photography-and-an-excuse-to-ask-people-if-you-can-take-their-picture
+- news | Digital Camera World | 2026-12-29 | Are incremental innovations like Fujifilm’s use of white pixels enough to get us excited about buying cameras again? | https://www.digitalcameraworld.com/cameras/are-incremental-innovations-like-fujifilms-use-of-white-pixels-enough-to-get-us-excited-about-buying-cameras-again
+- news | Digital Camera World | 2026-12-29 | Curvy Apple iPhone 20 Pro to get 3 big changes – one unlocking true HDR | https://www.digitalcameraworld.com/tech/iphones/curvy-apple-iphone-20-pro-to-get-3-big-changes-one-unlocking-true-hdr
+- news | Digital Camera World | 2026-12-29 | 15 photographs that defined 2026, from children playing in rubble to a solar eclipse | https://www.digitalcameraworld.com/photography/photojournalism/15-photographs-that-defined-2026-from-children-playing-in-rubble-to-a-solar-eclipse
+- news | Newsshooter | 2026-12-28 | CamTag– an e-paper badge for the camera department | https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department/
+- news | Newsshooter | 2026-12-28 | Save $8,000 USD on the RED DIGITAL CINEMA V-RAPTOR 8K S35 Camera (Canon RF) | https://www.newsshooter.com/2026/12/28/save-8000-usd-on-the-red-digital-cinema-v-raptor-8k-s35-camera-canon-rf/
+- news | Newsshooter | 2026-12-28 | Save $20,000 USD on the ARRI ALEXA 35 Premium Production Set (19mm Studio) | https://www.newsshooter.com/2026/12/28/save-20000-usd-on-the-arri-alexa-35-premium-production-set-19mm-studio/
+- news | Newsshooter | 2026-12-29 | Save $1,203 USD on the Luxli Timpani² 1×1 RGB LED Light Panel (3-Pack) | https://www.newsshooter.com/2026/12/28/save-1203-usd-on-the-luxli-timpani%c2%b2-1x1-rgb-led-light-panel-3-pack/
+- news | Newsshooter | 2026-12-29 | Samsung 83-inch 5,200-nit QD-OLED Panel | https://www.newsshooter.com/2026/12/28/samsung-83-inch-5200-nit-qd-oled-panel/
+- news | Newsshooter | 2026-12-29 | Save $700 USD on the Apple Mac Studio with M4 Max | https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max/
+- news | Newsshooter | 2026-12-29 | 7Artisans Floral Bloom T2.9 3-Lens Kit | https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit/
+- news | Newsshooter | 2026-12-29 | Bright Tangerine 15mm Sideways Rod Mount (M4 X 10mm) | https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/
 - news | No Film School | 2026-12-28 | Azden SGM-PX Compact Cardioid Shotgun Microphone | https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun-microphone
 - news | No Film School | 2026-12-28 | Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates | https://nofilmschool.com/vegas-pro-update-2027-0-2
 - news | No Film School | 2026-12-28 | How to Light a Scene with Nothing but Christmas Lights | https://nofilmschool.com/light-scene-christmas-lights
@@ -25,6 +37,7 @@
 - news | No Film School | 2026-12-28 | How a Simple Prop Can Make Your Screenplay More Dynamic | https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic
 - news | PRONEWS | 2026-12-28 | パナソニック、CVCファンドを通じてYoyogi Animation Groupへ出資。ライブや撮影・配信分野の事業機会を探る | https://jp.pronews.com/news/202612281910812268.html
 - news | PRONEWS | 2026-12-28 | 大賞は? 手持ちの一台で、どこまで画をつくり込めるかが決め手 Vol.06 [PRONEWS AWARD 2026] | https://jp.pronews.com/special/202612282015809857.html
+- news | PRONEWS | 2026-12-29 | ジャパンマテリアル、創立50周年のMatrox Video製品でST 2110/IPMXによるIP伝送からソフトウェアベースの制作環境まで提案 [InterBEE2026展示レポート] | https://jp.pronews.com/special/202612291036812302.html
 - news | PetaPixel | 2026-12-28 | Younger People Are Increasingly Rejecting AI-Generated Content | https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/
 - news | PetaPixel | 2026-12-28 | Photojournalists Reflect on the Most Powerful Images They Took in 2026 | https://petapixel.com/2026/12/28/photojournalists-reflect-on-the-most-powerful-images-they-took-in-2026/
 - news | PetaPixel | 2026-12-28 | Photographer Captures Heart-Stopping Moment Leopard Leaps Over Crocodile to Escape its Jaws | https://petapixel.com/2026/12/28/photographer-captures-heart-stopping-moment-leopard-leaps-over-crocodile-to-escape-its-jaws/
@@ -43,7 +56,15 @@
 - news | ProVideo Coalition | 2026-12-28 | New 200MP ISOCELL HPU: the biggest sensor from Samsung | https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung/
 - news | ProVideo Coalition | 2026-12-28 | The new MotionVFX tools in Final Cut Pro 13 | https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13/
 - news | RedShark News | 2026-12-28 | New filmmaking apps and plug-ins: 68 tools to try | https://www.redsharknews.com/new-filmmaking-apps-plugins-tools-roundup-2026
+- news | RedShark News | 2026-12-29 | Insta360 mirrorless camera: mount and specs so far | https://www.redsharknews.com/insta360-mirrorless-camera-quick-release-mount-filing
+- news | VIDEO SALON via Google News | 2023-08-08 | LUMIX GH6がついにBlackmagic RAW収録に対応！ 4K/120pRAWの実写検証やフルサイズ機S5IIXとの使い分けも - VIDEO SALON | https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSbmRidjZCeko0VEo3VkFwSW5TR1h5bVdSd1M3cEZVR2tPQ1BGZ1dDdzNXZlR5NmwwT2U2NHg1QkFWcWJDbVJVZk5RWGZPNGc?oc=5
+- news | VIDEO SALON via Google News | 2026-04-09 | 五常、カゴ台車用車両積込スロープ「バンロード」を発売〜最大3mのロング設計により緩やかな傾斜を実現 - VIDEO SALON | https://news.google.com/rss/articles/CBMiSkFVX3lxTE12Vl9TdGVSZHlxTUNsbV9vQ0JZdV9HRmg3cDlLYnBWVkV4X0xSbk12UHFsSHBNMVd3ZjRXMUMwb2RheHhwa08yZGN3?oc=5
 - news | Y.M.Cinema | 2026-12-28 | Nikon’s Latest BSI Sensor Patent Targets More Accurate On-Sensor Autofocus | https://ymcinema.com/2026/12/28/nikon-bsi-sensor-patent-autofocus/
 - news | デジカメ Watch | 2026-12-28 | 中一光学、中判用大口径MFレンズ「SPEEDMASTER 45mm F1.4」 | https://dc.watch.impress.co.jp/docs/news/2168651.html
 - news | デジカメ Watch | 2026-12-28 | 戦国武将の藍染めに由来する「褐色」のカメラストラップ | https://dc.watch.impress.co.jp/docs/news/2168649.html
 - news | デジカメ Watch | 2026-12-28 | 岡嶋和幸の「あとで買う」 2,069点目：足元の蒸れや冷えに対応するフットレスト - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168451.html
+- news | デジカメ Watch | 2026-12-29 | 私はこれを買いました！：うっかり者の小さな相棒 Xiaomi Tag（吉村和敏） | https://dc.watch.impress.co.jp/docs/review/buy/2168206.html
+- news | デジカメ Watch | 2026-12-29 | ウォーホルも着た「フォトグラファージャケット」を現代風に renoma PARISの名品がベース フィルムが収納できるマルチポケット付き | https://dc.watch.impress.co.jp/docs/news/2168698.html
+- news | デジカメ Watch | 2026-12-29 | DJI製品で撮った作品を募集…賞品総額は26万ドル超 第12回「SkyPixelフォト＆ビデオコンテスト」 人物部門も | https://dc.watch.impress.co.jp/docs/news/contest/2168699.html
+- news | デジカメ Watch | 2026-12-29 | 私はこれを買いました！：「ナイブズ・アウト」の色調をiPhoneで Chromagraph Camera（鈴木文彦） | https://dc.watch.impress.co.jp/docs/review/buy/2168216.html
+- news | デジカメ Watch | 2026-12-29 | 交換レンズレビュー：絞り固定のシンプルな設計 意外にもくっきり写る軽快なレンズ Sigma FP2に似合う小型レンズその3——パナソニック LUMIX S 26mm F8 | https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168446.html

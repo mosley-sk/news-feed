@@ -1,4 +1,4 @@
-# biology — 2026-12-29 (Tokyo) — 49 items
+# biology — 2026-12-29 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-28 | A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden | https://www.biorxiv.org/content/10.64898/2026.12.23.776446v1?rss=1
@@ -20,6 +20,7 @@
 - preprint | bioRxiv bioengineering | 2026-12-28 | A Dual Stress Strategy for Stabilizing Microalgae - Bacteria Consortia in Onsite Wastewater Treatment | https://www.biorxiv.org/content/10.64898/2026.12.22.776269v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-28 | Microglia Data Refinement (MDR): An automated MATLAB pipeline for high dimensional microglia morphological analysis | https://www.biorxiv.org/content/10.64898/2026.12.22.776218v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-28 | PtNP/GOx-Functionalized on Organic Electrochemical Transistor for Glucose Sensing | https://www.biorxiv.org/content/10.64898/2026.12.22.776231v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-28 | Folding Pathway Engineering of the Curvature of Genetically Encoded RNA Filaments | https://www.biorxiv.org/content/10.64898/2026.12.28.777084v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-28 | Decoding Hand Movements from Low-Channel Stereo EEG Coupled with Forearm EMG | https://www.biorxiv.org/content/10.64898/2026.12.17.774784v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-28 | NAD+ dependent ribbon synapse deterioration contributes to age-associated mammalian scotopic vision decline | https://www.biorxiv.org/content/10.64898/2026.12.21.775783v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-28 | Records of human brain datasets in four public repositories rarely state what participants consented to | https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1?rss=1

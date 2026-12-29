@@ -1,4 +1,4 @@
-# music — 2026-12-29 (Tokyo) — 67 items
+# music — 2026-12-29 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-28 | Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds | https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/
@@ -8,6 +8,7 @@
 - news | Gearnews | 2026-12-28 | Behringer Pro VS Mini – UPDATE: 3.0 Firmware with New Features! | https://www.gearnews.com/behringer-pro-vs-mini-update/
 - news | Gearnews | 2026-12-28 | Highlights of the Year 2026: Guitar Gear | https://www.gearnews.com/highlights-of-the-year-2026-guitar-gear/
 - news | Gearnews | 2026-12-29 | Behringer Pro-800 Alternative Firmware Adds MPE & Layers! | https://www.gearnews.com/behringer-pro-800-synth/
+- news | Gearnews | 2026-12-29 | The Best-Selling Synths of 2026! | https://www.gearnews.com/the-best-selling-synths-of-2026/
 - news | KVR Audio effects news | 2026-12-26 | ChilledPunks By Rezgari Tech: 50% Off the Complete Plugin Bundle Until 31st December | https://www.kvraudio.com/news/chilledpunks-by-rezgari-tech-50-off-the-complete-plugin-bundle-until-31st-december-70830?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70830
 - news | KVR Audio effects news | 2026-12-27 | Nembrini Audio Year-End Special - 28 Products for $19.99 Each | https://www.kvraudio.com/news/nembrini-audio-year-end-special---28-products-for-19-99-each-70860?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70860
 - news | KVR Audio effects news | 2026-12-27 | Floodo's Audio Labs Releases Freqlet Spectral Channel Strip Plugin | https://www.kvraudio.com/news/floodos-audio-labs-releases-freqlet-spectral-channel-strip-plugin-70865?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70865
@@ -47,9 +48,24 @@
 - news | KVR new plugins & apps | 2026-12-29 | ArionLabs SERIES-80 | https://www.kvraudio.com/product/series-80-by-arionlabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43525
 - news | KVR new plugins & apps | 2026-12-29 | Six Walls The ESQuire | https://www.kvraudio.com/product/the-esquire-by-six-walls?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43526
 - news | KVR new plugins & apps | 2026-12-29 | Jared Ambrose Starbreath | https://www.kvraudio.com/product/starbreath-by-jared-ambrose?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43527
+- news | KVR new plugins & apps | 2026-12-29 | Studio9 Plugins VLA-One | https://www.kvraudio.com/product/vla-one-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43528
+- news | KVR new plugins & apps | 2026-12-29 | Kojika Games K-Tune | https://www.kvraudio.com/product/k-tune-by-kojika-games?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43529
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL A-197 Analog Filter | https://www.kvraudio.com/product/zal-a-197-analog-filter-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43530
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL ENVELOOP | https://www.kvraudio.com/product/zal-enveloop-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43531
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL DRC1 Compressor | https://www.kvraudio.com/product/zal-drc1-compressor-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43532
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL REVERBUST | https://www.kvraudio.com/product/zal-reverbust-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43533
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL GATEMATE | https://www.kvraudio.com/product/zal-gatemate-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43534
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL-C2 Atomic Compressor | https://www.kvraudio.com/product/zal-c2-atomic-compressor-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43535
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL VC-2 Vintage Compressor | https://www.kvraudio.com/product/zal-vc-2-vintage-compressor-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43536
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL VOXPACE | https://www.kvraudio.com/product/zal-voxpace-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43537
+- news | KVR new plugins & apps | 2026-12-29 | ZONATEK Audio Labs ZAL SUBMIND | https://www.kvraudio.com/product/zal-submind-by-zonatek-audio-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43538
+- news | KVR new plugins & apps | 2026-12-29 | Kojika Games K-Flanger | https://www.kvraudio.com/product/k-flanger-by-kojika-games?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43539
+- news | KVR new plugins & apps | 2026-12-29 | Kojika Games K-Reference | https://www.kvraudio.com/product/k-reference-by-kojika-games?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43540
+- news | KVR new plugins & apps | 2026-12-29 | Lunatik Audio Luna Meters | https://www.kvraudio.com/product/luna-meters-by-lunatik-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43541
 - news | MusicRadar | 2026-12-28 | “I began writing a song in my head about the drudgery of being an astronaut”: The classic song that transformed Elton John into a superstar | https://www.musicradar.com/artists/best-of-2026-i-began-writing-a-song-in-my-head-about-the-drudgery-of-being-an-astronaut-an-entire-verse-fell-out-of-my-mind-and-onto-the-page-the-classic-song-that-transformed-elton-john-into-a-global-superstar-clone
 - news | MusicRadar | 2026-12-28 | The tense night David Bowie and Queen spontaneously came up with a classic | https://www.musicradar.com/artists/best-of-2026-i-remember-david-reaching-over-to-john-and-saying-no-dont-do-it-like-that-and-john-going-excuse-me-im-the-bass-player-right-this-is-how-i-do-it-the-tense-night-david-bowie-and-queen-spontaneously-came-up-with-a-classic-clone
 - news | MusicRadar | 2026-12-28 | How Alison Moyet and Vince Clarke bottled the sound of heartbreak with Only You | https://www.musicradar.com/artists/best-of-2026-i-understood-it-as-a-great-pop-song-but-i-wasnt-sure-on-the-very-first-listen-as-to-whether-i-liked-it-or-not-how-alison-moyet-and-vince-clarke-bottled-the-sound-of-heartbreak-with-only-you-clone
+- news | Pitchfork album reviews | 2026-12-29 | Human Assholes | https://pitchfork.com/reviews/personal-trainer-human-assholes/
 - news | Rekkerd | 2026-12-28 | Save 85% on Troy Bundle for Omnisphere 3 by Vicious Antelope | https://rekkerd.org/troy-bundle-for-omnisphere-3-by-vicious-antelope-on-sale/
 - news | Rekkerd | 2026-12-28 | Save 60% on Rhodes V8 virtual electric piano instrument | https://rekkerd.org/rhodes-v8-virtual-electric-piano-instrument-plugin-sale/
 - news | Rekkerd | 2026-12-28 | Nereus Audio updates Nereid guitar synth plugin to v1.3 | https://rekkerd.org/nereus-audio-updates-nereid-guitar-synth-plugin-to-v1-3/

@@ -1,4 +1,4 @@
-# media — 2026-12-29 (Tokyo) — 41 items
+# media — 2026-12-29 (Tokyo) — 54 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-28 | 7 Agency Deals That Mattered in 2026 | https://www.adweek.com/agencies/7-agency-deals-that-mattered-in-2026/
@@ -16,6 +16,7 @@
 - news | Billboard | 2026-12-28 | Riley Green Looks Back on an ‘Epic’ 2026 Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Performance | https://www.billboard.com/music/country/riley-green-new-years-eve-1236414227/
 - news | Billboard | 2026-12-28 | Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart | https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/
 - news | Billboard | 2026-12-28 | Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley | https://www.billboard.com/music/pop/miley-cyrus-christmas-billy-ray-cyrus-elizabeth-hurley-1236414223/
+- news | Billboard | 2026-12-29 | How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year | https://www.billboard.com/culture/product-recommendations/how-to-make-a-vision-board-1235575874/
 - news | Deadline | 2026-12-28 | ‘Rose’: Read The Screenplay That Transforms Sandra Hüller Into A 17th Century Soldier Defying Gender Conventions | https://deadline.com/2026/12/rose-script-read-the-screenplay-sandra-huller-movie-1237258881/
 - news | Deadline | 2026-12-28 | Sony Music Entertainment Japan Pulls Down AI Fan-Made ‘Demon Slayer’ Pic; Creator Cops To Borrowing “Characters That Aren’t Mine” | https://deadline.com/2026/12/demon-slayer-ai-fan-film-sony-pulled-1237259291/
 - news | Deadline | 2026-12-28 | ‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days | https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/
@@ -28,6 +29,11 @@
 - news | Deadline | 2026-12-28 | Everything We Know About ‘Wednesday’ Season 3 So Far | https://deadline.com/feature/wednesday-season-3-news-updates-everything-we-know-1236859744/
 - news | Deadline | 2026-12-28 | Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’ | https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/
 - news | Deadline | 2026-12-28 | ‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple | https://deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879/
+- news | Deadline | 2026-12-28 | Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season” | https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/
+- news | Deadline | 2026-12-29 | Jeff Deutchman Exiting President Post At Neon | https://deadline.com/2026/12/jeff-deutchman-neon-exit-nearly-10-years-1237259474/
+- news | Deadline | 2026-12-29 | Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far | https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/
+- news | Digiday | 2026-12-29 | Here are the biggest moments in AI for publishers across 2026 | https://digiday.com/media/here-are-the-biggest-moments-in-ai-for-publishers-across-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-29 | With tech as an equalizer, how will independent agencies compete with holdcos in 2027? | https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | The Ankler | 2026-12-28 | Anonymous Execs Unload: Agency Agony, Apple’s ‘Hobby,’ Ellison Angst | https://theankler.com/anonymous-hollywood-executives-thoughts-on-2026-apple-david-ellison/
 - news | The Ankler | 2026-12-28 | Need Florence Pugh for Rehearsals? Try FaceTime | https://theankler.com/east-of-eden-garth-davis-interview/
 - news | The Ankler | 2026-12-28 | All Hail Robert Eggers, King of Feel-Bad Christmas Movies | https://theankler.com/all-hail-robert-eggers-king-of-feel-bad-christmas-movies/
@@ -41,4 +47,11 @@
 - news | TheWrap | 2026-12-28 | Joyce Carol Oates Takes Personal Dig at Seth Rogen in ‘The Invite’ Review | https://www.thewrap.com/creative-content/movies/joyce-carol-oates-insults-seth-rogen-the-invite/
 - news | TheWrap | 2026-12-28 | Kit Harington Laments James Bond Star Shortlist as ‘Shockingly White’ | https://www.thewrap.com/creative-content/movies/kit-harington-laments-james-bond-star-shortlist-as-shockingly-white/
 - news | TheWrap | 2026-12-28 | Trump Corrected After Repeatedly Calling GOP Congressman the Wrong Name | https://www.thewrap.com/media-platforms/politics/trump-corrected-after-repeatedly-calling-gop-congressman-the-wrong-name/
+- news | TheWrap | 2026-12-28 | Aaron Taylor-Johnson Praises Robert Pattinson’s ‘Brilliant’ James Bond Casting: ‘I’m Super Excited’ | https://www.thewrap.com/creative-content/movies/aaron-taylor-johnson-james-bond-robert-pattinson-casting/
+- news | TheWrap | 2026-12-29 | Rapper Future Sued by Ex for Alleged Sexual Assault, Domestic Violence | https://www.thewrap.com/culture-lifestyle/culture/rapper-future-sued-by-ex-for-sexual-assault-domestic-violence/
+- news | TheWrap | 2026-12-29 | The 12 Best LGBTQ+ Movies of 2026 | https://www.thewrap.com/creative-content/movies/best-lgbtq-movies-2026/
+- news | TheWrap | 2026-12-29 | Billie Lourd Pays Tribute to Grandma Debbie Reynolds One Day After Honoring Mom Carrie Fisher | https://www.thewrap.com/culture-lifestyle/culture/billie-lourd-debbie-reynolds-tribute-carrie-fisher/
+- news | TheWrap | 2026-12-29 | Jeff Deutchman Exits Neon After 9 Years | https://www.thewrap.com/industry-news/business/neon-jeff-deutchman-exit/
 - news | Tubefilter | 2026-12-28 | Night just scored its first athlete client | https://www.tubefilter.com/2026/12/28/night-jaylen-brown-digital-content-athlete-client-signing-sports-management/
+- news | Tubefilter | 2026-12-29 | MrBeast’s Squid Game video earned him $3.70 per 1,000 views | https://www.tubefilter.com/2026/12/28/mrbeast-squid-game-video-rpm-profit/
+- news | Tubefilter | 2026-12-29 | Kickstarter’s new Discord tool could save creators days of data entry | https://www.tubefilter.com/2026/12/28/kickstarter-discord-twitch-overlay-backer-rewards/

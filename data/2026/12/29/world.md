@@ -1,4 +1,4 @@
-# world — 2026-12-29 (Tokyo) — 152 items
+# world — 2026-12-29 (Tokyo) — 188 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-28 | How months of oil blockades, rhetoric preceded the US strikes on Cuba | https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss
@@ -46,6 +46,17 @@
 - news | Al Jazeera | 2026-12-29 | Thousands flee Sudan border fighting as Ethiopia tensions rise | https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss
 - news | Al Jazeera | 2026-12-29 | Asia’s stock markets climb, shrugging off US strikes on Cuba | https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss
 - news | Al Jazeera | 2026-12-29 | At least two dead, several missing in western Germany building collapse | https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | UK watchdog warns consumers against sharing bank logins with AI agents | https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Storm kills at least three on US East Coast, strands drivers in heavy snow | https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Thousands march in Havana to condemn US military strikes | https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit | https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Climate change linked to 19 of 24 extreme weather events in 2026: Report | https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties | https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Qatari gas carrier struck by unidentified objects in Strait of Hormuz | https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Photos: Protests erupt worldwide in solidarity with Cuba against US strikes | https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t | https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Children in Yemen’s Sanaa live in fear of going to school | https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role | https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss
 - news | BBC Asia | 2026-12-28 | Indian-administered Kashmir sees heaviest snowfall in a decade | https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-28 | How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly | https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Frank Gardner: Cuba strike 'hasn't come out of nowhere' | https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss
@@ -53,12 +64,18 @@
 - news | BBC World | 2026-12-28 | 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions | https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Why has the US launched an attack on Cuba? | https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Cuban drone pictures shared by US 'underwhelming' - analyst | https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-28 | Putin admits Russian cruise missile entered Finnish airspace | https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | Hasina's foiled homecoming tests India's gamble on Bangladesh | https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | How Canada is turning its cultural hits into a soft power play | https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | Bombs and severed ties: What's next after US strikes on Cuba? | https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | Democrats push war powers measure after Trump's strikes on Cuba | https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | Trump said Cuba's drones and weapons were a threat - what do analysts believe? | https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict | https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-26 | How Europe's far-right parties compare to Germany's hardline AfD | https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Mukbang: The psychology of watching strangers eat | https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Egypt: Mada Masr case highlights press freedom crackdown | https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Are Kurdish gains unraveling across the Middle East? | https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-28 | Can Africa build its own humanoid robots? | https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Why Cuba's economy is collapsing | https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Why South Korea's students have lost faith in another leader | https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-28 | US strikes on Cuba: The situation on the ground | https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground
@@ -74,6 +91,7 @@
 - news | France 24 | 2026-12-28 | US strikes Cuba: Military response would be 'suicide' for regime | https://www.france24.com/en/video/20261228-us-strikes-cuba-military-response-would-be-suicide-for-regime
 - news | France 24 | 2026-12-28 | US-Cuba: A history of tensions between two neighbours | https://www.france24.com/en/video/20261228-us-cuba-a-history-of-tensions-between-two-neighbours
 - news | France 24 | 2026-12-28 | REPLAY - Trump hails "flawless performance" after US strikes on Cuba | https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba
+- news | France 24 | 2026-12-28 | CAF boss 'confident' in success of 2027 AFCON | https://www.france24.com/en/sport/20261228-caf-boss-confident-in-success-of-2027-afcon
 - news | France 24 | 2026-12-28 | Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland | https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says
 - news | France 24 | 2026-12-28 | Cuba: Trump issues stark warning after US airstrikes | https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes
 - news | France 24 | 2026-12-28 | Trump says Cuba had 'unbelievably sophisticated' weapons | https://www.france24.com/en/video/20261228-trump-says-cuba-had-unbelievably-sophisticated-weapons
@@ -87,6 +105,9 @@
 - news | France 24 | 2026-12-29 | Death toll in Gaza Strip reaches 75,000, health ministry says | https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
 - news | France 24 | 2026-12-29 | Brazil, Canada and Mexico urge US to halt further strikes on Cuba | https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba
 - news | France 24 | 2026-12-29 | Live: UN Security Council to hold emergency meeting on US strikes on Cuba | https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba
+- news | France 24 | 2026-12-29 | Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says | https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says
+- news | France 24 | 2026-12-29 | Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid | https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid
+- news | France 24 | 2026-12-29 | Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo | https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo
 - news | NPR World | 2026-12-28 | Sudan accuses Ethiopia of civil war involvement, threatening regional stability | https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability
 - news | NPR World | 2026-12-28 | War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack | https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped
 - news | NPR World | 2026-12-28 | U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers | https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel
@@ -96,6 +117,8 @@
 - news | NPR World | 2026-12-28 | Cuba vows defiance after U.S. military strikes | https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes
 - news | NPR World | 2026-12-28 | Cubans in Florida rejoice, see glimmer of hope in US strike | https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike
 - news | NPR World | 2026-12-29 | How Berlin is trying to get ahead of New Year's Eve fireworks accidents | https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents
+- news | NPR World | 2026-12-29 | Putin admits Russian missile crossed into Finland in an 'unintentional' incident | https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile
+- news | NPR World | 2026-12-29 | Palestinian death toll from the Israel-Hamas war has reached 75,000 | https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza
 - news | New York Times World | 2026-12-28 | The Animals That Took the Spotlight in 2026 | https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 - news | New York Times World | 2026-12-28 | Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 - news | New York Times World | 2026-12-28 | Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’ | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false
@@ -124,6 +147,10 @@
 - news | New York Times World | 2026-12-28 | Amid U.S. Strikes, Cuba Has No Good Choices | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
 - news | New York Times World | 2026-12-29 | What Is the Guantánamo Bay Base in Cuba? | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
 - news | New York Times World | 2026-12-29 | At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html
+- news | New York Times World | 2026-12-29 | Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits | https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html
+- news | New York Times World | 2026-12-29 | Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria | https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html
+- news | New York Times World | 2026-12-29 | 2026 Was a Year of Gold-Fueled Chaos | https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html
+- news | New York Times World | 2026-12-29 | After U.S. Strikes, Cubans Worry What Comes Next | https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html
 - news | The Guardian World | 2026-12-28 | Extreme snowfall kills at least nine in Kashmir region | https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan
 - news | The Guardian World | 2026-12-28 | Choking fires, deadly heat and devastating floods: 2026 in extreme weather | https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026
 - news | The Guardian World | 2026-12-28 | Bakers bemoan impossible cake designs inspired by AI | https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai
@@ -148,6 +175,15 @@
 - news | The Guardian World | 2026-12-28 | Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C | https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions
 - news | The Guardian World | 2026-12-28 | Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River | https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb
 - news | The Guardian World | 2026-12-29 | ‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths | https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb
+- news | The Guardian World | 2026-12-29 | ‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia | https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb
+- news | The Guardian World | 2026-12-29 | Millions of UK televisions may stop working in 2038 owing to Y2K-style bug | https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug
+- news | The Guardian World | 2026-12-29 | Burnham should ensure 99% of people live within a mile of free community space, says thinktank | https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space
+- news | The Guardian World | 2026-12-29 | Cuba’s leader says country will not surrender as Trump issues threats after US strike | https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes
+- news | The Guardian World | 2026-12-29 | Ukraine on track to connect most renewable energy in almost five years | https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power
+- news | The Guardian World | 2026-12-29 | Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge | https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge
+- news | The Guardian World | 2026-12-29 | Tuesday briefing: What happened in Cuba, and what comes next? | https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next
+- news | The Guardian World | 2026-12-29 | Pro-Cuba rallies held across Australia to denounce US military strikes | https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes
+- news | The Guardian World | 2026-12-29 | UK ‘can’t support’ US strike against Cuba, Ed Miliband says | https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband
 - official | UN News | 2026-12-28 | Increasing attacks against LGBTIQ+ people harm us all: UN rights chief | https://news.un.org/feed/view/en/story/2026/12/1169080
 - official | UN News | 2026-12-28 | UN envoy urges stronger protection for children caught in armed conflict | https://news.un.org/feed/view/en/story/2026/12/1169079
 - official | UN News | 2026-12-28 | 12 reasons to be optimistic about global health in 2027 | https://news.un.org/feed/view/en/story/2026/12/1169075
