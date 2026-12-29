@@ -1,12 +1,12 @@
 # Candidates — 2026-12-29 (Tokyo) — last 24h
-# 1160 eligible items, 1140 after mutes, 955 distinct stories; top stories per section below.
+# 1238 eligible items, 1218 after mutes, 1013 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (166 stories)
-- 11.0 | news | 5 sources: New York Times World; Al Jazeera; France 24; WSJ Markets +1 | 2026-12-28 | Here's what to know about the US military strikes on Cuba | https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba
-  > The US has attacked a military shipyard in Cuba, with President Donald Trump saying it was meant to destroy the island nation’s drone and missile program.
+## world (170 stories)
+- 12.5 | news | 6 sources: New York Times World; Al Jazeera; France 24; WSJ Markets +2 | 2026-12-28 | Cuba vows defiance after U.S. military strikes | https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes
+  > The U.S. military struck a Cuban navy shipyard in what President Trump has called "precision strikes" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.
   also: https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss
 - 7.5 | news | 4 sources: The Guardian World; Al Jazeera; France 24; CNBC Top News | 2026-12-28 | Trump claims Cuban drones posed a threat to the US. Not everyone is convinced | https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis
   > There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and…
@@ -14,11 +14,14 @@
 - 7.5 | news | 4 sources: Japan Today; TechCrunch; NPR World; Al Jazeera | 2026-12-28 | Megaspeed now faces criminal charges in Singapore | https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
   > Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
   also: https://japantoday.com/category/world/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips
+- 6.0 | news | 3 sources: NPR World; Al Jazeera; CNBC Top News | 2026-12-28 | Trump says U.S. launched a ‘precision strike’ against Cuba | https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html
+  > Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.
+  also: https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss
 - 5.5 | news | 4 sources: New York Times World; Al Jazeera; NPR World; BBC World | 2026-12-28 | Trump says U.S. launched 'precision strike' against Cuba | https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
   > Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba "was completely successful" and that "all offensive weapons" were destroyed.
   also: https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss
 - 5.0 | news | 1 sources: NPR World | 2026-12-28 | War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack | https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped
-  > Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.
+  > Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays…
 - 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-28 | US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba | https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike
   > President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked…
   also: https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture
@@ -28,46 +31,43 @@
 - 4.5 | news | 2 sources: New York Times World; Wired | 2026-12-28 | The Truth About Cuba’s ‘Dangerous’ Drone Program | https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/
   > Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from…
   also: https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html
-- 4.5 | news | 2 sources: NPR World; CNBC Top News | 2026-12-28 | Trump says U.S. launched a ‘precision strike’ against Cuba | https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html
-  > Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made…
-  also: https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-28 | Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire | https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire
   > Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned…
   also: https://japantoday.com/category/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-28 | Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland | https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says
   > Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had…
   also: https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident
-- 4.5 | news | 2 sources: BBC World; The Japan Times | 2026-12-28 | Singapore prosecutors charge Megaspeed in case linked to Nvidia chips | https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/
-  > The ​case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed's links to ‌the chipmaker.
-  also: https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss
+- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-28 | US strikes on Cuba: "Washington is trying to find someone to negotiate with" | https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with
+  > The United States has attacked a military shipyard in Cuba, with US President Donald Trump saying the strike was aimed at destroying the island nation's drone…
+  also: https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation
 
-## japan (369 stories)
-- 8.0 | news | 3 sources: The Verge; The Japan Times; Japan Today | 2026-12-28 | Trump refuses to sign tougher AI export control bill — but will let it become law | https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
-  > President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is "misguided" and will do "serious damage to our relationship with China." […]
-  also: https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/ https://japantoday.com/category/world/trump-says-he-won%E2%80%99t-sign-chips-export-control-bill-but-it-can-become-law-without-him
+## japan (408 stories)
+- 4.5 | news | 2 sources: Japan Today; France 24 | 2026-12-29 | Death toll in Gaza Strip reaches 75,000, health ministry says | https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
+  > Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.
+  also: https://japantoday.com/category/world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000-gaza%E2%80%99s-health-ministry-says
 - 4.5 | news | 2 sources: Japan Today; Phys.org | 2026-12-28 | The moon and sun team up for another banner year of space spectaculars in 2027 | https://japantoday.com/category/world/the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027
   > The moon and sun team up in 2027 for another banner year of space spectaculars. NASA aims to launch its Artemis III mission this summer, sending a crew…
   also: https://phys.org/news/2026-12-moon-sun-team-banner-year.html
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-28 | Climate change in 2026: A sobering reality in Japan and abroad | https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/
   > From heat waves to landslides, 2026 was not short on climate-linked disasters. But some countermeasures leave room for optimism.
-- 4.0 | news | 1 sources: 共同通信 | 2026-12-28 | 金融引き締め「まだ距離」 日銀委員、12月会合意見 | https://news.jp/i/1510082074879492716
-  > 金融引き締め「まだ距離」 日銀が28日公表した17、18日の金融政策決定会合の主な意見で、政策委員から「（金融）引き締めゾーン...
-  also: https://news.jp/i/1510074019686121941
-- 4.0 | news | 1 sources: 共同通信 | 2026-12-28 | 東証、72円安 午前9時15分現在 | https://news.jp/i/1510076535906959555
-  > 東証、72円安
-  also: https://news.jp/i/1510075225627427678
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-29 | Yen falls as U.S. airstrikes against Cuba fuel dollar rally | https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/
+  > Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced.
+- 4.0 | news | 1 sources: 共同通信 | 2026-12-29 | 東証、午前終値は616円高 AI半導体に買い戻し | https://news.jp/i/1510476688980247258
+  > 東証、午前終値は616円高 29日午前の東京株式市場は、日経平均株価（225種）が反発した。上げ幅は一時600円を超え、6万円を...
+  also: https://news.jp/i/1510471767508435315
+- 4.0 | news | 1 sources: 共同通信 | 2026-12-29 | 東証、493円高 午前9時15分現在 | https://news.jp/i/1510439682092762047
+  > 東証、493円高
+  also: https://news.jp/i/1510438560222184306
+- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-28 | ２９７円安の５万９９４７円２７銭 ２８日の平均株価 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KY2pOWTdNTUd6V0ItTlp5eVllVVNzODFlcmdQT3Q2Ty1JRk91NWVVT19WRUtVaV9EMTdMazM1Z3YwSzlfUGJsRl9KYTVOanVRX1djUDg3dHc5TkxUSmxIN2dVYw?oc=5
+  > ２９７円安の５万９９４７円２７銭 ２８日の平均株価 時事ドットコム
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-28 | Japan’s factory output shows gains despite uncertainty over AI boom outlook | https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/
   > Bank of Japan Gov. Kazuo Ueda has identified the global artificial intelligence boom as a key factor for the timing and pace of further rate hikes.
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-28 | Japan life insurers revamp products in battle for savings | https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products/
-  > Higher interest rates are giving insurers scope to offer more attractive returns on yen-denominated policies after decades of low yields.
 - 4.0 | news | 1 sources: NHK ニュース 主要 | 2026-12-28 | 円相場 1ドル＝162円台半ば 7月介入以来の円安水準 | https://news.web.nhk/newsweb/na/nd-20261228de98910
   > 週明けの28日の東京外国為替市場、投資家の間で日米の金利差があらためて意識されたことで円売りドル買いの動きが広がり、円相場は1ドル＝162円台半ばと日米の通貨当局が協調介入を行ったことし7月以来の円安…
 - 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-28 | アメリカがキューバ攻撃“有事のドル買い”で円安ドル高進む | https://news.web.nhk/newsweb/na/nd-20261228de98980
   > アメリカのトランプ大統領がキューバの軍事施設などに攻撃を行ったと明らかにしたことを受けて、外国為替市場では地政学リスクが高まるという見方からいわゆる“有事のドル買い”が強まっていて、円相場は1ドル＝1…
-- 4.0 | news | 1 sources: NHK ニュース 経済 | 2026-12-28 | 日銀 物価上振れリスクに警戒感 先行きも利上げ必要 | https://news.web.nhk/newsweb/na/nd-20261228de98767
-  > 日銀は、ことし3度目となる利上げを決定した今月の金融政策決定会合の主な意見を公表しました。この中では今回の利上げの判断にあたって、物価の上振れリスクへの警戒感が示されていたほか、先行きについても利上げ…
 
-## markets (44 stories)
+## markets (49 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-28 | Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027 | https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html
   > Josh Brown and Sean Russo revisit Marriott and Airbnb, comparing earnings, chart momentum and the stock levels they’re watching heading into 2027.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-28 | Nvidia may be a coiled spring. Here's how Mike Khouw is trading it | https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html
@@ -87,7 +87,7 @@
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-28 | This map shows why the strike on Cuba is rattling the natural-gas market | https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories
   > Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach the world.
 
-## tech (76 stories)
+## tech (78 stories)
 - 5.0 | news | 1 sources: Techmeme | 2026-12-28 | Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC) | https://www.techmeme.com/261227/p18#a261227p18
   > Katie Silver / BBC : Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing — Asia Business Correspondent, Singapore and — Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.
 - 4.0 | news | 1 sources: Techmeme | 2026-12-28 | Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times) | https://www.techmeme.com/261228/p13#a261228p13
@@ -103,23 +103,25 @@
   also: https://lava.security/blog/ansible-galaxy-compromise https://github.com/fournarin/claymation
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-28 | Anthropic is stealing researchers' work and banning their accounts? | https://twitter.com/centendwiz/status/2137249654743941211
   > Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1481 # Comments: 459
+  also: https://edison-land.github.io/fraude/?lang=en
 - 3.0 | news | 1 sources: IEEE Spectrum | 2026-12-28 | Brain-Like Computing Is Coming to Consumers in 2027 | https://spectrum.ieee.org/neuromorphic-gadgets
   > Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-28 | Check if Claude's trojan ran on your device | https://github.com/LayoutXML/Umber-Finch-check
   > Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 435 # Comments: 142
+- 3.0 | news | 1 sources: The Register | 2026-12-28 | Anthropic under fire for hoovering up metadata on Claude users | https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
+  > The Claudefather is watching
 - 2.5 | news | 2 sources: Ars Technica; Mashable | 2026-12-28 | TV Technica: Our picks for best 2026 shows | https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/
   > Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.
   also: https://mashable.com/entertainment/best-netflix-movies-2026
 - 2.5 | news | 2 sources: The Verge; Science (news) | 2026-12-28 | Springer Nature’s websites have been offline for days after a cyberattack | https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack
   > Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December…
   also: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack
+- 2.5 | news | 2 sources: The Verge; Japan Today | 2026-12-28 | Trump refuses to sign tougher AI export control bill — but will let it become law | https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+  > President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported…
+  also: https://japantoday.com/category/world/trump-says-he-won%E2%80%99t-sign-chips-export-control-bill-but-it-can-become-law-without-him
 - 2.5 | news | 2 sources: TechCrunch; Nikkei Asia | 2026-12-28 | Can a word-guessing game keep AI under control? | https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
   > Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
   also: https://asia.nikkei.com/spotlight/comment/human-reason-must-prevail-to-keep-ai-under-control
-- 1.0 | news | 1 sources: Ars Technica | 2026-12-28 | Scientists turned fish cells into lasers | https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
-  > No word on whether the fish were ill-tempered, before or after the lasers.
-- 1.0 | news | 1 sources: Ars Technica | 2026-12-28 | Why zombie-ant corpses linger longer | https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/
-  > Infected ant cadavers lasted months longer than other infected arthropod remains.
 
 ## science (38 stories)
 - 3.0 | news | 1 sources: New Scientist | 2026-12-28 | How white and pink noise really affect your sleep and your brain | https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -198,7 +200,7 @@
   > NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.
   also: https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026
 
-## music (66 stories)
+## music (74 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-27 | Home Records Label releases The Infinity - GPU-accelerated synth for Windows | https://www.kvraudio.com/news/home-records-label-releases-the-infinity---gpu-accelerated-synth-for-windows-70873?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70873
   > Home Records Label has released The Infinity , a hybrid synthesizer that uses an NVIDIA RTX GPU to generate two layers of sound from thousands of individual partials. With Live Blend, a player can hold a note and gradually turn Dream Pluck into Horizon Brass. The transition can affect just the spectra of the two patches or interpolate other continuous parameters as well. Users can automate the…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-28 | grylght sanctum | https://www.kvraudio.com/product/sanctum-by-grylght?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43498
@@ -208,8 +210,11 @@
 - 5.5 | news | 2 sources: Synth Anatomy; Rekkerd | 2026-12-28 | Liquid Sky D-vices releases Sonic Weather Machine for desktop & iPad | https://rekkerd.org/liquid-sky-d-vices-releases-sonic-weather-machine-for-desktop-ipad/
   > Liquid Sky D-vices has introduced a new experimental ambient effect, sound transformation tool and performance instrument that lives somewhere between an effects processor and an ambient synthesizer. Sonic Weather Machine delivers everything from microscopic sound particles to gigantic sonic weather systems. The original concept for SONIC WEATHER MACHINE was born in 2009 at the kitchen [...] The…
   also: https://synthanatomy.com/2026/12/liquid-sky-sonic-weather-machine-ambient-droning-and-processing-in-a-single-plugin-desktop-ipados.html
+- 5.5 | news | 2 sources: Gearnews; Synth Anatomy | 2026-12-28 | Behringer Pro-800 is open-source and custom PRO-8000 multi-timbral MPE firmware | https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html
+  > Behringer Pro-800 is now open-source, with new PRO-8000 custom firmware from Klaine that turns it into a multi-timbral, MPE-compatible polyphonic analog Synthesizer. Over the past few months, Behringer has announced various products that have been [...] The post Behringer Pro-800 is open-source and custom PRO-8000 multi-timbral MPE firmware appeared first on SYNTH ANATOMY .
+  also: https://www.gearnews.com/behringer-pro-800-synth/
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-28 | Pylobolus Alkove: a 12-voice binaural multi-timbral hybrid Synthesizer is available now | https://synthanatomy.com/2026/12/pylobolus-alkove-a-12-voice-binaural-multi-timbral-hybrid-synthesizer.html
-  > Pylobolus Alkove, unveiled at SFF 2026, is a new 12-voice binaural, multi-timbral hybrid Synthesizer; it’s available to order now. For two years, I’ve been following Pylobolus’s first project, the new company founded by Lionel Gély, [...] The post Pylobolus Alkove: a 12-voice binaural multi-timbral hybrid Synthesizer is available now appeared first on SYNTH ANATOMY .
+  > Pylobolus Alkove, unveiled at SFF 2026, is a new 12-voice binaural, multi-timbral hybrid Synthesizer; it’s available to order now. For two years, I’ve been…
 - 4.0 | news | 1 sources: Gearnews | 2026-12-28 | Behringer Pro VS Mini – UPDATE: 3.0 Firmware with New Features! | https://www.gearnews.com/behringer-pro-vs-mini-update/
   > Behringer's Pro VS Mini receives a v3.0 firmware update that brings a collection of useful updates, including FM, new FX and audio over USB! The post Behringer…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-28 | Catfxnk Creative updates FxnkyCat Meter and FxnkyCat Space to 1.2.0 | https://www.kvraudio.com/news/catfxnk-creative-updates-fxnkycat-meter-and-fxnkycat-space-to-1-2-0-70862?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70862
@@ -223,8 +228,6 @@
   also: https://www.kvraudio.com/product/dan-trung-for-soundbox-by-bunker-samples?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43514
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-28 | FREE: Bloom Ensemble Strings Lite by Excite Audio (limited time) | https://rekkerd.org/free-bloom-ensemble-strings-lite-by-excite-audio-limited-time/
   > Plugin Boutique has launched a limited time promotion on Excite Audio’s Bloom Ensemble Strings Lite, offering the virtual instrument for free through the end…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-28 | UVI All-Stars Sale: Save up to 50% on 2026’s instruments & effects | https://rekkerd.org/uvi-all-stars-sale-instruments-effects/
-  > UVI has announced the launch of its 2026 All-Stars Sale, offering discounts of up to 50% off regular on its latest releases for a few days only. The promotion…
 
 ## culture (49 stories)
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-28 | Did Trump Just Trade Cuba for Taiwan? | https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/

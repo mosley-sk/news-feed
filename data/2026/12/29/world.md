@@ -1,4 +1,4 @@
-# world — 2026-12-29 (Tokyo) — 127 items
+# world — 2026-12-29 (Tokyo) — 152 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-28 | How months of oil blockades, rhetoric preceded the US strikes on Cuba | https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss
@@ -35,12 +35,26 @@
 - news | Al Jazeera | 2026-12-28 | 75,000 Palestinians killed in Israel’s genocidal war on Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss
 - news | Al Jazeera | 2026-12-28 | Why did Trump strike Cuba now? | https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss
 - news | Al Jazeera | 2026-12-28 | Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally | https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss
+- news | Al Jazeera | 2026-12-28 | British couple imprisoned in Iran plead for international help | https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | US strikes Cuba live: Havana slams imperial aggression, vows no concessions | https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Why did the US attack Cuba? | https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Morocco’s Israel ties face public opposition over Gaza war | https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Trump blames Cuba for funding Black Lives Matter protests | https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Southern Australia warned of ‘catastrophic’ bushfire risk | https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | What does the US stand to gain from attacking Cuba? | https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Eastern Libya’s new military commander Saddam Haftar takes oath | https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Thousands flee Sudan border fighting as Ethiopia tensions rise | https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Asia’s stock markets climb, shrugging off US strikes on Cuba | https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | At least two dead, several missing in western Germany building collapse | https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss
 - news | BBC Asia | 2026-12-28 | Indian-administered Kashmir sees heaviest snowfall in a decade | https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-28 | How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly | https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Frank Gardner: Cuba strike 'hasn't come out of nowhere' | https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh | https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions | https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Why has the US launched an attack on Cuba? | https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | Cuban drone pictures shared by US 'underwhelming' - analyst | https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | Hasina's foiled homecoming tests India's gamble on Bangladesh | https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | How Canada is turning its cultural hits into a soft power play | https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-26 | How Europe's far-right parties compare to Germany's hardline AfD | https://www.dw.com/en/how-europe-s-far-right-parties-compare-to-germany-s-hardline-afd/a-80272507?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Mukbang: The psychology of watching strangers eat | https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-28 | Egypt: Mada Masr case highlights press freedom crackdown | https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-world-4025-rdf
@@ -69,13 +83,19 @@
 - news | France 24 | 2026-12-28 | Trump gives shifting justifications for Cuba strikes | https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes
 - news | France 24 | 2026-12-28 | Thousands rally in Europe against US strikes on Cuba | https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba
 - news | France 24 | 2026-12-28 | Strikes on Cuba met with scattered support but widespread doubt in the United States | https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states
+- news | France 24 | 2026-12-29 | Sudan clashes with Ethiopia over RSF cross border attacks | https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks
+- news | France 24 | 2026-12-29 | Death toll in Gaza Strip reaches 75,000, health ministry says | https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
+- news | France 24 | 2026-12-29 | Brazil, Canada and Mexico urge US to halt further strikes on Cuba | https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba
+- news | France 24 | 2026-12-29 | Live: UN Security Council to hold emergency meeting on US strikes on Cuba | https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba
 - news | NPR World | 2026-12-28 | Sudan accuses Ethiopia of civil war involvement, threatening regional stability | https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability
 - news | NPR World | 2026-12-28 | War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack | https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped
 - news | NPR World | 2026-12-28 | U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers | https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel
 - news | NPR World | 2026-12-28 | World leaders react to U.S. attack on Cuba, predominantly with condemnation | https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba
 - news | NPR World | 2026-12-28 | Photos: See the aftermath and reaction to U.S. strikes on Cuba | https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba
 - news | NPR World | 2026-12-28 | Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history | https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine
+- news | NPR World | 2026-12-28 | Cuba vows defiance after U.S. military strikes | https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes
 - news | NPR World | 2026-12-28 | Cubans in Florida rejoice, see glimmer of hope in US strike | https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike
+- news | NPR World | 2026-12-29 | How Berlin is trying to get ahead of New Year's Eve fireworks accidents | https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents
 - news | New York Times World | 2026-12-28 | The Animals That Took the Spotlight in 2026 | https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html
 - news | New York Times World | 2026-12-28 | Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html
 - news | New York Times World | 2026-12-28 | Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’ | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false
@@ -100,6 +120,10 @@
 - news | New York Times World | 2026-12-28 | What Trump Wants in Cuba | https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html
 - news | New York Times World | 2026-12-28 | After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’ | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html
 - news | New York Times World | 2026-12-28 | Protests against the U.S. attack on Cuba break out in cities around the world. | https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world
+- news | New York Times World | 2026-12-28 | Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes | https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html
+- news | New York Times World | 2026-12-28 | Amid U.S. Strikes, Cuba Has No Good Choices | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html
+- news | New York Times World | 2026-12-29 | What Is the Guantánamo Bay Base in Cuba? | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html
+- news | New York Times World | 2026-12-29 | At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana | https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html
 - news | The Guardian World | 2026-12-28 | Extreme snowfall kills at least nine in Kashmir region | https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan
 - news | The Guardian World | 2026-12-28 | Choking fires, deadly heat and devastating floods: 2026 in extreme weather | https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026
 - news | The Guardian World | 2026-12-28 | Bakers bemoan impossible cake designs inspired by AI | https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai
@@ -123,6 +147,7 @@
 - news | The Guardian World | 2026-12-28 | Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’ | https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says
 - news | The Guardian World | 2026-12-28 | Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C | https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions
 - news | The Guardian World | 2026-12-28 | Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River | https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb
+- news | The Guardian World | 2026-12-29 | ‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths | https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb
 - official | UN News | 2026-12-28 | Increasing attacks against LGBTIQ+ people harm us all: UN rights chief | https://news.un.org/feed/view/en/story/2026/12/1169080
 - official | UN News | 2026-12-28 | UN envoy urges stronger protection for children caught in armed conflict | https://news.un.org/feed/view/en/story/2026/12/1169079
 - official | UN News | 2026-12-28 | 12 reasons to be optimistic about global health in 2027 | https://news.un.org/feed/view/en/story/2026/12/1169075

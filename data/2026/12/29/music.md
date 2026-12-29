@@ -1,4 +1,4 @@
-# music — 2026-12-29 (Tokyo) — 58 items
+# music — 2026-12-29 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-28 | Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds | https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/
@@ -7,6 +7,7 @@
 - news | CDM (Create Digital Music) | 2026-12-28 | How to make ambient music, a documentary with Fadi Tabbal | https://cdm.link/how-to-make-ambient/
 - news | Gearnews | 2026-12-28 | Behringer Pro VS Mini – UPDATE: 3.0 Firmware with New Features! | https://www.gearnews.com/behringer-pro-vs-mini-update/
 - news | Gearnews | 2026-12-28 | Highlights of the Year 2026: Guitar Gear | https://www.gearnews.com/highlights-of-the-year-2026-guitar-gear/
+- news | Gearnews | 2026-12-29 | Behringer Pro-800 Alternative Firmware Adds MPE & Layers! | https://www.gearnews.com/behringer-pro-800-synth/
 - news | KVR Audio effects news | 2026-12-26 | ChilledPunks By Rezgari Tech: 50% Off the Complete Plugin Bundle Until 31st December | https://www.kvraudio.com/news/chilledpunks-by-rezgari-tech-50-off-the-complete-plugin-bundle-until-31st-december-70830?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70830
 - news | KVR Audio effects news | 2026-12-27 | Nembrini Audio Year-End Special - 28 Products for $19.99 Each | https://www.kvraudio.com/news/nembrini-audio-year-end-special---28-products-for-19-99-each-70860?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70860
 - news | KVR Audio effects news | 2026-12-27 | Floodo's Audio Labs Releases Freqlet Spectral Channel Strip Plugin | https://www.kvraudio.com/news/floodos-audio-labs-releases-freqlet-spectral-channel-strip-plugin-70865?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70865
@@ -40,6 +41,12 @@
 - news | KVR new plugins & apps | 2026-12-28 | Audio Studio Pro Aether Monolith | https://www.kvraudio.com/product/aether-monolith-by-audio-studio-pro?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43519
 - news | KVR new plugins & apps | 2026-12-28 | Bunker Samples Interlinked | https://www.kvraudio.com/product/interlinked-by-bunker-samples?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43520
 - news | KVR new plugins & apps | 2026-12-28 | Maniac Audio DarkStrip | https://www.kvraudio.com/product/darkstrip-by-maniac-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43521
+- news | KVR new plugins & apps | 2026-12-28 | Fig Pro Audio FigEcho | https://www.kvraudio.com/product/figecho-by-fig-pro-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43522
+- news | KVR new plugins & apps | 2026-12-29 | Tonefield Audio ToneSwitch | https://www.kvraudio.com/product/toneswitch-by-tonefield-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43523
+- news | KVR new plugins & apps | 2026-12-29 | LVC-Audio Tape-MAX | https://www.kvraudio.com/product/tape-max-by-lvc-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43524
+- news | KVR new plugins & apps | 2026-12-29 | ArionLabs SERIES-80 | https://www.kvraudio.com/product/series-80-by-arionlabs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43525
+- news | KVR new plugins & apps | 2026-12-29 | Six Walls The ESQuire | https://www.kvraudio.com/product/the-esquire-by-six-walls?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43526
+- news | KVR new plugins & apps | 2026-12-29 | Jared Ambrose Starbreath | https://www.kvraudio.com/product/starbreath-by-jared-ambrose?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43527
 - news | MusicRadar | 2026-12-28 | “I began writing a song in my head about the drudgery of being an astronaut”: The classic song that transformed Elton John into a superstar | https://www.musicradar.com/artists/best-of-2026-i-began-writing-a-song-in-my-head-about-the-drudgery-of-being-an-astronaut-an-entire-verse-fell-out-of-my-mind-and-onto-the-page-the-classic-song-that-transformed-elton-john-into-a-global-superstar-clone
 - news | MusicRadar | 2026-12-28 | The tense night David Bowie and Queen spontaneously came up with a classic | https://www.musicradar.com/artists/best-of-2026-i-remember-david-reaching-over-to-john-and-saying-no-dont-do-it-like-that-and-john-going-excuse-me-im-the-bass-player-right-this-is-how-i-do-it-the-tense-night-david-bowie-and-queen-spontaneously-came-up-with-a-classic-clone
 - news | MusicRadar | 2026-12-28 | How Alison Moyet and Vince Clarke bottled the sound of heartbreak with Only You | https://www.musicradar.com/artists/best-of-2026-i-understood-it-as-a-great-pop-song-but-i-wasnt-sure-on-the-very-first-listen-as-to-whether-i-liked-it-or-not-how-alison-moyet-and-vince-clarke-bottled-the-sound-of-heartbreak-with-only-you-clone
@@ -59,3 +66,5 @@
 - news | Synth Anatomy | 2026-12-28 | Pylobolus Alkove: a 12-voice binaural multi-timbral hybrid Synthesizer is available now | https://synthanatomy.com/2026/12/pylobolus-alkove-a-12-voice-binaural-multi-timbral-hybrid-synthesizer.html
 - news | Synth Anatomy | 2026-12-28 | Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS) | https://synthanatomy.com/2026/12/liquid-sky-sonic-weather-machine-ambient-droning-and-processing-in-a-single-plugin-desktop-ipados.html
 - news | Synth Anatomy | 2026-12-28 | Zerosize Audio Gizmo: an Ensoniq Fizmo Synthesizer emulator | https://synthanatomy.com/2026/12/zerosize-audio-gizmo-an-ensoniq-fizmo-synthesizer-emulator.html
+- news | Synth Anatomy | 2026-12-29 | Error Instruments TINRS SmartLab: physical modeling meets granular synthesis – dev update | https://synthanatomy.com/2026/12/error-instruments-tinrs-smartlab-physical-modeling-meets-granular-synthesis.html
+- news | Synth Anatomy | 2026-12-29 | Eowave Redondances: a quad-head stereo delay with analog filtering and feedback – out now | https://synthanatomy.com/2026/12/eowave-redondances-a-quad-head-stereo-delay-with-analog-filtering-and-feedback.html

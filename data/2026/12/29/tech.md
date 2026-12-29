@@ -1,4 +1,4 @@
-# tech — 2026-12-29 (Tokyo) — 70 items
+# tech — 2026-12-29 (Tokyo) — 77 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-28 | How We Made a Riso-Printed Zine | https://www.404media.co/how-we-made-a-riso-printed-zine/
@@ -16,12 +16,15 @@
 - news | Hacker News (200+ points) | 2026-12-28 | Anthropic is stealing researchers' work and banning their accounts? | https://twitter.com/centendwiz/status/2137249654743941211
 - news | Hacker News (200+ points) | 2026-12-28 | A SpaceX Odyssey: Hacking the Starlink User Terminal | https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/
 - news | Hacker News (200+ points) | 2026-12-28 | OpenSSH 10.7 | https://www.openssh.org/releasenotes.html
+- news | Hacker News (200+ points) | 2026-12-28 | QBasically | https://www.qbasically.com/
 - news | Hacker News (200+ points) | 2026-12-28 | Claymation with Three.js | https://github.com/fournarin/claymation
 - news | Hacker News (200+ points) | 2026-12-28 | Major breach of Ansible's official registry | https://lava.security/blog/ansible-galaxy-compromise
 - news | Hacker News (200+ points) | 2026-12-28 | What will enter the public domain in 2027? | https://publicdomainreview.org/features/entering-the-public-domain/2027/
+- news | Hacker News (200+ points) | 2026-12-28 | The Mind of a DeepSeek Engineer | https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 - news | Hacker News (200+ points) | 2026-12-28 | Linux man-pages are no longer maintained due to lack of funding | https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
 - news | Hacker News (200+ points) | 2026-12-28 | Time to DeClaude | https://de-claude.net/
 - news | Hacker News (200+ points) | 2026-12-28 | Check if Claude's trojan ran on your device | https://github.com/LayoutXML/Umber-Finch-check
+- news | Hacker News (200+ points) | 2026-12-28 | Fraude – Anthropic Wall of Shame | https://edison-land.github.io/fraude/?lang=en
 - news | IEEE Spectrum | 2026-12-27 | A Flying Wing Jet Speeds Toward a 2027 First Flight | https://spectrum.ieee.org/jetzero-blended-wing-body
 - news | IEEE Spectrum | 2026-12-28 | Brain-Like Computing Is Coming to Consumers in 2027 | https://spectrum.ieee.org/neuromorphic-gadgets
 - news | MIT Technology Review | 2026-12-28 | This invisible light could make indoor air safer | https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
@@ -50,9 +53,13 @@
 - news | Techmeme | 2026-12-28 | Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico) | https://www.techmeme.com/261228/p19#a261228p19
 - news | Techmeme | 2026-12-28 | OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac) | https://www.techmeme.com/261228/p20#a261228p20
 - news | Techmeme | 2026-12-28 | An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava) | https://www.techmeme.com/261228/p21#a261228p21
+- news | Techmeme | 2026-12-29 | Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times) | https://www.techmeme.com/261228/p22#a261228p22
+- news | Techmeme | 2026-12-29 | Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support) | https://www.techmeme.com/261228/p23#a261228p23
 - news | The Register | 2026-12-28 | Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud | https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
 - news | The Register | 2026-12-28 | Hollywood-style cyberattacks became a reality in 2026, thanks to AI | https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
 - news | The Register | 2026-12-28 | Starlink praised for quick patch of RCE vuln in Dishy terminal | https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495
+- news | The Register | 2026-12-28 | Anthropic under fire for hoovering up metadata on Claude users | https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
+- news | The Register | 2026-12-29 | AWS has a new way to hike prices, and GPUs may just be the beginning | https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535
 - news | The Verge | 2026-12-28 | The Pixel Tag is almost the best Android tracker around | https://www.theverge.com/tech/1059189/google-pixel-tag-review
 - news | The Verge | 2026-12-28 | The AI race to where? | https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win
 - news | The Verge | 2026-12-28 | The year AI broke our faith in the written world | https://www.theverge.com/tech/1062023/pangram-ai-writing-2026
