@@ -1,10 +1,10 @@
 # Candidates — 2026-12-30 (Tokyo) — last 24h
-# 1533 eligible items, 1514 after mutes, 1334 distinct stories; top stories per section below.
+# 1545 eligible items, 1526 after mutes, 1344 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (187 stories)
+## world (188 stories)
 - 6.0 | news | 3 sources: New York Times World; Japan Today; NPR World | 2026-12-28 | Putin admits Russian missile crossed into Finland last week | https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident
   > Russian President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident. Putin spoke to reporters…
   also: https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile
@@ -39,7 +39,7 @@
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-29 | Asia’s stock markets climb, shrugging off US strikes on Cuba | https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss
   > Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
 
-## japan (282 stories)
+## japan (290 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-29 | Strategists downplay yen intervention risk despite weakness | https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/
   > The Japanese currency fell as much as 0.6% to ¥162.91 per dollar on Monday, its weakest since touching a year-to-date low of ¥163.99 in July.
 - 5.5 | news | 2 sources: 時事通信 via Google News; 共同通信 | 2026-12-29 | キューバ滞在邦人全員の安全確認 約40人、米軍の攻撃で外務省 | https://news.jp/i/1510452769015185542
@@ -89,7 +89,7 @@
   also: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main
 - 2.0 | official | 1 sources: Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 
-## tech (132 stories)
+## tech (133 stories)
 - 6.5 | news | 2 sources: Techmeme; IndieWire | 2026-12-29 | The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times) | https://www.techmeme.com/261229/p8#a261229p8
   > Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 — In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.
   also: https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/

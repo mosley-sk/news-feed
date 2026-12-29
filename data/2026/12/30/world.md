@@ -1,4 +1,4 @@
-# world — 2026-12-30 (Tokyo) — 84 items
+# world — 2026-12-30 (Tokyo) — 87 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-29 | Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
@@ -26,6 +26,7 @@
 - news | Al Jazeera | 2026-12-29 | MSF suspends South Sudan clinics after staff attacks | https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss
 - news | Al Jazeera | 2026-12-29 | ‘Hands off Cuba’: Protests continue over US air strikes | https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss
 - news | Al Jazeera | 2026-12-29 | Argentina raises price of ‘golden passport’ offering investors citizenship | https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Why has Trump attacked Cuba now? | https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss
 - news | BBC World | 2026-12-28 | How we got here: 7 moments that explain US-Cuba relations | https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | US strike on Havana in maps and images | https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | One dead and five injured after California Sikh temple shooting | https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss
@@ -62,6 +63,7 @@
 - news | NPR World | 2026-12-29 | U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down | https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code
 - news | NPR World | 2026-12-29 | Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism | https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism
 - news | NPR World | 2026-12-29 | 8,000-year-old cave art under threat from mining boom in Turkey | https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art
+- news | NPR World | 2026-12-29 | How Marco Rubio's ambition to change Cuba led to this moment | https://www.npr.org/2026/12/29/nx-s1-6094518/how-marco-rubios-ambition-to-change-cuba-led-to-this-moment
 - news | New York Times World | 2026-12-29 | 2026 Was a Year of Gold-Fueled Chaos | https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html
 - news | New York Times World | 2026-12-29 | Europe’s Far-right Parties Split on Trump’s Cuba Strike | https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba
 - news | New York Times World | 2026-12-29 | Law Experts Condemn Strike on Cuba | https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
@@ -83,5 +85,6 @@
 - news | The Guardian World | 2026-12-29 | US isolated as UN security council members condemn attack on Cuba | https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump
 - news | The Guardian World | 2026-12-29 | Heavy snow and ice across Scotland forecast to cause travel disruption | https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather
 - news | The Guardian World | 2026-12-29 | Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes | https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike
+- news | The Guardian World | 2026-12-29 | Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system | https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
 - official | UN News | 2026-12-29 | Sudan: WFP reaches fewer people as funding falls short | https://news.un.org/feed/view/en/story/2026/12/1169086
 - official | UN News | 2026-12-29 | Security Council LIVE: US attack on Cuba | https://news.un.org/feed/view/en/story/2026/12/1169085

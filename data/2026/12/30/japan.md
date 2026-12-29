@@ -1,4 +1,4 @@
-# japan — 2026-12-30 (Tokyo) — 72 items
+# japan — 2026-12-30 (Tokyo) — 80 items
 # kind | source | published | title | link
 
 - news | NHK ニュース 主要 | 2026-12-29 | 陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」 | https://news.web.nhk/newsweb/na/nd-20261230de99338
@@ -8,6 +8,7 @@
 - news | NHK ニュース 主要 | 2026-12-29 | ラウル・カストロ氏“米軍に生け捕りにされないよう指示" | https://news.web.nhk/newsweb/na/nd-20261230de99339
 - news | NHK ニュース 主要 | 2026-12-29 | 東京都内の救急出動件数 過去最多を更新 | https://news.web.nhk/newsweb/na/nd-20261230de99349
 - news | NHK ニュース 主要 | 2026-12-29 | 東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに | https://news.web.nhk/newsweb/na/nd-20261230de99351
+- news | NHK ニュース 国際 | 2026-12-29 | 日本の新駐ロシア大使 北海道新聞記者の即時解放を求める | https://news.web.nhk/newsweb/na/nd-20261229de99322
 - news | NHK ニュース 政治 | 2026-12-29 | 政府 外国で情報収集を行う組織創設の検討本格化へ | https://news.web.nhk/newsweb/na/nd-20261229de99323
 - news | Nikkei Asia |  | Japan's paper industry fears repeat of steel crisis as China imports surge | https://asia.nikkei.com/business/materials/japan-s-paper-industry-fears-repeat-of-steel-crisis-as-china-imports-surge
 - news | Nikkei Asia |  | Japan's AI ambitions run up against an old outsourcing habit | https://asia.nikkei.com/opinion/japan-s-ai-ambitions-run-up-against-an-old-outsourcing-habit
@@ -16,6 +17,7 @@
 - news | Nikkei Asia |  | Japan holds up approval of new Chinese envoy in diplomatic standoff | https://asia.nikkei.com/politics/international-relations/japan-china-tensions/japan-holds-up-approval-of-new-chinese-envoy-in-diplomatic-standoff
 - news | Nikkei Asia |  | BYD takes drivers off-road to stand out in China's crowded car market | https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-takes-drivers-off-road-to-stand-out-in-china-s-crowded-car-market
 - news | Nikkei Asia |  | AI opens new doors for North Korean IT operatives in Japan: Nikkei probe | https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe
+- news | Nikkei Asia |  | Japan set to shelve plans for tougher smartphone location data protection | https://asia.nikkei.com/business/telecommunication/japan-set-to-shelve-plans-for-tougher-smartphone-location-data-protection
 - news | 共同通信 | 2026-12-29 | 4500万円盗難と通報 兵庫県尼崎市の路上 | https://news.jp/i/1510638866489458980
 - news | 共同通信 | 2026-12-29 | NY円、162円68～78銭 | https://news.jp/i/1510640541237280804
 - news | 共同通信 | 2026-12-29 | 米軍侵攻なら自身の殺害を カストロ氏、家族に指示か | https://news.jp/i/1510641633371177135
@@ -40,6 +42,10 @@
 - news | 共同通信 | 2026-12-29 | 声優と開発、ひんやり感も 和漢植物でやさしく潤す【経済トレンド／気になる商品】 | https://news.jp/i/1510734759274955370
 - news | 共同通信 | 2026-12-29 | ロシア、年末停戦前に攻勢 ウクライナのエネルギー施設被害 | https://news.jp/i/1510740284362211734
 - news | 共同通信 | 2026-12-29 | テスラ車、ドア不具合調査 米当局、370万台対象 | https://news.jp/i/1510743305033171511
+- news | 共同通信 | 2026-12-29 | 大阪で住宅火災、3人安否確認取れず | https://news.jp/i/1510749344327680409
+- news | 共同通信 | 2026-12-29 | 中国とロシア非難、英仏も懸念 キューバ攻撃、米国は正当化 | https://news.jp/i/1510749353366209526
+- news | 共同通信 | 2026-12-29 | 米AI大手、トップが公聴会へ マスク氏ら、来年2月 | https://news.jp/i/1510751205097832614
+- news | 共同通信 | 2026-12-29 | キューバ攻撃反対58％ 米世論、イランより不人気 | https://news.jp/i/1510752239835611169
 - official | 出入国在留管理庁 via Google News | 2026-12-07 | 「特定の分野に係る育成就労制度運用要領-工業製品製造業分野の基準について-」の一部改正 - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qdWZCYjVYNmxHSDdiREw5R1p2NHE3RWhxOVFoQmlMY1NfcENnNFowdG5DU1hLRE9tYUJ2ejlTSndSZVVKc1VIWTBZZXNneWtOZmlsYzhEbkt0ZkU?oc=5
 - news | 時事通信 via Google News | 2026-12-28 | キューバ攻撃を非難 国連総長：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhVWxibjFkTUh5dHFEN2FGbTMxM2lsRUxaa3UwS1dwTzdiNWRPMEV3R1RzVy0wd3BXMTJGSjRlSjhnUE94T3BtMHd2WnB0Q3A1US1wY2M2WHNTTXFJbjRzU2FFVQ?oc=5
 - news | 時事通信 via Google News | 2026-12-28 | ＮＹ株小幅反落、５７ドル安 キューバ攻撃の影響注視 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yU0M0UE1hblJkWGJacmpfVjVtOVluWllxcS0zNkF1NXVpUTNLUmhZRm1JeVZRdUdScTZNVVIweTZGWFZWS3ptdTRka0xFS1RJaG8weDAtRGhGcHBidW1ZQjFvWQ?oc=5
@@ -49,6 +55,7 @@
 - news | 時事通信 via Google News | 2026-12-29 | 「キューバに手を出すな」 欧州各地で米抗議デモ - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxQNE4yNGR1OGFaVnVGcmRJTHZRVk9IMVRkVkJSYmk0VGpXd1dFUlpkLUhuSFlIN0tIZ3NscVJSVmU0WGNsNnQ3X2hDQ29WZzVXbFNvVkZFNjZ4SFFURFQtSUhxX21ndWY1Z3Jna0gzWG53dWtaSEtWMWJZWHY4aXI1OGJ3?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | プーチン氏、フィンランドへのミサイル侵入認める 「技術的不具合」が原因 - 時事ドットコム | https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUI1MUlPcXJzYlpUMG00c1VRdHZkM3FDWDZpVEVPVjEyUHNqRWE0b1RTclJXNEFDRjdzMUNucTFfZjFuaDBEZUE3cnAwWl9zTE14ZC1EQUU4ZXFNQWt3b0NnVDlXNnhUa0hJSl9GOTFkelpHZXkyamRxNTdUREI4cg?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | ６１６円高の６万０５６３円８３銭 ２９日午前の平均株価 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdDNsSThuYk5QVjFqZkdTZ3JZOWRQM0kyUDJScXBmLVNUR2lEZTlPNGNEcDYxZ0t0M3Fnd3NUd3pyc3hPLWpCN2ZVSmRBWmM5MlJtazRUeHpZeF9qU0U5V1FNdw?oc=5
+- news | 時事通信 via Google News | 2026-12-29 | 【社説】トランプ氏、「自由な」キューバ実現を誓う：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PWWI5aWxGSVFKZS10OW5SaGRMeGpiZGduQVFuQmYyYTB4bTB1bEVyLW5ZcHFHdlczUXYzWXhpZWY1VXNZSEU2TGlUSndOaDdUOXV6RE5fa2syWW1JOXhZQjA2UUsxajg?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | aespaのカリナ、「世界で最も美しい顔100人」で2位に - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HcFFnMjVNdnNDcDV6ZC04anQtaDVxck1hdUhGTkRWM09TeXU5bXlvczNQY2FrZ0dwVnhqTWlVRzJSSThwS0JhV3BuRl9DaG9CTUdzNDdyelNZbnhxQnZvWWhHVFQ4dw?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | 円相場、１６２円６７～６９銭 ２９日正午現在：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QbXFvX0J5SmNmSUpFSGo1cnIyTDZhVFFPWFpaSUhtejBRZnNmS3FRbkVjRmtRU3A4Yks3eWJnbVpTUnl6LTV5ZFNVMDZMNE1rRTRNRWJzd2g0UWVId0pwNlk1RQ?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | 「直接の脅威」、トランプ氏が作戦正当化 キューバは断交表明、譲歩否定 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3NyQ01XTTd4YWluUjI5M3MxNkQzWEljV2wtN1ktVDhaRlNsQUI0RjRrclA5cFZ2ZTluT09XTWZmQ2xpQ21ZZGUzQlNTNHFBWUNlTDFFZHRrXzJVYUFjV0k5T2VHdU9KXzVnalJ6clVRd285TEVnZ25ZZVByQVg0Y3Vn?oc=5
@@ -73,3 +80,4 @@
 - news | 時事通信 via Google News | 2026-12-29 | 画像・写真：記者会見に臨むトランプ米大統領：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uMjFPRTh4OXFWVUV6ZEJSN21RemFycDlnbGI0RzV4Zkt5WDJZV0puUklEYWRXZ1JfTklncXd4TV9RZDRnSUlsTlpYNVpfNUZTRGZxVFYzUDZFUkE4RGpsWmFaRXM?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | 画像・写真：中国外相「武力行使に反対」：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uZlJqNGo4NnFNc2tnRTd5Mi0yaHktdXo3ZUF4Z2pYQjZOMmFWZUU5Mk1UZXVuMEdfS0c0bkpGY1NjSE42ZjVxbUZOLWhjNF9Mb3NmMkg0aHkwX2xDSVVfQXZPc2Y?oc=5
 - news | 時事通信 via Google News | 2026-12-29 | 【速報】国連安保理は米国のキューバ攻撃を受けて緊急会合を開き、米大使は「脅威から国土を守るための行動」と正当化した - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE94ekQzN2s2UHBjeDdNUXhDZnpld3liaWZNa2lYY20zQWRBakFJOWZ3bDZYRlRWRWNlNkl2NFMyRmtUNk95ajNSUE5haGV5eUlGTGRweEVzakUwZ2t5NFFZdHlNam1YZw?oc=5
+- news | 時事通信 via Google News | 2026-12-29 | 1年の投資予想の当たり外れ 、2027年への教訓は - 時事ドットコム | https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HN1Z2Sl91dGVtaWpNWWdJMV9yckdSSkxHZlpoR0hxOWJIZFplcjYzU1EtV2JIVThPTS16MEh6TUUtY0ptdzFseGNiUmF0QzdkYkQ1U1c5M29POVVvVmdJSWJrUzY3VTQ?oc=5

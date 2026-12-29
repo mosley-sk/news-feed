@@ -1,4 +1,4 @@
-# tech — 2026-12-30 (Tokyo) — 45 items
+# tech — 2026-12-30 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-29 | Sure looks like insider trading | https://www.404media.co/sure-looks-like-insider-trading/
@@ -39,6 +39,7 @@
 - news | The Register | 2026-12-29 | Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems | https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472
 - news | The Register | 2026-12-29 | How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year | https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195
 - news | The Register | 2026-12-29 | HPE boss says there's no AI bubble, just a possible shortage of bottomless money | https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
+- news | The Register | 2026-12-29 | AI-free Haiku OS seeing lots of AI-related activity | https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553
 - news | The Verge | 2026-12-29 | Claude’s office suite is a logical step toward workplace slopification | https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
 - news | The Verge | 2026-12-29 | A guide to Congress’ big plans for Big Tech | https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
 - news | The Verge | 2026-12-29 | PlayStation has been training AI on your personal data for months | https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
