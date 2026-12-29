@@ -1,4 +1,4 @@
-# markets — 2026-12-29 (Tokyo) — 51 items
+# markets — 2026-12-29 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-21 | CNBC Points Pro: Which credit cards offer Delta lounge access? | https://www.cnbc.com/select/which-credit-cards-offer-delta-lounge-access/
@@ -18,11 +18,14 @@
 - news | CNBC Top News | 2026-12-28 | The housing market is still struggling, but prices keep rising. Here's why | https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html
 - news | CNBC Top News | 2026-12-28 | Stocks are hit with a double-whammy — plus, our Anthropic investment case | https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html
 - news | CNBC Top News | 2026-12-28 | Oil prices edge lower, shaking off U.S. strike on Cuba | https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html
+- news | CNBC Top News | 2026-12-28 | Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research | https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html
 - news | CNBC Top News | 2026-12-28 | S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates | https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html
 - news | CNBC Top News | 2026-12-29 | The Iran war tested crypto. Here's how Dubai and bitcoin fared | https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
 - news | CNBC Top News | 2026-12-29 | Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test | https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
 - news | CNBC Top News | 2026-12-29 | Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks | https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html
 - news | CNBC Top News | 2026-12-29 | From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets | https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html
+- news | CNBC Top News | 2026-12-29 | Treasury yields rise as investors await Fed Minutes | https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html
+- news | CNBC Top News | 2026-12-29 | Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027 | https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html
 - news | MarketWatch Top Stories | 2026-12-28 | Markets face two new threats as a wild year draws to a close | https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | The retirement cost families aren’t talking about | https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life | https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories
@@ -32,6 +35,10 @@
 - news | MarketWatch Top Stories | 2026-12-28 | The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better. | https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-28 | Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. | https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-29 | We fear our 401(k) will run out — so why do we treat our paychecks as infinite? | https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | Singer Børns sells charming L.A. bungalow for $1.3 million, just 2 years after buying it | https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million | https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | My brother left 70% of his estate to charities. Can I challenge these beneficiary designations? | https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | The race to build self-improving AI has an unconventional contender | https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-28 | Stock Market Today: Cuba Strike, Chip Bill Send Nasdaq Lower | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead | https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-28 | These Chip Stocks Offer AI Rewards Without All the Risk | https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main
@@ -52,3 +59,9 @@
 - news | WSJ Markets | 2026-12-29 | Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate | https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-29 | A New Breed of Firms Is Encroaching on Private Equity’s Turf | https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-29 | Singapore Dollar Consolidates Amid Holiday-Thinned Trading | https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | Stock Market Today: Treasury Yields Jump, Stock Futures Slip | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | The Wall Street Capital Bonanza Is About to Get More Intense | https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | The Misguided Government Rule Creating AI Blind Spots | https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | How Trump Landed on a Warning Shot for Cuba | https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | U.S. Futures Fall as Treasury Yields Hit Four-Week High | https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | Wall Street Puts Megacap Tech Stocks Back on Top | https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main

@@ -1,19 +1,19 @@
 # Candidates — 2026-12-29 (Tokyo) — last 24h
-# 1127 eligible items, 1110 after mutes, 929 distinct stories; top stories per section below.
+# 1314 eligible items, 1296 after mutes, 1091 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (167 stories)
-- 12.5 | news | 6 sources: New York Times World; Al Jazeera; France 24; WSJ Markets +2 | 2026-12-28 | Cuba vows defiance after U.S. military strikes | https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes
+## world (201 stories)
+- 11.0 | news | 5 sources: New York Times World; Al Jazeera; France 24; WSJ Markets +1 | 2026-12-28 | Cuba vows defiance after U.S. military strikes | https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes
   > The U.S. military struck a Cuban navy shipyard in what President Trump has called "precision strikes" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.
   also: https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss
 - 7.5 | news | 4 sources: The Guardian World; Al Jazeera; France 24; CNBC Top News | 2026-12-28 | Trump claims Cuban drones posed a threat to the US. Not everyone is convinced | https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis
   > There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and…
   also: https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss
-- 6.0 | news | 3 sources: France 24; Japan Today; BBC World | 2026-12-28 | Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland | https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says
-  > Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country's airspace due to a "technical malfunction", Finland's presidency said Monday. The incident triggered diplomatic outrage among NATO and European allies and led Finland to summon Russia's ambassador.
-  also: https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss
+- 7.5 | news | 4 sources: France 24; Japan Today; BBC World; The Guardian World | 2026-12-29 | A rare near-apology from Putin – but was Finland incursion really an accident? | https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia
+  > Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had…
+  also: https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident
 - 6.0 | news | 3 sources: Japan Today; France 24; NPR World | 2026-12-29 | Death toll in Gaza Strip reaches 75,000, health ministry says | https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
   > Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.
   also: https://japantoday.com/category/world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000-gaza%E2%80%99s-health-ministry-says https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza
@@ -31,17 +31,17 @@
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-28 | Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire | https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire
   > Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned…
   also: https://japantoday.com/category/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv
-- 4.5 | news | 2 sources: New York Times World; Al Jazeera | 2026-12-28 | Taiwan Rejects Trump’s Claim that Island is Part of China | https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html
-  > President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be…
-  also: https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss
-- 4.0 | news | 3 sources: The Guardian World; New York Times World; Al Jazeera | 2026-12-28 | Cuban Americans in Miami hail Trump and celebrate US strikes on the island | https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction
-  > Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might…
-  also: https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss
-- 4.0 | news | 3 sources: New York Times World; Al Jazeera; BBC World | 2026-12-28 | Why has the US struck Cuba and what do we know so far? | https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss
-  > Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.
-  also: https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss
+- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-29 | 'A war in search of justification': Trump offers shifting explanations for Cuba strikes | https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes
+  > US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba…
+  also: https://www.france24.com/en/video/20261228-us-strikes-on-cuba-washington-is-trying-to-find-someone-to-negotiate-with https://www.france24.com/en/video/20261228-us-strikes-on-cuba-destroying-drone-programme-is-a-pretext
+- 3.0 | news | 1 sources: BBC World | 2026-12-28 | 'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions | https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss
+  > Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.
+- 3.0 | news | 1 sources: New York Times World | 2026-12-28 | Trump’s Remarks on Taiwan Hint at Major Policy Change | https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html
+  > President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s…
 
-## japan (327 stories)
+## japan (339 stories)
+- 6.0 | news | 1 sources: The Japan Times | 2026-12-29 | Strategists downplay yen intervention risk despite weakness | https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/
+  > The Japanese currency fell as much as 0.6% to ¥162.91 per dollar on Monday, its weakest since touching a year-to-date low of ¥163.99 in July.
 - 4.5 | news | 2 sources: Japan Today; Phys.org | 2026-12-28 | The moon and sun team up for another banner year of space spectaculars in 2027 | https://japantoday.com/category/world/the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027
   > The moon and sun team up in 2027 for another banner year of space spectaculars. NASA aims to launch its Artemis III mission this summer, sending a crew…
   also: https://phys.org/news/2026-12-moon-sun-team-banner-year.html
@@ -50,6 +50,9 @@
   also: https://japantoday.com/category/world/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-28 | Climate change in 2026: A sobering reality in Japan and abroad | https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/
   > From heat waves to landslides, 2026 was not short on climate-linked disasters. But some countermeasures leave room for optimism.
+- 4.0 | news | 3 sources: Japan Today; The Japan Times; France 24 | 2026-12-29 | Democrats vow to quickly restrain Trump on Cuba once they take power in Congress | https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress
+  > Congressional Democrats furiously pushed back Monday on President Donald Trump’s overnight strikes on Cuba, making clear just days before they take power that they will try and prevent further military action. The strikes in Cuba are accelerating an already contentious fight between Trump and the incoming Democratic majority over the president’s use of military force. Democrats have pledged to…
+  also: https://japantoday.com/category/world/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress https://www.japantimes.co.jp/news/2026/12/29/world/politics/cuba-strikes-democrats-congress/
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-29 | Yen falls as U.S. airstrikes against Cuba fuel dollar rally | https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/
   > Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced.
 - 4.0 | news | 1 sources: 共同通信 | 2026-12-29 | 東証、午前終値は616円高 AI半導体に買い戻し | https://news.jp/i/1510476688980247258
@@ -60,14 +63,10 @@
   also: https://news.jp/i/1510438560222184306
 - 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-28 | ２９７円安の５万９９４７円２７銭 ２８日の平均株価 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KY2pOWTdNTUd6V0ItTlp5eVllVVNzODFlcmdQT3Q2Ty1JRk91NWVVT19WRUtVaV9EMTdMazM1Z3YwSzlfUGJsRl9KYTVOanVRX1djUDg3dHc5TkxUSmxIN2dVYw?oc=5
   > ２９７円安の５万９９４７円２７銭 ２８日の平均株価 時事ドットコム
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-29 | Japan preparing for rollout of entry screening system for foreign nationals | https://www.japantimes.co.jp/news/2026/12/29/japan/society/jesta-entry-screening-system/
-  > The new system is intended to tighten the country's immigration controls while streamlining procedures.
 - 4.0 | news | 1 sources: 共同通信 | 2026-12-29 | 東証反発、終値は808円高 6万円回復、半導体関連など買い | https://news.jp/i/1510536030607327925
   > 東証反発、終値は808円高 29日の東京株式市場は、日経平均株価（225種）が反発し、6万円を回復した。前日の米半導体株高を受け...
-- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-28 | 利上げ見送れば円安リスク 物価上振れ懸念―日銀１２月会合 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrdkFBcjhjRkVvdHVZZk90RmF2RGxmSkpkNnVNZ29FRllBZzlPV2RjdEotVmQzZ1Ztc20zSDN6bXlXY1dyNGstc09vbzI3RTB5ZjhDS3NYS0pXZG9SZ2s0QUxhYw?oc=5
-  > 利上げ見送れば円安リスク 物価上振れ懸念―日銀１２月会合 時事ドットコム
 
-## markets (47 stories)
+## markets (58 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-28 | Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027 | https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html
   > Josh Brown and Sean Russo revisit Marriott and Airbnb, comparing earnings, chart momentum and the stock levels they’re watching heading into 2027.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-28 | Nvidia may be a coiled spring. Here's how Mike Khouw is trading it | https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html
@@ -87,17 +86,25 @@
 - 1.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-28 | This map shows why the strike on Cuba is rattling the natural-gas market | https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories
   > Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach the world.
 
-## tech (71 stories)
+## tech (144 stories)
+- 6.0 | news | 1 sources: MIT Technology Review | 2026-12-29 | How will we know when we’ve found life beyond Earth? | https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/
+  > MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…
+- 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-29 | Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents | https://arxiv.org/abs/2612.41960
+  > Hierarchical robot agents pair a slow vision-language planner with a fast vision-language-action (VLA) policy. If the robot waits for each plan, planner latency multiplies completion time; if it plans ahead, cached plans carry stale coordinates and lookahead the planner does not yet know. We present a scheduler that needs no retraining of planner or VLA and requests plans before they are needed,…
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-29 | Interpretable Behavior Planning for Long-Tail Urban Driving | https://arxiv.org/abs/2612.42854
+  > Long-tail urban situations, such as road closures, standoffs in narrow passages and frozen sensor streams, require maneuvers beyond ordinary lane following. We present a modular driving system that addresses them through explicit behavior selection. A rule-based selector with fixed priorities maps an interpretable scene state to a driving behavior. On-road behaviors are planned in the Frenet…
 - 4.0 | news | 1 sources: Techmeme | 2026-12-28 | Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times) | https://www.techmeme.com/261228/p13#a261228p13
   > Financial Times : Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs — Dmytro's first victim was an older woman with a soft voice. — She was disabled, living on a pension of about €600 …
+- 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-29 | LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis | https://arxiv.org/abs/2612.41600
+  > Synthesizing Lyapunov functions and stabilizing controllers that maximize certified regions of attraction (ROAs) remains a fundamental challenge in nonlinear control. Existing methods often suffer from limited interpretability and high verification costs or struggle to generalize across nonlinear dynamics. We propose LyapEvolve, a verification-guided adaptive framework that leverages recursive…
 - 3.0 | news | 1 sources: TechCrunch | 2026-12-28 | When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
-  > As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
+  > As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay…
 - 3.0 | news | 1 sources: Wired | 2026-12-28 | The 6 Best Laptops for Battery Life | https://www.wired.com/story/best-laptops-for-battery-life/
   > Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options
 - 3.0 | news | 1 sources: Techmeme | 2026-12-28 | OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac) | https://www.techmeme.com/261228/p20#a261228p20
-  > Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode — OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone …
+  > Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still…
 - 3.0 | news | 1 sources: Techmeme | 2026-12-28 | Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls "a serious alignment issue" (Zvi Mowshowitz/Don't Worry About the Vase) | https://www.techmeme.com/261228/p15#a261228p15
-  > Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If you are not pushing what capabilities can do, it is hard to go wrong with either.
+  > Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-28 | What will enter the public domain in 2027? | https://publicdomainreview.org/features/entering-the-public-domain/2027/
   > Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 215 #…
   also: https://lava.security/blog/ansible-galaxy-compromise https://github.com/fournarin/claymation
@@ -110,16 +117,6 @@
   > Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 435 # Comments: 142
 - 3.0 | news | 1 sources: The Register | 2026-12-28 | Anthropic under fire for hoovering up metadata on Claude users | https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
   > The Claudefather is watching
-- 2.5 | news | 2 sources: Ars Technica; Mashable | 2026-12-28 | TV Technica: Our picks for best 2026 shows | https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/
-  > Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.
-  also: https://mashable.com/entertainment/best-netflix-movies-2026
-- 2.5 | news | 2 sources: The Verge; Science (news) | 2026-12-28 | Springer Nature’s websites have been offline for days after a cyberattack | https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack
-  > Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December…
-  also: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack
-- 1.0 | news | 1 sources: Ars Technica | 2026-12-28 | Scientists turned fish cells into lasers | https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
-  > No word on whether the fish were ill-tempered, before or after the lasers.
-- 1.0 | news | 1 sources: Ars Technica | 2026-12-28 | Why zombie-ant corpses linger longer | https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/
-  > Infected ant cadavers lasted months longer than other infected arthropod remains.
 
 ## science (39 stories)
 - 3.0 | news | 1 sources: New Scientist | 2026-12-28 | How white and pink noise really affect your sleep and your brain | https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
@@ -198,20 +195,27 @@
   > NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.
   also: https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026
 
-## music (78 stories)
+## audio (27 stories)
+- 6.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-29 | SpeechScript: Text-to-Speech as Program Generation | https://arxiv.org/abs/2612.42632
+  > We present SpeechScript, which casts text-to-speech synthesis as program generation. Our approach separates the acoustic properties that a language model must predict from those that a synthesizer can compute. Using only its original vocabulary, a 0.8B-parameter text-only language model writes a human-readable program with interpretable acoustic controls. The model first plans the timing and…
+- 5.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-29 | Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents | https://arxiv.org/abs/2612.41890
+  > We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design,…
+- 5.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-29 | Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations | https://arxiv.org/abs/2612.43503
+  > Audio Large Language Models (Audio-LLMs) increasingly explain their speech-emotion predictions by citing vocal delivery such as tone or pitch. A fluent prosodic rationale, however, does not guarantee that prosody drove the prediction. We find that, in the models we audit, hearing emotional delivery, responding when its pitch and energy are flattened, and reporting it are different things. Our…
+- 5.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-29 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | https://arxiv.org/abs/2612.45150
+  > Hybrid speech recognizers carry a transducer head and an auxiliary CTC head on one encoder. The head is often chosen by greedy accuracy. This case study shows one system where that choice changes once a language model (LM) is added. We fine-tune a 1.1B parameter Parakeet TDT-CTC model for Vietnamese and decode one checkpoint on 33,256 test clips. Greedy TDT gives 12.45% word error rate (WER) and…
+
+## music (83 stories)
 - 6.0 | news | 1 sources: KVR Audio instruments news | 2026-12-27 | Home Records Label releases The Infinity - GPU-accelerated synth for Windows | https://www.kvraudio.com/news/home-records-label-releases-the-infinity---gpu-accelerated-synth-for-windows-70873?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70873
   > Home Records Label has released The Infinity , a hybrid synthesizer that uses an NVIDIA RTX GPU to generate two layers of sound from thousands of individual partials. With Live Blend, a player can hold a note and gradually turn Dream Pluck into Horizon Brass. The transition can affect just the spectra of the two patches or interpolate other continuous parameters as well. Users can automate the…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-28 | grylght sanctum | https://www.kvraudio.com/product/sanctum-by-grylght?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43498
   > sanctum is a reverb you choose by walking: seven real recorded rooms, joined by doors. explore the hold. every room is a reverb. rooms. - 7 real recorded spaces on 3 levels, from a burial chamber to a mine. - six doors, gates and a curtain: open one and the next room joins in, quieter and further off. - walk the keeper toward a wall, a corner or an open door and the sound shifts with him. - no…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-29 | Lunatik Audio Luna Meters | https://www.kvraudio.com/product/luna-meters-by-lunatik-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43541
   > Every meter you need, in one window. Luna Meters is a free metering and analysis plugin that puts spectrum, waveform, loudness, stereo and level metering side by side, with built-in reference comparison. Modules: - Spectrum: see your frequency balance, and compare it against a reference track (dropped in or fed via sidechain) at the same loudness - Beat wave: redraws one beat on every beat so the…
-- 5.5 | news | 2 sources: Gearnews; Synth Anatomy | 2026-12-28 | Behringer Pro-800 is open-source and custom PRO-8000 multi-timbral MPE firmware | https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html
-  > Behringer Pro-800 is now open-source, with new PRO-8000 custom firmware from Klaine that turns it into a multi-timbral, MPE-compatible polyphonic analog Synthesizer. Over the past few months, Behringer has announced various products that have been [...] The post Behringer Pro-800 is open-source and custom PRO-8000 multi-timbral MPE firmware appeared first on SYNTH ANATOMY .
-  also: https://www.gearnews.com/behringer-pro-800-synth/
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-28 | Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS) | https://synthanatomy.com/2026/12/liquid-sky-sonic-weather-machine-ambient-droning-and-processing-in-a-single-plugin-desktop-ipados.html
   > Liquid Sky Sonic Weather Machine is a plugin that provides ambient droning and processing in a single plugin for macOS, Windows, and iPadOS. At the end of November, Liquid Sky released a completely overhauled version [...] The post Liquid Sky Sonic Weather Machine: ambient droning and processing in a single plugin (desktop/iPadOS) appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-28 | Pylobolus Alkove: a 12-voice binaural multi-timbral hybrid Synthesizer is available now | https://synthanatomy.com/2026/12/pylobolus-alkove-a-12-voice-binaural-multi-timbral-hybrid-synthesizer.html
-  > Pylobolus Alkove, unveiled at SFF 2026, is a new 12-voice binaural, multi-timbral hybrid Synthesizer; it’s available to order now. For two years, I’ve been…
+  > Pylobolus Alkove, unveiled at SFF 2026, is a new 12-voice binaural, multi-timbral hybrid Synthesizer; it’s available to order now. For two years, I’ve been following Pylobolus’s first project, the new company founded by Lionel Gély, [...] The post Pylobolus Alkove: a 12-voice binaural multi-timbral hybrid Synthesizer is available now appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: Gearnews | 2026-12-28 | Behringer Pro VS Mini – UPDATE: 3.0 Firmware with New Features! | https://www.gearnews.com/behringer-pro-vs-mini-update/
   > Behringer's Pro VS Mini receives a v3.0 firmware update that brings a collection of useful updates, including FM, new FX and audio over USB! The post Behringer…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-28 | Catfxnk Creative updates FxnkyCat Meter and FxnkyCat Space to 1.2.0 | https://www.kvraudio.com/news/catfxnk-creative-updates-fxnkycat-meter-and-fxnkycat-space-to-1-2-0-70862?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70862
@@ -225,6 +229,8 @@
   also: https://www.kvraudio.com/product/dan-trung-for-soundbox-by-bunker-samples?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43514
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-28 | FREE: Bloom Ensemble Strings Lite by Excite Audio (limited time) | https://rekkerd.org/free-bloom-ensemble-strings-lite-by-excite-audio-limited-time/
   > Plugin Boutique has launched a limited time promotion on Excite Audio’s Bloom Ensemble Strings Lite, offering the virtual instrument for free through the end…
+- 4.0 | news | 1 sources: Rekkerd | 2026-12-28 | UVI All-Stars Sale: Save up to 50% on 2026’s instruments & effects | https://rekkerd.org/uvi-all-stars-sale-instruments-effects/
+  > UVI has announced the launch of its 2026 All-Stars Sale, offering discounts of up to 50% off regular on its latest releases for a few days only. The promotion…
 
 ## culture (45 stories)
 - 4.5 | news | 2 sources: Rolling Stone; The Japan Times | 2026-12-28 | Did Trump Just Trade Cuba for Taiwan? | https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/
@@ -238,10 +244,11 @@
 - 2.5 | news | 2 sources: Polygon; Mashable | 2026-12-29 | PlayStation privacy policy update says it may train AI on users personal data | https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out
   > PlayStation may have been using customers' personal data to train AI since September. The company has retroactively updated its privacy policy to allow such use, and there seems to be no way to opt out.
   also: https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/
+- 2.5 | news | 2 sources: Mashable; France 24 | 2026-12-29 | 'Nobody here surrenders': Cuban president reacts to US strikes | https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes
+  > 🇨🇺 Just hours after a #US strike on Cuba, the island’s communist president Miguel Diaz-Canel addressed an anti-American rally, vowing that no one would surrender in the face of US aggression. 🇺🇸
+  also: https://mashable.com/life/internet-reacts-to-us-invasion-of-cuba
 - 1.0 | news | 1 sources: Polygon | 2026-12-28 | Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones | https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/
   > To prevent AI clones from popping up before launch, an indie studio has published it on Roblox ahead of release.
-- 1.0 | news | 1 sources: Polygon | 2026-12-28 | One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments | https://www.polygon.com/titanium-court-ap-thomson-interview/
-  > Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design.
 
 ## film (28 stories)
 - 4.0 | news | 3 sources: Variety; IndieWire; The Japan Times | 2026-12-28 | Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement | https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/

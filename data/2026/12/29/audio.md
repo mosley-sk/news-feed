@@ -1,0 +1,32 @@
+# audio — 2026-12-29 (Tokyo) — 29 items
+# kind | source | published | title | link
+
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization | https://arxiv.org/abs/2612.41698
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent | https://arxiv.org/abs/2612.41971
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS | https://arxiv.org/abs/2612.42061
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation | https://arxiv.org/abs/2612.42539
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds | https://arxiv.org/abs/2612.44109
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex | https://arxiv.org/abs/2612.44721
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers | https://arxiv.org/abs/2612.44976
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | OMNIVIA Technical Report | https://arxiv.org/abs/2612.45296
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU | https://arxiv.org/abs/2612.41603
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching | https://arxiv.org/abs/2612.41938
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis | https://arxiv.org/abs/2612.43749
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention | https://arxiv.org/abs/2612.44220
+- preprint | arXiv cs.SD (sound) | 2026-12-29 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | https://arxiv.org/abs/2612.45150
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents | https://arxiv.org/abs/2612.41890
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR | https://arxiv.org/abs/2612.41905
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Hypothesis Clustering and Merging with Metadata Token for Recognizing Real Multi-talker Speech | https://arxiv.org/abs/2612.41906
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Diagnosing and Mitigating the Intonation Bottleneck in Semantic Audio Tokens | https://arxiv.org/abs/2612.42612
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | SpeechScript: Text-to-Speech as Program Generation | https://arxiv.org/abs/2612.42632
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | StreamFlowTSE: Flow-Based Streaming Target Speaker Extraction with Role-Aware History Conditioning | https://arxiv.org/abs/2612.42954
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection | https://arxiv.org/abs/2612.43276
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model | https://arxiv.org/abs/2612.43705
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation | https://arxiv.org/abs/2612.44178
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Noise-Robust N-way K-shot Acoustic Event Classification with Multi-Condition Support Set and Shot Repetition | https://arxiv.org/abs/2612.44666
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Separating Singer Initialization from Voice Matching in Few-Shot Singing Voice Conversion | https://arxiv.org/abs/2612.45053
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Checkpoint Selection and Adaptation Dynamics in Singing Voice Conversion Banks | https://arxiv.org/abs/2612.45054
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | FlaxSpeaker: An Open-Source Speaker Verification Framework in JAX and Flax | https://arxiv.org/abs/2612.45261
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Learning Progressive Frame Compression in Speech Encoders | https://arxiv.org/abs/2612.43485
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Auditing Prosodic Faithfulness in Audio-LLM Speech Emotion Explanations | https://arxiv.org/abs/2612.43503
+- preprint | arXiv eess.AS (audio & speech) | 2026-12-29 | Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations | https://arxiv.org/abs/2612.44355

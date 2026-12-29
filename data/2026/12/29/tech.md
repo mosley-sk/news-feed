@@ -1,4 +1,4 @@
-# tech — 2026-12-29 (Tokyo) — 83 items
+# tech — 2026-12-29 (Tokyo) — 160 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-28 | How We Made a Riso-Printed Zine | https://www.404media.co/how-we-made-a-riso-printed-zine/
@@ -9,6 +9,7 @@
 - news | Ars Technica | 2026-12-28 | Why zombie-ant corpses linger longer | https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/
 - news | Ars Technica | 2026-12-28 | Scientists turned fish cells into lasers | https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/
 - news | Ars Technica | 2026-12-28 | Trump's attempts to prop up coal aren't working | https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/
+- news | Ars Technica | 2026-12-29 | Film Technica: Our top picks for the best films of 2026 | https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/
 - news | Hacker News (200+ points) | 2026-12-24 | A new A.I. find in a 1968 photo from space: The flash of a nuclear test | https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html
 - news | Hacker News (200+ points) | 2026-12-28 | University of Arizona Systems Down After Cybersecurity Incident | https://it.arizona.edu/incident
 - news | Hacker News (200+ points) | 2026-12-28 | US launches airstrikes on Cuba | https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1
@@ -19,6 +20,7 @@
 - news | Hacker News (200+ points) | 2026-12-28 | QBasically | https://www.qbasically.com/
 - news | Hacker News (200+ points) | 2026-12-28 | Claymation with Three.js | https://github.com/fournarin/claymation
 - news | Hacker News (200+ points) | 2026-12-28 | Major breach of Ansible's official registry | https://lava.security/blog/ansible-galaxy-compromise
+- news | Hacker News (200+ points) | 2026-12-28 | Mosquito biting preferences at a large music festival | https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875
 - news | Hacker News (200+ points) | 2026-12-28 | What will enter the public domain in 2027? | https://publicdomainreview.org/features/entering-the-public-domain/2027/
 - news | Hacker News (200+ points) | 2026-12-28 | The Mind of a DeepSeek Engineer | https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 - news | Hacker News (200+ points) | 2026-12-28 | Linux man-pages are no longer maintained due to lack of funding | https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
@@ -26,6 +28,7 @@
 - news | Hacker News (200+ points) | 2026-12-28 | Check if Claude's trojan ran on your device | https://github.com/LayoutXML/Umber-Finch-check
 - news | Hacker News (200+ points) | 2026-12-28 | Fraude – Anthropic Wall of Shame | https://edison-land.github.io/fraude/?lang=en
 - news | Hacker News (200+ points) | 2026-12-28 | The recovery of the Morris Worm's original source code, after 38 years | https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
+- news | Hacker News (200+ points) | 2026-12-29 | Humane | https://www.yanirnulman.com/humane
 - news | Hacker News (200+ points) | 2026-12-29 | Removing a fraud prevention test from Claude | https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
 - news | Hacker News (200+ points) | 2026-12-29 | OpenRouter for Uncensored Models | https://openuncensored.com
 - news | Hacker News (200+ points) | 2026-12-29 | Every "rogue AI" incident was prompted to go rogue | https://emeraldbook.org/news/dec-2526-2/
@@ -33,6 +36,8 @@
 - news | IEEE Spectrum | 2026-12-28 | Brain-Like Computing Is Coming to Consumers in 2027 | https://spectrum.ieee.org/neuromorphic-gadgets
 - news | MIT Technology Review | 2026-12-28 | This invisible light could make indoor air safer | https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
 - news | MIT Technology Review | 2026-12-28 | What’s next in space for 2027 | https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/
+- news | MIT Technology Review | 2026-12-29 | How will we know when we’ve found life beyond Earth? | https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/
+- news | MIT Technology Review | 2026-12-29 | Four predictions for cybersecurity in 2027 | https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/
 - news | TechCrunch | 2026-12-28 | Energy storage had a big 2026. Its future looks even brighter. | https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/
 - news | TechCrunch | 2026-12-28 | The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-28 | The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/
@@ -61,6 +66,8 @@
 - news | Techmeme | 2026-12-29 | Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support) | https://www.techmeme.com/261228/p23#a261228p23
 - news | Techmeme | 2026-12-29 | Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters) | https://www.techmeme.com/261228/p24#a261228p24
 - news | Techmeme | 2026-12-29 | A look at Ohio State's bet on an "AI first" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal) | https://www.techmeme.com/261229/p1#a261229p1
+- news | Techmeme | 2026-12-29 | Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck) | https://www.techmeme.com/261229/p2#a261229p2
+- news | Techmeme | 2026-12-29 | Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg) | https://www.techmeme.com/261229/p3#a261229p3
 - news | The Register | 2026-12-28 | Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud | https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
 - news | The Register | 2026-12-28 | Hollywood-style cyberattacks became a reality in 2026, thanks to AI | https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
 - news | The Register | 2026-12-28 | Starlink praised for quick patch of RCE vuln in Dishy terminal | https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495
@@ -74,6 +81,8 @@
 - news | The Verge | 2026-12-28 | Trump refuses to sign tougher AI export control bill — but will let it become law | https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
 - news | The Verge | 2026-12-28 | Springer Nature’s websites have been offline for days after a cyberattack | https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack
 - news | The Verge | 2026-12-28 | The Apple Watch Series 12 is back to its best price ahead of the new year | https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale
+- news | The Verge | 2026-12-29 | Anthropic removes Claude feature that silently scanned your devices | https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+- news | The Verge | 2026-12-29 | The movies we couldn’t stop talking about in 2026 | https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important
 - news | Wired | 2026-12-28 | The Most Dangerous People on the Internet in 2026 | https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/
 - news | Wired | 2026-12-28 | The Best Cheap Phone Plans for Calling on a Budget | https://www.wired.com/story/best-cheap-phone-plans/
 - news | Wired | 2026-12-28 | Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station | https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/
@@ -84,3 +93,71 @@
 - news | Wired | 2026-12-28 | How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You | https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/
 - news | Wired | 2026-12-28 | Everything We Know About the US Attack on Cuba | https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/
 - news | Wired | 2026-12-28 | The Truth About Cuba’s ‘Dangerous’ Drone Program | https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/
+- news | Wired | 2026-12-29 | The Worst Hacks of 2026 | https://www.wired.com/story/the-worst-hacks-of-2026/
+- news | Wired | 2026-12-29 | AT&T Review: Reliable Service, No Frills | https://www.wired.com/review/att-wireless/
+- news | Wired | 2026-12-29 | Getting Government Contracts Is the New Government Efficiency | https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/
+- news | Wired | 2026-12-29 | Get Ready for AI in Your Brain | https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
+- news | Wired | 2026-12-29 | I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned | https://www.wired.com/story/arcteryx-sperro-sv-system-0/
+- news | Wired | 2026-12-29 | Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks | https://www.wired.com/story/chromebooks-vs-windows-laptops/
+- news | Wired | 2026-12-29 | Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared | https://www.wired.com/story/dell-xps-13-vs-surface-laptop/
+- news | Wired | 2026-12-29 | iFixit’s Workbench Is a Repair Shop on Your Phone | https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets | https://arxiv.org/abs/2612.41474
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis | https://arxiv.org/abs/2612.41600
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method | https://arxiv.org/abs/2612.41612
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics | https://arxiv.org/abs/2612.41623
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | SHARC-Drive: Hardware-Aware Simulation for Real-Time Autonomous Driving | https://arxiv.org/abs/2612.41626
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory | https://arxiv.org/abs/2612.41628
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | HippoMapping: A Hippocampal-Inspired Cognitive Mapping | https://arxiv.org/abs/2612.41645
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents | https://arxiv.org/abs/2612.41662
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Kinematic Spectral Preview: Compact Curvature Encoding for Learning-Based Path Tracking in Automated Driving | https://arxiv.org/abs/2612.41685
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids | https://arxiv.org/abs/2612.41686
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning | https://arxiv.org/abs/2612.41688
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids | https://arxiv.org/abs/2612.41737
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | FieldDrive: Field-Guided One-Step Trajectory Generation and Reward Optimization for Autonomous Driving | https://arxiv.org/abs/2612.41799
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | TRIAD: A Tri-Layer Embodied Knowledge Graph for Precondition-Grounded Long-Horizon Planning | https://arxiv.org/abs/2612.41839
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping | https://arxiv.org/abs/2612.41852
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation | https://arxiv.org/abs/2612.41875
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement | https://arxiv.org/abs/2612.41909
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation | https://arxiv.org/abs/2612.41945
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents | https://arxiv.org/abs/2612.41960
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models | https://arxiv.org/abs/2612.41990
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles | https://arxiv.org/abs/2612.41999
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | CLARiM: Closed-Loop Active Perception for Relational Grounding in Mobile Manipulation | https://arxiv.org/abs/2612.42007
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting | https://arxiv.org/abs/2612.42018
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Teaching World Action Models to Put the Future into Words | https://arxiv.org/abs/2612.42047
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning | https://arxiv.org/abs/2612.42070
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation | https://arxiv.org/abs/2612.42096
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Why Did You Do That? The Role of Explanations for Proactive Robots | https://arxiv.org/abs/2612.42122
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | PRISM: A Gait-Preserving Fourier Motion Prior for Quadrupedal Locomotion on Complex Terrain | https://arxiv.org/abs/2612.42141
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Lightweight Causal Temporal Modeling for Online Phase and Step Recognition in Robot-Assisted Radical Prostatectomy | https://arxiv.org/abs/2612.42174
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models | https://arxiv.org/abs/2612.42222
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms | https://arxiv.org/abs/2612.42238
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs | https://arxiv.org/abs/2612.42242
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Steering to Arrive on Time: Time-Aware Guiding Vector Fields | https://arxiv.org/abs/2612.42298
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | DexHarness: Harness Learning for Dexterous Manipulation | https://arxiv.org/abs/2612.42300
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Code2World2Action: Code-Guided World Action Models | https://arxiv.org/abs/2612.42338
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | What a Fool Believes: Characterizing Plausible Environments from Weak Sensing Histories | https://arxiv.org/abs/2612.42372
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Learning Task-Relevant Gaze for Robust Visual Navigation | https://arxiv.org/abs/2612.42457
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Rank-JEPA: Relative Action Scoring with Latent Prediction Differences | https://arxiv.org/abs/2612.42507
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation | https://arxiv.org/abs/2612.42508
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Narua-0: An Agentic-Native Model for Embodied Navigation | https://arxiv.org/abs/2612.42510
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes | https://arxiv.org/abs/2612.42533
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Bringing $\pi_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation | https://arxiv.org/abs/2612.42549
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction | https://arxiv.org/abs/2612.42551
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads | https://arxiv.org/abs/2612.42625
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Actuator Digital Twins for High-Speed Robot Trajectory Optimization | https://arxiv.org/abs/2612.42644
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | When Can Local Planning Replace Search in World Models? | https://arxiv.org/abs/2612.42714
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks | https://arxiv.org/abs/2612.42731
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation | https://arxiv.org/abs/2612.42774
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Shortcutting Revisited: Improved Sampling and Irreplaceable Optimality | https://arxiv.org/abs/2612.42786
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation | https://arxiv.org/abs/2612.42813
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | LazyRUA: Why Plan Again When You Can Act? | https://arxiv.org/abs/2612.42814
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place | https://arxiv.org/abs/2612.42819
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation | https://arxiv.org/abs/2612.42826
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | TerraCon: A Terrain Constraint-Annotated Human Locomotion Dataset for Assistive Robotics | https://arxiv.org/abs/2612.42830
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies | https://arxiv.org/abs/2612.42851
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Interpretable Behavior Planning for Long-Tail Urban Driving | https://arxiv.org/abs/2612.42854
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving | https://arxiv.org/abs/2612.42869
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving | https://arxiv.org/abs/2612.42905
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics | https://arxiv.org/abs/2612.42910
+- preprint | arXiv cs.RO (robotics) | 2026-12-29 | AnchorWAM: Imagining Key Events for Faster and Reliable Robotic Manipulation | https://arxiv.org/abs/2612.42918
