@@ -1,0 +1,47 @@
+# culture — 2026-12-30 (Tokyo) — 44 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-29 | Krillion answers today: One in a Krillion questions, answers for Dec. 29, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-29-2026
+- news | Mashable | 2026-12-29 | The 16 memes that defined an extremely online 2026 | https://mashable.com/life/16-best-memes-2026
+- news | Mashable | 2026-12-29 | CES 2027: Car trends on the horizon | https://mashable.com/tech/ces-2027-car-trends-to-expect
+- news | Mashable | 2026-12-29 | A new encrypted cloud storage platform has a 1TB lifetime subscription on sale for $120 | https://mashable.com/tech/dec-29-nygma-encypted-cloud-storage-lifetime-subscription-1tb
+- news | Mashable | 2026-12-29 | Take some of the detective work out of coding for just $19.97 | https://mashable.com/tech/dec-29-microsoft-visual-studio-professional-2026
+- news | Mashable | 2026-12-29 | Get professional building design tools with an Autodesk Revit subscription for $295 | https://mashable.com/tech/dec-29-autodesk-revit-1-year-subscription
+- news | Mashable | 2026-12-29 | How to watch Houston vs. Oregon online for free | https://mashable.com/entertainment/houston-oregon-college-football-2026-live-stream-for-free
+- news | Mashable | 2026-12-29 | The 20 best British TV shows of 2026 | https://mashable.com/entertainment/best-british-tv-shows-2026
+- news | Mashable | 2026-12-29 | The tools Jacknjellify creators Michael and Cary Huang used to turn their animation hobby into a career | https://mashable.com/life/jacknjellify-animation-creator-tools-in-my-bag
+- news | Mashable | 2026-12-29 | Kick off 2027 with more than just a weight number: This 8-electrode Renpho smart scale is 15% off | https://mashable.com/life/dec-29-renpho-smart-scale-deal
+- news | Mashable | 2026-12-29 | This tiny Fitbit Inspire 3 will buzz you off the couch in 2027 — and it is 31% off in every colorway | https://mashable.com/life/dec-29-fitbit-inspire-3-deal
+- news | Mashable | 2026-12-29 | Tired of nightly watch charging? The Garmin vívoactive 5 is 44% off right now. | https://mashable.com/life/dec-29-garmin-vivoactive-5-deal
+- news | Mashable | 2026-12-29 | Your future sore muscles will thank you: This heat-and-cold Renpho mini massage gun is now 37% off | https://mashable.com/life/dec-29-renpho-mini-massage-gun-deal
+- news | Mashable | 2026-12-29 | Anthony Padilla and Ian Hecox chat Smosh Winter Games, talent show chaos, and the Grinch twist | https://mashable.com/life/smosh-winter-games-interview-anthony-padilla-ian-hecox-anders-norberg
+- news | Mashable | 2026-12-29 | This Etekcity smart scale tracks 14 body metrics without making you squint at an app — and it is 25% off right now | https://mashable.com/life/dec-29-etekcity-smart-scale-deal
+- news | Mashable | 2026-12-29 | Show off your favorite memories with the Amazon Alexa digital picture frame for its lowest price yet | https://mashable.com/tech/dec-29-amazon-alexa-digital-picture-frame-deal
+- news | Mashable | 2026-12-29 | Spend $50+ at Target on home essential cleaning supplies and get a free $15 Target gift card | https://mashable.com/life/dec-29-target-home-care-gift-card-deal
+- news | Mashable | 2026-12-29 | Stow your Christmas tree with this $10 storage bag | https://mashable.com/life/dec-29-cosy-family-christmas-tree-storage-bag-deal
+- news | Mashable | 2026-12-29 | Unofficial GTA 6 PC port mods are already spiraling out of control, literally | https://mashable.com/entertainment/unofficial-gta-6-pc-port-mods-katamari-ai
+- news | Mashable | 2026-12-29 | The Home Depot is giving away free tools and batteries with purchase. Heres how to cash in on the deal. | https://mashable.com/life/dec-29-free-tool-battery-home-depot-deal
+- news | Mashable | 2026-12-29 | Influencer Ana Gabriela Amato, wife of soccer star Julián Quiñones, has died | https://mashable.com/life/ana-gabriela-amato-influencer-death
+- news | Mashable | 2026-12-29 | The Garmin Dash Cam Mini 3 is on sale at Amazon for under $85 — save $65 | https://mashable.com/tech/dec-29-garmin-dash-cam-mini-3-deal
+- news | Mashable | 2026-12-29 | Prep for wintry weather with 39% off the Honeywell Home Smart Color Thermostat | https://mashable.com/life/dec-29-honeywell-home-smart-color-thermostat-deal
+- news | Mashable | 2026-12-29 | What is Frenzy? The viral social media app promising no ads, no algorithm, and no doomscrolling. | https://mashable.com/tech/what-is-frenzy-viral-social-media-app-invite-only
+- news | Polygon | 2026-12-29 | Star Wars Boss Responds to Fan Backlash Ahead of Ashoka Season 2 | https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/
+- news | Polygon | 2026-12-29 | Epic Games Store Gives Away Gripping Crafting Survival Game for 24 Hours | https://www.polygon.com/the-survivalists-epic-games-store-free-holiday-offer/
+- news | Polygon | 2026-12-29 | Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television | https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/
+- news | Polygon | 2026-12-29 | An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines | https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/
+- news | Polygon | 2026-12-29 | Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist | https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/
+- news | Polygon | 2026-12-29 | Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction | https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/
+- news | Polygon | 2026-12-29 | Robert Eggers Reveals the Secret Behind ‘Werwulf’s Brutal Opening Scene | https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/
+- news | Polygon | 2026-12-29 | Visionquest Showrunner Says He’s Far From Done With Marvel | https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/
+- news | Polygon | 2026-12-29 | Pokémon Go 'New Year's 2027' event and Timed Research guide | https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/
+- news | Polygon | 2026-12-29 | Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming | https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/
+- news | Rolling Stone | 2026-12-29 | Fred Armisen Has One Dream Sketch That Never Happened | https://www.rollingstone.com/tv-movies/tv-movie-features/fred-armisen-sound-effects-wednesday-1235670264/
+- news | Rolling Stone | 2026-12-29 | Slayyyter Likens Her Viral Hit ‘Crank’ to the ‘Sounds of Hell’ in New ‘The Breakdown’ Video | https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/
+- news | Rolling Stone | 2026-12-29 | SZA Drops ‘Low’ Video With Travis Scott: ‘Let’s See What Else We Got on the Hard Drive’ | https://www.rollingstone.com/music/music-news/sza-low-music-video-travis-scott-1235684671/
+- news | Rolling Stone | 2026-12-29 | Clint Eastwood’s Daughter Francesca Pens Tribute: ‘We Never Said Goodbye, Only See You Later’ | https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-daughter-francesca-tribute-1235684715/
+- news | Rolling Stone | 2026-12-29 | Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Results for Accuser Who Recanted | https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663/
+- news | Rolling Stone | 2026-12-29 | 6 Bullet Journals to Help You Stay Organized in the New Year | https://www.rollingstone.com/product-recommendations/lifestyle/best-bullet-journal-notebooks-1270699/
+- news | Rolling Stone | 2026-12-29 | Mazzy Star’s Suki Ewers Dead at 66 | https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/
+- news | Rolling Stone | 2026-12-29 | Anna Cathcart Says Goodbye to ‘XO, Kitty’ Following Series Cancellation | https://www.rollingstone.com/tv-movies/tv-movie-news/xo-kitty-canceled-three-seasons-netflix-anna-cathcart-1235684750/
+- news | Rolling Stone | 2026-12-29 | PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C. | https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/
+- news | Rolling Stone | 2026-12-29 | It’s Raining Men: The Internet Is Losing Its Mind Over These 2027 ‘Hottest Democrats’ Calendars | https://www.rollingstone.com/product-recommendations/lifestyle/buy-2027-hot-democrats-wall-calendar-online-1235684611/

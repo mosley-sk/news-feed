@@ -1,0 +1,29 @@
+# markets — 2026-12-30 (Tokyo) — 26 items
+# kind | source | published | title | link
+
+- news | CNBC Top News | 2026-12-29 | China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target | https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html
+- news | CNBC Top News | 2026-12-29 | Starbucks to test new food items in 2027 as turnaround gains steam | https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html
+- news | CNBC Top News | 2026-12-29 | Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds | https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html
+- news | CNBC Top News | 2026-12-29 | 2026 was a pivotal year for prediction markets. What awaits them in 2027 | https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html
+- news | CNBC Top News | 2026-12-29 | Amazon shares are doing something unusual | https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html
+- news | CNBC Top News | 2026-12-29 | If you trade on prediction markets, avoid these 4 types of wagers, experts say | https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html
+- news | CNBC Top News | 2026-12-29 | Blackstone’s new real estate co-chief explains how to make data centers a safe bet | https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html
+- news | CNBC Top News | 2026-12-29 | I'm buying Ferrari stock for a competitive edge few companies can match | https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html
+- news | CNBC Top News | 2026-12-29 | Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more | https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html
+- news | CNBC Top News | 2026-12-29 | The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement | https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html
+- news | CNBC Top News | 2026-12-29 | Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement | https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html
+- news | CNBC Top News | 2026-12-29 | Where can you borrow up to $500 fast? | https://www.cnbc.com/select/how-to-borrow-500-dollars/
+- news | CNBC Top News | 2026-12-29 | House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February | https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html
+- news | CNBC Top News | 2026-12-29 | What new memory price forecasts mean for Micron — plus, Starbucks experiments | https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html
+- news | CNBC Top News | 2026-12-29 | Google says attacker stole code of Gemini AI models in cyber breach | https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+- official | Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
+- news | MarketWatch Top Stories | 2026-12-29 | Aptiv investors get more bad news. Wall Street still thinks the stock can take off. | https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | Want to work less but not ready to retire? Here’s how to make the shift. | https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. | https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled. | https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025 | https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-29 | Treasury and European Bond Yields Climb Due to Geopolitical Concerns | https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | U.S. Natural Gas Futures Steady After Big Drop | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-after-big-drop-6cf3d1c0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | Opinion | Should Credit-Card Interest Rates Be Capped? | https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last. | https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-1d085ac9?mod=rss_markets_main

@@ -1,0 +1,43 @@
+# media — 2026-12-30 (Tokyo) — 40 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-29 | How Creators Became the Media Business in 2026 | https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/
+- news | Adweek | 2026-12-29 | 13 Execs on How AI Will Change TV in 2027 | https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/
+- news | Adweek | 2026-12-29 | News Networks Plan Mix of Festive and Introspective to Ring in 2027 | https://www.adweek.com/tvnewser/here-is-how-the-news-networks-will-ring-in-2027/
+- news | Billboard | 2026-12-29 | Here’s the Top-Grossing Film for Each Year From 1977 to 2026 | https://www.billboard.com/lists/top-grossing-films-each-year/
+- news | Billboard | 2026-12-29 | All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More | https://www.billboard.com/lists/aria-vega-latin-mafia-rainao-chuyin-latin-up-and-comers/
+- news | Billboard | 2026-12-29 | Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts | https://www.billboard.com/lists/bing-crosby-mariah-carey-lady-gaga-chart-highlights-jan-2/
+- news | Billboard | 2026-12-29 | Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial | https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/
+- news | Billboard | 2026-12-29 | Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66 | https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/
+- news | Billboard | 2026-12-29 | The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More | https://www.billboard.com/lists/songs-most-weeks-number-1-hot-songs-charts/
+- news | Billboard | 2026-12-29 | Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’ | https://www.billboard.com/music/music-news/travis-barker-wishes-daughter-alabama-happy-21st-birthday-1236414499/
+- news | Billboard | 2026-12-29 | Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’ | https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/
+- news | Billboard | 2026-12-29 | Soulja Boy Arrested on Felony Drug Charges in Georgia | https://www.billboard.com/music/rb-hip-hop/soulja-boy-arrested-charges-1236413784/
+- news | Billboard | 2026-12-29 | Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027 | https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/
+- news | Deadline | 2026-12-29 | 82 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’ | https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/
+- news | Deadline | 2026-12-29 | House Democrats Schedule AI Safety Hearing With Tech Titans: “We Are Ready To Deliver Strong, Enforceable Guardrails” | https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/
+- news | Deadline | 2026-12-29 | ‘Doomsday’ Has Robust Second Monday Of $21M+, Ahead Of ‘Spider-Man: Brand New Day’ – Box Office | https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/
+- news | Deadline | 2026-12-29 | ‘XO Kitty’ Star Anna Cathcart On Series Cancellation: “A Corner Of My Heart Will Always Have An XO Engraved On It” | https://deadline.com/2026/12/xo-kitty-anna-cathcart-series-cancellation-reaction-1237259583/
+- news | Deadline | 2026-12-29 | TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027 | https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/
+- news | Deadline | 2026-12-29 | Francesca Eastwood Shares Final Photo She Took Of Her Dad Clint Eastwood Before His Death; Kyle & Morgan Eastwood Tributes | https://deadline.com/2026/12/francesca-eastwood-last-photo-clint-eastwood-kyle-eastwood-1237259602/
+- news | Deadline | 2026-12-29 | ‘The Rookie North’ Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple ‘The Rookie’ Crossovers, Including Tim & Lucy Visit, And More | https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/
+- news | Deadline | 2026-12-29 | ‘Spider-Man: Brand New Day’: Read The Screenplay That Finds Tom Holland’s Peter Parker In A World That Has Forgotten Him | https://deadline.com/2026/12/spider-man-brand-new-day-script-read-the-screenplay-1237259590/
+- news | Deadline | 2026-12-29 | ‘The Good Daughter’s Rose Byrne & Meghann Fahy On Who’s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes | https://deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844/
+- news | Deadline | 2026-12-29 | ‘The Traitors’ UK Host Reveals Covert Way She Communicates With Alan Cumming In The Castle | https://deadline.com/2026/12/the-traitors-claudia-winkleman-alan-cumming-castle-notes-1237259551/
+- news | Deadline | 2026-12-29 | ‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026 | https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/
+- news | Podnews | 2026-12-29 | New laws for podcasters from Jan 1 | https://podnews.net/update/podcast-laws-jan1
+- news | The Ankler | 2026-12-29 | Brand Money to Macrodramas: 27 TV Execs on Where to Grow in 2027 | https://theankler.com/tv-growth-opportunities-2027-macrodramas-ai-cmos/
+- news | The Ankler | 2026-12-29 | Marvel vs. DC: The AI Wars Are Coming | https://theankler.com/marvel-vs-dc-the-ai-wars-are-coming/
+- news | The Ankler | 2026-12-29 | Bring Back Producers — And 8 More Ways to Fix Hollywood in 2027 | https://theankler.com/bring-back-producers-and-8-more-ways-to-fix-hollywood-in-2027/
+- news | The Ankler | 2026-12-29 | 🎧 10 Best Movies of the Year; ‘Artificial’ Meets ‘Anora’ | https://theankler.com/yura-borisov-artificial-video-interview/
+- news | The Ankler | 2026-12-29 | Exclusive: Netflix’s Creator Strategy Is Working. An Insider Reveals Phase 2 | https://theankler.com/netflix-creator-strategy-viewership-plans/
+- news | TheWrap | 2026-12-29 | Elon Musk, Sam Altman and Other AI Leaders to Testify in Congress on Guardrails | https://www.thewrap.com/media-platforms/politics/ai-leaders-congress-testify-elon-musk-sam-altman-february-2027/
+- news | TheWrap | 2026-12-29 | Brad Bird, Andy Garcia and Marlon Wayans Among Astra Film Award Honorees | Exclusive | https://www.thewrap.com/industry-news/awards/brad-bird-andy-garcia-and-marlon-wayans-among-astra-award-honorees-exclusive/
+- news | TheWrap | 2026-12-29 | ‘Baywatch’ Review: Fox Reboot Makes a Splash With Surprisingly Fun Retro Fantasy | https://www.thewrap.com/creative-content/reviews/baywatch-2027-review-fox/
+- news | TheWrap | 2026-12-29 | ‘King of Queens’ Writer Says She Did Not Get Along With Kevin James While Working on ‘Nightmare’ Sitcom | https://www.thewrap.com/creative-content/tv-shows/king-of-queens-michelle-nader-kevin-james-nightmare-show/
+- news | TheWrap | 2026-12-29 | Willem Dafoe Recounts a Previously Untold Brush With Death While Filming ‘Platoon’: ‘It Could Have Been Me’ | https://www.thewrap.com/creative-content/movies/willem-dafoe-recounts-brush-with-death-while-filming-platoon-video/
+- news | TheWrap | 2026-12-29 | 10 New Shows Coming to HBO in 2027 | https://www.thewrap.com/creative-content/what-to-watch/new-hbo-shows-2027-release-dates/
+- news | TheWrap | 2026-12-29 | ‘Pose’ Star Angelica Ross Calls Out Gay ‘Harry Potter’ Fans for Continuing to Support J.K. Rowling Series | https://www.thewrap.com/creative-content/tv-shows/pose-angelica-ross-condemns-gay-harry-potter-fans-watching-hbo-series-jk-rowling/
+- news | TheWrap | 2026-12-29 | Bari Weiss Relaunches ‘Honestly’ Podcast After CBS Role Put It on Year-Long Hiatus | https://www.thewrap.com/media-platforms/journalism/bari-weiss-relaunches-free-press-podcast-honestly/
+- news | TheWrap | 2026-12-29 | The 11 Best Overlooked Movies of 2026 | https://www.thewrap.com/creative-content/movies/best-overlooked-movies-2026/
+- news | TheWrap | 2026-12-29 | Netflix’s ‘Cliff Booth’ Launches to Nearly 21 Million Views After Limited Theatrical Run | https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/

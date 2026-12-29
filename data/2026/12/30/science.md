@@ -1,0 +1,45 @@
+# science — 2026-12-30 (Tokyo) — 42 items
+# kind | source | published | title | link
+
+- news | New Scientist | 2026-12-29 | Intercepting cancer allows us to stop the disease before it even starts | https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-29 | Stephen Baxter chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604759-stephen-baxter-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-29 | The first in-body CRISPR treatment is expected to be approved soon | https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-29 | Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide | https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html
+- news | Phys.org | 2026-12-29 | New cell-level mapping links mitochondrial shape changes to gene expression | https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html
+- news | Phys.org | 2026-12-29 | Layered superconductor withstands extreme magnetic fields | https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html
+- news | Phys.org | 2026-12-29 | A common language for children of concern | https://phys.org/news/2026-12-common-language-children.html
+- news | Phys.org | 2026-12-29 | Survey highlights how loneliness varies across groups of college students | https://phys.org/news/2026-12-survey-highlights-loneliness-varies-groups.html
+- news | Phys.org | 2026-12-29 | Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock' | https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html
+- news | Phys.org | 2026-12-29 | Floating plastic may be a breeding trap for some wildlife, lake experiment reveals | https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html
+- news | Phys.org | 2026-12-29 | Alien rings could be brighter than their own planets | https://phys.org/news/2026-12-alien-brighter-planets.html
+- news | Phys.org | 2026-12-29 | Why is it pink, and why does it smell like that? The chemistry of Christmas ham | https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html
+- news | Phys.org | 2026-12-29 | Carbon clues: How we can improve our knowledge of extinct mammal diets | https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html
+- news | Phys.org | 2026-12-29 | Stressed adults are turning to toys—here's the type of play that actually helps, according to research | https://phys.org/news/2026-12-stressed-adults-toys-play.html
+- news | Phys.org | 2026-12-29 | The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast | https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html
+- news | Phys.org | 2026-12-29 | Waste sheep blood could give traditional lime mortars a water-resistant makeover | https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html
+- news | Phys.org | 2026-12-29 | Corncob waste can produce valuable industrial chemicals | https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html
+- news | Phys.org | 2026-12-29 | Pregnant sheep, Roman glass and a belt with 16 beads mark early Viking burial | https://phys.org/news/2026-12-pregnant-sheep-roman-glass-belt.html
+- news | Phys.org | 2026-12-29 | Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand | https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html
+- news | Phys.org | 2026-12-29 | New mapping method helps cities pinpoint sources of neighborhood air pollution | https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html
+- news | Phys.org | 2026-12-29 | What day is it? The science of losing track of time between Christmas and New Year's | https://phys.org/news/2026-12-day-science-track-christmas-year.html
+- news | Phys.org | 2026-12-29 | How solar radiation affects the Earth's upper atmosphere and satellite movement | https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html
+- news | Phys.org | 2026-12-29 | Don't give up—New Year's resolutions are more successful than you might think | https://phys.org/news/2026-12-dont-year-resolutions-successful.html
+- news | Phys.org | 2026-12-29 | Bots are writing 5‑star reviews: How to spot the fakes | https://phys.org/news/2026-12-bots-5star-fakes.html
+- news | Phys.org | 2026-12-29 | 'I'm booorrrred!' How parents can approach this big feeling during school breaks | https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html
+- news | Phys.org | 2026-12-29 | Revealing the hidden electronic redistribution behind nickel-catalyzed urea oxidation | https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html
+- news | Phys.org | 2026-12-29 | AI model spots maize leaf diseases and pests from field photos | https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html
+- news | Phys.org | 2026-12-29 | A pulse of light reverses electron spin alignment without relying on a magnetic field | https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html
+- news | Phys.org | 2026-12-29 | Why do we ignore the people right in front of us to look at our phones? | https://phys.org/news/2026-12-people-front.html
+- news | Phys.org | 2026-12-29 | Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere | https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html
+- news | Phys.org | 2026-12-29 | Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics | https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html
+- news | Phys.org | 2026-12-29 | Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving | https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html
+- news | Phys.org | 2026-12-29 | Why E.T. might use galactic stellar beacons to attract attention | https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html
+- news | Science (news) | 2026-12-29 | Lab animals may have bad psychedelic trips that confound hallucinogen studies | https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies
+- news | Science (news) | 2026-12-29 | Our best News photography of 2026 | https://www.science.org/content/article/our-best-news-photography-2026
+- news | ScienceDaily top science | 2026-12-29 | After decades of unity, the world’s largest chimpanzee community descends into violence | https://www.sciencedaily.com/releases/2026/12/261219225159.htm
+- news | ScienceDaily top science | 2026-12-29 | The Earth didn’t just crack, it curved. And it was caught on camera | https://www.sciencedaily.com/releases/2026/12/261221234750.htm
+- news | ScienceDaily top science | 2026-12-29 | Velociraptor was hiding three new dinosaur species in plain sight | https://www.sciencedaily.com/releases/2026/12/261219225150.htm
+- news | ScienceDaily top science | 2026-12-29 | Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans | https://www.sciencedaily.com/releases/2026/12/261217201322.htm
+- news | ScienceDaily top science | 2026-12-29 | Popular sugar substitute linked to brain cell damage and increased stroke risk | https://www.sciencedaily.com/releases/2026/12/261220230338.htm
+- news | ScienceDaily top technology | 2026-12-29 | A simple trick could overcome one of the biggest barriers to the quantum internet | https://www.sciencedaily.com/releases/2026/12/261219011217.htm
+- news | ScienceDaily top technology | 2026-12-29 | Even a broken link can trigger a dangerous AI “meltdown” | https://www.sciencedaily.com/releases/2026/12/261229020623.htm

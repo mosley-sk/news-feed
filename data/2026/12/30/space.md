@@ -1,0 +1,31 @@
+# space — 2026-12-30 (Tokyo) — 28 items
+# kind | source | published | title | link
+
+- news | Space.com | 2026-12-29 | Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks | https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today
+- news | Space.com | 2026-12-29 | The top 10 astronomical discoveries of 2026 | https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026
+- news | Space.com | 2026-12-29 | What has SpaceX become? How Elon Musk's company changed in a transformative 2026 | https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026
+- news | Space.com | 2026-12-29 | The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more | https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more
+- news | Space.com | 2026-12-29 | Birds of a different feather | Space photo of the day for Dec. 29, 2026 | https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026
+- news | Space.com | 2026-12-29 | On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage | https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026
+- news | The Planetary Society | 2026-12-29 | Planetary defense polarimetry: A new telescope tool to help defend Earth | https://www.planetary.org/articles/a-new-telescope-tool-to-help-defend-earth
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley | https://arxiv.org/abs/2612.42151
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Thorium Abundances in FGK Planet-Host Stars: Galactic Chemical Evolution and Constraints on a Planet-Host Signature | https://arxiv.org/abs/2612.42602
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Robustness of cislunar transfers using sequences of lobe dynamics | https://arxiv.org/abs/2612.42777
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Ephsta: A pipeline for resolving blended stars in the era of Euclid and Roman follow-up microlensing observations | https://arxiv.org/abs/2612.43052
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Visible region spectral similarity of low-albedo Mars Trojan 1999 UJ7 to T-type asteroids and to the martian moons | https://arxiv.org/abs/2612.43474
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits | https://arxiv.org/abs/2612.43910
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | $p$-Adic Mathematics and Heat Transfer Processes in Cometary Nuclei | https://arxiv.org/abs/2612.43964
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Loops, cusps and minimum peak specific charge for circular orbit reversal in a corotating dipole field | https://arxiv.org/abs/2612.44263
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Jump Detection Can Redden Asteroid Colors in Roman Commissioning Images | https://arxiv.org/abs/2612.44369
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Systematic KMTNet Planetary Anomaly Search. XIV. Complete Sample of 2022 Prime-Field Planets | https://arxiv.org/abs/2612.44396
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | The specific integral of motion in 3:2 resonance | https://arxiv.org/abs/2612.44517
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Evolutionary habitable-zone histories of known exoplanets: pre-main-sequence hot starts and ocean condensation around low-mass stars | https://arxiv.org/abs/2612.44621
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | GCT0737, a Nearly Coplanar Trans-Neptunian Object with a ~ 1100 au, and the Reach of the Galactic Tide | https://arxiv.org/abs/2612.45093
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | A Universal Cutoff in the Exoplanet Mass-Ratio Distribution from Gaia DR4 | https://arxiv.org/abs/2612.45131
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Oxygen Fractionation in Massive Young Stellar Objects as a Test for Protoplanetary Inheritance | https://arxiv.org/abs/2612.41481
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | LNEM: Lunar Neural Elevation Model | https://arxiv.org/abs/2612.42683
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | From the Magnetosheath to L1: Identifying Magnetosonic Solitary Structures in the Solar Wind | https://arxiv.org/abs/2612.42803
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | FAUST XXXIV. Formaldehyde deuteration in the L1551 protostellar infalling streamer | https://arxiv.org/abs/2612.44825
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | A catalogue of over a million periodic orbits of the planar three-body problem | https://arxiv.org/abs/2612.44942
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | A century of orbital decay points to strong tides in a red giant | https://arxiv.org/abs/2612.45095
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Life as an anomaly against a systemic baseline | https://arxiv.org/abs/2612.45217
