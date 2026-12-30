@@ -1,4 +1,4 @@
-# markets — 2026-12-30 (Tokyo) — 26 items
+# markets — 2026-12-30 (Tokyo) — 36 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-29 | China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target | https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html
@@ -16,14 +16,24 @@
 - news | CNBC Top News | 2026-12-29 | House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February | https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html
 - news | CNBC Top News | 2026-12-29 | What new memory price forecasts mean for Micron — plus, Starbucks experiments | https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html
 - news | CNBC Top News | 2026-12-29 | Google says attacker stole code of Gemini AI models in cyber breach | https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+- news | CNBC Top News | 2026-12-29 | What Trump’s Cuba strike could mean for China’s Taiwan plans | https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html
+- news | CNBC Top News | 2026-12-29 | Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters | https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html
+- news | CNBC Top News | 2026-12-29 | China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027 | https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html
+- news | CNBC Top News | 2026-12-30 | Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027 | https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html
+- news | CNBC Top News | 2026-12-30 | Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates | https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html
 - official | Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 - news | MarketWatch Top Stories | 2026-12-29 | Aptiv investors get more bad news. Wall Street still thinks the stock can take off. | https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-29 | Want to work less but not ready to retire? Here’s how to make the shift. | https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-29 | What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027. | https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-29 | Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled. | https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-29 | Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025 | https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-29 | AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech. | https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-29 | Treasury and European Bond Yields Climb Due to Geopolitical Concerns | https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-29 | U.S. Natural Gas Futures Steady After Big Drop | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-after-big-drop-6cf3d1c0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-29 | Opinion | Should Credit-Card Interest Rates Be Capped? | https://www.wsj.com/opinion/should-credit-card-interest-rates-be-capped-1d27affe?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-29 | Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last. | https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-29 | Basic Materials Roundup: Market Talk | https://www.wsj.com/business/basic-materials-roundup-market-talk-1d085ac9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-29 | U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading | https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Nikkei Falls 0.2%, Dragged by Chip Stocks | https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba | https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Yen Nears Previous Intervention Zone | https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main

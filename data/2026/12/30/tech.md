@@ -1,4 +1,4 @@
-# tech — 2026-12-30 (Tokyo) — 46 items
+# tech — 2026-12-30 (Tokyo) — 67 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-29 | Sure looks like insider trading | https://www.404media.co/sure-looks-like-insider-trading/
@@ -11,10 +11,17 @@
 - news | Hacker News (200+ points) | 2026-12-29 | Unauthorized exfiltration from a testing environment | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
 - news | Hacker News (200+ points) | 2026-12-29 | I'm starting to feel like I need a lawyer present when talking to Claude | https://twitter.com/dennisivy11/status/2137618379943084101
 - news | Hacker News (200+ points) | 2026-12-29 | Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s | https://github.com/simeronAI/marlin
+- news | Hacker News (200+ points) | 2026-12-29 | Small, quirky, needy: building language models from scratch [video] | https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
 - news | Hacker News (200+ points) | 2026-12-29 | Europe's Electricity, Live | https://380kv.eu/
 - news | Hacker News (200+ points) | 2026-12-29 | Anthropic: The Terrible, Horrible, No Good, Bad Company | https://osano.ai/words/anthropic-is-evil
+- news | Hacker News (200+ points) | 2026-12-29 | A 26-year-old glibc bug that gives you root without a password | https://wakefield.co/research/glibc-local-privilege-escalation
+- news | Hacker News (200+ points) | 2026-12-29 | Ask HN: Best short but information dense books? | https://news.ycombinator.com/item?id=51109767
+- news | Hacker News (200+ points) | 2026-12-29 | Why is everyone making the same game? | https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
 - news | IEEE Spectrum | 2026-12-29 | Who Gets the Moon’s Radio Spectrum? | https://spectrum.ieee.org/moon-radio-spectrum
+- news | IEEE Spectrum | 2026-12-29 | Teen Mentors Open the Door to STEM Research | https://spectrum.ieee.org/teen-mentors-stem-research
 - blog | Simon Willison | 2026-12-29 | Datasette video advent calendar retrospective | https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
+- blog | Simon Willison | 2026-12-30 | Quoting Amos Wenger | https://simonwillison.net/2026/Dec/30/amos-wenger/
+- blog | Simon Willison | 2026-12-30 | Jarvis | https://simonwillison.net/2026/Dec/30/jarvis/
 - news | TechCrunch | 2026-12-29 | The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-29 | AI will get cheaper to use, and pricier to build, in 2027 | https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
 - news | TechCrunch | 2026-12-29 | The 18 top logistics and industrial startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/
@@ -22,6 +29,8 @@
 - news | TechCrunch | 2026-12-29 | Why nuclear startups are supersizing their small modular reactors | https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/
 - news | TechCrunch | 2026-12-29 | SpaceX made Future Ventures’ investors a lot of money. Now they want more. | https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/
 - news | TechCrunch | 2026-12-29 | XPeng CEO says humanoid robots could become more profitable than its cars | https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+- news | TechCrunch | 2026-12-29 | We dug, we pestered, we published: our favorite scoops of 2026 | https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
+- news | TechCrunch | 2026-12-30 | Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture | https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
 - news | Techmeme | 2026-12-29 | Israel unveils a robotics force as the IDF's fourth branch to "drench the battlefield" with autonomous ground and naval vehicles, plus 1M drones, by end-2028 (Dan Williams/Bloomberg) | https://www.techmeme.com/261229/p4#a261229p4
 - news | Techmeme | 2026-12-29 | Liberty Global agrees to sell 56.8% of Belgian broadband JV Wyre to French PE group Ardian for €711M; sources: the deal values Wyre at ~€4B including debt (Kieran Smith/Financial Times) | https://www.techmeme.com/261229/p5#a261229p5
 - news | Techmeme | 2026-12-29 | MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed "penetration speed far exceeding expectations" (Minxiao Chang/South China Morning Post) | https://www.techmeme.com/261229/p6#a261229p6
@@ -36,10 +45,20 @@
 - news | Techmeme | 2026-12-29 | Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a "security incident" (Reuters) | https://www.techmeme.com/261229/p15#a261229p15
 - news | Techmeme | 2026-12-29 | An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's "grand unified theory"; an ongoing audit has found no errors (Joseph Howlett/Scientific American) | https://www.techmeme.com/261229/p16#a261229p16
 - news | Techmeme | 2026-12-29 | Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times) | https://www.techmeme.com/261229/p17#a261229p17
+- news | Techmeme | 2026-12-29 | At an event this summer, Alexandr Wang said AI will create "incredible abundance", build better businesses than humans, show "capitalism is a false aim", more (Cade Metz/New York Times) | https://www.techmeme.com/261229/p18#a261229p18
+- news | Techmeme | 2026-12-29 | Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit) | https://www.techmeme.com/261229/p19#a261229p19
+- news | Techmeme | 2026-12-29 | A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters) | https://www.techmeme.com/261229/p20#a261229p20
+- news | Techmeme | 2026-12-29 | China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware) | https://www.techmeme.com/261229/p21#a261229p21
+- news | Techmeme | 2026-12-29 | Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be "hard" to recreate from the stolen copies (Financial Times) | https://www.techmeme.com/261229/p22#a261229p22
+- news | Techmeme | 2026-12-29 | An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog) | https://www.techmeme.com/261229/p23#a261229p23
+- news | Techmeme | 2026-12-30 | Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information) | https://www.techmeme.com/261229/p24#a261229p24
+- news | Techmeme | 2026-12-30 | Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information) | https://www.techmeme.com/261229/p25#a261229p25
+- news | Techmeme | 2026-12-30 | How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times) | https://www.techmeme.com/261229/p26#a261229p26
 - news | The Register | 2026-12-29 | Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems | https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472
 - news | The Register | 2026-12-29 | How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year | https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195
 - news | The Register | 2026-12-29 | HPE boss says there's no AI bubble, just a possible shortage of bottomless money | https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
 - news | The Register | 2026-12-29 | AI-free Haiku OS seeing lots of AI-related activity | https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553
+- news | The Register | 2026-12-29 | Google cries thief as attacker steals code from two AI models | https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581
 - news | The Verge | 2026-12-29 | Claude’s office suite is a logical step toward workplace slopification | https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop
 - news | The Verge | 2026-12-29 | A guide to Congress’ big plans for Big Tech | https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
 - news | The Verge | 2026-12-29 | PlayStation has been training AI on your personal data for months | https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training
@@ -47,3 +66,5 @@
 - news | The Verge | 2026-12-29 | A new app tries to redefine your relationship with phone calls | https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks
 - news | The Verge | 2026-12-29 | Wooting’s 100HE is its next full-size keyboard, coming in 2027 | https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard
 - news | The Verge | 2026-12-29 | The Beats Powerbeats Pro 2 are $80 off, marking a new low price | https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale
+- news | The Verge | 2026-12-29 | Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work | https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+- news | The Verge | 2026-12-29 | Trump’s strikes on Cuba put key energy shipping routes at risk | https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs

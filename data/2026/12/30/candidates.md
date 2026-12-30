@@ -1,95 +1,93 @@
 # Candidates — 2026-12-30 (Tokyo) — last 24h
-# 1545 eligible items, 1526 after mutes, 1344 distinct stories; top stories per section below.
+# 1420 eligible items, 1405 after mutes, 1215 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (188 stories)
-- 6.0 | news | 3 sources: New York Times World; Japan Today; NPR World | 2026-12-28 | Putin admits Russian missile crossed into Finland last week | https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident
-  > Russian President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident. Putin spoke to reporters…
-  also: https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile
-- 6.0 | news | 3 sources: Japan Today; France 24; NPR World | 2026-12-29 | Death toll in Gaza Strip reaches 75,000, health ministry says | https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
+## world (208 stories)
+- 4.5 | news | 2 sources: New York Times World; NPR World | 2026-12-29 | Putin admits Russian missile crossed into Finland in an 'unintentional' incident | https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile
+  > Russia's President Vladimir Putin said the missile crossed into Finland last week due to a "technical malfunction" in a rare admission for the usually defiant Russian leader.
+  also: https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
+- 4.5 | news | 2 sources: New York Times World; Japan Today | 2026-12-29 | With Cuba strikes, Trump again seeks to assert dominance over Western Hemisphere | https://japantoday.com/category/features/opinions/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere
+  > The year began with U.S. special forces toppling Venezuela's leader, and it is ending with airstrikes on Cuba as President Donald Trump focuses the military on America's backyard…
+  also: https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
+- 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-29 | US strikes on Cuba: An 'unprecedented' escalation 'in the modern era' | https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era
+  > The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of threats and resulted in the deepest rupture in decades between the Western Hemisphere neighbors.…
+  also: https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now https://japantoday.com/category/sports/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday
+- 4.5 | news | 2 sources: Al Jazeera; Japan Today | 2026-12-29 | Russia and Ukraine to swap more POWs as Kyiv warns of a major missile strike before ceasefire | https://japantoday.com/category/world/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike
+  > Russia and Ukraine are poised to swap hundreds more prisoners of war this week, officials said Tuesday, while Kyiv warned that Moscow is preparing a major missile attack…
+  also: https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss
+- 4.5 | news | 2 sources: France 24; NPR World | 2026-12-29 | Death toll in Gaza Strip reaches 75,000, health ministry says | https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
   > Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.
-  also: https://japantoday.com/category/world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000-gaza%E2%80%99s-health-ministry-says https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza
-- 4.5 | news | 2 sources: Al Jazeera; The Japan Times | 2026-12-28 | Trump calls Taiwan part of China in social media post | https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/politics/trump-taiwan-china-chips/
-  > The U.S. president's statement was seemingly at odds with longstanding American policy regarding the island and Beijing.
-  also: https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
+  also: https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza
 - 4.5 | news | 2 sources: The Guardian World; France 24 | 2026-12-29 | A rare near-apology from Putin – but was Finland incursion really an accident? | https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia
-  > Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had…
+  > Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that…
   also: https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland
-- 4.0 | news | 3 sources: BBC World; Al Jazeera; Japan Today | 2026-12-28 | One dead, five wounded, after shooting at Sikh temple in California | https://japantoday.com/category/world/one-dead-five-wounded-after-shooting-at-sikh-temple-in-california
-  > One man has died and five others were wounded ‌after a shooting at a Sikh temple in northern California on Sunday that followed an altercation at ‌the location, authorities…
-  also: https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss
-- 4.0 | news | 3 sources: France 24; New York Times World; Al Jazeera | 2026-12-29 | Cuba : Protests against US strikes held around the world | https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world
-  > #Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty.
-  also: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss
+- 4.0 | news | 3 sources: France 24; The Guardian World; Al Jazeera | 2026-12-29 | Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system | https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
+  > American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA)…
+  also: https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss
 - 3.0 | news | 1 sources: BBC World | 2026-12-28 | Putin admits Russian cruise missile entered Finnish airspace | https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss
   > The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
   also: https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss
-- 3.0 | news | 1 sources: New York Times World | 2026-12-29 | Ripple Effects From the Cuba Strikes | https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
-  > President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.
-  also: https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-29 | Finland boosts air defences after shooting down Russian missile | https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss
   > NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.
-- 3.0 | news | 1 sources: France 24 | 2026-12-29 | US strikes on Cuba: An 'unprecedented' escalation 'in the modern era' | https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era
-  > The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President…
-  also: https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba
-- 3.0 | news | 1 sources: The Guardian World | 2026-12-28 | Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’ | https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says
-  > PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the…
+- 3.0 | news | 1 sources: Al Jazeera | 2026-12-29 | Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
+  > China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .
+- 3.0 | news | 1 sources: France 24 | 2026-12-29 | Russian strikes kill three in battered southern Ukrainian city | https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city
+  > Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour…
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-29 | Asia’s stock markets climb, shrugging off US strikes on Cuba | https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss
   > Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.
 
-## japan (290 stories)
+## japan (332 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-29 | Strategists downplay yen intervention risk despite weakness | https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/
   > The Japanese currency fell as much as 0.6% to ¥162.91 per dollar on Monday, its weakest since touching a year-to-date low of ¥163.99 in July.
 - 5.5 | news | 2 sources: 時事通信 via Google News; 共同通信 | 2026-12-29 | キューバ滞在邦人全員の安全確認 約40人、米軍の攻撃で外務省 | https://news.jp/i/1510452769015185542
   > キューバ滞在邦人全員の安全確認 外務省は29日、米軍によるキューバ攻撃を受けて実施した邦人の安否確認を巡り、「キューバに滞在する全員...
   also: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9td3BaNGotclJBQmdlWkV5dXJROGpCY1dOTjlGYjV6OEJrcEt3U29DVVJadi1hbmtpY0NrblVKRzBnWk5YdmMxbmNOci1jYzNZWTNtckJFd2NGdVhhMElCSXBuWQ?oc=5
-- 4.5 | news | 2 sources: Japan Today; Phys.org | 2026-12-28 | The moon and sun team up for another banner year of space spectaculars in 2027 | https://japantoday.com/category/world/the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027
-  > The moon and sun team up in 2027 for another banner year of space spectaculars. NASA aims to launch its Artemis III mission this summer, sending a crew…
-  also: https://phys.org/news/2026-12-moon-sun-team-banner-year.html
-- 4.5 | news | 2 sources: Japan Today; TechCrunch | 2026-12-28 | Megaspeed now faces criminal charges in Singapore | https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
-  > Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
-  also: https://japantoday.com/category/world/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips
 - 4.0 | news | 1 sources: 共同通信 | 2026-12-29 | NY円、162円台後半 | https://news.jp/i/1510644403325583893
   > NY円、162円台後半 【ニューヨーク共同】29日のニューヨーク外国為替市場の円相場は午前8時40分現在、前日比02銭円高ド...
-  also: https://news.jp/i/1510640541237280804 https://news.jp/i/1510416654937719458
+  also: https://news.jp/i/1510640541237280804 https://news.jp/i/1510818801117135239
 - 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-29 | ６１６円高の６万０５６３円８３銭 ２９日午前の平均株価 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdDNsSThuYk5QVjFqZkdTZ3JZOWRQM0kyUDJScXBmLVNUR2lEZTlPNGNEcDYxZ0t0M3Fnd3NUd3pyc3hPLWpCN2ZVSmRBWmM5MlJtazRUeHpZeF9qU0U5V1FNdw?oc=5
   > ６１６円高の６万０５６３円８３銭 ２９日午前の平均株価 時事ドットコム
-- 4.0 | news | 1 sources: The Japan Times | 2026-12-28 | Climate change in 2026: A sobering reality in Japan and abroad | https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/
-  > From heat waves to landslides, 2026 was not short on climate-linked disasters. But some countermeasures leave room for optimism.
-- 4.0 | news | 3 sources: Japan Today; The Japan Times; France 24 | 2026-12-29 | Democrats vow to quickly restrain Trump on Cuba once they take power in Congress | https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress
-  > Congressional Democrats furiously pushed back Monday on President Donald Trump’s overnight strikes on Cuba, making clear just days before they take power that…
-  also: https://japantoday.com/category/world/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress https://www.japantimes.co.jp/news/2026/12/29/world/politics/cuba-strikes-democrats-congress/
+  also: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yVWw0QU9oTFlZM0tVYjVBeFBmdWFuTHFPNnlTZEZ0cHN1b1B1STZONEozcGFOUGQxeWt1bUNxeXJYV2FwZzQzXzVqczlfT2dqMEhJc2FGdURVUlBpejk4LW1QVQ?oc=5
+- 4.0 | news | 1 sources: Japan Today | 2026-12-29 | Miyazaki governor-elect considers appointing monitors for foreign residents | https://japantoday.com/category/politics/update2-miyazaki-governor-elect-mulls-appointing-monitors-for-foreign-residents
+  > Miyazaki Prefecture Governor-elect Hideo Higashikokubaru said Tuesday he will consider appointing officers to monitor the daily lives of foreign residents, if necessary. The comedian-turned-politician said he intends to…
+- 4.0 | news | 1 sources: 共同通信 | 2026-12-30 | 東証、152円安 午前9時15分現在 | https://news.jp/i/1510801691564262007
+  > 東証、152円安
+  also: https://news.jp/i/1510800810240573747 https://news.jp/i/1510439682092762047
+- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-29 | 両立なるか「厳格化」と「円滑化」 外国人入国の事前審査、２８年度導入 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kTW1Oc3ZLbEY1RndPQWI2UllTYnkzVDgzbGhyUTVmYUtiSHFMdkt2Q01KOWU1cV9nU2tabjVYNlE0c1dGRVExY1lTQ3hzLVRDY2NsaXJHa1VwR0xPVzZQX3YxOA?oc=5
+  > 両立なるか「厳格化」と「円滑化」 外国人入国の事前審査、２８年度導入 時事ドットコム
 - 4.0 | news | 1 sources: The Japan Times | 2026-12-29 | Yen falls as U.S. airstrikes against Cuba fuel dollar rally | https://www.japantimes.co.jp/business/2026/12/29/markets/yen-weakest-since-july/
   > Most currencies in the Group of 10 declined against the dollar on Monday after news of the strikes were announced.
-- 4.0 | news | 1 sources: 共同通信 | 2026-12-29 | 東証、午前終値は616円高 AI半導体に買い戻し | https://news.jp/i/1510476688980247258
-  > 東証、午前終値は616円高 29日午前の東京株式市場は、日経平均株価（225種）が反発した。上げ幅は一時600円を超え、6万円を...
-  also: https://news.jp/i/1510471767508435315
+- 4.0 | news | 1 sources: 時事通信 via Google News | 2026-12-28 | ２９７円安の５万９９４７円２７銭 ２８日の平均株価 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KY2pOWTdNTUd6V0ItTlp5eVllVVNzODFlcmdQT3Q2Ty1JRk91NWVVT19WRUtVaV9EMTdMazM1Z3YwSzlfUGJsRl9KYTVOanVRX1djUDg3dHc5TkxUSmxIN2dVYw?oc=5
+  > ２９７円安の５万９９４７円２７銭 ２８日の平均株価 時事ドットコム
+- 4.0 | news | 1 sources: The Japan Times | 2026-12-29 | Japan preparing for rollout of entry screening system for foreign nationals | https://www.japantimes.co.jp/news/2026/12/29/japan/society/jesta-entry-screening-system/
+  > The new system is intended to tighten the country's immigration controls while streamlining procedures.
 
-## markets (53 stories)
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-29 | Google says attacker stole code of Gemini AI models in cyber breach | https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+## markets (58 stories)
+- 6.0 | news | 3 sources: CNBC Top News; The Japan Times; The Register | 2026-12-29 | Google says attacker stole code of Gemini AI models in cyber breach | https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
   > Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.
+  also: https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/ https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581
+- 6.0 | news | 1 sources: WSJ Markets | 2026-12-30 | Yen Nears Previous Intervention Zone | https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main
+  > The yen has weakened, nearing the zone that previously triggered joint U.S.-Japan currency intervention, Saxo Markets said.
+- 4.5 | news | 2 sources: CNBC Top News; The Japan Times | 2026-12-29 | What Trump’s Cuba strike could mean for China’s Taiwan plans | https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html
+  > Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that an export controls bill has passed.
+  also: https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-29 | Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025 | https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories
   > The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-29 | Aptiv investors get more bad news. Wall Street still thinks the stock can take off. | https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories
   > Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | Treasury and European Bond Yields Climb Due to Geopolitical Concerns | https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main
   > Treasury yields rose along with their European counterparts after fresh Middle East attacks and U.S. strikes in Cuba revived geopolitical concerns.
-- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-28 | Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. | https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories
-  > President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.
+- 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-29 | AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech. | https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories
+  > Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for…
+- 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading | https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main
+  > U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-29 | The Iran war tested crypto. Here's how Dubai and bitcoin fared | https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html
   > The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | Gold Rises; Market Attention Turns to Fed Minutes | https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main
-  > Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support…
-- 3.0 | news | 1 sources: CNBC Top News | 2026-12-29 | From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets | https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html
-  > From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.
-- 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | U.S. Futures Fall as Treasury Yields Hit Four-Week High | https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main
-  > U.S. futures fell as treasury yields rose on reduced demand for safe-haven government bonds and as higher oil prices raised inflation concerns.
-  also: https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main
 - 2.0 | official | 1 sources: Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 
-## tech (133 stories)
+## tech (146 stories)
 - 6.5 | news | 2 sources: Techmeme; IndieWire | 2026-12-29 | The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times) | https://www.techmeme.com/261229/p8#a261229p8
   > Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 — In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.
   also: https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
@@ -121,7 +119,7 @@
   > Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 439 # Comments: 92
   also: https://osano.ai/words/anthropic-is-evil https://380kv.eu/
 
-## science (81 stories)
+## science (44 stories)
 - 4.0 | news | 1 sources: Phys.org | 2026-12-29 | Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand | https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html
   > Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches. By 2100, the world could lose half its sandy beaches due to coastal erosion and sea level rise.
 - 4.0 | news | 1 sources: Phys.org | 2026-12-29 | Waste sheep blood could give traditional lime mortars a water-resistant makeover | https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html
@@ -140,8 +138,8 @@
   > The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion. Forty years ago, a…
 - 3.0 | news | 1 sources: ScienceDaily top technology | 2026-12-29 | Even a broken link can trigger a dangerous AI “meltdown” | https://www.sciencedaily.com/releases/2026/12/261229020623.htm
   > Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass…
-- 3.0 | news | 1 sources: New Scientist | 2026-12-28 | How white and pink noise really affect your sleep and your brain | https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > Many people use white noise to fall asleep, and recent research has shown promise for treating conditions like Alzheimer’s with pink noise. Columnist Helen…
+- 1.0 | news | 1 sources: Science (news) | 2026-12-29 | Our best News photography of 2026 | https://www.science.org/content/article/our-best-news-photography-2026
+  > Science ’s Digital Media team selects some of its favorite visuals that helped tell compelling stories
 
 ## physics (79 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-28 | Quasibound Rings in the Continuum with Photonic Time Crystals | http://link.aps.org/doi/10.1103/vfnr-8rh4
@@ -163,9 +161,7 @@
 - 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-29 | Ignition-temperature characteristics of micron-sized silicon particles | https://arxiv.org/abs/2612.42196
   > The ignition characteristics of individual spherical silicon particles with diameters of 20--50 micrometres were investigated in methane-combustion products containing 21% residual oxygen using synchronized particle-resolved high-speed imaging and thermal-runaway calculations. Over nominal gas temperatures of 1676--1910 K, the ignition frequency increased with increasing gas temperature and…
 
-## biology (89 stories)
-- 5.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-28 | Sex-specific invasion of macrophages into the Drosophila brain | https://www.biorxiv.org/content/10.64898/2026.12.21.775720v1?rss=1
-  > The nervous system is protected from pathogens by the blood-brain barrier (BBB). Additionally, the BBB restricts access of peripheral immune cells. However, severe neuroinflammatory conditions can result in a compromised blood-brain barrier and concomitant immune cell entry into the brain parenchyma. How this infiltration is controlled and to what extent invading immune cells contribute to…
+## biology (40 stories)
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Lack of cortical travelling waves in wide-field calcium imaging | https://www.biorxiv.org/content/10.64898/2026.12.29.777236v1?rss=1
   > Travelling waves are widely reported in mesoscale cortical activity and are thought to support sensory and cognitive functions. However, cortical circuits are modular, and sequential activation of discrete modules can produce spatiotemporal patterns resembling travelling waves, resulting in misclassification. We developed an algorithm that identifies travelling waves by assessing wavefront…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Enzyme Pre-organization Enables In Vivo Redox Cycle Using Synthetic Cofactors | https://www.biorxiv.org/content/10.64898/2026.12.23.776536v1?rss=1
@@ -174,17 +170,19 @@
   > Delivery of large biomolecules to the cytosol is limited by inefficient endosomal escape. One process Nature uses to deliver proteins into the cytoplasm is R-bodies, which are thought to escape phagolysosomes to release associated toxins by reversibly changing from a ~0.5-micrometer cylinder to a rigid ~6-micrometer needle-like structure. Here, we develop synthetic R-bodies (Syn-R-bodies) using…
 - 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Iterative Subtraction Independent Component Analysis (IS-ICA): An advanced method for thoroughly mapping brain networks from fMRI data | https://www.biorxiv.org/content/10.64898/2026.12.28.777209v1?rss=1
   > Independent component analysis (ICA) is widely used in functional magnetic resonance imaging (fMRI) data processing. Principal component analysis (PCA) is an essential prerequisite for ICA. If the underlying data structure is approximately low-rank, PCA can in principle achieve near-optimal dimensionality reduction. However, this low-rank assumption is typically violated in fMRI data, where the…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Changes in Hippocampal Activity Precede Spontaneous Central Apnea During Sleep | https://www.biorxiv.org/content/10.64898/2026.12.25.776737v1?rss=1
+  > Central sleep apnea reflects a transient loss of respiratory motor output, with the unclear contribution of supramedullary structures to its initiation. One of the potentially involved brain structures, the hippocampus, was the focus of our study. We asked whether hippocampal neuronal and network activity changed in association with spontaneous central apnea during natural sleep, particularly…
 - 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Near-Infrared-Activated Nanoparticles for Spatially Controlled Brain Drug Delivery | https://www.biorxiv.org/content/10.64898/2026.12.25.776752v1?rss=1
   > Achieving spatially selective drug delivery to the brain remains challenging, as conventional systemic administration leads to widespread drug exposure,…
 
-## health (104 stories)
+## health (56 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | Ability of the SAFE Loop to Proactively Investigate Medication Safety Issues on Hospital Nursing Units: Intervention Arm of a Cluster Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.28.26371614v1?rss=1
   > Background: Few strategies for improving patient safety proactively engage frontline clinicians and report back to them about changes made. Medication events are a leading safety problem. This analysis assessed the ability of the Safety Action Feedback and Engagement (SAFE) Loop to proactively investigate and mitigate medication safety issues. Methods: As part of a cluster randomized trial, the…
   also: https://www.medrxiv.org/content/10.64898/2026.12.27.26371568v1?rss=1
-- 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-28 | Balancing centralized response and local flexibility: A case study on decision-making in a rapidly emergent pandemic | https://www.medrxiv.org/content/10.64898/2026.12.26.26371506v1?rss=1
-  > Decisions concerning rapidly emergent infectious diseases must be made rapidly and often under conditions of uncertainty. Learning retrospectively from recent experiences can advance pandemic preparedness. We conducted a comparative case study with diverse actors to understand the processes of designing and implementing Coronavirus disease 2019 (COVID-19) public health policies and to identify…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | A biomarker-based rapid triage test to guide admission and discharge decisions during the first clinical assessment of febrile children in rural Africa: study protocol for a multicenter, open-label randomised controlled clinical trial (EChiLiBRiST Trial 1) | https://www.medrxiv.org/content/10.64898/2026.12.28.26371606v1?rss=1
   > Background: In Africa, fever is the most common reason for seeking paediatric health care. Most episodes are self-limiting, but a small proportion progress to life-threatening disease. Current triage strategies are based on the Integrated Management of Childhood Illness (IMCI) guidelines, but IMCI danger signs have poor accuracy and specificity, so children at risk may be sent home. Soluble…
+- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS (PARTNERS): protocol for a multi-country, multi-outbreak, adaptive platform randomised controlled trial | https://www.medrxiv.org/content/10.64898/2026.12.28.26371599v1?rss=1
+  > Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease. Licensed treatments exist only for Ebola virus disease, while reliable evidence for treatment of other filoviruses, including Bundibugyo virus disease, is lacking. The unpredictable timing, size and location of outbreaks complicate the conduct of clinical trials. PARTNERS (Platform…
 - 3.0 | news | 1 sources: STAT News | 2026-12-29 | 3 questions about drug and addiction policy to watch | https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss
   > Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-29 | Brain proteins provide new clues about alcohol use disorder | https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html
@@ -193,22 +191,22 @@
   > Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer…
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-29 | Age-related macular degeneration linked with broader changes in immunity | https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html
   > Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune…
-- 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-28 | How just 20 minutes of meditation could help you make fewer mistakes | https://www.sciencedaily.com/releases/2026/12/261221234333.htm
-  > Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice…
+- 3.0 | news | 1 sources: STAT News | 2026-12-29 | Opinion: STAT+: Why I’m so hopeful about the future of dementia | https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss
+  > “I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.
 
-## energy (26 stories)
+## energy (10 stories)
 - 4.5 | journal | 1 sources: Joule | 2026-12-29 | Polymeric hole-selective layers homogenize buried interfaces for efficient and stable inverted perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00479-4?rss=yes
   > Durable perovskite solar cells require uniform internal contacts that extract charge cleanly and endure heat and light. Conventional molecular layers often coat electrodes unevenly, leaving hidden weak spots beneath the absorber. Here, a polymer contact pairs two complementary chemical groups: one anchors firmly to the electrode, while the other aligns the polymer chains flat to build an even…
 - 3.0 | news | 1 sources: Electrek | 2026-12-29 | EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more | https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/
   > Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we also spotted the 21-inch Cordless Touch Drive Mower with a 7.5Ah battery at its $599 2026 low , while…
-- 3.0 | news | 1 sources: Electrek | 2026-12-28 | Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery | https://electrek.co/2026/12/28/powerful-plugboat-new-electric-tug-packs-over-7000-hp-and-a-6-mwh-battery/
-  > Reporting for duty Monday morning, the specs on the Svitzer Balder electric port tug read like typos or fever dreams. Its 6 MWh battery pack would be impressive in just about any context – paired 7,100 hp, this wet harbor workhorse that makes even the heaviest heavy mining rigs look like children’s bath toys! more…
 - 2.5 | journal | 1 sources: Joule | 2026-12-29 | Interfacial redox cycling enables the production of concentrated propylene glycol via selective alkene oxidation | https://www.cell.com/joule/fulltext/S2542-4351(26)00474-5?rss=yes
   > Electrifying chemical production is more useful when products can be collected at high concentrations. Here, we combined electrochemical peroxide generation with catalytic alkene oxidation across an aqueous-organic interface. The organic phase accommodates the alkene, while propylene glycol accumulates in water. This tandem approach produces concentrated aqueous product streams, reaching 23 wt %…
-- 2.5 | journal | 1 sources: Joule | 2026-12-28 | Three techno-economic scopes of orbital data centers | https://www.cell.com/joule/fulltext/S2542-4351(26)00475-7?rss=yes
-  > Orbital computing faces three different economic tests: whether it can match terrestrial costs, deliver capacity sooner, or extend capacity beyond regional resource limits. We distinguish these tests across four application classes and examine how power, thermal systems, communications, and launch capability shape them. Historical spacecraft budgets and current link capabilities provide…
+- 1.0 | news | 1 sources: Electrek | 2026-12-29 | Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027 | https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/
+  > Lucid is giving shoppers one last chance to save big on its electric vehicles before most of its current incentives disappear in 2027. more…
+- 1.0 | news | 1 sources: Electrek | 2026-12-29 | BMW may have a luxury EV hit on its hands, and the sales numbers back it up | https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/
+  > BMW might have finally cracked the luxury EV formula. Its new iX3 is off to an impressive start, outselling luxury EV rivals just months after hitting the road. more…
 
-## space (32 stories)
+## space (28 stories)
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-29 | The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley | https://arxiv.org/abs/2612.42151
   > Building a sample of planets with measured masses and radii is key to understanding the planetary population at the boundary between super-Earths and mini-Neptunes. Our goal is to constrain the masses of the two exoplanet candidates orbiting the M dwarf TOI-2285, which were previously validated using data from the TESS space mission. We obtained high-resolution spectroscopy with the CARMENES…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-29 | Visible region spectral similarity of low-albedo Mars Trojan 1999 UJ7 to T-type asteroids and to the martian moons | https://arxiv.org/abs/2612.43474
@@ -217,8 +215,8 @@
   > We test solar gravity between Mars and Jupiter using 183,497 astrometric positions of 3,437 asteroids from Gaia Data Release 4. We define the fractional gravitational excess as the difference between the inferred inward solar acceleration and its Newtonian prediction, divided by the latter. A constant fractional excess would be indistinguishable from a change in the solar gravitational parameter.…
 - 3.0 | news | 1 sources: The Planetary Society | 2026-12-29 | Planetary defense polarimetry: A new telescope tool to help defend Earth | https://www.planetary.org/articles/a-new-telescope-tool-to-help-defend-earth
   > This STEP Grant-winning project aims to develop a tool that uses polarization to improve the measurement of asteroids' sizes.
-- 3.0 | news | 1 sources: Space.com | 2026-12-28 | AI agents helped researchers beat human competitors in top cosmology contest | https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest
-  > With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.
+- 1.0 | news | 1 sources: Space.com | 2026-12-29 | On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage | https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026
+  > On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.
 
 ## audio (27 stories)
 - 6.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-29 | SpeechScript: Text-to-Speech as Program Generation | https://arxiv.org/abs/2612.42632
@@ -230,7 +228,7 @@
 - 5.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-29 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | https://arxiv.org/abs/2612.45150
   > Hybrid speech recognizers carry a transducer head and an auxiliary CTC head on one encoder. The head is often chosen by greedy accuracy. This case study shows one system where that choice changes once a language model (LM) is added. We fine-tune a 1.1B parameter Parakeet TDT-CTC model for Vietnamese and decode one checkpoint on 33,256 test clips. Greedy TDT gives 12.45% word error rate (WER) and…
 
-## music (49 stories)
+## music (50 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-29 | Lunatik Audio Luna Meters | https://www.kvraudio.com/product/luna-meters-by-lunatik-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43541
   > Every meter you need, in one window. Luna Meters is a free metering and analysis plugin that puts spectrum, waveform, loudness, stereo and level metering side by side, with built-in reference comparison. Modules: - Spectrum: see your frequency balance, and compare it against a reference track (dropped in or fed via sidechain) at the same loudness - Beat wave: redraws one beat on every beat so the…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-29 | The Usual Suspects NodalRed3: Nord Lead/Rack 3 synth emulator – now in closed alpha | https://synthanatomy.com/2026/12/the-usual-suspects-nodalred3-nord-lead-rack-3-synth-emulator.html
@@ -242,57 +240,54 @@
   > Depth is a free plug-in that simulates distance. It allows you to position sound from 0.25 to 100 meters in front of you and pick between 3 different environments. It models air absorption (ISO 9613-1), early reflections, ground bounce outdoors, the direct-to-reverb ratio and stereo narrowing. Supports Windows 10 and 11, 64-bit, CLAP and VST3 and has 0ms latency. Pay what you want. Any tax for…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-29 | Creative Audio Tools Mixing Console | https://www.kvraudio.com/product/mixing-console-by-creative-audio-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43547
   > Mixing Console brings the whole channel chain into one window. It was designed for single sources and buses: orchestral instruments, mockups and sample libraries, as well as vocals, pop and rock. Signal flow Input HPF/LPF 4-band EQ De-esser / Dynamic EQ Compressor Saturation M/S Stereo Imager Pan / Balance Fader. Every processing module can be switched on and off without clicks. Modules Filters…
-- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-28 | Zerosize Audio Gizmo: an Ensoniq Fizmo Synthesizer emulator | https://synthanatomy.com/2026/12/zerosize-audio-gizmo-an-ensoniq-fizmo-synthesizer-emulator.html
-  > Zerosize Audio Gizmo is a new ROM emulator plugin for the Ensoniq Fizmo Transwave Synthesizer for macOS, Linux, and Windows. At Christmas, The Usual Suspects…
-- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-28 | Dropshot Audio releases Smackbox v2.0 with Crossbreed for blending drum kits | https://www.kvraudio.com/news/dropshot-audio-releases-smackbox-v2-0-with-crossbreed-for-blending-drum-kits-70672?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70672
-  > Dropshot Audio has released version 2.0 of Smackbox , its 12-pad drum synth and sequencer, previously called Smackbox V2. The biggest addition is Crossbreed…
-- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-27 | Sergree releases Matchering 2.1 - Free Audio Mastering in Your Browser | https://www.kvraudio.com/news/sergree-releases-matchering-2-1---free-audio-mastering-in-your-browser-70858?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70858
-  > Sergree has released Matchering 2.1.0 and Matchering Web 1.0.0 . The free, open-source mastering tool now runs directly in a desktop browser via WebAssembly.…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-28 | Emetic DSP updates Parametic and Smile Bus 3000 to v1.5.0 | https://www.kvraudio.com/news/emetic-dsp-updates-parametic-and-smile-bus-3000-to-v1-5-0-70883?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70883
-  > Emetic DSP has released v1.5.0 of Parametic , its smart parallel tone-shaping EQ, and Smile Bus 3000 , its character bus compressor. Parametic now offers…
-- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-28 | Matari Audio Releases KORRELATE 1.0.4 (Free Through Jan 9) - Spectral Correlation Correction Plugin (AU, VST3, CLAP) | https://www.kvraudio.com/news/matari-audio-releases-korrelate-1-0-4-free-through-jan-9---spectral-correlation-correction-plugin-au-vst3-clap-70877?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70877
-  > Matari Audio has released KORRELATE 1.0.4 , a spectral correlation correction plugin for macOS, Windows and Linux in AUv2, VST3 and CLAP formats. When a mix…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-29 | Eowave Redondances: a quad-head stereo delay with analog filtering and feedback – out now | https://synthanatomy.com/2026/12/eowave-redondances-a-quad-head-stereo-delay-with-analog-filtering-and-feedback.html
   > Eowave Redondances, announced at SB 2021, is a new quad-head stereo delay with built-in analog filters and feedback—now available. Every year, many modules are…
+- 4.0 | news | 1 sources: Synth Anatomy | 2026-12-29 | Error Instruments TINRS SmartLab: physical modeling meets granular synthesis – dev update | https://synthanatomy.com/2026/12/error-instruments-tinrs-smartlab-physical-modeling-meets-granular-synthesis.html
+  > Error Instruments TINRS SmartLab, announced at SB 2026, is a new experimental Synthesizer where physical modeling meets granular synthesis: new development…
 - 4.0 | news | 1 sources: Gearnews | 2026-12-29 | Behringer Pro-800 Alternative Firmware Adds MPE & Layers! | https://www.gearnews.com/behringer-pro-800-synth/
   > Own a Behringer Pro-800? Then you’re in luck, as Klaine’s Pro-8000 firmware turns it into a powerful beast of a synth. An even beastlier synth! The post…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-28 | Octav0asis Includes First Circuit FX Rack Free With First Circuit Pro Through December 31 | https://www.kvraudio.com/news/octav0asis-includes-first-circuit-fx-rack-free-with-first-circuit-pro-through-december-31-70885?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70885
+  > Through December 31, Octav0asis is offering First Circuit Pro and the separate First Circuit FX Rack plug-in for €49, the regular price of Pro alone. Buyers…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-28 | XRL Records updates Vox Shine 2 to v2.5.0 | https://www.kvraudio.com/news/xrl-records-updates-vox-shine-2-to-v2-5-0-70882?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70882
+  > XRL Records has updated Vox Shine 2 to version 2.5.0. Vox Shine 2 is a vocal processor plug-in for tuning, shaping and finishing a vocal in one window. Changes…
+- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-29 | Jared Ambrose announces Starbreath 1.0 for February 1 - free beta until January 31 | https://www.kvraudio.com/news/jared-ambrose-announces-starbreath-1-0-for-february-1---free-beta-until-january-31-70891?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70891
+  > Jared Ambrose has announced Starbreath 1.0 , a wind instrument plug-in you play with your breath. It will be released on February 1, 2027. The current beta,…
+- 3.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-29 | Data corrupts, collapses, and dances in free Max for Live creations, music | https://cdm.link/data-glitches-free-max-for-live-creations-music/
+  > Perfect randomization, audio buffer manipulation, and even the sound of degrading Bluetooth connections are on offer for free. From France and Austria, here…
 
-## culture (83 stories)
-- 4.5 | news | 2 sources: Rolling Stone; The Japan Times | 2026-12-28 | Did Trump Just Trade Cuba for Taiwan? | https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/
-  > The president's latest military attack is another sign that he and his authoritarian buddies are working to establish a new world disorder
-  also: https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/
+## culture (46 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-29 | The Home Depot is giving away free tools and batteries with purchase. Heres how to cash in on the deal. | https://mashable.com/life/dec-29-free-tool-battery-home-depot-deal
   > Get a free tool or battery with purchase at The Home Depot. Brands include DeWalt, Milwaukee, and Ryobi.
-- 3.0 | news | 1 sources: Rolling Stone | 2026-12-28 | The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke | https://www.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke-1235684071/
-  > Guitarist’s wife revealed the news while reflecting on a harrowing year that involved a violent home invasion
-- 3.0 | news | 1 sources: Mashable | 2026-12-28 | Moon phase today: What the Moon will look like on December 28, 2026 | https://mashable.com/science/moon-phase-today-dec-28-2026
-  > See the Moon phase expected for December 28, 2026 as well as when the next Full Moon is expected.
-  also: https://mashable.com/science/moon-phase-today-dec-29-2026
+- 3.0 | news | 1 sources: Mashable | 2026-12-29 | Moon phase today: What the Moon will look like on December 29, 2026 | https://mashable.com/science/moon-phase-today-dec-29-2026
+  > See the Moon phase expected for December 29, 2026 as well as when the next Full Moon is expected.
 - 2.5 | news | 2 sources: Polygon; Variety | 2026-12-29 | New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’ | https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/
   > Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,” and created the company’s […]
   also: https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/
 - 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Mazzy Star Founding Member Suki Ewers Dies at 66 | https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/
-  > Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was…
+  > Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played keyboards, […]
   also: https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/
+- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’ | https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/
+  > Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a […]
+  also: https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-daughter-francesca-tribute-1235684715/
+- 1.0 | news | 1 sources: Polygon | 2026-12-29 | Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming | https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/
+  > Tom Holland's Uncharted movie is leaving Hulu soon, so here's what to know before it goes and where you can rent the video game adaptation afterward.
 
-## film (51 stories)
-- 4.0 | news | 3 sources: Variety; IndieWire; The Japan Times | 2026-12-28 | Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement | https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/
-  > Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a fan-made imagining of the “Sunrise Countdown” arc of the highly popular “Demon Slayer” movie and […]
-  also: https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/ https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/
+## film (34 stories)
 - 3.0 | news | 1 sources: IndieWire | 2026-12-29 | ‘Tangles’ Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer’s | https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/
   > Director Leah Nelson tells IndieWire about bringing Sarah Leavitt's very personal graphic novel to life.
 - 3.0 | news | 1 sources: IndieWire | 2026-12-29 | How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise | https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/
   > Luca Guadagnino embraced Amazon’s lawyers' restrictions and worked with anonymous OpenAI insiders to get the dialogue, faces, spaces, and even Sam Altman’s couch right.
 - 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-29 | Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure | https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/
   > The theme park giant said that it would "permanently retire" X2 in September.
-- 2.5 | news | 2 sources: IndieWire; Variety | 2026-12-28 | ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days | https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/
-  > After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted “unprecedented subscriber acquisition, making it […]
+- 2.5 | news | 2 sources: IndieWire; Japan Today | 2026-12-29 | New Harry Potter series weaves record ratings magic for HBO | https://japantoday.com/category/entertainment/new-harry-potter-series-weaves-record-ratings-magic-for-hbo
+  > A new television adaptation of Harry Potter has broken streaming records for owner HBO, with 46.8 million viewers watching worldwide in the first three days of its release,…
   also: https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/
+- 2.5 | news | 2 sources: IndieWire; The Hollywood Reporter | 2026-12-28 | Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/
+  > The film, which follows three gay men whose lives are linked across generations by Federico García Lorca, will be released on Blu-Ray and 4K in 2027.
+  also: https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/
 
-## other (4 stories)
+## other (2 stories)
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-29 | Topiary Man of Pearl Alley in Columbus, Ohio | https://www.atlasobscura.com/places/topiary-man-of-pearl-alley
   > About 50 feet above the junction of Pearl and Lynn alleys in downtown Columbus, a green figure with a briefcase strides along the edge of a rooftop, as if he's late for a meeting and about to step off. Most people walking below never look up and never see him. He looks like he's covered in fur, but he's actually a welded steel frame covered in UV-resistant artificial greenery. Curtis Smith, the…
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-29 | Romney Manor in Old Road Town, Saint Kitts and Nevis | https://www.atlasobscura.com/places/romney-manor
   > This 400-year-old plantation once owned by Thomas Jefferson's great, great grandfather Samuel Jefferson is home to an artisanal batik factory. Prior to European conquest of what is now St. Kitts in 1623, the area that is now known as the Romney Estate was the location of Carib Indian Chief Tegreman’s village. Amerindians petroglyphs have been located on the nearby Wingfield Estate, attesting to…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-28 | Silurian Mineral Springhouse in Waukesha, Wisconsin | https://www.atlasobscura.com/places/silurian-mineral-springhouse
-  > Silurian Mineral Springhouse is a one-story concrete octagonal building that sits in Waukesha Springs Park on the east side of Waukesha. It is all that remains of a beautifully landscaped spa catering to tourists who travelled to Waukesha to consume the healthy waters of Silurian Spring. Beginning in 1868, the site was home to the Waukesha Mineral Spring Company, with a water bottling plant, a…

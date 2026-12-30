@@ -1,4 +1,4 @@
-# world — 2026-12-30 (Tokyo) — 87 items
+# world — 2026-12-30 (Tokyo) — 125 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-29 | Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
@@ -27,6 +27,23 @@
 - news | Al Jazeera | 2026-12-29 | ‘Hands off Cuba’: Protests continue over US air strikes | https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss
 - news | Al Jazeera | 2026-12-29 | Argentina raises price of ‘golden passport’ offering investors citizenship | https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss
 - news | Al Jazeera | 2026-12-29 | Why has Trump attacked Cuba now? | https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Why a white man is fighting to keep a Caribbean island Black | https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Over 5,700 people died trying to reach Spain this year, aid group says | https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Driver rescued alive after four days buried under snow in Kashmir | https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Hezbollah supporters block Beirut roads over push to disarm group | https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? | https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Palestinian-American father held in Israel’s Ofer prison without charge | https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Zelenskyy warns Russia planning significant New Year’s Eve missile attack | https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Iran warns Seoul over expanding naval operations near Strait of Hormuz | https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba? | https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Manchester City draw at Everton to stumble in Premier League title race | https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss
+- news | Al Jazeera | 2026-12-29 | Astronauts complete spacewalk to repair ISS cooling system | https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages | https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Mahamid Arabs fleeing Niger raise tensions along Nigeria border | https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | ‘Keeps hope alive’: A year of seeking accountability for US foreign policy | https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Muslims in German town to lose prayer space after AfD resolution | https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro | https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss
+- news | BBC Asia | 2026-12-29 | Australian rules player Impey dies in boat accident | https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | How we got here: 7 moments that explain US-Cuba relations | https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | US strike on Havana in maps and images | https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | One dead and five injured after California Sikh temple shooting | https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss
@@ -36,12 +53,18 @@
 - news | BBC World | 2026-12-29 | Eleven-year-old becomes Mongolia's top Buddhist leader | https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | Three dead after storms in US northeast as West Coast braces for more severe weather | https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting | https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-29 | Cubans tell of anxiety and fears over what could follow US strikes | https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Adoption rights campaigner Philomena Lee dies aged 93 | https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | The end of the world? Why some experts are worried - and others aren't | https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Google says cutting-edge AI code stolen in Christmas hack | https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Cuba backlash puts distance between US and European allies | https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-29 | Hasina's failed return poses a dilemma for India | https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | Who decides which African stories gain global visibility? | https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | What did Hasina achieve by trying to enter Bangladesh? | https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | More than just doner: 65 years of Turkish cuisine in Germany | https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | Can Iraq's crackdown on Kataib Hezbollah help Lebanon? | https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | After sweeping victories, Serbia's Student List must now get to work | https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-29 | By attacking Cuba, what is Trump trying to achieve? | https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-29 | ‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba | https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes
 - news | France 24 | 2026-12-29 | A decade at the helm of the UN: Assessing Guterres's legacy | https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy
 - news | France 24 | 2026-12-29 | Two astronauts complete third spacewalk to fix broken ISS pump | https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump
@@ -60,10 +83,15 @@
 - news | France 24 | 2026-12-29 | US strikes on Havana: What prompted the attack and why now? | https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now
 - news | France 24 | 2026-12-29 | Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up? | https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up
 - news | France 24 | 2026-12-29 | In pictures: How France's youth movement sparked protests across Europe | https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe
+- news | France 24 | 2026-12-29 | Cuba warns UN Security Council that US strikes threaten regional security | https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security
+- news | France 24 | 2026-12-29 | Trump plans to ban money transfers from the US to Somalia | https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia
+- news | France 24 | 2026-12-30 | Russian missile attack hits Kyiv hours before New Year ceasefire | https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire
 - news | NPR World | 2026-12-29 | U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down | https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code
 - news | NPR World | 2026-12-29 | Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism | https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism
 - news | NPR World | 2026-12-29 | 8,000-year-old cave art under threat from mining boom in Turkey | https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art
 - news | NPR World | 2026-12-29 | How Marco Rubio's ambition to change Cuba led to this moment | https://www.npr.org/2026/12/29/nx-s1-6094518/how-marco-rubios-ambition-to-change-cuba-led-to-this-moment
+- news | NPR World | 2026-12-29 | Life goes on in Havana the day after | https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes
+- news | NPR World | 2026-12-29 | UN Condemns U.S. Strikes while Miami cheers | https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers
 - news | New York Times World | 2026-12-29 | 2026 Was a Year of Gold-Fueled Chaos | https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html
 - news | New York Times World | 2026-12-29 | Europe’s Far-right Parties Split on Trump’s Cuba Strike | https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba
 - news | New York Times World | 2026-12-29 | Law Experts Condemn Strike on Cuba | https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html
@@ -75,6 +103,11 @@
 - news | New York Times World | 2026-12-29 | How The New York Times Is Fact-Checking Trump on Cuba Strikes | https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html
 - news | New York Times World | 2026-12-29 | Pup Max I: The Vatican Has a New Best Friend | https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html
 - news | New York Times World | 2026-12-29 | Ripple Effects From the Cuba Strikes | https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html
+- news | New York Times World | 2026-12-29 | World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump | https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html
+- news | New York Times World | 2026-12-29 | The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council. | https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council
+- news | New York Times World | 2026-12-30 | Behind Trump’s Western Hemisphere Power Play | https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
+- news | New York Times World | 2026-12-30 | U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders | https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html
+- news | New York Times World | 2026-12-30 | Congress Plans to Vote Next Week on Halting Military Action in Cuba | https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html
 - news | The Guardian World | 2026-12-29 | Divided and evasive: US allies’ response to Cuba attack fails credibility test again | https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis
 - news | The Guardian World | 2026-12-29 | More than 18,000 cases of children attacking parents recorded by police in England last year | https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england
 - news | The Guardian World | 2026-12-29 | ‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened | https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts
@@ -86,5 +119,10 @@
 - news | The Guardian World | 2026-12-29 | Heavy snow and ice across Scotland forecast to cause travel disruption | https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather
 - news | The Guardian World | 2026-12-29 | Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes | https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike
 - news | The Guardian World | 2026-12-29 | Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system | https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
+- news | The Guardian World | 2026-12-29 | Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI | https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai
+- news | The Guardian World | 2026-12-29 | Driver dies after car erupts in flames on Sydney Harbour Bridge | https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police
+- news | The Guardian World | 2026-12-30 | UK population could shrink in 2027 for first time in more than 40 years, says thinktank | https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time
+- news | The Guardian World | 2026-12-30 | Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93 | https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93
+- news | The Guardian World | 2026-12-30 | Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve | https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve
 - official | UN News | 2026-12-29 | Sudan: WFP reaches fewer people as funding falls short | https://news.un.org/feed/view/en/story/2026/12/1169086
 - official | UN News | 2026-12-29 | Security Council LIVE: US attack on Cuba | https://news.un.org/feed/view/en/story/2026/12/1169085
