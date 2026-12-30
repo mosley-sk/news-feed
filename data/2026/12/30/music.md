@@ -1,10 +1,14 @@
-# music — 2026-12-30 (Tokyo) — 19 items
+# music — 2026-12-30 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | CDM (Create Digital Music) | 2026-12-29 | Data corrupts, collapses, and dances in free Max for Live creations, music | https://cdm.link/data-glitches-free-max-for-live-creations-music/
 - news | CDM (Create Digital Music) | 2026-12-29 | The best for last: 2026 in music | https://cdm.link/the-best-for-last-2026-in-music/
 - news | Gearnews | 2026-12-29 | The Things That Moved Me in 2026: A Year in Review | https://www.gearnews.com/year-in-review-2026-lasse/
 - news | Gearnews | 2026-12-29 | Guitar Journal: Fender Japan Telecaster Thinline Deluxe, Hybrid II Sandblast & More | https://www.gearnews.com/guitar-journal-fender-japan-telecaster-thinline-deluxe-hybrid-ii-sandblast-more/
+- news | Gearnews | 2026-12-30 | Best-Selling Pedals 2026: Thomann’s Top 10 Models | https://www.gearnews.com/best-selling-pedals-2026-thomanns-top-10-models/
+- news | KVR Audio effects news | 2026-12-29 | Noisebud releases Fulcrum - Tilt EQ | https://www.kvraudio.com/news/noisebud-releases-fulcrum---tilt-eq-70899?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70899
+- news | KVR Audio instruments news | 2026-12-29 | Umberix Audio updates Umberix to v1.1.2 for MacOS | https://www.kvraudio.com/news/umberix-audio-updates-umberix-to-v1-1-2-for-macos-70897?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70897
+- news | KVR Audio top stories | 2026-12-29 | APU Software updates Loudness Series to v7.0.1 | https://www.kvraudio.com/news/apu-software-updates-loudness-series-to-v7-0-1-70901?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70901
 - news | KVR Audio top stories | 2026-12-29 | rncbc.org updates Qtractor to v1.7.2 for Linux | https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-2-for-linux-70894?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70894
 - news | KVR new plugins & apps | 2026-12-29 | PSOrvia PSOrvia Filter | https://www.kvraudio.com/product/psorvia-filter-by-psorvia?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43545
 - news | KVR new plugins & apps | 2026-12-29 | Noisebud Fulcrum | https://www.kvraudio.com/product/fulcrum-by-noisebud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43546
@@ -17,6 +21,29 @@
 - news | KVR new plugins & apps | 2026-12-29 | MdL.dixital Audio_Player | https://www.kvraudio.com/product/audio_player-by-mdl-dixital?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43555
 - news | KVR new plugins & apps | 2026-12-29 | MdL.dixital ElectricPiano | https://www.kvraudio.com/product/electricpiano-by-mdl-dixital?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43556
 - news | KVR new plugins & apps | 2026-12-30 | MaGeSY DSP ENGiNEER Roland JD-990 | https://www.kvraudio.com/product/roland-jd-990-by-magesy-dsp-engineer?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43557
+- news | KVR new plugins & apps | 2026-12-30 | Air-G Audio Air-G Tape 2 | https://www.kvraudio.com/product/air-g-tape-2-by-air-g-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43558
+- news | KVR new plugins & apps | 2026-12-30 | Audio Tech Hub Pathfinder Pro V2 | https://www.kvraudio.com/product/pathfinder-pro-v2-by-audio-tech-hub?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43559
+- news | KVR new plugins & apps | 2026-12-30 | MSDplugins Cellar Fuzz | https://www.kvraudio.com/product/cellar-fuzz-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43561
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Broiler | https://www.kvraudio.com/product/broiler-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43565
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Shaker | https://www.kvraudio.com/product/shaker-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43566
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Plucker | https://www.kvraudio.com/product/plucker-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43567
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Icebox | https://www.kvraudio.com/product/icebox-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43568
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Proofer | https://www.kvraudio.com/product/proofer-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43569
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Spatula | https://www.kvraudio.com/product/spatula-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43570
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Kneader | https://www.kvraudio.com/product/kneader-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43571
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Pickler | https://www.kvraudio.com/product/pickler-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43572
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Corkscrew | https://www.kvraudio.com/product/corkscrew-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43573
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Spinner | https://www.kvraudio.com/product/spinner-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43574
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Percolator | https://www.kvraudio.com/product/percolator-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43575
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Baster | https://www.kvraudio.com/product/baster-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43576
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Skimmer | https://www.kvraudio.com/product/skimmer-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43577
+- news | KVR new plugins & apps | 2026-12-30 | Tweakbench Tenderizer | https://www.kvraudio.com/product/tenderizer-by-tweakbench?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43578
 - news | Music Business Worldwide | 2026-12-29 | Judge enters final judgment against Kanye West over unlicensed ‘Donda’ listening party sample, with damages totaling $438,558 | https://www.musicbusinessworldwide.com/judge-enters-final-judgment-against-kanye-west-over-unlicensed-donda-listening-party-sample-with-damages-totaling-438558/
 - news | MusicRadar | 2026-12-29 | Olivia Rodrigo on the making of Stupid Song – and an unlikely artistic inspiration | https://www.musicradar.com/artists/best-of-2026-this-guy-walks-up-to-me-i-thought-he-was-gonna-ask-for-a-picture-and-im-like-oh-yeah-thats-cool-but-he-goes-you-are-so-beautiful-can-i-take-you-to-dinner-olivia-rodrigo-on-the-making-of-stupid-song-and-an-unlikely-power-ballad-inspiration-clone
+- news | MusicRadar | 2026-12-30 | 5 live sound engineer tips to make your band sound huge on New Year’s Eve | https://www.musicradar.com/music-tech/speakers/a-live-sound-engineers-guide-to-navigating-your-new-years-eve-gig
+- news | MusicRadar | 2026-12-30 | 11 studio engineering secrets every producer should steal for 2027 | https://www.musicradar.com/tutorials/music-production-tutorials/11-studio-engineering-secrets-every-producer-should-steal-for-2027
+- news | Pitchfork album reviews | 2026-12-30 | Year of the Rooster | https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/
 - news | Synth Anatomy | 2026-12-29 | The Usual Suspects Draco: a Roland D-70 Super LA emulator – now in closed alpha | https://synthanatomy.com/2026/12/the-usual-suspects-draco-a-roland-d-70-super-la-emulator-now-in-closed-alpha.html
+- news | Synth Anatomy | 2026-12-29 | TAL Sampler v5: multi-sampler plugin gets free major update | https://synthanatomy.com/2026/12/tal-sampler-v5-multi-sampler-plugin-gets-free-major-update.html
+- news | Synth Anatomy | 2026-12-30 | AudioKit Pro Super 808 Drums: a TR-808 emulation for iOS and macOS | https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html
+- news | Synth Anatomy | 2026-12-30 | Behringer JT-4000 Micro gets an unofficial SDK for custom synth engines | https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html

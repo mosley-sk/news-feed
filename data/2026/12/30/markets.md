@@ -1,4 +1,4 @@
-# markets — 2026-12-30 (Tokyo) — 36 items
+# markets — 2026-12-30 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-29 | China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target | https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html
@@ -21,6 +21,12 @@
 - news | CNBC Top News | 2026-12-29 | China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027 | https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html
 - news | CNBC Top News | 2026-12-30 | Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027 | https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html
 - news | CNBC Top News | 2026-12-30 | Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates | https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-30 | Claude Desktop privacy backlash tests Anthropic’s safety pitch | https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html
+- news | CNBC Top News | 2026-12-30 | From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out | https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html
+- news | CNBC Top News | 2026-12-30 | Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes | https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html
+- news | CNBC Top News | 2026-12-30 | Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says | https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
+- news | CNBC Top News | 2026-12-30 | The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 | https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html
+- news | CNBC Top News | 2026-12-30 | Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike | https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html
 - official | Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 - news | MarketWatch Top Stories | 2026-12-29 | Aptiv investors get more bad news. Wall Street still thinks the stock can take off. | https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-29 | Want to work less but not ready to retire? Here’s how to make the shift. | https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories
@@ -37,3 +43,7 @@
 - news | WSJ Markets | 2026-12-30 | Nikkei Falls 0.2%, Dragged by Chip Stocks | https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba | https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Yen Nears Previous Intervention Zone | https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You | https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. | https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Oil Markets Shift Focus to Supply Disruptions | https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes | https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main

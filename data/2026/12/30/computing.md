@@ -1,6 +1,9 @@
-# computing — 2026-12-30 (Tokyo) — 34 items
+# computing — 2026-12-30 (Tokyo) — 50 items
 # kind | source | published | title | link
 
+- news | INTERNET Watch | 2026-12-29 | 【注目記事】INTERNET Watchの30年は、インターネット地図サービス進化の30年でもあった――本誌記事で振り返る | https://internet.watch.impress.co.jp/docs/readitnow/2168287.html
+- news | INTERNET Watch | 2026-12-29 | インターネット激動の30年・300の出来事【全リスト】 創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る | https://internet.watch.impress.co.jp/docs/special/2165645.html
+- news | INTERNET Watch | 2026-12-29 | 2026年に最も読まれたニュースはこの記事でした！ INTERNET Watch ニュース年間アクセスランキング［2026/1/5～12/28］ | https://internet.watch.impress.co.jp/docs/special/2166873.html
 - news | MacRumors | 2026-12-29 | iPhone 18e Rumored to Feature Camera Control | https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/
 - news | MacRumors | 2026-12-29 | Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge | https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/
 - news | MacRumors | 2026-12-29 | Apple HomeView's Ethernet Wall Mount Set to Launch on January 15 | https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/
@@ -9,7 +12,13 @@
 - news | MacRumors | 2026-12-29 | Apple Working on Better Under-Display Camera for iPhone | https://www.macrumors.com/2026/12/29/apple-working-on-better-under-display-camera/
 - news | MacRumors | 2026-12-29 | Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off | https://www.macrumors.com/2026/12/29/new-year-apple-watch-series-12/
 - news | MacRumors | 2026-12-29 | Anthropic Pulls Claude 'Spyware' That Scanned User Devices | https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/
+- news | MacRumors | 2026-12-30 | Hacker Stole Google Gemini AI Code | https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/
+- news | PC Watch | 2026-12-29 | 【やじうまミニレビュー】E Inkなのにスクロールが速い！ペン対応スマホ型「BOOX Palma 3」を使ってみた | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html
+- news | PC Watch | 2026-12-29 | 【AIこんな感じで使ってます】「AI怖い(まんじゅう怖いじゃないよ)」50代ライターの超・消極的AI生活。ただし文字起こしだけは認める！ | https://pc.watch.impress.co.jp/docs/column/ai-relay/2168661.html
+- news | PC Watch | 2026-12-29 | iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点 | https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html
+- news | PC Watch | 2026-12-29 | 2万円以上の割引で3万円台！RyzenとN150のミニPC、Amazonでセール中 [Sponsored] | https://pc.watch.impress.co.jp/docs/topic/special/2167938.html
 - blog | The Eclectic Light Company | 2026-12-29 | Portraits of trees: Marianne North | https://eclecticlight.co/2026/12/29/portraits-of-trees-marianne-north/
+- blog | The Eclectic Light Company | 2026-12-30 | ICYMI: a selection of the best Mac articles of 2026 – 1 | https://eclecticlight.co/2026/12/30/icymi-a-selection-of-the-best-mac-articles-of-2026-1/
 - news | Tom's Hardware | 2026-12-29 | RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU | https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries
 - news | Tom's Hardware | 2026-12-29 | Open-source Linux project nearly triples battery life on M4 Max MacBook Pro | https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent
 - news | Tom's Hardware | 2026-12-29 | South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 | https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers
@@ -35,3 +44,10 @@
 - news | gHacks | 2026-12-29 | Starlink Dish Exploit Needed No Physical Access, and SpaceX Patched It the Same Day | https://www.ghacks.net/2026/12/29/starlink-dish-exploit-40c3-tu-wien/
 - news | gHacks | 2026-12-29 | How to Read a Sweepstakes Casino's Official Rules: AMOE, Eligibility and Prize Limits | https://www.ghacks.net/2026/12/29/how-to-read-sweepstakes-casino-official-rules-amoe-eligibility
 - news | gHacks | 2026-12-29 | Will Washington Act? The FTC, the SAFE Bet Act and Federal Sweepstakes Law | https://www.ghacks.net/2026/12/29/federal-sweepstakes-law-ftc-safe-bet-act
+- news | 窓の杜 | 2026-12-30 | 【Excel】大事なファイルを誤って上書き保存して閉じてしまった！ 復元は不可能なのか？【再掲】【今すぐ読みたい！人気記事】 | https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167563.html
+- news | 窓の杜 | 2026-12-30 | 傾斜角調整で負担軽減！ロジクールのトラックボール「MX ERGO S」、Amazonで15％OFF！【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168739.html
+- news | 窓の杜 | 2026-12-30 | Lenovoの10.1インチAndroidタブレットが最安23,800円！Amazonでセール中【本日みつけたお買い得情報】 | https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168740.html
+- news | 窓の杜 | 2026-12-30 | 窓の杜が選ぶ！ 2026年注目のニュースは「Excel」の「=COPILOT()」関数廃止 ～今年はLhaplusの首位陥落も／年間アクセスランキングTOP25【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168227.html
+- news | 窓の杜 | 2026-12-30 | 今年の「U-22プログラミングコンテスト」はすごかった！受賞作16作品まとめ／高校生が作った初代プレステ開発キット（経産大臣賞受賞）や小学4年生作のゲーム、GitHubの効率化ツールなど…… | https://forest.watch.impress.co.jp/docs/news/2168454.html
+- news | 窓の杜 | 2026-12-30 | 高校生が作った自作スマートウォッチが登場、「誰でも機能を拡張できる」AI時代の拡張ビジョンとは？／ESP32マイコンでソフトも基板も自作、経済産業大臣賞も受賞 | https://forest.watch.impress.co.jp/docs/news/2168748.html
+- news | 窓の杜 | 2026-12-30 | 登場から約1年、「Excel」の「=COPILOT()」関数が2026年9月14日で廃止【再掲】【今すぐ読みたい！人気記事】 | https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167539.html

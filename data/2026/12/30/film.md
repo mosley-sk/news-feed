@@ -1,4 +1,4 @@
-# film — 2026-12-30 (Tokyo) — 29 items
+# film — 2026-12-30 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-29 | Marvel, ‘Avengers: Doomsday,’ and the Big Business of Fan Disappointment | https://www.indiewire.com/features/commentary/marvel-avengers-doomsday-fan-disappointment-1235239855/
@@ -8,6 +8,7 @@
 - news | IndieWire | 2026-12-29 | ‘Tangles’ Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer’s | https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/
 - news | IndieWire | 2026-12-29 | ‘Harry Potter’ Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic? | https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/
 - news | IndieWire | 2026-12-29 | Congress Is Summoning AI Leaders to Talk Safety — When Will It Have an Impact on Hollywood? | https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
+- news | IndieWire | 2026-12-29 | IndieWire Announces Future of Filmmaking Video Contest Results — Watch the Winners | https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/
 - news | RogerEbert.com reviews | 2026-12-28 | The Ten Best Video Games of 2026 | https://www.rogerebert.com/video-games/the-ten-best-video-games-of-2026
 - news | RogerEbert.com reviews | 2026-12-29 | The 10 Best Horror Films of 2026 | https://www.rogerebert.com/features/the-10-best-horror-films-of-2026
 - news | The Hollywood Reporter | 2026-12-29 | Oscars’ YouTube Future Recalls Wild West Past | https://www.hollywoodreporter.com/business/digital/oscars-youtube-future-recalls-wild-west-1236786360/
@@ -20,6 +21,16 @@
 - news | The Hollywood Reporter | 2026-12-29 | ‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive) | https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538/
 - news | The Hollywood Reporter | 2026-12-29 | Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: “He Doesn’t Just Belong to Me, He Belongs to the Whole World” | https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/
 - news | The Hollywood Reporter | 2026-12-29 | Sean “Diddy” Combs Now Set to Leave Prison in Early January 2028 | https://www.hollywoodreporter.com/news/general-news/sean-diddy-combs-prison-release-early-january-2028-1236786846/
+- news | The Hollywood Reporter | 2026-12-29 | Bari Weiss Reviving ‘Honestly’ Podcast at The Free Press | https://www.hollywoodreporter.com/business/digital/bari-weiss-brings-back-honestly-podcast-the-free-press-1236786934/
+- news | The Hollywood Reporter | 2026-12-29 | Lily Collins Shuts Down Rumors of a Mannequin in ‘Emily in Paris’ Car Scene | https://www.hollywoodreporter.com/tv/tv-news/lily-collins-shuts-down-ai-mannequin-emily-in-paris-scene-1236786926/
+- news | The Hollywood Reporter | 2026-12-29 | 2026 by the Ratings Numbers: A Deep ‘Pitt,’ ‘Dancing’ Days and World Cup Fever | https://www.hollywoodreporter.com/tv/tv-features/2026-tv-ratings-year-in-review-world-cup-the-pitt-dwts-1236786971/
+- news | The Hollywood Reporter | 2026-12-29 | Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn” | https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/
+- news | The Hollywood Reporter | 2026-12-29 | The Moguls Who Saw Their Wealth Soar or Collapse in 2026 | https://www.hollywoodreporter.com/business/business-news/media-moguls-billionaire-list-2026-lost-money-gained-1236786953/
+- news | The Hollywood Reporter | 2026-12-29 | The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar | https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975/
+- news | The Hollywood Reporter | 2026-12-29 | Suki Ewers, Mazzy Star Co-Founder, Dies at 66 | https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996/
+- news | The Hollywood Reporter | 2026-12-30 | ‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit | https://www.hollywoodreporter.com/movies/movie-news/friday-the-13th-franchise-owners-sue-paramount-lawsuit-1236787144/
+- news | The Hollywood Reporter | 2026-12-30 | Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” | https://www.hollywoodreporter.com/business/digital/meta-chief-ai-officer-apologizes-slur-private-tech-retreat-1236787249/
+- news | The Hollywood Reporter | 2026-12-30 | Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership” | https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281/
 - news | Variety | 2026-12-29 | A Record-Breaking Cast and a Whole Lot of Chutzpah: Inside the Making of ‘Being Heumann’ | https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110/
 - news | Variety | 2026-12-29 | Top-Rated Television Networks: Ranking 2026’s Winners and Losers | https://variety.com/2026/tv/news/top-rated-channels-2026-tv-network-ratings-most-watched-1236982966/
 - news | Variety | 2026-12-29 | ‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed | https://variety.com/2026/tv/news/marlin-boots-southerland-cause-of-death-yellowstone-1236985533/
@@ -30,3 +41,12 @@
 - news | Variety | 2026-12-29 | Mazzy Star Founding Member Suki Ewers Dies at 66 | https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/
 - news | Variety | 2026-12-29 | SiriusXM’s Annual ‘Toast to the Hosts’ Brunch, in Partnership With Variety, to Celebrate Podcasting’s Biggest Names During Golden Globes Weekend | https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/
 - news | Variety | 2026-12-29 | ‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut | https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/
+- news | Variety | 2026-12-29 | Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional | https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/
+- news | Variety | 2026-12-29 | Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’ | https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/
+- news | Variety | 2026-12-29 | Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT | https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/
+- news | Variety | 2026-12-29 | Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues | https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/
+- news | Variety | 2026-12-30 | Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’ | https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/
+- news | Variety | 2026-12-30 | Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie | https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/
+- news | Variety | 2026-12-30 | Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise | https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/
+- news | Variety | 2026-12-30 | ‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’ | https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/
+- news | Variety | 2026-12-30 | Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’ | https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/

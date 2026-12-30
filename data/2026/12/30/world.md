@@ -1,4 +1,4 @@
-# world — 2026-12-30 (Tokyo) — 125 items
+# world — 2026-12-30 (Tokyo) — 165 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-29 | Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
@@ -43,6 +43,24 @@
 - news | Al Jazeera | 2026-12-30 | ‘Keeps hope alive’: A year of seeking accountability for US foreign policy | https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | Muslims in German town to lose prayer space after AfD resolution | https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro | https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Nigerian presidential candidate pledges to restore fuel subsidies | https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports | https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Trump says Rubio holding daily talks with Cuba after US strikes | https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Two F-16 fighter jets collide on tarmac at US airport in Arizona | https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | At least 41 killed in truck crash in central Nigeria | https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | North Korea stole record $7bn in crypto in 2026, Seoul spy agency says | https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders | https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Anthony Davis heading to Warriors in blockbuster Wizards trade – reports | https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Sudan’s year of war in numbers: Drones, displacement and hunger | https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Google says hackers stole code from Gemini AI models | https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves | https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf | https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | New Zealand denied historic Test series win over Australia by rain | https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Vikings lead traditional torchlight procession in Scotland | https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Peru deploys helicopters to rescue people amid record El Nino rains | https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza | https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | As a crypto millionaire eyes its coast, Nevis debates its future | https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | US mother arrested for leaving baby alone in car while shopping | https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss
 - news | BBC Asia | 2026-12-29 | Australian rules player Impey dies in boat accident | https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | How we got here: 7 moments that explain US-Cuba relations | https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | US strike on Havana in maps and images | https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss
@@ -58,6 +76,11 @@
 - news | BBC World | 2026-12-30 | The end of the world? Why some experts are worried - and others aren't | https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Google says cutting-edge AI code stolen in Christmas hack | https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Cuba backlash puts distance between US and European allies | https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | 'Rig and die': Nigeria's controversial campaign against voter fraud | https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Singapore charges man with assaulting elderly stall owner who patted his daughter's head | https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | 'The space mission that's kept me awake at night' | https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC | https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | AI allegations against award-winning Australian writer prompt magazine to remove stories | https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-29 | Hasina's failed return poses a dilemma for India | https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | Who decides which African stories gain global visibility? | https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | What did Hasina achieve by trying to enter Bangladesh? | https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf
@@ -86,6 +109,10 @@
 - news | France 24 | 2026-12-29 | Cuba warns UN Security Council that US strikes threaten regional security | https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security
 - news | France 24 | 2026-12-29 | Trump plans to ban money transfers from the US to Somalia | https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia
 - news | France 24 | 2026-12-30 | Russian missile attack hits Kyiv hours before New Year ceasefire | https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire
+- news | France 24 | 2026-12-30 | Opponents of Congo president released from 20-year prison sentence | https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence
+- news | France 24 | 2026-12-30 | Live: Trump says Washington is having 'extremely good talks' with Cuba | https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba
+- news | France 24 | 2026-12-30 | PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz | https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz
+- news | France 24 | 2026-12-30 | Landmark EU anti-deforestation law takes effect | https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect
 - news | NPR World | 2026-12-29 | U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down | https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code
 - news | NPR World | 2026-12-29 | Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism | https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism
 - news | NPR World | 2026-12-29 | 8,000-year-old cave art under threat from mining boom in Turkey | https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art
@@ -108,6 +135,11 @@
 - news | New York Times World | 2026-12-30 | Behind Trump’s Western Hemisphere Power Play | https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html
 - news | New York Times World | 2026-12-30 | U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders | https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html
 - news | New York Times World | 2026-12-30 | Congress Plans to Vote Next Week on Halting Military Action in Cuba | https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html
+- news | New York Times World | 2026-12-30 | Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike | https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html
+- news | New York Times World | 2026-12-30 | Long Before Castro, Dictators Ruled Cuba | https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html
+- news | New York Times World | 2026-12-30 | After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles | https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html
+- news | New York Times World | 2026-12-30 | Cuba’s Military Suffers From Fuel Shortages and Old Equipment | https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html
+- news | New York Times World | 2026-12-30 | He Was Injured in the Cuba Strike. He’s Feeling Better Now | https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html
 - news | The Guardian World | 2026-12-29 | Divided and evasive: US allies’ response to Cuba attack fails credibility test again | https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis
 - news | The Guardian World | 2026-12-29 | More than 18,000 cases of children attacking parents recorded by police in England last year | https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england
 - news | The Guardian World | 2026-12-29 | ‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened | https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts
@@ -124,5 +156,13 @@
 - news | The Guardian World | 2026-12-30 | UK population could shrink in 2027 for first time in more than 40 years, says thinktank | https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time
 - news | The Guardian World | 2026-12-30 | Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93 | https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93
 - news | The Guardian World | 2026-12-30 | Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve | https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve
+- news | The Guardian World | 2026-12-30 | China nearing completion of new military runway in disputed South China Sea | https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea
+- news | The Guardian World | 2026-12-30 | Lebanon’s video game developers on a quest to remake their country | https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim
+- news | The Guardian World | 2026-12-30 | Dune: Part Three gets China release despite row over Dalai Lama remarks | https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks
+- news | The Guardian World | 2026-12-30 | Chinese MI6 informant jailed in UK for murder could be freed after 18 years | https://www.theguardian.com/law/2026/dec/30/chinese-mi6-informant-wang-yam-jailed-uk-murder-could-be-freed
+- news | The Guardian World | 2026-12-30 | Oxford museum to revamp exhibits to end racist portrayal of cultures | https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures
+- news | The Guardian World | 2026-12-30 | UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live | https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates
+- news | The Guardian World | 2026-12-30 | Trump’s ‘fever dream’ plans in Cuba will fail, US former Latin America expert says | https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert
+- news | The Guardian World | 2026-12-30 | AI agents could be tasked with running disinformation drives, experts warn | https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation
 - official | UN News | 2026-12-29 | Sudan: WFP reaches fewer people as funding falls short | https://news.un.org/feed/view/en/story/2026/12/1169086
 - official | UN News | 2026-12-29 | Security Council LIVE: US attack on Cuba | https://news.un.org/feed/view/en/story/2026/12/1169085

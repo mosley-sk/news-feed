@@ -1,4 +1,4 @@
-# health — 2026-12-30 (Tokyo) — 53 items
+# health — 2026-12-30 (Tokyo) — 55 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-29 | Can your body warn you before you start making more mistakes? | https://medicalxpress.com/news/2026-12-body.html
@@ -24,6 +24,8 @@
 - news | Medical Xpress | 2026-12-29 | A chemistry shortcut toward personalized mRNA cancer vaccines | https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html
 - news | Medical Xpress | 2026-12-29 | Brain proteins provide new clues about alcohol use disorder | https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html
 - news | Medical Xpress | 2026-12-29 | Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'? | https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html
+- news | Medical Xpress | 2026-12-29 | Still tired after 10 hours of sleep? Here's what could be behind it | https://medicalxpress.com/news/2026-12-hours.html
+- news | Medical Xpress | 2026-12-29 | RSV vaccine effectiveness wanes but still provides protection over 2 seasons | https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html
 - news | STAT News | 2026-12-29 | Opinion: We taught Americans to quit smoking. We can do the same for drugs | https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss
 - news | STAT News | 2026-12-29 | STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence | https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss
 - news | STAT News | 2026-12-29 | 3 questions about drug and addiction policy to watch | https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss

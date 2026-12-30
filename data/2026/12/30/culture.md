@@ -1,4 +1,4 @@
-# culture — 2026-12-30 (Tokyo) — 44 items
+# culture — 2026-12-30 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-29 | Krillion answers today: One in a Krillion questions, answers for Dec. 29, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-29-2026
@@ -25,6 +25,17 @@
 - news | Mashable | 2026-12-29 | The Garmin Dash Cam Mini 3 is on sale at Amazon for under $85 — save $65 | https://mashable.com/tech/dec-29-garmin-dash-cam-mini-3-deal
 - news | Mashable | 2026-12-29 | Prep for wintry weather with 39% off the Honeywell Home Smart Color Thermostat | https://mashable.com/life/dec-29-honeywell-home-smart-color-thermostat-deal
 - news | Mashable | 2026-12-29 | What is Frenzy? The viral social media app promising no ads, no algorithm, and no doomscrolling. | https://mashable.com/tech/what-is-frenzy-viral-social-media-app-invite-only
+- news | Mashable | 2026-12-29 | SpaceX seeks approval for Lunarlink, a 605-satellite constellation for upcoming moon missions | https://mashable.com/science/spacex-moon-satellite-communications
+- news | Mashable | 2026-12-29 | Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes | https://mashable.com/tech/samsung-galaxy-s27-ultra-latest-rumors-release-timeline-cameras-features
+- news | Mashable | 2026-12-29 | Metas AI chief reportedly called humans stupid, a slur, and said AI will replace them | https://mashable.com/life/meta-ai-chief-alexandr-wang-humans-stupid-ai-replace-workers
+- news | Mashable | 2026-12-29 | Was a grand unified theory of mathematics just anonymously uploaded to GitHub? | https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai
+- news | Mashable | 2026-12-29 | 20 good things that happened in 2026 | https://mashable.com/life/20-good-things-happened-in-2026
+- news | Mashable | 2026-12-30 | NYT Connections hints today: Meanings for each word for Dec. 30, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-30-2026
+- news | Mashable | 2026-12-30 | NYT Connections hints today: Clues, answers for December 30, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-30-2026
+- news | Mashable | 2026-12-30 | NYT Strands hints, answers for December 30, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-30-2026
+- news | Mashable | 2026-12-30 | Wordle today: Answer, hints for December 30, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-30-2026
+- news | Mashable | 2026-12-30 | Moon phase today: What the Moon will look like on December 30, 2026 | https://mashable.com/science/moon-phase-today-dec-30-2026
+- news | Mashable | 2026-12-30 | Krillion answers today: One in a Krillion questions, answers for Dec. 30, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-30-2026
 - news | Polygon | 2026-12-29 | Star Wars Boss Responds to Fan Backlash Ahead of Ashoka Season 2 | https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/
 - news | Polygon | 2026-12-29 | Epic Games Store Gives Away Gripping Crafting Survival Game for 24 Hours | https://www.polygon.com/the-survivalists-epic-games-store-free-holiday-offer/
 - news | Polygon | 2026-12-29 | Review: Fox’s ‘Baywatch’ Reboot Is a Glorious Throwback to a Lost Era of Television | https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/
@@ -35,6 +46,9 @@
 - news | Polygon | 2026-12-29 | Visionquest Showrunner Says He’s Far From Done With Marvel | https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/
 - news | Polygon | 2026-12-29 | Pokémon Go 'New Year's 2027' event and Timed Research guide | https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/
 - news | Polygon | 2026-12-29 | Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming | https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/
+- news | Polygon | 2026-12-29 | Every kid had this experience | https://www.polygon.com/video/every-kid-had-this-experience/
+- news | Polygon | 2026-12-30 | 5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater | https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/
+- news | Polygon | 2026-12-30 | 6 Modern Fantasy Books That Rival The Lord of the Rings | https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/
 - news | Rolling Stone | 2026-12-29 | Fred Armisen Has One Dream Sketch That Never Happened | https://www.rollingstone.com/tv-movies/tv-movie-features/fred-armisen-sound-effects-wednesday-1235670264/
 - news | Rolling Stone | 2026-12-29 | Slayyyter Likens Her Viral Hit ‘Crank’ to the ‘Sounds of Hell’ in New ‘The Breakdown’ Video | https://www.rollingstone.com/music/music-news/slayyyter-crank-breakdown-interview-1235684492/
 - news | Rolling Stone | 2026-12-29 | SZA Drops ‘Low’ Video With Travis Scott: ‘Let’s See What Else We Got on the Hard Drive’ | https://www.rollingstone.com/music/music-news/sza-low-music-video-travis-scott-1235684671/
@@ -45,3 +59,9 @@
 - news | Rolling Stone | 2026-12-29 | Anna Cathcart Says Goodbye to ‘XO, Kitty’ Following Series Cancellation | https://www.rollingstone.com/tv-movies/tv-movie-news/xo-kitty-canceled-three-seasons-netflix-anna-cathcart-1235684750/
 - news | Rolling Stone | 2026-12-29 | PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C. | https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/
 - news | Rolling Stone | 2026-12-29 | It’s Raining Men: The Internet Is Losing Its Mind Over These 2027 ‘Hottest Democrats’ Calendars | https://www.rollingstone.com/product-recommendations/lifestyle/buy-2027-hot-democrats-wall-calendar-online-1235684611/
+- news | Rolling Stone | 2026-12-29 | Madonna’s Sold-Out Boy Smells Candle Is Back in Stock: Here’s Where to Shop | https://www.rollingstone.com/product-recommendations/lifestyle/madonna-boy-smells-candle-where-to-buy-online-1235684730/
+- news | Rolling Stone | 2026-12-29 | Pattie Boyd Meets Aimee Lou Wood Ahead of George Harrison Film in Beatles Biopic Series | https://www.rollingstone.com/tv-movies/tv-movie-news/pattie-boyd-meets-aimee-lou-wood-beatles-biopic-1235684933/
+- news | Rolling Stone | 2026-12-29 | Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction | https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938/
+- news | Rolling Stone | 2026-12-30 | Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives | https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/
+- news | Rolling Stone | 2026-12-30 | Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’ | https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dina-ruiz-tribute-marriage-ex-wife-1235685033/
+- news | Rolling Stone | 2026-12-30 | Chevy Chase Pulls Out of National Lampoon Event Due to Health Concerns | https://www.rollingstone.com/tv-movies/tv-movie-news/chevy-chase-national-lampoon-event-health-issues-recovery-1235685037/

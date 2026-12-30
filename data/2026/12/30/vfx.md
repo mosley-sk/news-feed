@@ -1,4 +1,4 @@
-# vfx — 2026-12-30 (Tokyo) — 14 items
+# vfx — 2026-12-30 (Tokyo) — 16 items
 # kind | source | published | title | link
 
 - news | Animation World Network | 2026-12-29 | AWN Jobs Roundup, December 29: 8 Animation and VFX Openings Worldwide | https://www.awn.com/news/awn-jobs-roundup-december-29-8-animation-and-vfx-openings-worldwide
@@ -6,6 +6,8 @@
 - news | Animation World Network | 2026-12-29 | There's Still Time to Catch Aardman's 3 BBC Christmas Idents | https://www.awn.com/news/theres-still-time-catch-aardmans-3-bbc-christmas-idents
 - news | Animation World Network | 2026-12-29 | Exclusive Clip: UPA Documentary 'Animation Mavericks' Premieres January 8 | https://www.awn.com/news/exclusive-clip-upa-documentary-animation-mavericks-premieres-january-8
 - news | Animation World Network | 2026-12-29 | Stop-Motion, Hand-Drawn, and CG Classics Enter National Film Registry | https://www.awn.com/news/stop-motion-hand-drawn-and-cg-classics-enter-national-film-registry
+- news | Animation World Network | 2026-12-29 | 'Flow' Producer Sacrebleu Adapting 'Road 96' as Animated Feature | https://www.awn.com/news/flow-producer-sacrebleu-adapting-road-96-animated-feature
+- news | Animation World Network | 2026-12-29 | Timur Bekmambetov Launches Stanislavsky AI Filmmaking Platform | https://www.awn.com/news/timur-bekmambetov-launches-stanislavsky-ai-filmmaking-platform
 - news | BlenderNation | 2026-12-29 | Handmade Beads covers any mesh in beads | https://www.blendernation.com/2026/12/29/handmade-beads-covers-any-mesh-in-beads/
 - news | BlenderNation | 2026-12-29 | Vespa PX 150 E Engine, Taken Apart and Rebuilt | https://www.blendernation.com/2026/12/29/vespa-px-150-e-engine-modeled-with-python-and-distance-fields/
 - news | BlenderNation | 2026-12-29 | Sculpting a Stylized Female Head in Blender | https://www.blendernation.com/2026/12/29/sculpting-a-stylized-female-head-in-blender/

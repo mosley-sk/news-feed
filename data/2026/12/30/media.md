@@ -1,4 +1,4 @@
-# media — 2026-12-30 (Tokyo) — 40 items
+# media — 2026-12-30 (Tokyo) — 65 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-29 | How Creators Became the Media Business in 2026 | https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/
@@ -14,6 +14,13 @@
 - news | Billboard | 2026-12-29 | Hilary Duff on Why Returning to Music In 2026 Was ‘So Sweet, Full Circle’ | https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/
 - news | Billboard | 2026-12-29 | Soulja Boy Arrested on Felony Drug Charges in Georgia | https://www.billboard.com/music/rb-hip-hop/soulja-boy-arrested-charges-1236413784/
 - news | Billboard | 2026-12-29 | Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027 | https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/
+- news | Billboard | 2026-12-29 | SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’ | https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/
+- news | Billboard | 2026-12-29 | After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’ | https://www.billboard.com/pro/the-boyz-ju-haknyeon-reacts-court-wins-label-fight/
+- news | Billboard | 2026-12-29 | 2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition | https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/
+- news | Billboard | 2026-12-30 | The Hottest Sneakers Designed by Musicians of 2026: Staff Picks | https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/
+- news | Billboard | 2026-12-30 | J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online | https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/
+- news | Billboard | 2026-12-30 | Olivia Rodrigo Finishes the Chart Year In Australia at No. 1 | https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/
+- news | Billboard | 2026-12-30 | Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027 | https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/
 - news | Deadline | 2026-12-29 | 82 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’ | https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/
 - news | Deadline | 2026-12-29 | House Democrats Schedule AI Safety Hearing With Tech Titans: “We Are Ready To Deliver Strong, Enforceable Guardrails” | https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/
 - news | Deadline | 2026-12-29 | ‘Doomsday’ Has Robust Second Monday Of $21M+, Ahead Of ‘Spider-Man: Brand New Day’ – Box Office | https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/
@@ -25,6 +32,18 @@
 - news | Deadline | 2026-12-29 | ‘The Good Daughter’s Rose Byrne & Meghann Fahy On Who’s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes | https://deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844/
 - news | Deadline | 2026-12-29 | ‘The Traitors’ UK Host Reveals Covert Way She Communicates With Alan Cumming In The Castle | https://deadline.com/2026/12/the-traitors-claudia-winkleman-alan-cumming-castle-notes-1237259551/
 - news | Deadline | 2026-12-29 | ‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026 | https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/
+- news | Deadline | 2026-12-29 | Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take | https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/
+- news | Deadline | 2026-12-29 | In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math | https://deadline.com/2026/12/streaming-mergers-plans-1237252679/
+- news | Deadline | 2026-12-29 | Elizabeth Holmes’ Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As “Déjà Vu” By Prosecutors | https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/
+- news | Deadline | 2026-12-29 | Judge Finds Sale Of Faster Access To Donald Trump’s Truth Social Posts Likely Violates First And Fifth Amendments | https://deadline.com/2026/12/truth-truth-social-posts-first-amendment-violation-1237259806/
+- news | Deadline | 2026-12-29 | Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80 | https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/
+- news | Deadline | 2026-12-29 | ‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’ | https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/
+- news | Deadline | 2026-12-29 | The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond | https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/
+- news | Deadline | 2026-12-30 | Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains | https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/
+- news | Deadline | 2026-12-30 | With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV | https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/
+- news | Deadline | 2026-12-30 | Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days | https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/
+- news | Digiday | 2026-12-30 | OpenAI and Google’s AI visibility tools cloud GEO cottage industry’s future | https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-30 | In 2027, the creator economy will redraw lines around AI | https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-29 | New laws for podcasters from Jan 1 | https://podnews.net/update/podcast-laws-jan1
 - news | The Ankler | 2026-12-29 | Brand Money to Macrodramas: 27 TV Execs on Where to Grow in 2027 | https://theankler.com/tv-growth-opportunities-2027-macrodramas-ai-cmos/
 - news | The Ankler | 2026-12-29 | Marvel vs. DC: The AI Wars Are Coming | https://theankler.com/marvel-vs-dc-the-ai-wars-are-coming/
@@ -41,3 +60,9 @@
 - news | TheWrap | 2026-12-29 | Bari Weiss Relaunches ‘Honestly’ Podcast After CBS Role Put It on Year-Long Hiatus | https://www.thewrap.com/media-platforms/journalism/bari-weiss-relaunches-free-press-podcast-honestly/
 - news | TheWrap | 2026-12-29 | The 11 Best Overlooked Movies of 2026 | https://www.thewrap.com/creative-content/movies/best-overlooked-movies-2026/
 - news | TheWrap | 2026-12-29 | Netflix’s ‘Cliff Booth’ Launches to Nearly 21 Million Views After Limited Theatrical Run | https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/
+- news | TheWrap | 2026-12-29 | The 10 Best New York Theater Productions of 2026 | https://www.thewrap.com/creative-content/theater/best-new-york-theater-2026/
+- news | TheWrap | 2026-12-29 | Barry Cutler, ‘Days of Our Lives’ and ‘Seinfeld’ Actor, Dies at 79 | https://www.thewrap.com/media-platforms/tv/barry-cutler-dead-days-of-our-lives-seinfeld/
+- news | TheWrap | 2026-12-29 | Trump Selling ‘Preferential Access’ to Truth Social Posts Likely Unconstitutional, Judge Rules | https://www.thewrap.com/industry-news/public-policy-legal/trump-media-technology-group-preferential-access-truth-social-posts-likely-unconstitutional-ruling/
+- news | TheWrap | 2026-12-30 | Billy Evans Claims Judge Taking Elizabeth Holmes Appeal ‘Seriously,’ Asserts Theranos Tech ‘Did’ Work | https://www.thewrap.com/industry-news/public-policy-legal/elizabeth-holmes-appeal-update-billy-evans/
+- news | TheWrap | 2026-12-30 | Meta AI Chief Apologizes for Calling Humans Offensive Slur and ‘Stupid’ at Tech Retreat | https://www.thewrap.com/industry-news/tech/meta-ai-chief-alexandr-wang-apologizes-for-calling-humans-slur-stupid-at-tech-retreat/
+- news | Tubefilter | 2026-12-30 | Some Twitch streamers are running 24/7 broadcasts of archive content. But should they? | https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/

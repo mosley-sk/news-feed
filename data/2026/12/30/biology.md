@@ -1,4 +1,4 @@
-# biology — 2026-12-30 (Tokyo) — 39 items
+# biology — 2026-12-30 (Tokyo) — 42 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-29 | Autologous Reconstruction of the Human Endometrium from Menstrual Fluid Supports Blastoid Implantation | https://www.biorxiv.org/content/10.64898/2026.12.25.776761v1?rss=1
@@ -37,6 +37,9 @@
 - preprint | bioRxiv neuroscience | 2026-12-29 | Modulation of regional gains reduces sensory attenuation and switches action policy to update an ongoing movement | https://www.biorxiv.org/content/10.64898/2026.12.23.776427v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-29 | Homeostatic scaling of cortical inhibition and disinhibition confers functional resiliency against acute alcohol effects | https://www.biorxiv.org/content/10.64898/2026.12.23.776284v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-29 | Age-Related Changes in Functional Connectivity During Audiovisual Narrative Speech Perception in Typical Development and Autism Spectrum Disorder | https://www.biorxiv.org/content/10.64898/2026.12.23.775332v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-29 | Quantitative susceptibility mapping with MRI reveals focal iron accumulation associated with clinically manifest behavioral-variant frontotemporal dementia due to C9orf72 expansion | https://www.biorxiv.org/content/10.64898/2026.12.18.774891v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-29 | Effects of vibrotactile stimulation timing on upper-limb reaching kinematics in healthy adults | https://www.biorxiv.org/content/10.64898/2026.12.17.774890v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-29 | Learning Pseudoword-Action Associations: Neural Changes during Passive Listening across Learning, Sleep, and Retrieval | https://www.biorxiv.org/content/10.64898/2026.12.17.774583v1?rss=1
 - journal | eLife | 2026-12-29 | Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis | https://elifesciences.org/articles/114117
 - journal | eLife | 2026-12-29 | A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field | https://elifesciences.org/articles/108403
 - journal | eLife | 2026-12-29 | Assessing the replicability of scientific claims in Drosophila immunity through an analysis of 400 publications | https://elifesciences.org/articles/108404

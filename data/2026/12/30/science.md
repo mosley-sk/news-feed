@@ -1,9 +1,50 @@
-# science — 2026-12-30 (Tokyo) — 42 items
+# science — 2026-12-30 (Tokyo) — 89 items
 # kind | source | published | title | link
 
 - news | New Scientist | 2026-12-29 | Intercepting cancer allows us to stop the disease before it even starts | https://www.newscientist.com/article/2603860-cancer-inception-is-allowing-us-to-stop-the-disease-before-it-even-starts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-29 | Stephen Baxter chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604759-stephen-baxter-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-29 | The first in-body CRISPR treatment is expected to be approved soon | https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-30 | AI super-hackers will make masses of small attacks possible in 2027 | https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- journal | PNAS | 2026-12-11 | Random hydrophobic–polar chains collapse and catalyze: Implications for origins of life | https://www.pnas.org/doi/abs/10.1073/pnas.2624518123?af=R
+- journal | PNAS | 2026-12-14 | Food additives in the US food supply: Regulatory divergence, market concentration, and exposure patterns | https://www.pnas.org/doi/abs/10.1073/pnas.2615759123?af=R
+- journal | PNAS | 2026-12-14 | Observed shifts in precipitation from gains to losses as Amazon deforestation scales up | https://www.pnas.org/doi/abs/10.1073/pnas.2532582123?af=R
+- journal | PNAS | 2026-12-18 | The spatial shock of the great wealth transfer: A social science agenda | https://www.pnas.org/doi/abs/10.1073/pnas.2529370123?af=R
+- journal | PNAS | 2026-12-18 | Identification and mechanistic analysis of 2’-fluoro-arabinosyl-pyrimidine nucleosides as effective inhibitors of MPXV | https://www.pnas.org/doi/abs/10.1073/pnas.2625521123?af=R
+- journal | PNAS | 2026-12-21 | Cognitive capacity and control in the evolution of intelligence | https://www.pnas.org/doi/abs/10.1073/pnas.2521806123?af=R
+- journal | PNAS | 2026-12-21 | AI models can predict and collaboratively modulate human memory search | https://www.pnas.org/doi/abs/10.1073/pnas.2521811123?af=R
+- journal | PNAS | 2026-12-21 | Longitudinal evidence that helminth infection lowers cardiometabolic risk in the Tsimane, attenuated by the APOE-E4 allele | https://www.pnas.org/doi/abs/10.1073/pnas.2619162123?af=R
+- journal | PNAS | 2026-12-21 | 500-year forest fire history in Sweden reveals significant and nonmonotonic relationships to population density and precipitation | https://www.pnas.org/doi/abs/10.1073/pnas.2623742123?af=R
+- journal | PNAS | 2026-12-21 | Model-based analyses of chimpanzee prey pursuit behavior in 3D virtual environments | https://www.pnas.org/doi/abs/10.1073/pnas.2527985123?af=R
+- journal | PNAS | 2026-12-21 | Evidence for discrimination in the gig economy: Equal list prices lead to unequal outcomes for minority workers in online labor markets | https://www.pnas.org/doi/abs/10.1073/pnas.2530197123?af=R
+- journal | PNAS | 2026-12-21 | The challenge of human-like abstraction in contemporary AI | https://www.pnas.org/doi/abs/10.1073/pnas.2521807123?af=R
+- journal | PNAS | 2026-12-21 | How are evolutionarily young and old proteins distributed in sequence space? | https://www.pnas.org/doi/abs/10.1073/pnas.2630457123?af=R
+- journal | PNAS | 2026-12-21 | Multicontinental distribution of an enigmatic avialan clade increases known richness and ecological breadth of Late Cretaceous birds | https://www.pnas.org/doi/abs/10.1073/pnas.2620142123?af=R
+- journal | PNAS | 2026-12-21 | The same but different: Neuroplastic differentiation of language and toolmaking | https://www.pnas.org/doi/abs/10.1073/pnas.2521802123?af=R
+- journal | PNAS | 2026-12-21 | The neural basis of spatial exploration and decision-making | https://www.pnas.org/doi/abs/10.1073/pnas.2521801123?af=R
+- journal | PNAS | 2026-12-21 | Kea parrots and bottlenose dolphins show contextual flexibility in play-associated calls, while chimpanzees show contextual specificity | https://www.pnas.org/doi/abs/10.1073/pnas.2521805123?af=R
+- journal | PNAS | 2026-12-21 | A model of transcriptional bursting dynamics based on coupling between chromatin and enhancer states | https://www.pnas.org/doi/abs/10.1073/pnas.2601367123?af=R
+- journal | PNAS | 2026-12-21 | Spatiotemporal program learning in human adults, children, and monkeys | https://www.pnas.org/doi/abs/10.1073/pnas.2509533123?af=R
+- journal | PNAS | 2026-12-21 | Costly curiosity: Children and adults resolve explore–exploit conflicts differently | https://www.pnas.org/doi/abs/10.1073/pnas.2521804123?af=R
+- journal | PNAS | 2026-12-22 | Cognitive adaptations for collaboration | https://www.pnas.org/doi/abs/10.1073/pnas.2609984123?af=R
+- journal | PNAS | 2026-12-22 | Assessing inhibition as a major cause of forgetting | https://www.pnas.org/doi/abs/10.1073/pnas.2624707123?af=R
+- journal | PNAS | 2026-12-22 | Submesoscale eddy trapping supports planktonic activity beyond the coastal upwelling zone | https://www.pnas.org/doi/abs/10.1073/pnas.2617570123?af=R
+- journal | PNAS | 2026-12-22 | Slc38a9–mTORC1 regulates anxiety-like behavior by maintaining neurotransmitter homeostasis and lysosomal integrity in zebrafish | https://www.pnas.org/doi/abs/10.1073/pnas.2606586123?af=R
+- journal | PNAS | 2026-12-22 | Fast low-temperature diffusion in barite interacting with aqueous solutions | https://www.pnas.org/doi/abs/10.1073/pnas.2634415123?af=R
+- journal | PNAS | 2026-12-22 | Characterization and evaluation of a transmembrane-targeted human STING agonist as a potent adjuvant for antiviral vaccines | https://www.pnas.org/doi/abs/10.1073/pnas.2605563123?af=R
+- journal | PNAS | 2026-12-22 | Macropinocytosis-mediated delivery of lipid nanoparticles enables systemic genome editing in dystrophic muscle | https://www.pnas.org/doi/abs/10.1073/pnas.2626240123?af=R
+- journal | PNAS | 2026-12-22 | Filling gaps in the global atmospheric monitoring of gaseous elemental mercury | https://www.pnas.org/doi/abs/10.1073/pnas.2607426123?af=R
+- journal | PNAS | 2026-12-22 | Seasonal and vitamin D3-mediated methylome reprogramming of peripheral immune cells and viral responses | https://www.pnas.org/doi/abs/10.1073/pnas.2620943123?af=R
+- journal | PNAS | 2026-12-22 | Peptide-induced membrane remodeling as a key to their cell-penetrating activity | https://www.pnas.org/doi/abs/10.1073/pnas.2617285123?af=R
+- journal | PNAS | 2026-12-23 | Profile of Henri B. Kagan and Kenso Soai: 2026 Nobel laureates in Chemistry | https://www.pnas.org/doi/abs/10.1073/pnas.2636948123?af=R
+- journal | PNAS | 2026-12-23 | SHFL orchestrates antiviral immunity by targeting PTPA for degradation to sustain IRF3 phosphorylation | https://www.pnas.org/doi/abs/10.1073/pnas.2616432123?af=R
+- journal | PNAS | 2026-12-23 | Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features | https://www.pnas.org/doi/abs/10.1073/pnas.2625584123?af=R
+- journal | PNAS | 2026-12-23 | Structural plasticity and membrane-damaging activity of the Staphylococcus aureus virulence peptide PSMα1 | https://www.pnas.org/doi/abs/10.1073/pnas.2625912123?af=R
+- journal | PNAS | 2026-12-23 | A cytosolic fungal carotenoid pathway enables stable and bioaccessible provitamin A rice | https://www.pnas.org/doi/abs/10.1073/pnas.2628426123?af=R
+- journal | PNAS | 2026-12-23 | Structural mechanism of prestin–membrane mechanotransduction | https://www.pnas.org/doi/abs/10.1073/pnas.2614181123?af=R
+- journal | PNAS | 2026-12-23 | Time-resolved metagenomics reveals microbiome–resistome crosstalk and population-genomic turnover in a One Health ecosystem | https://www.pnas.org/doi/abs/10.1073/pnas.2619915123?af=R
+- journal | PNAS | 2026-12-23 | A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration | https://www.pnas.org/doi/abs/10.1073/pnas.2612026123?af=R
+- journal | PNAS | 2026-12-23 | SlERF.F4 acts as a repressor and activator to decouple fruit softening and phenylalanine-derived volatile formation in tomato | https://www.pnas.org/doi/abs/10.1073/pnas.2617280123?af=R
+- journal | PNAS | 2026-12-29 | In This Issue | https://www.pnas.org/doi/abs/10.1073/iti5226123?af=R
 - news | Phys.org | 2026-12-29 | Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide | https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html
 - news | Phys.org | 2026-12-29 | New cell-level mapping links mitochondrial shape changes to gene expression | https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html
 - news | Phys.org | 2026-12-29 | Layered superconductor withstands extreme magnetic fields | https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html
@@ -34,6 +75,10 @@
 - news | Phys.org | 2026-12-29 | Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics | https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html
 - news | Phys.org | 2026-12-29 | Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving | https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html
 - news | Phys.org | 2026-12-29 | Why E.T. might use galactic stellar beacons to attract attention | https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html
+- news | Phys.org | 2026-12-29 | Climate warming reshapes soil organic carbon composition, global study finds | https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html
+- news | Phys.org | 2026-12-29 | New AI method turns rock scans into 3D models with less manual work | https://phys.org/news/2026-12-ai-method-scans-3d-manual.html
+- news | Phys.org | 2026-12-30 | How white dwarf magnetism could power alien habitability | https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html
+- news | Phys.org | 2026-12-30 | Astronomers just doubled the number of known transiting exocomet systems | https://phys.org/news/2026-12-astronomers-transiting-exocomet.html
 - news | Science (news) | 2026-12-29 | Lab animals may have bad psychedelic trips that confound hallucinogen studies | https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies
 - news | Science (news) | 2026-12-29 | Our best News photography of 2026 | https://www.science.org/content/article/our-best-news-photography-2026
 - news | ScienceDaily top science | 2026-12-29 | After decades of unity, the world’s largest chimpanzee community descends into violence | https://www.sciencedaily.com/releases/2026/12/261219225159.htm
@@ -41,5 +86,7 @@
 - news | ScienceDaily top science | 2026-12-29 | Velociraptor was hiding three new dinosaur species in plain sight | https://www.sciencedaily.com/releases/2026/12/261219225150.htm
 - news | ScienceDaily top science | 2026-12-29 | Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans | https://www.sciencedaily.com/releases/2026/12/261217201322.htm
 - news | ScienceDaily top science | 2026-12-29 | Popular sugar substitute linked to brain cell damage and increased stroke risk | https://www.sciencedaily.com/releases/2026/12/261220230338.htm
+- news | ScienceDaily top science | 2026-12-29 | The zombie fungus that inspired “The Last of Us” has a disturbing new secret | https://www.sciencedaily.com/releases/2026/12/261229020627.htm
 - news | ScienceDaily top technology | 2026-12-29 | A simple trick could overcome one of the biggest barriers to the quantum internet | https://www.sciencedaily.com/releases/2026/12/261219011217.htm
 - news | ScienceDaily top technology | 2026-12-29 | Even a broken link can trigger a dangerous AI “meltdown” | https://www.sciencedaily.com/releases/2026/12/261229020623.htm
+- news | ScienceDaily top technology | 2026-12-29 | The “impossible” LED breakthrough that could change everything | https://www.sciencedaily.com/releases/2026/12/261222034215.htm

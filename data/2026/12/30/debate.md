@@ -1,7 +1,8 @@
-# debate — 2026-12-30 (Tokyo) — 80 items
+# debate — 2026-12-30 (Tokyo) — 121 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-29 | Why We Fail to Recognize Left-Wing Bigotry | https://www.city-journal.org/article/anti-zionism-stalin-jews-left-nationalism
+- news | City Journal | 2026-12-29 | My Manicure in Hiroshima | https://www.city-journal.org/article/hiroshima-japan-atomic-bomb
 - news | Compact | 2026-12-29 | Trump Doesn’t Get Cuba’s Regime | https://www.compactmag.com/article/trump-doesnt-get-cubas-regime/
 - blog | FIRE | 2026-12-29 | No thanks, Obama: Do we really want an FCC for the internet? | https://www.fire.org/news/no-thanks-obama-do-we-really-want-fcc-internet
 - blog | FIRE | 2026-12-29 | In the UK, sharing a blasphemous meme is a crime | https://www.fire.org/news/blogs/free-speech-dispatch/uk-sharing-blasphemous-meme-crime
@@ -11,6 +12,8 @@
 - news | Jacobin | 2026-12-29 | AI Is an Object Lesson in Capitalist Domination | https://jacobin.com/2026/12/capitalism-market-domination-workplace-ai
 - news | Jacobin | 2026-12-29 | On Cuba, EU Leaders Are Kowtowing to Trump Again | https://jacobin.com/2026/12/imperialism-europe-trump-cuba-attack
 - news | Jacobin | 2026-12-29 | The New York Times Wants You to Be Scared of Socialism | https://jacobin.com/2026/12/nytimes-op-ed-socialism-capitalism-liberty
+- news | Mother Jones via Google News | 2018-01-23 | Welcome, Robot Overlords. Please Don’t Fire Us? - Mother Jones | https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXBjUDFsWHlEWHlsRkdma09xSGxnNFhmdEd5b2FEYXZOVktZTDQ2aXh0VWw0ZkV6U29KaFpSTnJuU0dXelAzR0ZiSDFaVTVwTkpMRE1iWElzQlZKNXlKaTVsZmdiUXJEalNydmpVSVZXcGp4QUlGdGoyaXY2X1RGNlNBWF8tU1RLV19fUk9iVTFFTGc?oc=5
+- news | Mother Jones via Google News | 2026-04-16 | Tech Billionaires Want Christians to Believe in AI - Mother Jones | https://news.google.com/rss/articles/CBMiswFBVV95cUxPR29oaTBoSF90VnhQSndTUm5sMTV1dmRodDJTNVAwUUlVVWxaT0VWOExaY1NWQ0xYcHNyalo1amhvaHE4a2dJQjRJRS1NQl9nMEdDTm5zWmRvTndfQkVHYnR1NnprTmtUdmUydjFnTW9LRmczUXMzcFlfNngwTjROWk5BZnVNWExUTHlYb0hTSF85LVZNUWNJX3k1S3dZUmhRUkFramplcU80SjJMcTlmUWgxbw?oc=5
 - news | Mother Jones via Google News | 2026-12-28 | “The Greatest Joy in the World”: Cuban Americans in Tampa Celebrate Trump’s Strike - Mother Jones | https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUJjT3Y0VGk4QS1jNl8ydGFBaFdaSnVJUnFRcHdTZ2hpb1BBWWtoaGx1MmZRLXZkdm45SnMydHprbWNiaDZHaUNUWFlidGdCcGI4MnBldm9PeFMxTllxdGV2UjhGODFPTW8zN3VTdm5ZWnJTWGhvY3l4SXNlZ0ZRU0VoV0xWNUNTZVlmb3J3eDFqa3dxaldkdl9ES2JIWUVRc0FZbFlndmpnalVXY1ljejJBUnFpQkxmQ0owU0ZwNTZudw?oc=5
 - news | Mother Jones via Google News | 2026-12-29 | Hero of 2026: Péter Magyar - Mother Jones | https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJQLWRZbllER2p2d0VDcHNkendlMTNzTVgxRFVmX3RCUFBZME1nNHdxNTltN21nUzJ2NzdWaGVFWnlNcE1CdXExX0JnX2lYS05RdGdqbW83MTF2Y3F2WmZzdGllbzU5ZFJ4MmlrTnNKZTlpY29ZWjRYdUg2T3MwT1hTSV9pZlg1RVh6bFlB?oc=5
 - news | Mother Jones via Google News | 2026-12-29 | Monster of 2026: OpenAI - Mother Jones | https://news.google.com/rss/articles/CBMid0FVX3lxTE5BTC1jMnFpVnlfaVBsZEVERGcyeUJHQzZRbGhGOGFvWnFuQ3BaSzBJOVRXUzZDZ0p2LTdoLXlCWnpWZmg0LUN0OXJlM2l3QjZXeEVPYzhoQWlIUDhzMGU4NUdhMW5NamQ4YTd0S1dMbldIbzJRNzE0?oc=5
@@ -25,8 +28,14 @@
 - news | National Review via Google News | 2026-12-29 | Trump’s Justification for Cuba Strikes Is a Throwback to JFK - National Review | https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFkzMkJ3YTZEZHhuS1hNU2pFSDA2eUFyQU5tRzFQcFMzWG5uQ01rcDVCWXNwT1g4R2FEaXZScnlOUV9WS3IweHZ6VU9sYVgzdVd5QTBzWlJfRVQtRkxHQ2I2dUZPdGhhTTNTTlFlYlJTMjI1dWdJUVM5SS1MV0w1S2xfMUdISnF0YWJaaDRsU3lwdXFMVk1nZnZZcTdGRHZn?oc=5
 - news | National Review via Google News | 2026-12-29 | The Spiritual Appeal of Orthodox Christianity to Young Men - National Review | https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmpfN0VnaWJDNlN6ZDhOTW5fYmxPQUxGbzFWdlROZk9SbEtGbUNYSDBJWkdObkdsUEVJZThCSEJKUXBxZ3h3LUlqLWt3azlvVjN4NGMxN3R6c2lKQ2l5NkJFYWVtZXRIVmhQdkZjT0xnZ0xObmo2blFrcWQ2LVJIaGE0NDcwX0hrQ2hFeWxPa2M5NlFkUXd3?oc=5
 - news | National Review via Google News | 2026-12-29 | Trump, Xi Jinping, and the Fight over U.S. Chip Export Controls - National Review | https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkVfTng0Tk0yZjRUZ2tMd0cxMzIzdlNfcTBLMmI1QXJiNm41eDluRHBhNS1lZVhzXzJvcFNnbkVOdEd2NDFULXN6cVo4cE5KS0ZZM2RwV3RjT21jNHEyZ1hMa083ZVRIV1FwZ3lEYXVRYVhhQkl6eXl0dDVsOXdMRUJIdDg5TWc3QURuWFhxYVEwb00?oc=5
+- news | National Review via Google News | 2026-12-29 | On Adam Smith and the Civilizing Power of Commerce - National Review | https://news.google.com/rss/articles/CBMikAFBVV95cUxQWU90ZXVoUi1tVHp1VGpZZGVNVUp2M040aGw3X3k2MmpIVE0yU2FBWEl5UWpOTlV0eUk0bmxJcDZqTDkwRVVIMEI0US0zY0xZZURBTWw1VjMxYklzWU8yNTVpUnpFVDJockZNTUtpWDZzWkZiTnBOS2pQWGdKaVFfN1JoQU01U3gteHpkQjM1MnA?oc=5
 - news | National Review via Google News | 2026-12-29 | Regarding Cuba . . . What Are We Trying to Do Here? - National Review | https://news.google.com/rss/articles/CBMilwFBVV95cUxQS19xUTllZVN2WWNNeno2anBla2N2dVlpOTRWclJrbktCekFXSzZXY09VeFhCSDEtWEljYXc4X244b3pid0VNcGQtcVZ3a25hLW91ZzVMSmUtVjBYXzlqUm9KWTlyUDlGUjJaSHhhdGh0Qmo1Z3lEaURNWEZxMm1oR3puUktycDlsSE1LU0RQOEZMOXJVa1FJ?oc=5
+- news | National Review via Google News | 2026-12-29 | John Thune’s Lame-Duck Miracle - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTE8tUnUtcmxMLTZjWWV6UEktMTEwX0pXTU1TOGZTbU5RLWVJNzkySy1DUmVGX3hMLTR5Sm11bERUbDM1dzlfam9rQkoxcW1YTXpkd0p5Z2o0QzRNVjBrb1V4UWJodFRtbWdVZE5sRU8xT2o2dm15WlBoeFRtN0tRUQ?oc=5
+- news | National Review via Google News | 2026-12-29 | ’Twas Not the Season for Wind Power - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTFBUdm9iRlBMcndkRU1xSW9DZlhOekp2QzAzZ0FROHEzdFNGWkR0R0ZNMERaMUlUU2tSXzNDMml6aUJ6TVVFODY3WWQyaDMyWHNzRUhYVUdIU3hIR3dIOU9jNzZoaFV3SnQwdDdkS282dS00NzZvOFRjbWhfTTVEdw?oc=5
+- news | National Review via Google News | 2026-12-29 | Trump’s Cuba Strike Was Never About the Drones - National Review | https://news.google.com/rss/articles/CBMihwFBVV95cUxOckdoa05Gek1NTXQ1bVMtbGF6RTB5ZzhTSWt5NmcyWHRRbEl0NzB0Um5ZYWVUdEktOXVLMHh2Y1JrRzZRbllvYXNEXzVZak1EN1VKdU1zRnBldHV6Q1hsVlBHOS1RUzd4Sy1nLUFRandJNXNyRzhtNzJlV29mMEtXSTFob0Ntdjg?oc=5
+- news | National Review via Google News | 2026-12-29 | The Media’s Castroite Complicity - National Review | https://news.google.com/rss/articles/CBMie0FVX3lxTE1fQVhIZFlEbmc0d3RCdFp1RUdUVVRaMDMybDNzclNHQ3dlaXB0NkFNeTFpWHN2ZlF0QzZKeHpTMTlja3RGTDM2MzF0bjd2ZjlrS2NSaUx3b25uVEs1c015eDBpTE9qLVRRTEZFLU5GT21MbXNuLUxvZ0I0OA?oc=5
 - news | Quillette | 2026-12-28 | Editors’ Choice 2026 | https://quillette.com/2026/12/28/editors-choice-2026/
+- news | Quillette | 2026-12-29 | To Live and Die in LA | https://quillette.com/2026/12/29/to-live-and-die-in-la-chinatown-polanski-curtis-hanson-james-ellroy/
 - news | Reason | 2026-12-29 | Brickbat: False Report | https://reason.com/2026/12/29/brickbat-false-report/
 - news | Reason | 2026-12-29 | Brickbats: January 2027 | https://reason.com/2026/12/29/brickbats-january-2027/
 - news | Reason | 2026-12-29 | The Robotaxi Revolution and Its Enemies | https://reason.com/2026/12/29/the-robotaxi-revolution-and-its-enemies/
@@ -40,7 +49,14 @@
 - news | Reason | 2026-12-29 | Some Public Abuse Allegations Are Merely on "Private Matter," Less Protected by First Amendment | https://reason.com/volokh/2026/12/29/some-public-abuse-allegations-are-merely-on-private-matter-less-protected-by-first-amendment/
 - news | Reason | 2026-12-29 | "Nothing About Luthmann's Status as a Journalist Allows Him to Dictate How, or When, This Trial Will Proceed" | https://reason.com/volokh/2026/12/29/nothing-about-luthmanns-status-as-a-journalist-allows-him-to-dictate-how-or-when-this-trial-will-proceed/
 - news | Reason | 2026-12-29 | More Labor Mandates, Fewer Job Opportunities: What's Coming in 2027 | https://reason.com/2026/12/29/more-labor-mandates-fewer-job-opportunities-whats-coming-in-2027/
+- news | Reason | 2026-12-29 | Kansas City Royals' New Stadium Named Worst Economic Development Deal of 2026 | https://reason.com/2026/12/29/kansas-city-royals-new-stadium-named-worst-economic-development-deal-of-2026/
+- news | Reason | 2026-12-29 | Trump's Rationale for Attacking Cuba: 'Something Would Have Happened at Some Point' | https://reason.com/2026/12/29/trumps-rationale-for-attacking-cuba-something-would-have-happened-at-some-point/
+- news | Reason | 2026-12-29 | Rights and Wrongs of Attacking Cuba | https://reason.com/volokh/2026/12/29/rights-and-wrongs-of-attacking-cuba/
+- news | Reason | 2026-12-30 | Ninth Circuit: When Congress Mandates Compliance With a Government Request, Acts of Compliance Are Private Action Outside the Fourth Amendment | https://reason.com/volokh/2026/12/29/ninth-circuit-when-congress-mandates-complying-with-a-government-request-compliance-is-private-action-outside-the-fourth-amendment/
+- news | Reason | 2026-12-30 | How Cops, Politicians, and Bureaucrats Dodged Blame in 2026 | https://reason.com/2026/12/30/how-cops-politicians-and-bureaucrats-dodged-blame-in-2026/
+- news | Reason | 2026-12-30 | Open Thread | https://reason.com/volokh/2026/12/30/open-thread-434/
 - news | Spiked | 2026-12-29 | Clint Eastwood: master of Hollywood | https://www.spiked-online.com/2026/12/29/clint-eastwood-master-of-hollywood/
+- news | Spiked | 2026-12-30 | Why the Englishness debate erupted in 2026 | https://www.spiked-online.com/2026/12/30/why-the-englishness-debate-erupted-in-2026/
 - news | The Advocate | 2026-12-28 | Kit Harington reacts to J.K. Rowling's 'Harry Potter' controversy: 'I have my own feelings' | https://www.advocate.com/news/people/kit-harington-jk-rowling
 - news | The Advocate | 2026-12-28 | Real-life 'Heated Rivalry'? Closeted NFL players are having secret rendezvous with rivals, teammates | https://www.advocate.com/news/culture/gay-nfl-players-secret-life
 - news | The Advocate | 2026-12-28 | Clavicular allegedly leaks his own clip, reacts to size comments | https://www.advocate.com/clavicular-sex-tape-leak
@@ -48,13 +64,28 @@
 - news | The Advocate | 2026-12-29 | Meet Gabe Bertaccini, the handsome gay chef eliminating HIV stigma | https://www.advocate.com/news/people/gabe-bertaccini-hive
 - news | The Advocate | 2026-12-29 | Colorado judge extends pause on trans sports ban, while fears over a SCOTUS battle escalate | https://www.advocate.com/politics/states/colorado-transgender-sports-ban-update
 - news | The Advocate | 2026-12-29 | Even amateur hockey 'beer leagues' are being forced to exclude trans players to use ice rinks | https://www.advocate.com/news/womens-hockey-beer-leagues-trans
+- news | The Advocate | 2026-12-29 | After U.S. policy shift, U.N. official issues pointed warning about anti-LGBTQ+ violence | https://www.advocate.com/politics/advocacy/united-nations-lgbtq-resolution-fallout
+- news | The Advocate | 2026-12-29 | Florida LGBTQ+ capital to lower Pride flags before anti-DEI law takes effect | https://www.advocate.com/politics/states/florida-anti-dei-law-effects
+- news | The Advocate | 2026-12-30 | Op-ed: All it takes to plunge right-wing corners of social media into chaos? A few powerful portraits | https://www.advocate.com/opinion/vanity-fair-democrat-portraits-backlash
 - news | The Dispatch | 2026-12-29 | Trump’s Cuba Strike | https://thedispatch.com/newsletter/morning/trumps-cuba-strike/
 - news | The Dispatch | 2026-12-29 | Serious People Don’t Lie America Into War | https://thedispatch.com/article/rubio-cuba-strikes/
 - news | The Dispatch | 2026-12-29 | The Iran War Didn’t Break Global Oil Markets | https://thedispatch.com/newsletter/dispatch-energy/oil-market-iran-war-hormuz/
 - news | The Dispatch | 2026-12-29 | Is the U.S. ‘Finished’ in Cuba? | https://thedispatch.com/newsletter/dispatch-national-security/cuba-american-strikes-war-drones-western-hemisphere/
+- news | The Dispatch | 2026-12-29 | ‘A Taste for Blood’ | https://thedispatch.com/newsletter/boilingfrogs/trump-cuba-strike-motives/
+- news | The Dispatch | 2026-12-30 | Why the Unabomber’s Ideas Keep Winning Converts | https://thedispatch.com/article/unabomber-kaczynski-ideology-ai/
+- news | The Dispatch | 2026-12-30 | Why Is Ted Cruz Defending Trump? | https://thedispatch.com/article/ted-cruz-trump-cuba/
+- news | The Dispatch | 2026-12-30 | America’s Lost Decade | https://thedispatch.com/article/american-politics-voters-results/
+- news | The Dispatch | 2026-12-30 | What Mattered in Economics in 2026 | https://thedispatch.com/article/economics-2026-year-in-review/
+- news | The Dispatch | 2026-12-30 | A Year After Maduro’s Capture, Venezuelans Are Still Waiting for Change | https://thedispatch.com/article/venezuela-maduro-inflation-trump-change/
+- news | The Dispatch | 2026-12-30 | Why Can’t We Have Nice Things? | Interview: Nicholas Bagley | https://thedispatch.com/podcast/remnant/why-cant-we-have-nice-things-interview-nicholas-bagley/
+- news | The Dispatch | 2026-12-30 | The Dispatch Podcast’s Favorites of 2026 | https://thedispatch.com/podcast/dispatch-podcast/the-dispatch-podcasts-favorites-of-2026-2/
 - news | The Free Press | 2026-12-29 | What to Expect in 2027 with Ross Douthat, Nellie Bowles, Tyler Cowen, John McWhorter, and More! | https://www.thefp.com/p/honestly-is-back-bari-weiss
 - news | The Free Press | 2026-12-29 | Cuba Libre? Plus. . . | https://www.thefp.com/p/cuba-libre-plus
 - news | The Free Press | 2026-12-29 | Bari Weiss: ‘Honestly’ Is Back! | https://www.thefp.com/p/bari-weiss-honestly-is-back
+- news | The Free Press | 2026-12-29 | Niall Ferguson: What I Got Right and Wrong in 2026 | https://www.thefp.com/p/niall-ferguson-what-i-got-right-and
+- news | The Free Press | 2026-12-30 | Why the World Felt Stuck in 2026 | https://www.thefp.com/p/why-the-world-felt-stuck-in-2026
+- news | The Free Press | 2026-12-30 | Writers Are Lying to Us | https://www.thefp.com/p/writers-are-lying-to-us-ai-panagram
+- news | The Free Press | 2026-12-30 | The Free Press Heroes of 2026 | https://www.thefp.com/p/the-free-press-heroes-of-2026
 - news | The Nation | 2026-12-29 | A Big-Tent Democratic Party Needs to Ditch Its Reliance on Big Tech | https://www.thenation.com/article/politics/democratic-party-ai-data-centers-cryptocurrency/
 - news | The Nation | 2026-12-29 | Congress Can Reassert its War Powers and Block Trump’s Cuba War Scheming | https://www.thenation.com/article/politics/congress-war-powers-block-trumps-cuba-war-scheming/
 - news | The Nation | 2026-12-29 | RFK Jr. Ignores Spreading Diseases | https://www.thenation.com/article/politics/rfk-jr-ignores-spreading-diseases/
@@ -78,6 +109,16 @@
 - news | The New Republic | 2026-12-29 | Where the Heck Is JD Vance? | https://newrepublic.com/post/219428/jd-vance-donald-trump-cuba
 - news | The New Republic | 2026-12-29 | Those “Powerful” Cuban Drones Sure Resemble Ones Sold on Amazon | https://newrepublic.com/post/219429/cuban-drones-resemble-ones-sold-amazon
 - news | The New Republic | 2026-12-29 | Putin Calls Cuban President to Express Solidarity After Trump’s Attack | https://newrepublic.com/post/219431/putin-calls-cuban-president-solidarity-trump-us-attack
+- news | The New Republic | 2026-12-29 | DOJ Still Trying to Seize Texas Voter Rolls Before Dems Take Over | https://newrepublic.com/post/219432/justice-department-trying-seize-texas-voter-rolls
+- news | The New Republic | 2026-12-29 | Democrats Plan to Curb Trump’s Cuba War Powers in First Days in Office | https://newrepublic.com/post/219435/democrats-plan-vote-trump-cuba-war-powers
+- news | The New Republic | 2026-12-29 | Why Did Kristi Noem’s Alleged Boyfriend Get So Many Official Badges? | https://newrepublic.com/post/219434/kristi-noem-alleged-boyfriend-lewandowski-multiple-official-badges
+- news | UnHerd | 2026-12-30 | The hypocrisy of the Epstein panic | https://unherd.com/2026/12/the-hypocrisy-of-the-epstein-panic/?edition=us
+- news | UnHerd | 2026-12-30 | Will Burnham survive 2027? | https://unherd.com/2026/12/will-burnham-survive/?edition=us
+- news | UnHerd | 2026-12-30 | How Trump can save Cuba | https://unherd.com/2026/12/how-trump-can-save-cuba/?edition=us
+- news | UnHerd | 2026-12-30 | The permanent Kwanzaa government | https://unherd.com/2026/12/the-permanent-kwanzaa-government/?edition=us
 - news | Vox | 2026-12-29 | 11 of the best things that happened to animals in 2026 | https://www.vox.com/future-perfect/515063/good-news-animals-2026
 - news | Vox | 2026-12-29 | Why seniors are the key to ending HIV | https://www.vox.com/health/515847/hiv-in-seniors-aging-nyc-us-aids-testing
 - news | Vox | 2026-12-29 | How regulating Kalshi could actually work | https://www.vox.com/podcasts/515805/prediction-markets-regulation-new-congress-blumenthal
+- news | Vox | 2026-12-29 | Inside our powerful food systems | https://www.vox.com/future-perfect/514442/inside-our-powerful-food-systems
+- news | Vox | 2026-12-29 | What Trump’s Cuba strikes are really about | https://www.vox.com/politics/515957/why-trump-bombed-cuba-war-strikes
+- news | Vox | 2026-12-29 | Trump bombed Cuba. What comes next? | https://www.vox.com/today-explained-newsletter/515907/cuba-strikes-whats-next

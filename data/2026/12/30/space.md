@@ -1,4 +1,4 @@
-# space — 2026-12-30 (Tokyo) — 28 items
+# space — 2026-12-30 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | Space.com | 2026-12-29 | Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks | https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today
@@ -29,3 +29,13 @@
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | A catalogue of over a million periodic orbits of the planar three-body problem | https://arxiv.org/abs/2612.44942
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | A century of orbital decay points to strong tides in a red giant | https://arxiv.org/abs/2612.45095
 - preprint | arXiv astro-ph.EP (planets) | 2026-12-29 | Life as an anomaly against a systemic baseline | https://arxiv.org/abs/2612.45217
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A | https://arxiv.org/abs/2612.45760
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | One companion too many? Reassessing Albireo Ad and the radial-velocity-inferred mass of Ac | https://arxiv.org/abs/2612.45960
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system | https://arxiv.org/abs/2612.46212
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | Prospects for Planet Mass Function from the 2016-2019 KMTNet Sample | https://arxiv.org/abs/2612.46671
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | 1.88-m Kottamia Telescope in Time-Domain Astronomy: Opportunities and Challenges | https://arxiv.org/abs/2612.47088
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | Periodically modulated thermal convection associated with Stokes layer instability | https://arxiv.org/abs/2612.45864
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | Orbital Harmonics and Phase-Dependent Spectral Blending in the Eccentric Binary $\chi$ Draconis | https://arxiv.org/abs/2612.45973
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | Thorium Abundances in Planet-Hosting Stars | https://arxiv.org/abs/2612.46467
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software | https://arxiv.org/abs/2612.46865
+- preprint | arXiv astro-ph.EP (planets) | 2026-12-30 | TESS Eclipsing Binary Stars. II. 50,000+ Eclipsing Binaries in Full-Frame Images from Sectors 1--26 | https://arxiv.org/abs/2612.47172
