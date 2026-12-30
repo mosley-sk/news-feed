@@ -1,4 +1,4 @@
-# markets — 2026-12-31 (Tokyo) — 42 items
+# markets — 2026-12-31 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-30 | The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods | https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html
@@ -21,6 +21,8 @@
 - news | CNBC Top News | 2026-12-30 | Elon Musk disputes a New York Times article that's pressuring SpaceX stock | https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html
 - news | CNBC Top News | 2026-12-30 | Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show | https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html
 - news | CNBC Top News | 2026-12-30 | Prediction market traders are split on rate outlook for 2027 | https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html
+- news | CNBC Top News | 2026-12-30 | This tiny Asian country is set to be the first to fly tourists in air taxis | https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
+- news | CNBC Top News | 2026-12-30 | Stock futures are flat as traders limp into final trading day of 2026: Live updates | https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
 - official | Federal Reserve press releases | 2026-12-30 | Minutes of the Federal Open Market Committee, December 8-9, 2026 | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 - news | MarketWatch Top Stories | 2026-12-30 | Learn how to moneymaxx in the new year | https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | The secret to value stocks’ blowout success in 2026 came from an unlikely source | https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories
@@ -33,6 +35,9 @@
 - news | MarketWatch Top Stories | 2026-12-30 | The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed. | https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says | https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | ‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have? | https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-30 | Stocks got cheaper in 2026 without falling. But don’t get too excited yet. | https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-30 | Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ | https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-29 | Businesses Face Rising Prices for Cyber Insurance in 2027 | https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | SK Hynix to Buy About $7 Billion of Equipment From ASML | https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Stock Market Today: Stocks Drop to Session Lows | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Bitcoin Is in Crisis Mode After Losing Half Its Value This Year | https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main
@@ -43,3 +48,6 @@
 - news | WSJ Markets | 2026-12-30 | How the Democrats Plan to Level Their Sights on Wall Street | https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Financial Services Roundup: Market Talk | https://www.wsj.com/economy/financial-services-roundup-market-talk-30494fd4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Oura Removes Pricing, Size from IPO Filing | https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Energy & Utilities Roundup: Market Talk | https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade | https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-30 | Opinion | Delaware May Give Companies Another Reason to Flee | https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main

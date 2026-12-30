@@ -1,4 +1,4 @@
-# world — 2026-12-31 (Tokyo) — 120 items
+# world — 2026-12-31 (Tokyo) — 141 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-30 | Fan violence halts football game in Mogadishu | https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss
@@ -34,6 +34,17 @@
 - news | Al Jazeera | 2026-12-30 | Trump’s proposed Somalia remittance ban threatens a vital lifeline | https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | Jerusalem Daily: Israel joins UNICEF after killing children in Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | In Lebanon’s capital, one crisis bleeds into the next | https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | New Ukraine peace talks possible in January, Kremlin says | https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Greece to enforce social media ban for under-15s from January 1 | https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Israeli strike in Tripoli marks first attack in northern Lebanon since June | https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Three Colombian soldiers killed in drone attacks blamed on rebel group | https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb | https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Will the US strike on Cuba bolster China’s claim on Taiwan? | https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | ‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel | https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Sudan presents UN with evidence of drone attacks from Ethiopia | https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | How are Cubans reacting to the US attack on Havana? | https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Liverpool come back to rout 10-man Aston Villa 5-2 in thriller | https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss
+- news | BBC Asia | 2026-12-29 | Driver dies after car bursts into flames on Sydney Harbour Bridge | https://www.bbc.co.uk/news/articles/cwvgge4lgny2o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Co-pilot who survived Nigeria plane crash dies in hospital | https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Resident investigated after eight killed in German building collapse | https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Corsican crime figure shot dead in French Riviera | https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss
@@ -51,6 +62,9 @@
 - news | BBC World | 2026-12-30 | Ukrainians hope for respite ahead of new year ceasefire | https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack | https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Bonding at Bite Club: The shark attack survivor group you hope to never join | https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Watch: On the ground in Cuba after US strikes | https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Second 48-hour ceasefire between Ukraine and Russia takes effect | https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | The 'quiet' Indian films that made a mark in 2026 | https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-30 | Pakistan's music finds listeners beyond political borders | https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | African states condemn US strikes on Cuba | https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | India's astrologers losing customers to AI apps | https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf
@@ -80,12 +94,14 @@
 - news | France 24 | 2026-12-30 | Malagasy police combat seasonal crime wave | https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave
 - news | France 24 | 2026-12-30 | Ukraine war: The battle goes underground | https://www.france24.com/en/ukraine-war-the-battle-goes-underground
 - news | France 24 | 2026-12-30 | German police charge man with murder after fire triggers apartment collapse | https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse
+- news | France 24 | 2026-12-30 | A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood | https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood
 - news | NPR World | 2026-12-30 | Historian shares what Cubans want for the island's future | https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future
 - news | NPR World | 2026-12-30 | Five moments that defined the U.S.-Cuba relationship | https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship
 - news | NPR World | 2026-12-30 | Experts challenge Trump's claims about Cuba's drone program after U.S. strike | https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike
 - news | NPR World | 2026-12-30 | Trump promises a 'free Cuba' at meeting of Latin American allies | https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies
 - news | NPR World | 2026-12-30 | Lawmakers question Cuba's drone threat. And, Trump's D.C. projects | https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting
 - news | NPR World | 2026-12-30 | Greetings from Iraq's central marshes, where water is returning after drought | https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought
+- news | NPR World | 2026-12-30 | Cuban dissidents and human rights groups say government is cracking down | https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down
 - news | New York Times World | 2026-12-30 | How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse | https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html
 - news | New York Times World | 2026-12-30 | How a Far-Right President in France Would Deliver a New Kind of Shock to Europe | https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html
 - news | New York Times World | 2026-12-30 | His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes | https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html
@@ -94,6 +110,9 @@
 - news | New York Times World | 2026-12-30 | Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93 | https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html
 - news | New York Times World | 2026-12-30 | Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles | https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html
 - news | New York Times World | 2026-12-30 | FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv | https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
+- news | New York Times World | 2026-12-30 | The Lives They Lived | https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
+- news | New York Times World | 2026-12-30 | A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks | https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
+- news | New York Times World | 2026-12-30 | Trump Blocks Somalis From Sending Money Home? | https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
 - news | The Economist: The world this week | 2026-12-30 | Cover Story newsletter: Reflecting on a year of covers | https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers
 - news | The Economist: The world this week | 2026-12-30 | Cartoon: A looming threat for 2027 | https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027
 - news | The Economist: The world this week | 2026-12-30 | The world this week | https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week
@@ -117,6 +136,8 @@
 - news | The Guardian World | 2026-12-30 | Hogmanay revellers in Scotland could see snow this New Year’s Eve | https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve
 - news | The Guardian World | 2026-12-30 | Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes | https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike
 - news | The Guardian World | 2026-12-30 | ‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out | https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out
+- news | The Guardian World | 2026-12-30 | Yemen’s Houthis claim attacks on Saudi ports, airport and power station | https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station
+- news | The Guardian World | 2026-12-30 | Nick Park, Sarah Storey and Lando Norris recognised in new year honours | https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris
 - official | UN News | 2026-12-29 | World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis | https://news.un.org/feed/view/en/story/2026/12/1169087
 - official | UN News | 2026-12-30 | Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169090
 - official | UN News | 2026-12-30 | UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns | https://news.un.org/feed/view/en/story/2026/12/1169089
