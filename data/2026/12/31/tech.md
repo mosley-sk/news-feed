@@ -1,0 +1,59 @@
+# tech — 2026-12-31 (Tokyo) — 56 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2026-12-30 | Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed | https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/
+- news | Ars Technica | 2026-12-30 | Prediction markets in 2026: We don't offer gambling. Judges: Yes you do. | https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/
+- news | Ars Technica | 2026-12-30 | Customers paid the price for smart gadget companies’ growing pains in 2026 | https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/
+- news | Hacker News (200+ points) | 2026-12-28 | Ask HN: Is requiring Full Disk Access for a coding test normal now? | https://news.ycombinator.com/item?id=51090202
+- news | Hacker News (200+ points) | 2026-12-28 | 1700 rave tapes from 1988-1995 uploaded to Internet Archive | https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to
+- news | Hacker News (200+ points) | 2026-12-29 | Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM | https://john-leitch.github.io/win31.html
+- news | Hacker News (200+ points) | 2026-12-29 | String operations are evil | https://boppreh.com/strings
+- news | Hacker News (200+ points) | 2026-12-30 | Beating Neural Nets with Code | https://trinkle23897.github.io/beating-neural-nets/
+- news | Hacker News (200+ points) | 2026-12-30 | Show HN: Websites that closed for the holidays for security reasons | https://www.adriankrebs.ch/blog/holiday-shutdowns/
+- news | Hacker News (200+ points) | 2026-12-30 | 'I'd like to speak to a human.' In California, that will soon be a right | https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
+- news | IEEE Spectrum | 2026-12-29 | AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
+- news | IEEE Spectrum | 2026-12-30 | Top Tech 2027 | https://spectrum.ieee.org/special-reports/top-tech-2027/
+- news | MIT Technology Review | 2026-12-30 | Job titles of the future: Neural implant trainer | https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
+- news | MIT Technology Review | 2026-12-30 | Here are the climate highs and lows of 2026 | https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
+- news | MIT Technology Review | 2026-12-30 | Roundtables: Unveiling the 10 Breakthrough Technologies of 2027 | https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
+- blog | Simon Willison | 2026-12-30 | Quoting Helen Toner | https://simonwillison.net/2026/Dec/30/helen-toner/
+- news | TechCrunch | 2026-12-30 | The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
+- news | TechCrunch | 2026-12-30 | How to get the AI pop-ups in your Google Docs to go away | https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+- news | TechCrunch | 2026-12-30 | Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare | https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
+- news | TechCrunch | 2026-12-30 | Geothermal promises to start reshaping the grid in 2027 | https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/
+- news | TechCrunch | 2026-12-30 | The worst hacks, breaches, and cyberattacks of 2026 | https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+- news | Techmeme | 2026-12-30 | Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal) | https://www.techmeme.com/261230/p14#a261230p14
+- news | Techmeme | 2026-12-30 | University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian) | https://www.techmeme.com/261230/p15#a261230p15
+- news | Techmeme | 2026-12-30 | Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal) | https://www.techmeme.com/261230/p16#a261230p16
+- news | Techmeme | 2026-12-30 | Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times) | https://www.techmeme.com/261230/p17#a261230p17
+- news | Techmeme | 2026-12-30 | US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research) | https://www.techmeme.com/261230/p18#a261230p18
+- news | Techmeme | 2026-12-30 | Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen) | https://www.techmeme.com/261230/p19#a261230p19
+- news | Techmeme | 2026-12-30 | Christopher Curry, co-founder of Acorn Computers, which built the first ARM processor and helped establish Arm Holdings as a spinoff, died on December 5 at 80 (Mick O'Hare/The Guardian) | https://www.techmeme.com/261230/p20#a261230p20
+- news | Techmeme | 2026-12-30 | NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters) | https://www.techmeme.com/261230/p21#a261230p21
+- news | Techmeme | 2026-12-30 | How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal) | https://www.techmeme.com/261230/p22#a261230p22
+- news | Techmeme | 2026-12-30 | Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information) | https://www.techmeme.com/261230/p23#a261230p23
+- news | Techmeme | 2026-12-30 | Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more (Sara Fischer/Axios) | https://www.techmeme.com/261230/p24#a261230p24
+- news | Techmeme | 2026-12-30 | India's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws (Shaurya Malwa/CoinDesk) | https://www.techmeme.com/261230/p25#a261230p25
+- news | Techmeme | 2026-12-30 | Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times) | https://www.techmeme.com/261230/p26#a261230p26
+- news | Techmeme | 2026-12-30 | Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune) | https://www.techmeme.com/261230/p27#a261230p27
+- news | Techmeme | 2026-12-30 | Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico) | https://www.techmeme.com/261230/p28#a261230p28
+- news | The Register | 2026-12-30 | Many are queued, few are chosen in the scrap for public supercomputer time | https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374
+- news | The Register | 2026-12-30 | Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee | https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
+- news | The Register | 2026-12-30 | MariaDB welcomes AI-assisted contributions, but wants humans accountable | https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036
+- news | The Register | 2026-12-30 | Less power, less complexity, less latency: Lambda sings praise for CPO switching | https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
+- news | The Register | 2026-12-30 | International Space Station chills out during the holidays | https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603
+- news | The Register | 2026-12-30 | Airport departure board has lost the GPS plot | https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595
+- news | The Register | 2026-12-30 | SpaceX unveils plans to sling satellites at the the Moon | https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627
+- news | The Verge | 2026-12-30 | Google pulls yet another Pixel AI feature that it hyped at launch | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+- news | The Verge | 2026-12-30 | The year AI hacked it all | https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
+- news | The Verge | 2026-12-30 | Nvidia funded an explosion of AI companies — now it might leave them hanging | https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+- news | The Verge | 2026-12-30 | SwitchBot’s new AI Art Frame made me rethink color E Ink | https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on
+- news | The Verge | 2026-12-30 | Google’s Gemini AI code breach is being investigated by the FBI | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+- news | The Verge | 2026-12-30 | Snapchat will add a 90-minute time limit for teens as part of child safety settlement | https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+- news | Wired | 2026-12-30 | A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying | https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/
+- news | Wired | 2026-12-30 | This Google Earth Alternative for the Mac Is Totally Free to Use | https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/
+- news | Wired | 2026-12-30 | Focal Diva Mezza Utopia Review: A Class of One | https://www.wired.com/review/focal-diva-mezza-utopia/
+- news | Wired | 2026-12-30 | AI Agents Are Destroying Online Privacy in Entirely New Ways | https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/
+- news | Wired | 2026-12-30 | The Year That MAHA Crashed and Burned | https://www.wired.com/story/expired-tired-wired-maha-waning-influence/
+- news | Wired | 2026-12-30 | Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot | https://www.wired.com/story/best-pet-hair-vacuums/
+- news | Wired | 2026-12-30 | Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ | https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/

@@ -1,0 +1,91 @@
+# japan — 2026-12-31 (Tokyo) — 88 items
+# kind | source | published | title | link
+
+- news | NHK ニュース 主要 | 2026-12-30 | 「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明 | https://news.web.nhk/newsweb/na/nd-20261230de99543
+- news | NHK ニュース 主要 | 2026-12-30 | 三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模 | https://news.web.nhk/newsweb/na/nd-20261230de99549
+- news | NHK ニュース 主要 | 2026-12-30 | 男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道 | https://news.web.nhk/newsweb/na/nd-20261230de99538
+- news | NHK ニュース 主要 | 2026-12-30 | 31日は西・東日本で雨 山沿いで雪 元日以降は大雪 猛吹雪も | https://news.web.nhk/newsweb/na/nd-20261230de99514
+- news | NHK ニュース 主要 | 2026-12-30 | 【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？ | https://news.web.nhk/newsweb/na/nd-20261230de99552
+- news | NHK ニュース 国際 | 2026-12-29 | 【詳細】ロシア ウクライナに軍事侵攻（12月29日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74090
+- news | NHK ニュース 国際 | 2026-12-30 | 【詳細】ロシア ウクライナに軍事侵攻（12月30日の動き） | https://news.web.nhk/newsweb/na/nd-20261111de74091
+- news | NHK ニュース 経済 | 2026-12-30 | 東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念 | https://news.web.nhk/newsweb/na/nd-20261230de99487
+- news | Nikkei Asia |  | Japan startup Telexistence opens physical AI data collection hub in Philippines | https://asia.nikkei.com/business/technology/artificial-intelligence/japan-startup-telexistence-opens-physical-ai-data-collection-hub-in-philippines
+- news | Nikkei Asia |  | BYD offers free AI driver assistance upgrade that replaces lidar | https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-offers-free-ai-driver-assistance-upgrade-that-replaces-lidar
+- news | Nikkei Asia |  | North Korea IT workers trick employers with AI-crafted profiles, code | https://asia.nikkei.com/business/technology/artificial-intelligence/north-korea-it-workers-trick-employers-with-ai-crafted-profiles-code
+- news | The Japan Times | 2026-12-30 | Japan and India take defense ties to the next level | https://www.japantimes.co.jp/commentary/2026/12/30/japan/india-japan-indo-pacific-deterrence/
+- news | The Japan Times | 2026-12-30 | Japan served on the Golan. It should speak up for Nepal’s dead | https://www.japantimes.co.jp/commentary/2026/12/30/japan/nepalese-peacekeeper-deaths/
+- news | The Japan Times | 2026-12-30 | The climate news that made a bad year worse | https://www.japantimes.co.jp/commentary/2026/12/30/world/bad-2026-climate-news/
+- news | The Japan Times | 2026-12-30 | Sumitomo Mitsui to take control of Yes Bank in $5.7 billion deal | https://www.japantimes.co.jp/business/2026/12/30/sumitomo-mitsui-yes-bank-deal/
+- news | The Japan Times | 2026-12-30 | Manager leads recovery efforts in quake-hit Wakura Onsen | https://www.japantimes.co.jp/news/2026/12/30/japan/ishikawa-quake-manager-recovery-efforts/
+- news | 共同通信 | 2026-12-30 | トルコ、ロシア製ミサイルを搬出 米国製F35調達に向け第三国へ | https://news.jp/i/1510937206985474795
+- news | 共同通信 | 2026-12-30 | 東京円、162円台半ば | https://news.jp/i/1510938468415668675
+- news | 共同通信 | 2026-12-30 | 日本郵政、楽天株で損失718億円 | https://news.jp/i/1510941248880395197
+- news | 共同通信 | 2026-12-30 | 日本郵政、楽天株損失700億円 通期予想は維持 | https://news.jp/i/1510943639275061615
+- news | 共同通信 | 2026-12-30 | レコード大賞最優秀新人賞に「モナキ」 | https://news.jp/i/1510949161234465611
+- news | 共同通信 | 2026-12-30 | 10兆円超は29社に増加 時価総額、AI期待で | https://news.jp/i/1510953315113844748
+- news | 共同通信 | 2026-12-30 | 仙台の脱線貨物車両を移動 宮城県警が交通規制解除 | https://news.jp/i/1510953567907758402
+- news | 共同通信 | 2026-12-30 | 三井住友銀が印イエス銀行を子会社化 | https://news.jp/i/1510961242830454967
+- news | 共同通信 | 2026-12-30 | 首相「力強く経済を引っ張る」 スケートにちなみ謎かけ披露 | https://news.jp/i/1510964148131955282
+- news | 共同通信 | 2026-12-30 | 吉田拓郎さんが紅白出場 | https://news.jp/i/1510964390359204147
+- news | 共同通信 | 2026-12-30 | インドに譲渡の新幹線車両に改造検討 | https://news.jp/i/1510964512237110035
+- news | 共同通信 | 2026-12-30 | 吉田拓郎さんが紅白出場 特別企画、32年ぶり2回目 | https://news.jp/i/1510969564270690693
+- news | 共同通信 | 2026-12-30 | インド新幹線、車両改造を検討 日本が譲渡、欧州式信号に対応へ | https://news.jp/i/1510972231844610651
+- news | 共同通信 | 2026-12-30 | 三井住友、インドの銀行子会社化 総額1兆3千億円投資 | https://news.jp/i/1510972444886417661
+- news | 共同通信 | 2026-12-30 | 体操・杉野正尭が結婚発表 パリ五輪団体総合金メダル | https://news.jp/i/1510974706744410340
+- news | 共同通信 | 2026-12-30 | 【独自】GMO攻撃、朝鮮労働党系の痕跡 不審なX、感染ソフトを海外拡散 | https://news.jp/i/1510976342973874349
+- news | 共同通信 | 2026-12-30 | タラソワさん、お別れの会 教え子浅田さんとの写真も | https://news.jp/i/1510978483835486943
+- news | 共同通信 | 2026-12-30 | 機長襲撃の副操縦士起訴 UAE検察、イスラエル便 | https://news.jp/i/1510985653653914261
+- news | 共同通信 | 2026-12-30 | 日本レコード大賞はミセスが4連覇 | https://news.jp/i/1510990558583243141
+- news | 共同通信 | 2026-12-30 | 「ミセス」が4連覇 日本レコード大賞 | https://news.jp/i/1510992573426172568
+- news | 共同通信 | 2026-12-30 | ロシアとウクライナが350人ずつ捕虜交換 | https://news.jp/i/1511001760474546507
+- news | 共同通信 | 2026-12-30 | NY円、162円40～50銭 | https://news.jp/i/1511004151931126108
+- news | 共同通信 | 2026-12-30 | NY円、162円台前半 | https://news.jp/i/1511007671293215057
+- news | 共同通信 | 2026-12-30 | 爆発物装い脅迫か邦人逮捕 香港、地下鉄駅に不審物 | https://news.jp/i/1511008177958847475
+- news | 共同通信 | 2026-12-30 | プーチン氏とウクライナ情勢協議と米大統領 | https://news.jp/i/1511008930961343339
+- news | 共同通信 | 2026-12-30 | 1月にも500人ずつ捕虜交換、ロと合意 | https://news.jp/i/1511020508047868881
+- news | 共同通信 | 2026-12-30 | NY株、小動きで始まる | https://news.jp/i/1511020516612506115
+- news | 共同通信 | 2026-12-30 | NY株、小動きで始まる | https://news.jp/i/1511021137035460892
+- news | 共同通信 | 2026-12-30 | 米ロ首脳、ウクライナ協議 捕虜交換の成果アピール | https://news.jp/i/1511021640875541410
+- news | 共同通信 | 2026-12-30 | ＜あのころ＞注目の一戦、視聴率43％ 23年前の12月31日 | https://news.jp/i/1511022027451335474
+- news | 共同通信 | 2026-12-30 | 尖閣周辺での中国船航行、年間最多更新 | https://news.jp/i/1511027175541948570
+- news | 共同通信 | 2026-12-30 | 米ロ首脳がキューバ情勢も協議 | https://news.jp/i/1511034727205847391
+- news | 時事通信 via Google News | 2026-12-29 | ＡＩ株高の恩恵縮小 ２７年の米成長減速か―専門家：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LZmo5dzB3YmliSzQxVGg3eVRiSVUzYlRVV0RUc1Bta1VSTUFVMGViZzVDOVpCZnpjc3B4LUgwNndZQjdqbHViZ0lBQlRTVlJvYk5Hb2VXT1FqQTM2Nk8xS1dudw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | ＡＩ「ジェミニ」のコード流出 サイバー攻撃で―米グーグル：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pRHR0aUVRTGlGVnJINmU0RXplUXRTdW00dXk1T1p1b3ZJaGFOOVRBZFNhTml3dGVyRmoyS1lUS3Bta25iU0h3TEtpRWZHSEtVT1pEU21xZmdqb1laV1NaWktIaw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | トランプ氏、「忍耐に限り」と警告 米国務長官、キューバ元議長孫と接触 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFF0bC1PNy1kbTczY3NiOG9HbWEzNW5uNlRXdzhTUkxkel9sbDVtSGFmUE5pSmZmOWFFZnBSaFpSQ0hyNjQycHg2ZGdqb2k3dHBta1RobWZNNmtTYU9GMlpNVllFZmdUV1lCQ1RXY056QlJ4VFYxUWd0N09WbGpkMDRB?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 恒村友香子、ママで復活Ｖ ロス五輪挑戦も視野―レスリング - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4VExZVVROWWpzb3h3ODgweDhNNVppYkx3bEJHOURfaXRNVFh4bWF6NTlJQjFERlBMcXVlYnBnOVQwRFJ3X0d1d3BYc3RZd1czMVhuQ1RPQWlBY29zWTVoelBWcw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 元成城署長らが墓参り 世田谷一家殺害２６年 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHRnVkxGTWNMakZLeWgtMmhmdF96TUNxM3J6NmJNQ3VsangtWGZUOEIwaXlKRF9vQzdZQUI3SkhveUs4Z0ZUTHlxcmNleHRRTTlpZVZUYnhyREh3VlZNMXJ2NVJSeXJodjF4NGx6aDhXQU0tSkpCdHc0VFh5eENIM05B?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：宮崎友花が２年ぶり優勝：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtakNBS3JaZlVsTzFrQ0tpWFZQd2FtWUJCZV9aaDktcGZmZTNWR2NVVTJUeEN5V25Idk9wLWRtY1dkVjdPWnZtYlNyNGNoRjhhdDZtSzhNM1JXWUdDS1ZRLW4tVVc?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 反体制派の取り締まり強化 キューバ、政府と国民の「団結」強調 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yTkJFQ3NXQWJpVmNoc0N1N3RuWEtFTzNNV2tQRVBsbTFmTHZHN1ZYamJKRzc5LTJCcjZfMEFEMHd6TnljTDJXcVg4anpQNXcxcGtLX2FnbHhfeGxpTG5nTTUxZw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 宮崎、思わぬ形で女王に 次は五輪に向けた戦いへ―全日本バドミントン - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiS29wQ0xDQkVfLVRJbEk0Z3NUV29UVVJEeDdJWmxIb3NNMDRzSVo5YkRCOUdqZTRLakx3Z0NIaGhtbWJXRG53V2tPYTAwTE15X0ZBNGJaaWdwQjFZMG9pLUctRQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：喜ぶ山下、岡村組 全日本バドミントン：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kR1o0OGFHeWhCMVloTHMtTFA3R0FQaDRVaXJrYkc1MllpV1VGYnhINlBRQmVNMjdjYVNlOEdyNURyQWdidzA4TU00SkhoZlNmLWJ5aUNrVl91bURMbzcyeWRHdjA?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：健闘をたたえ合う宮崎と松本：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IZGxaNDF1NGx1c084OW5TVWFWR2dfTl9UT3BOWlROcngxLS1FZWpreUZPOVhUTEowaVE4Ukk3U3lmZ3QybFhPOFMtYTlkNktkNExWcmxfN0FXRkRSR0plX0laMDg?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 円相場、１６２円４６～４７銭 ３０日午後５時現在 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jYU1BQ19hXzZtNFZtLVdMUXZPejBrX05Rb05xSDluMGtITlRkdndhRE1XS3JuRmdFalFJTW1Wb1ozSE5zZmVzU3NRelVFeHFMRnFhNXNHWnFLSGxoWjdSX0pLSQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：手締めをする高市首相ら：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VjhuMVE0VU1vSGlmbFVGeWRTSkctTmFnSFRxa0dpSDVxN3Jka0ljdVpvaUphdDN6WlM3SElBRHlvT3BQbThOWEgtMzlhMFIzUnBIUm5TUkdjNUFHNm5qSFFxNkE?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：大納会に出席した高市首相：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrMVpEM1JlVnB4Z0hrSFp1VXNuaVUtaGFJRGVBbm1zNmVycjZDclgtNzZhYW02NVZnLXNCWGs4NWNYTU5YM0YtWWJ4U1BGZ1NOV2Z2RVNQUXAxUHhHdUJHQ242R0k?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 大納会に出席した高木さんと高市首相 - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZSmN1UVQ5RVZ3S2hEUGE1R0tUcmxWcjhLZUQ2NUtoRkxRVkw0Q2RKTHI0WU5GcC1KRTVwRlE0MVRjdmdVeEszSFZVMFh1UVdzTGJFQldTWW5mUk1JSUxrUHprZ3Y?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：中部大春日丘、強みのモールで圧倒 高校ラグビー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1F5dDRfUEVpVllab0RkcS1sQl81TXhTbkg2Rmp5UzlxbERSMGNQbVhjYk5aM19qNjl2ZmlCeGsxbjBfM3o1TFo4aXY2Y194ek1kblFNWE9MT2F4bzRrdVNYdE41dndBMkVwWHNKakMtVzg0TFBwMDQyT1RlajBySUtR?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：吉川のトライ 高校ラグビー：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE55cmp6aXE2STdIdTJQb1lfemw1ZmhRa1VST0hxanZ1djR5OUxuSjhFUXVZX2pONUFKdWw0bk5RT1Bwc0VER1lZZnlTd2Vrc29QZGZMckM1RzI2cFJucFRIQjRCT2U?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：拍手に応える飯田明音：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aTkwzRWJDVHk5T1lpNXNmQ1hvUVJyY1VQWml3V1VoMjFPcTM1cnk2VjNmbmdTZUZ6SlhXWnhwbnZYcFNuNHVfUFhQcm4tdWpJT0VfTWg5NnBZdFgyNExEQjgtejE?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：吉田雪乃、１０００Ｖで２冠：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmTXVsd3NFSE43OEFRX2kwRklXbmIxYlQyQ1Q2OG9XRndVTjJnRFZPUGZxYm4xOERjbVVwZXBrUFJOMUpDVlhmNzVkZUJZRC0ybzdJQ1dJSUtUMHgtaUV5S0t2QWw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 米、再び国際法違反の懸念 「直接の脅威」根拠乏しく―キューバ攻撃 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Z5ZnpTUmJNTFVUa1JpRmZ6U3VnN3A2S09ZUS13U2twa0VNS3V4dlkyQkhQdkQzRlh1alBXU3BJQXNUUGJSY1lIWVotVjFIOXgyWkRZbWlOZ01pUUhVWDFPaw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 米、再び国際法違反の懸念 「直接の脅威」根拠乏しく―キューバ攻撃 - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxOME9IX2NMUVlLaUpuWlotS0xWV04xTC1YMFI1eUQ3UHc1c0VkOG1DRmhzd3JLOWhjS3ltZTc2S05QbDVMMThwS1NkbTItX2Z3NWFWamk1eFY5Y2JKQnpDUmc3UlRhcms4UUtESVJLSWQyYWVRVXRUZDI3NDhkQU5ZTDNB?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 吉田雪乃、地力発揮し２冠 挑戦のシーズン、前向きに―全日本スピードスケート - 時事ドットコム | https://news.google.com/rss/articles/CBMiggFBVV95cUxQemtsWEVkMFRBMHp5ZmQ1dUxZUDJ1WklTVFJhVDZMVG80YVZSaV9MenE0MWpodkNzR1g1Sy02TFdjbEV2cTZ0aExhb2pwOGxnTVA3a2hWZTluQmJyc01EV3RQT2xYVHF4eXItZ0c2alNYTGNiZXdwV2FfUW1uSDFzWDRn?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 全日本スピードスケート・談話：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JNTB5eE5pSzg5VmV4UXdnUlRsOFhJbXllZ0NVMHRLb2RjeGJMQVkyNjZ4ZDFoNkN4OGR1M25SSEZxVldNc0RSdWdjYm92Vkpzd3R2YUMxcEYwbWZNZE4zQUtjbw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 初出場の犬伏湧也が優勝 競輪ＧＰ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fdlpUMGlWT1E5b1NjZEhBMFlUUzdpWHZQOUkweWJmZTB3SG9jNGNIbWFRMjJ3MGgzb3c1M2ZPZlo1UmFuS2ZtOXl1SFlNT194QjdSdEtZR1hYQy1mYUZKNDhiUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 日本郵政、楽天株下落で特損７１８億円 - 時事ドットコム | https://news.google.com/rss/articles/CBMigAFBVV95cUxNek1aR182QzdmQmJrMjJFdEowQjBUeGxXcnlSNVNseTFZc1JMXzN3NWFDWG5VYldUSkRQand4TUh2eHV6NGlfSzlhbkRMZHFKQUEwZzZwU1VSN2M4OGZ5VDVMcVV5UmhZbmw4UFRmYTJjYUhua0gzN2F0ZFd3ZEE4Rw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | ロシア製対空ミサイル撤去 トルコ、米Ｆ３５戦闘機調達へ配慮 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqV0hGMFNkMmk1R29WQTJlT2RBZmx0V0pQVUg4RUtqSWQxdFVlQ19pLXlSMmQ5SUo4SHFtYnp1N0toN3hEdFpQQUtoelpEQmJnby1TbXBXUmxVTVdtSXBhek9HWQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 【速報】三井住友フィナンシャルグループは、インドの大手銀行を買収すると発表した：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DOUlobDczNFFaTDV5M0swdlJTRUJyZFRMOE1WN2R3ZEJMa29lZjdhVTVKTUFPUTF2NFlwTm90S2h5eGR0bjJMMlZrYVh1RHRjRmFVWFNiYkFZak5HQ2NxN0hzdW5YUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 東京株、年間２１％上昇 高市首相「来年もロケットスタート」 大納会：ニュース動画：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxWklrYW1HZk1rWS1EVkFkZ09OQXZPRDBBaHlKcHQ5ZVJ2U3o2ODJZZy1wYzhxN3U5c21BZ2ctbXo1b0lFQ1hTTEV0RjEzTHdQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 三井住友ＦＧ、印イエス銀の買収発表 邦銀で最大、総額１．３兆円 - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NM0x5Y2twaVc1SnBLaEFKd19kRVR0aVZ0YzE3UzM3VHUxaHk1eVZTMGF2aFBVNG4tZl9Ob3RVOXRDTEtqYzgxOGxNQmo5eWVsbV9aYTRsZm55UGpBVWRLWmtoMA?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 佐藤龍之介、２部エルデンセへ 今季終了までの期限付き―スペイン・サッカー - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VUWFRV3RNaUJVc1IyeGZjMGFESGtKYU15cXRqSXBkOU9aQ2h2eEpEcnZZdlJ5dkFQLXVNOVktRmkwcDg5VGtRb28ySGhsU0thREEydk1lMnRVUVRhTnJ1NGFDcw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | ミセスが史上初の４連覇 日本レコード大賞：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTFByaFpTcWhDeTdjY2ZDcFlNUC1jNzV5djdOWlh2NzZDS0JNbmFrRTZHUWpyUUJzZVVVT0gzN2pqZVRybkN6Mmc0U0g5YnJod0RyVVJsdWJsMWFlN1RqX0R1MjEzYw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 【速報】米大統領は、ロシア大統領と電話会談し、ウクライナ紛争について話したと明らかにした - 時事ドットコム | https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VbUhxSTRSME1hY1FCc1RXZ29ReUt4NmhwQUp0N0t0b1Y0YnNWNW5ZV1U0Y21tYTJwX3NCZEp0eXdXRFNZN2x6dHFaenM5V3JzLUttRDQzQnhUSVZaWmVvQzg0ZUdqUQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | ロシア大統領と電話会談 トランプ氏：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QRzViOEMtTS1wVEFvZFV4Vlo4V3FTbk9QLVROUFY0ZkhHUHlkYldyQ3BpcEd6OV9nSzJuaGc3XzY5Y1NsTm42MFM5WE5kS2pYVjU4VkVpejJFZGk0QUQzandIbw?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：滑走する山田和哉：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwazlnNmg3RjBQWW1mXzEzdHhfeVBSWVptQTRESHAwVEFLZWEzTi1lSmVnLTZnaksyUnZCdnVjaFZEejcwbzJFSVNFTk9uejEtZnBlbjBmWFpNREI1QURTMWZtNm8?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：最優秀新人賞のモナキ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sWWxUWndkYk82V1hUdkJQSmFrS3Q1X185UmgzS2xfdC1PdVBGdUotZDhscDNqaXR5aFRDNmpzVHI2X0NnYmt3RXUxZzZlWjZJVWFacW1Jb1ZRYVZxWDZLZkZHdHk?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：ミセスが史上初の４連覇：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeDFNNlp2SGdtZHRoVHA0RVdNRHJUQU9mLThYZ3FzRUxNckhHRTJxaGJSX0lVZE9QWHh0Vmt1b1AyNVNqamN4eENlWWpkMVU3NGZqYlVSQXZNOFBkQjJrbjNMaFQ?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：日経平均株価の年末終値を示すモニター：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZDRsMlRyME1aem5pQ2hVZURGQlNYRmtNdVd0WlNqemhQdDNPM0gxaThpUlV0ZHhibW95NHVpNHFuRFBHMlA4eGp2YlNzTExZdHgtamFmcmZ6b3U0UzJTS0NOS0k?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：桐蔭学園が３回戦へ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iellONVpMMndMd1RCZVk3M1Y5SFFQNXZFSkhqQnFBM21zUUpFb1JLbjVBVFRnbXhZOWFHZmNUVkdzTFU2a3lxUS1admpMM2xTYjRwUlVRcE1rZUF0RE1qUy1obS0?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：大会新記録の菊池健太：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE94WVVCdm5OdG16WXJ6cWVkT0NvS01qMHNxSmV5ZUdROWhZbXQ2WTEzczZpMjlJX285cFluZFNYYWZTdVF6dURVSWtlemdjNk42UF94NEFsdngwQmZIRkppcmxQMUk?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：初出場の犬伏湧也が優勝 競輪ＧＰ：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IdFpLYV9sRkVJS1p2YjlaWlk0amloT2JQN0VneWktUEJsVUtXVDM0eXNnaV9rUFRzb0ZST2NwdFhrMkFxdnp1VHk1aGhUZUNST1hRdGxyLURhc3AyLU85Wk5ZRnA?oc=5
+- news | 時事通信 via Google News | 2026-12-30 | 画像・写真：女子１０００メートルで滑走する吉田：時事ドットコム - 時事ドットコム | https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xdjRKS0cxUHNMcVRNS0dNM2M1V09VdUVqTEpoeDFVNmJCSURrMmI5b3liQkZoTFhQZVhSbFZKTXRReEt0X3RVbTMwZVZJc3BiQnMxOW5vQWRFdlN3UnA5NlRWTTQ?oc=5
