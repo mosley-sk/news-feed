@@ -1,4 +1,4 @@
-# world — 2026-12-30 (Tokyo) — 165 items
+# world — 2026-12-30 (Tokyo) — 181 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-29 | Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
@@ -61,6 +61,15 @@
 - news | Al Jazeera | 2026-12-30 | Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza | https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | As a crypto millionaire eyes its coast, Nevis debates its future | https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | US mother arrested for leaving baby alone in car while shopping | https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Israel considers 427 new settlement homes in occupied West Bank | https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Turkiye says Russian-made S-400 missile systems have left the country | https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Dune to show in China after premiere cancelled over Dalai Lama row | https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | In 2026, everyone could block and no one could build | https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Andreeva wins in South Korea as tennis stars balance burnout and big money | https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Two fighter jets collide on airport runway | https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis | https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | From Saddam to Khamenei, the US has learned little about regime change | https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Mongolia names 11-year-old boy as its highest Buddhist leader | https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss
 - news | BBC Asia | 2026-12-29 | Australian rules player Impey dies in boat accident | https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-28 | How we got here: 7 moments that explain US-Cuba relations | https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-29 | US strike on Havana in maps and images | https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss
@@ -81,6 +90,7 @@
 - news | BBC World | 2026-12-30 | 'The space mission that's kept me awake at night' | https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC | https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | AI allegations against award-winning Australian writer prompt magazine to remove stories | https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | South Korea set to end year with no foreign adoptions, for first time in 70 years | https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-29 | Hasina's failed return poses a dilemma for India | https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | Who decides which African stories gain global visibility? | https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | What did Hasina achieve by trying to enter Bangladesh? | https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf
@@ -88,6 +98,7 @@
 - news | DW World | 2026-12-29 | Can Iraq's crackdown on Kataib Hezbollah help Lebanon? | https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | After sweeping victories, Serbia's Student List must now get to work | https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-29 | By attacking Cuba, what is Trump trying to achieve? | https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-30 | How has 20 years in the EU changed Bulgaria and Romania? | https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-29 | ‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba | https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes
 - news | France 24 | 2026-12-29 | A decade at the helm of the UN: Assessing Guterres's legacy | https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy
 - news | France 24 | 2026-12-29 | Two astronauts complete third spacewalk to fix broken ISS pump | https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump
@@ -113,6 +124,8 @@
 - news | France 24 | 2026-12-30 | Live: Trump says Washington is having 'extremely good talks' with Cuba | https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba
 - news | France 24 | 2026-12-30 | PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz | https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz
 - news | France 24 | 2026-12-30 | Landmark EU anti-deforestation law takes effect | https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect
+- news | France 24 | 2026-12-30 | Hacker copied code for two Gemini AI models, Google says | https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says
+- news | France 24 | 2026-12-30 | France's National Assembly website down after cyberattack | https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack
 - news | NPR World | 2026-12-29 | U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down | https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code
 - news | NPR World | 2026-12-29 | Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism | https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism
 - news | NPR World | 2026-12-29 | 8,000-year-old cave art under threat from mining boom in Turkey | https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art
@@ -164,5 +177,8 @@
 - news | The Guardian World | 2026-12-30 | UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live | https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates
 - news | The Guardian World | 2026-12-30 | Trump’s ‘fever dream’ plans in Cuba will fail, US former Latin America expert says | https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert
 - news | The Guardian World | 2026-12-30 | AI agents could be tasked with running disinformation drives, experts warn | https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation
+- news | The Guardian World | 2026-12-30 | UK house price growth flatlined in 2026 as Iran war drove up borrowing costs | https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs
+- news | The Guardian World | 2026-12-30 | London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away | https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away
+- news | The Guardian World | 2026-12-30 | Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates | https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates
 - official | UN News | 2026-12-29 | Sudan: WFP reaches fewer people as funding falls short | https://news.un.org/feed/view/en/story/2026/12/1169086
 - official | UN News | 2026-12-29 | Security Council LIVE: US attack on Cuba | https://news.un.org/feed/view/en/story/2026/12/1169085

@@ -1,13 +1,10 @@
 # Candidates — 2026-12-30 (Tokyo) — last 24h
-# 1763 eligible items, 1747 after mutes, 1537 distinct stories; top stories per section below.
+# 1637 eligible items, 1622 after mutes, 1441 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (228 stories)
-- 4.5 | news | 2 sources: New York Times World; NPR World | 2026-12-29 | Putin admits Russian missile crossed into Finland in an 'unintentional' incident | https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile
-  > Russia's President Vladimir Putin said the missile crossed into Finland last week due to a "technical malfunction" in a rare admission for the usually defiant Russian leader.
-  also: https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
+## world (211 stories)
 - 4.5 | news | 2 sources: New York Times World; Japan Today | 2026-12-29 | With Cuba strikes, Trump again seeks to assert dominance over Western Hemisphere | https://japantoday.com/category/features/opinions/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere
   > The year began with U.S. special forces toppling Venezuela's leader, and it is ending with airstrikes on Cuba as President Donald Trump focuses the military on America's backyard…
   also: https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html
@@ -21,11 +18,12 @@
   > Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his Finnish counterpart, Alexander Stubb, acknowledged that a Russian cruise missile had…
   also: https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland
 - 4.0 | news | 3 sources: France 24; The Guardian World; Al Jazeera | 2026-12-29 | Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system | https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
-  > American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA)…
+  > American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa…
   also: https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss
-- 3.0 | news | 1 sources: BBC World | 2026-12-28 | Putin admits Russian cruise missile entered Finnish airspace | https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss
-  > The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
-  also: https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss
+- 3.0 | news | 1 sources: BBC World | 2026-12-29 | Finland's president tells BBC how Putin apologised for downed Russian missile | https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss
+  > Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
+- 3.0 | news | 1 sources: New York Times World | 2026-12-29 | Putin Apologized For Missile Over Finland. Here’s What We Know | https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
+  > A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-29 | Finland boosts air defences after shooting down Russian missile | https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss
   > NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.
 - 3.0 | news | 1 sources: Al Jazeera | 2026-12-29 | Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss
@@ -37,7 +35,7 @@
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-30 | Trump’s ‘fever dream’ plans in Cuba will fail, US former Latin America expert says | https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert
   > John Feeney says president fails to understand Cuban regime in pursuit of turning island into second Venezuela Donald Trump’s “tropical fever dream” of turning…
 
-## japan (367 stories)
+## japan (326 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-30 | Yen’s sudden spike puts traders on alert for intervention | https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/
   > The Japanese currency jumped to ¥162.05 per dollar after touching a session low of ¥162.79, before paring some of its gains.
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-29 | Strategists downplay yen intervention risk despite weakness | https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/
@@ -62,7 +60,7 @@
 - 4.0 | news | 1 sources: 共同通信 | 2026-12-30 | 外国選手の登録20％以下へ 米大学スポーツ法案署名で | https://news.jp/i/1510875002399260732
   > 外国選手の登録20％以下へ トランプ米大統領が来年1月4日に、外国人選手の登録を制限する内容が含まれた大学スポーツの報酬や移籍に...
 
-## markets (60 stories)
+## markets (57 stories)
 - 7.5 | news | 4 sources: CNBC Top News; The Japan Times; The Register; Al Jazeera | 2026-12-29 | Google says attacker stole code of Gemini AI models in cyber breach | https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
   > Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.
   also: https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/ https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581
@@ -70,22 +68,21 @@
   > The yen has weakened, nearing the zone that previously triggered joint U.S.-Japan currency intervention, Saxo Markets said.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-30 | Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says | https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
   > Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.
-- 4.5 | news | 2 sources: CNBC Top News; The Japan Times | 2026-12-29 | What Trump’s Cuba strike could mean for China’s Taiwan plans | https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html
-  > Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that an export controls bill has passed.
-  also: https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-29 | Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025 | https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories
   > The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-29 | Aptiv investors get more bad news. Wall Street still thinks the stock can take off. | https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories
   > Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | Treasury and European Bond Yields Climb Due to Geopolitical Concerns | https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main
   > Treasury yields rose along with their European counterparts after fresh Middle East attacks and U.S. strikes in Cuba revived geopolitical concerns.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-29 | What Trump’s Cuba strike could mean for China’s Taiwan plans | https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html
+  > Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is "inevitable" now that an export controls bill has passed.
 - 3.0 | news | 1 sources: MarketWatch Top Stories | 2026-12-29 | AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech. | https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories
   > Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for…
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading | https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main
   > U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.
 - 2.0 | official | 1 sources: Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
 
-## tech (217 stories)
+## tech (216 stories)
 - 6.5 | news | 2 sources: Techmeme; IndieWire | 2026-12-29 | The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times) | https://www.techmeme.com/261229/p8#a261229p8
   > Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 — In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.
   also: https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
@@ -118,7 +115,7 @@
   > Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 330 # Comments: 139
   also: https://380kv.eu/
 
-## science (52 stories)
+## science (50 stories)
 - 4.0 | news | 1 sources: Phys.org | 2026-12-29 | Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand | https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html
   > Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches. By 2100, the world could lose half its sandy beaches due to coastal erosion and sea level rise.
 - 4.0 | news | 1 sources: Phys.org | 2026-12-29 | Waste sheep blood could give traditional lime mortars a water-resistant makeover | https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html
@@ -160,7 +157,7 @@
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-30 | Excitons with collective spin-amplitude dynamics in an itinerant tetrahedral magnet | https://arxiv.org/abs/2612.45614
   > We study spin and charge dynamics of the four-sublattice tetrahedral magnetic state of the single-orbital triangular-lattice Hubbard model at three-quarter filling. Using the random-phase approximation on top of a self-consistent Hartree-Fock solution, we obtain the dynamical spin and charge structure factors from a common spin-charge susceptibility matrix. In addition to low-energy spin waves,…
 
-## biology (43 stories)
+## biology (42 stories)
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Lack of cortical travelling waves in wide-field calcium imaging | https://www.biorxiv.org/content/10.64898/2026.12.29.777236v1?rss=1
   > Travelling waves are widely reported in mesoscale cortical activity and are thought to support sensory and cognitive functions. However, cortical circuits are modular, and sequential activation of discrete modules can produce spatiotemporal patterns resembling travelling waves, resulting in misclassification. We developed an algorithm that identifies travelling waves by assessing wavefront…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Enzyme Pre-organization Enables In Vivo Redox Cycle Using Synthetic Cofactors | https://www.biorxiv.org/content/10.64898/2026.12.23.776536v1?rss=1
@@ -174,10 +171,9 @@
 - 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Near-Infrared-Activated Nanoparticles for Spatially Controlled Brain Drug Delivery | https://www.biorxiv.org/content/10.64898/2026.12.25.776752v1?rss=1
   > Achieving spatially selective drug delivery to the brain remains challenging, as conventional systemic administration leads to widespread drug exposure,…
 
-## health (58 stories)
+## health (54 stories)
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | Ability of the SAFE Loop to Proactively Investigate Medication Safety Issues on Hospital Nursing Units: Intervention Arm of a Cluster Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.28.26371614v1?rss=1
   > Background: Few strategies for improving patient safety proactively engage frontline clinicians and report back to them about changes made. Medication events are a leading safety problem. This analysis assessed the ability of the Safety Action Feedback and Engagement (SAFE) Loop to proactively investigate and mitigate medication safety issues. Methods: As part of a cluster randomized trial, the…
-  also: https://www.medrxiv.org/content/10.64898/2026.12.27.26371568v1?rss=1
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | A biomarker-based rapid triage test to guide admission and discharge decisions during the first clinical assessment of febrile children in rural Africa: study protocol for a multicenter, open-label randomised controlled clinical trial (EChiLiBRiST Trial 1) | https://www.medrxiv.org/content/10.64898/2026.12.28.26371606v1?rss=1
   > Background: In Africa, fever is the most common reason for seeking paediatric health care. Most episodes are self-limiting, but a small proportion progress to life-threatening disease. Current triage strategies are based on the Integrated Management of Childhood Illness (IMCI) guidelines, but IMCI danger signs have poor accuracy and specificity, so children at risk may be sent home. Soluble…
 - 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS (PARTNERS): protocol for a multi-country, multi-outbreak, adaptive platform randomised controlled trial | https://www.medrxiv.org/content/10.64898/2026.12.28.26371599v1?rss=1
@@ -190,10 +186,10 @@
   > Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer…
 - 3.0 | news | 1 sources: Medical Xpress | 2026-12-29 | Age-related macular degeneration linked with broader changes in immunity | https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html
   > Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune…
-- 3.0 | news | 1 sources: STAT News | 2026-12-29 | Opinion: STAT+: Why I’m so hopeful about the future of dementia | https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss
-  > “I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.
+- 1.0 | news | 1 sources: STAT News | 2026-12-29 | Opinion: We taught Americans to quit smoking. We can do the same for drugs | https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss
+  > Access to drug prevention education often depends on where a young person goes to school.
 
-## energy (15 stories)
+## energy (14 stories)
 - 4.5 | journal | 1 sources: Joule | 2026-12-29 | Polymeric hole-selective layers homogenize buried interfaces for efficient and stable inverted perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00479-4?rss=yes
   > Durable perovskite solar cells require uniform internal contacts that extract charge cleanly and endure heat and light. Conventional molecular layers often coat electrodes unevenly, leaving hidden weak spots beneath the absorber. Here, a polymer contact pairs two complementary chemical groups: one anchors firmly to the electrode, while the other aligns the polymer chains flat to build an even…
 - 3.0 | news | 1 sources: Electrek | 2026-12-29 | EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more | https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/
@@ -227,9 +223,7 @@
 - 5.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-29 | When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition | https://arxiv.org/abs/2612.45150
   > Hybrid speech recognizers carry a transducer head and an auxiliary CTC head on one encoder. The head is often chosen by greedy accuracy. This case study shows one system where that choice changes once a language model (LM) is added. We fine-tune a 1.1B parameter Parakeet TDT-CTC model for Vietnamese and decode one checkpoint on 33,256 test clips. Greedy TDT gives 12.45% word error rate (WER) and…
 
-## music (54 stories)
-- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-29 | Lunatik Audio Luna Meters | https://www.kvraudio.com/product/luna-meters-by-lunatik-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43541
-  > Every meter you need, in one window. Luna Meters is a free metering and analysis plugin that puts spectrum, waveform, loudness, stereo and level metering side by side, with built-in reference comparison. Modules: - Spectrum: see your frequency balance, and compare it against a reference track (dropped in or fed via sidechain) at the same loudness - Beat wave: redraws one beat on every beat so the…
+## music (41 stories)
 - 5.5 | news | 2 sources: KVR new plugins & apps; KVR Audio effects news | 2026-12-29 | Noisebud Fulcrum | https://www.kvraudio.com/product/fulcrum-by-noisebud?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43546
   > Fulcrum is a tilt EQ for mixing and mastering. Turn Tilt down to give the bass more weight while keeping the top end present. Turn it the other way to lighten a bass-heavy mix. Fulcrum started as the EQ stage in Blip, an experimental limiter. Noisebud designed it to help preserve the tonal balance of a mix during limiting. After repeatedly reaching for Blip in mastering sessions just to use the…
   also: https://www.kvraudio.com/news/noisebud-releases-fulcrum---tilt-eq-70899?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70899
@@ -240,6 +234,8 @@
   > rncbc.org has announced the End-of-Year'26 release of Qtractor version 1.7.2 , for GNU/Linux. Changes for this release : MIDI clip editor (aka. piano-roll) virtual keyboard now showing multi-note highlighting on real-time input (via MIDI Monitor; by G3N-es). A new custom theme preset manager has been added to the Options dialog (View/Options.../Display/Custom): a named theme preset bundles custom…
 - 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-29 | Exharmonic Depth | https://www.kvraudio.com/product/depth-by-exharmonic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43549
   > Depth is a free plug-in that simulates distance. It allows you to position sound from 0.25 to 100 meters in front of you and pick between 3 different environments. It models air absorption (ISO 9613-1), early reflections, ground bounce outdoors, the direct-to-reverb ratio and stereo narrowing. Supports Windows 10 and 11, 64-bit, CLAP and VST3 and has 0ms latency. Pay what you want. Any tax for…
+- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-29 | Creative Audio Tools Mixing Console | https://www.kvraudio.com/product/mixing-console-by-creative-audio-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43547
+  > Mixing Console brings the whole channel chain into one window. It was designed for single sources and buses: orchestral instruments, mockups and sample libraries, as well as vocals, pop and rock. Signal flow Input HPF/LPF 4-band EQ De-esser / Dynamic EQ Compressor Saturation M/S Stereo Imager Pan / Balance Fader. Every processing module can be switched on and off without clicks. Modules Filters…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-30 | Behringer JT-4000 Micro gets an unofficial SDK for custom synth engines | https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html
   > Helge Sverre has created an unofficial SDK for the Behringer JT-4000 Micro Synthesizer that allows you to create custom synth engines. 2026 was the year of…
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-30 | AudioKit Pro Super 808 Drums: a TR-808 emulation for iOS and macOS | https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html
@@ -255,25 +251,24 @@
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-29 | Jared Ambrose announces Starbreath 1.0 for February 1 - free beta until January 31 | https://www.kvraudio.com/news/jared-ambrose-announces-starbreath-1-0-for-february-1---free-beta-until-january-31-70891?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70891
   > Jared Ambrose has announced Starbreath 1.0 , a wind instrument plug-in you play with your breath. It will be released on February 1, 2027. The current beta,…
 
-## culture (57 stories)
+## culture (52 stories)
 - 3.0 | news | 1 sources: Mashable | 2026-12-29 | The Home Depot is giving away free tools and batteries with purchase. Heres how to cash in on the deal. | https://mashable.com/life/dec-29-free-tool-battery-home-depot-deal
   > Get a free tool or battery with purchase at The Home Depot. Brands include DeWalt, Milwaukee, and Ryobi.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-29 | Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction | https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938/
   > Judge's decision comes after her lawyers claim to have found millions of documents they allege the government suppressed at trial
 - 3.0 | news | 1 sources: Mashable | 2026-12-30 | Moon phase today: What the Moon will look like on December 30, 2026 | https://mashable.com/science/moon-phase-today-dec-30-2026
   > See the Moon phase expected for December 30, 2026 as well as when the next Full Moon is expected.
-  also: https://mashable.com/science/moon-phase-today-dec-29-2026
-- 2.5 | news | 2 sources: Polygon; Variety | 2026-12-29 | New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’ | https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/
-  > Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with “Ahsoka,” “The Mandalorian,” and “The Book of Boba Fett,” and created the company’s […]
-  also: https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/
 - 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’ | https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/
   > Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a […]
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-daughter-francesca-tribute-1235684715/
 - 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues | https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/
-  > Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the…
+  > Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. […]
   also: https://www.rollingstone.com/tv-movies/tv-movie-news/chevy-chase-national-lampoon-event-health-issues-recovery-1235685037/
+- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT | https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/
+  > For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts),…
+  also: https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/
 
-## film (49 stories)
+## film (41 stories)
 - 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-29 | Mazzy Star Founding Member Suki Ewers Dies at 66 | https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/
   > Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played keyboards, […]
   also: https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/ https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996/

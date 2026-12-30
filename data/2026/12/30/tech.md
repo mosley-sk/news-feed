@@ -1,4 +1,4 @@
-# tech — 2026-12-30 (Tokyo) — 145 items
+# tech — 2026-12-30 (Tokyo) — 148 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-29 | Sure looks like insider trading | https://www.404media.co/sure-looks-like-insider-trading/
@@ -22,6 +22,7 @@
 - news | Hacker News (200+ points) | 2026-12-29 | Ask HN: Best short but information dense books? | https://news.ycombinator.com/item?id=51109767
 - news | Hacker News (200+ points) | 2026-12-29 | Why is everyone making the same game? | https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
 - news | Hacker News (200+ points) | 2026-12-29 | Happy 17th Birthday to Krebsonsecurity.com | https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+- news | Hacker News (200+ points) | 2026-12-30 | ChatGPT is not your friend | http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
 - news | Hacker News (200+ points) | 2026-12-30 | Claude Opus 5.6 silently sabotaged project over its own ethical judgments | https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
 - news | IEEE Spectrum | 2026-12-29 | Who Gets the Moon’s Radio Spectrum? | https://spectrum.ieee.org/moon-radio-spectrum
 - news | IEEE Spectrum | 2026-12-29 | Teen Mentors Open the Door to STEM Research | https://spectrum.ieee.org/teen-mentors-stem-research
@@ -72,6 +73,8 @@
 - news | Techmeme | 2026-12-30 | Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&P 500 companies combined (Joshua Franklin/Financial Times) | https://www.techmeme.com/261230/p8#a261230p8
 - news | Techmeme | 2026-12-30 | Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors (Wall Street Journal) | https://www.techmeme.com/261230/p9#a261230p9
 - news | Techmeme | 2026-12-30 | Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, "Trust. Earned in drips. Lost in buckets." (Shikhar Gupta/CNBC) | https://www.techmeme.com/261230/p10#a261230p10
+- news | Techmeme | 2026-12-30 | How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs (Sune Engel Rasmussen/Wall Street Journal) | https://www.techmeme.com/261230/p11#a261230p11
+- news | Techmeme | 2026-12-30 | AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an "intelligence takeoff," open-weight models fall behind, and more (Mustafa Suleyman/@mustafasuleyman) | https://www.techmeme.com/261230/p12#a261230p12
 - news | The Register | 2026-12-29 | Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems | https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472
 - news | The Register | 2026-12-29 | How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year | https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195
 - news | The Register | 2026-12-29 | HPE boss says there's no AI bubble, just a possible shortage of bottomless money | https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
