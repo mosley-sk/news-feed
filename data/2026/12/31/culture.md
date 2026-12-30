@@ -1,0 +1,46 @@
+# culture — 2026-12-31 (Tokyo) — 43 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-30 | Protect your online activity for less than $2 a month with this VPN deal | https://mashable.com/tech/dec-30-surfshark-vpn-3-year-subscription
+- news | Mashable | 2026-12-30 | How Mark Rober made Netflix think like YouTube | https://mashable.com/life/mark-rober-schooled-made-netflix-think-like-youtube
+- news | Mashable | 2026-12-30 | Host unlimited websites for life with a single $129.97 payment | https://mashable.com/tech/dec-30-hostdeal-unlimited-plan-lifetime-subscription
+- news | Mashable | 2026-12-30 | Best horror movies of 2026, and where to stream them now | https://mashable.com/entertainment/best-horror-movies-2026-list
+- news | Mashable | 2026-12-30 | Google hacked: Code stolen from two Gemini models | https://mashable.com/tech/google-gemini-hack
+- news | Mashable | 2026-12-30 | 5 of the biggest late night moments of 2026 | https://mashable.com/entertainment/biggest-late-night-moments-2026
+- news | Mashable | 2026-12-30 | Say goodbye (and good riddance) to the tech that died in 2026 | https://mashable.com/tech/ay-goodbye-to-the-tech-that-died-in-2026
+- news | Mashable | 2026-12-30 | Ready to jump-start your 2027 reading goal? The 2024 Kindle Paperwhite Signature Edition is 28% off. | https://mashable.com/tech/dec-30-kindle-paperwhite-signature-edition-deal
+- news | Mashable | 2026-12-30 | A $100 Chipotle gift card is on sale for $85 at Best Buy, but time is running out | https://mashable.com/life/dec-30-chipotle-gift-card-deal
+- news | Mashable | 2026-12-30 | Expand your collection with 32% off the Pokémon TCG Mega Forces tin | https://mashable.com/life/dec-30-pokemon-tcg-mega-forces-tin-deal
+- news | Mashable | 2026-12-30 | Get your households life together for $125 less with the Amazon Echo Show 16 | https://mashable.com/tech/dec-30-echo-show-16-deal
+- news | Mashable | 2026-12-30 | Pre-order the most anticipated books of 2027 at Barnes & Noble and get 25% off | https://mashable.com/life/dec-30-barnes-noble-pre-order-book-deal
+- news | Mashable | 2026-12-30 | 6 dating predictions for 2027 | https://mashable.com/life/dating-predictions-2027
+- news | Mashable | 2026-12-30 | Treat yourself to a bedding upgrade by taking up to 75% off at the Brooklinen end-of-season sale | https://mashable.com/life/dec-30-brooklinen-end-of-season-sale
+- news | Mashable | 2026-12-30 | If youve been putting off buying a drill, this DeWalt set is 50% off | https://mashable.com/life/dec-30-dewalt-20v-max-cordless-drill-deal
+- news | Mashable | 2026-12-30 | Kick off 2027 fitness goals with the Stephen Curry Fitbit Air — now at its best price ever | https://mashable.com/tech/dec-30-google-fitbit-air-stephen-curry-edition-deal
+- news | Mashable | 2026-12-30 | Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use | https://mashable.com/tech/google-ai-pixel-camera-coach-shut-down-jan-31
+- news | Mashable | 2026-12-30 | Listen up: Level up your gym listening with $50 off the Soundcore AeroFit 2 earbuds | https://mashable.com/tech/dec-30-soundcore-aerofit-2-earbuds-deal
+- news | Mashable | 2026-12-30 | Enjoy your favorite music with 56% off a pair of Bose QuietComfort Earbuds | https://mashable.com/tech/dec-30-bose-quietcomfort-earbuds-deal
+- news | Mashable | 2026-12-30 | 12 of the best TV deals to ring in 2027: Roku, LG, and Samsung models up to 50% off | https://mashable.com/tech/dec-30-best-tv-deals
+- news | Mashable | 2026-12-30 | Get up to 70% off sex toys, lingerie, and bondage gear during Lovehoneys end-of-year sale | https://mashable.com/life/dec-30-lovehoney-sale-2026
+- news | Mashable | 2026-12-30 | Some of the best 2027 planners are on sale for up to 60% off — shop Papier, Moleskine, Muji, and more | https://mashable.com/life/dec-30-planners-2027-deals
+- news | Mashable | 2026-12-30 | Snapchat joins historic social media safety settlement, announces app changes | https://mashable.com/tech/snapchat-social-media-safety-settlement
+- news | Polygon | 2026-12-30 | ‘Coyote vs. ACME’ Proved Warner Bros. Was Wrong About Looney Tunes | https://www.polygon.com/coyote-vs-acme-looney-tunes-eric-bauza-legacy/
+- news | Polygon | 2026-12-30 | Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released | https://www.polygon.com/avengers-doomsday-fantastic-four-1994-movie-release-petition/
+- news | Polygon | 2026-12-30 | Queen’s Domain 2 May Not Happen, As Creators Have Bigger Plans | https://www.polygon.com/queens-domain-sequel-plans/
+- news | Polygon | 2026-12-30 | PlayStation Plus January 2027 Free Games Lineup Officially Revealed | https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/
+- news | Polygon | 2026-12-30 | The MCU Is So Complicated That Marvel Officially Needs a Database to Track It | https://www.polygon.com/marvel-cinematic-universe-complicated-canon-map-database-lore-bible/
+- news | Polygon | 2026-12-30 | The 'Pokémon' Card Valentine's Day Situation Is Totally Out Of Control | https://www.polygon.com/pokemon-valentines-day-tcg-price-release-mew-card-real-fake-holofoil/
+- news | Polygon | 2026-12-30 | Werwulf's physical transformation is NOT CG | https://www.polygon.com/video/werwulf-s-physical-transformation-is-not-cg/
+- news | Polygon | 2026-12-30 | Every Delisted Game in 2026 | https://www.polygon.com/all-delisted-games-2026/
+- news | Polygon | 2026-12-30 | Marvel's Ghost Rider Reboot Officially Casts Its Villain | https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/
+- news | Polygon | 2026-12-30 | Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming | https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/
+- news | Rolling Stone | 2026-12-30 | The Country Albums That Should Have Made Your 2026 Best List | https://www.rollingstone.com/music/music-country/best-country-albums-2026-podcast-1235684399/
+- news | Rolling Stone | 2026-12-30 | Best Music of 2026: Staff Picks | https://www.rollingstone.com/music/music-features/best-music-2026-rolling-stone-staff-albums-1235680196/
+- news | Rolling Stone | 2026-12-30 | The Anti-Abortion Movement Is Cracking Up | https://www.rollingstone.com/politics/politics-features/anti-abortion-movement-reeling-midterms-1235680069/
+- news | Rolling Stone | 2026-12-30 | ‘Dune: Part Three’ to Open in China Amid Dalai Lama Controversy | https://www.rollingstone.com/tv-movies/tv-movie-news/dune-part-three-openchina-theaters-dalai-lama-controversy-1235685068/
+- news | Rolling Stone | 2026-12-30 | The 100 Best Phish Songs | https://www.rollingstone.com/music/music-lists/best-phish-songs-1235674633/
+- news | Rolling Stone | 2026-12-30 | Who Voted for the 100 Best Phish Songs | https://www.rollingstone.com/music/music-features/voters-best-phish-songs-1235684658/
+- news | Rolling Stone | 2026-12-30 | Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’ | https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/
+- news | Rolling Stone | 2026-12-30 | Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date | https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/
+- news | Rolling Stone | 2026-12-30 | Rolling Stone Editors’ Picks, December 2026: Our Favorite Products, Sips, and Services of the Month | https://www.rollingstone.com/product-recommendations/lifestyle/shop-best-products-to-buy-online-december-2026-1235685079/
+- news | Rolling Stone | 2026-12-30 | Neil Young Plotting Return to Road With Canadian Tour | https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/

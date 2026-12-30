@@ -1,8 +1,10 @@
-# music — 2026-12-31 (Tokyo) — 62 items
+# music — 2026-12-31 (Tokyo) — 76 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-30 | Venus Theory releases forms:tines FREE Edition for Decent Sampler | https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/
+- news | Bedroom Producers Blog | 2026-12-30 | Plugin Alliance’s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more | https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/
 - news | Gearnews | 2026-12-30 | My Highlights of 2026: My Equipment, Music, and Media Picks of the Year | https://www.gearnews.com/my-highlights-stefan/
+- news | Gearnews | 2026-12-30 | The Best Combo Amp for Every Budget: Orange, Marshall & More | https://www.gearnews.com/best-combo-amp-for-every-budget-guitar-1/
 - news | KVR Audio effects news | 2026-12-30 | Air-G Audio releases Air-G Tape 2 | https://www.kvraudio.com/news/air-g-audio-releases-air-g-tape-2-70904?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70904
 - news | KVR Audio effects news | 2026-12-30 | HoRNet Plugins Year-End Sale: Up to 88% Off Single Plugins | https://www.kvraudio.com/news/hornet-plugins-year-end-sale-up-to-88-off-single-plugins-70905?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70905
 - news | KVR Audio effects news | 2026-12-30 | MKS Mixing releases DelayU-42 v2.0 - free 80s-inspired delay plugin, now also on macOS | https://www.kvraudio.com/news/mks-mixing-releases-delayu-42-v2-0---free-80s-inspired-delay-plugin-now-also-on-macos-70892?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70892
@@ -54,6 +56,13 @@
 - news | KVR new plugins & apps | 2026-12-30 | TripperMusic I Rebuilt the Sound of an 8-Bit 1984 Sampler as a Plug-in – WaveEMULATOR | https://www.kvraudio.com/product/i-rebuilt-the-sound-of-an-8-bit-1984-sampler-as-a-plug-in-waveemulator-by-trippermusic?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43624
 - news | KVR new plugins & apps | 2026-12-30 | makrofon SPECTER DESKTOP | https://www.kvraudio.com/product/specter-desktop-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43625
 - news | KVR new plugins & apps | 2026-12-30 | MontroneDSP SWARA XT - Hybrid Monosynth | https://www.kvraudio.com/product/swara-xt---hybrid-monosynth-by-montronedsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43627
+- news | KVR new plugins & apps | 2026-12-30 | Bovo Music Bovo Brass Suite | https://www.kvraudio.com/product/bovo-brass-suite-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43629
+- news | KVR new plugins & apps | 2026-12-30 | ALAP Audio FET Limiter | https://www.kvraudio.com/product/fet-limiter-by-alap-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43630
+- news | KVR new plugins & apps | 2026-12-30 | Bovo Music Bovo Trumpet | https://www.kvraudio.com/product/bovo-trumpet-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43631
+- news | KVR new plugins & apps | 2026-12-30 | Bovo Music Bovo Horn | https://www.kvraudio.com/product/bovo-horn-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43632
+- news | KVR new plugins & apps | 2026-12-30 | Bovo Music Bovo Trombone | https://www.kvraudio.com/product/bovo-trombone-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43633
+- news | KVR new plugins & apps | 2026-12-30 | Bovo Music Bovo Tuba | https://www.kvraudio.com/product/bovo-tuba-by-bovo-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43634
+- news | KVR new plugins & apps | 2026-12-30 | GetYourGrooveOn GYGO-KickNSnare | https://www.kvraudio.com/product/gygo-kicknsnare-by-getyourgrooveon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43635
 - news | MusicRadar | 2026-12-30 | Rob Thomas explains the genius of Clive Davis and his influence on Santana's Smooth | https://www.musicradar.com/artists/best-of-2026-we-were-debating-whether-george-michael-or-bon-jovi-should-sing-it-but-carlos-was-like-i-like-this-guys-voice-clive-loved-the-idea-of-getting-this-older-guitar-player-together-with-newer-generations-rob-thomas-explains-the-genius-of-clive-davis-clone
 - news | MusicRadar | 2026-12-30 | “I came away from the first session thinking, ‘Well, I like him, but he’s a bit pushy’”: Paul McCartney hails Andrew Watt as the perfect foil | https://www.musicradar.com/artists/best-of-2026-i-came-away-from-the-first-session-thinking-well-i-like-him-but-hes-a-bit-pushy-but-pushys-not-a-bad-thing-in-a-producer-its-just-enthusiasm-its-infectious-paul-mccartney-hails-andrew-watt-as-the-perfect-foil-for-creating-his-new-album-clone
 - news | MusicRadar | 2026-12-30 | Did the Beatles really pioneer hard rock as early as 1965? John Lennon certainly thought so | https://www.musicradar.com/artists/best-of-2026-its-one-of-the-earliest-heavy-metal-records-made-pauls-contribution-was-the-way-ringo-played-the-drums-did-the-beatles-really-pioneer-hard-rock-as-early-as-1965-john-lennon-certainly-thought-so-clone
@@ -62,4 +71,9 @@
 - news | Rekkerd | 2026-12-30 | Alonso Sound releases Alonso Showcase [2026 Edition] | https://rekkerd.org/alonso-sound-releases-alonso-showcase-2026-edition/
 - news | Rekkerd | 2026-12-30 | Heritage Audio launches LANG ELECTRONICS Inc. 500 Series Collection | https://rekkerd.org/heritage-audio-launches-lang-electronics-inc-500-series-collection/
 - news | Rekkerd | 2026-12-30 | Rast Sound releases NewLimit limiter effect plugin for Windows and macOS | https://rekkerd.org/rast-sound-releases-newlimit-limiter-effect-plugin-for-windows-and-macos/
+- news | Rekkerd | 2026-12-30 | Gooey Audio releases creative delay effect plugin (VST3, AU & AAX) | https://rekkerd.org/gooey-audio-releases-creative-delay-effect-plugin-vst3-au-aax/
+- news | Rekkerd | 2026-12-30 | Aly James Lab updates Elastic Bender effect plugin to v3.0 | https://rekkerd.org/aly-james-lab-updates-elastic-bender-effect-plugin-to-v3-0/
+- news | Rekkerd | 2026-12-30 | Audio Spices releases Spice Kits drum instrument for Windows & Mac | https://rekkerd.org/audio-spices-releases-spice-kits-drum-instrument-for-windows-mac/
+- news | Rekkerd | 2026-12-30 | FREE: RhyGenerator One MK2 MIDI Rhythm Generator by HoRNet Plugins | https://rekkerd.org/free-rhygenerator-one-mk2-midi-rhythm-generator-by-hornet-plugins/
+- news | Rekkerd | 2026-12-30 | Evolve Dark Matter by Excite Audio on sale for $39 USD | https://rekkerd.org/excite-audio-evolve-dark-matter-virtual-instrument-on-sale/
 - news | Synth Anatomy | 2026-12-30 | Arturia Spark 2.5: the final update for the drum machine with the modular heart | https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html

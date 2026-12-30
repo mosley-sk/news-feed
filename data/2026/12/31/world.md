@@ -1,4 +1,4 @@
-# world — 2026-12-31 (Tokyo) — 99 items
+# world — 2026-12-31 (Tokyo) — 120 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-30 | Fan violence halts football game in Mogadishu | https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss
@@ -26,6 +26,14 @@
 - news | Al Jazeera | 2026-12-30 | Switzerland offers to negotiate US-Cuba crisis as European criticism grows | https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | Cuban president says US claims of drone threat ‘completely ridiculous’ | https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | Record crises, eroding rules: Is the world becoming more unstable? | https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Aston Villa vs Liverpool LIVE: Premier League | https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Spain’s king nominates right-wing leader to face parliamentary PM vote | https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Trump says the US made billions in Venezuela. Is Cuba next? | https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba | https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Snap agrees to pay up to $500m over teen safety and usage limits | https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Trump’s proposed Somalia remittance ban threatens a vital lifeline | https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Jerusalem Daily: Israel joins UNICEF after killing children in Gaza | https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | In Lebanon’s capital, one crisis bleeds into the next | https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss
 - news | BBC World | 2026-12-30 | Co-pilot who survived Nigeria plane crash dies in hospital | https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Resident investigated after eight killed in German building collapse | https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Corsican crime figure shot dead in French Riviera | https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss
@@ -39,6 +47,10 @@
 - news | BBC World | 2026-12-30 | Boss of Gucci owner apologises after saying they 'milk' big spenders like cows | https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Snapchat owner agrees to pay up to $500m in US child safety settlement | https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Car leaves path of destruction in Colorado craft store crash | https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | California reels from another winter storm as New Year's parade faces uncertainty | https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Ukrainians hope for respite ahead of new year ceasefire | https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack | https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-30 | Bonding at Bite Club: The shark attack survivor group you hope to never join | https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-30 | Pakistan's music finds listeners beyond political borders | https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | African states condemn US strikes on Cuba | https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | India's astrologers losing customers to AI apps | https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf
@@ -67,6 +79,7 @@
 - news | France 24 | 2026-12-30 | Why Trump can't expect a repeat of Venezuela-style regime change in Cuba | https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move
 - news | France 24 | 2026-12-30 | Malagasy police combat seasonal crime wave | https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave
 - news | France 24 | 2026-12-30 | Ukraine war: The battle goes underground | https://www.france24.com/en/ukraine-war-the-battle-goes-underground
+- news | France 24 | 2026-12-30 | German police charge man with murder after fire triggers apartment collapse | https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse
 - news | NPR World | 2026-12-30 | Historian shares what Cubans want for the island's future | https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future
 - news | NPR World | 2026-12-30 | Five moments that defined the U.S.-Cuba relationship | https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship
 - news | NPR World | 2026-12-30 | Experts challenge Trump's claims about Cuba's drone program after U.S. strike | https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike
@@ -79,6 +92,8 @@
 - news | New York Times World | 2026-12-30 | Award-Winning Australian Writer Denies Using A.I. | https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html
 - news | New York Times World | 2026-12-30 | Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce | https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html
 - news | New York Times World | 2026-12-30 | Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93 | https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html
+- news | New York Times World | 2026-12-30 | Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles | https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html
+- news | New York Times World | 2026-12-30 | FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv | https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html
 - news | The Economist: The world this week | 2026-12-30 | Cover Story newsletter: Reflecting on a year of covers | https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers
 - news | The Economist: The world this week | 2026-12-30 | Cartoon: A looming threat for 2027 | https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027
 - news | The Economist: The world this week | 2026-12-30 | The world this week | https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week
@@ -96,6 +111,12 @@
 - news | The Guardian World | 2026-12-30 | Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’ | https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor
 - news | The Guardian World | 2026-12-30 | NHS has used private ambulance firms to respond to millions of 999 calls | https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls
 - news | The Guardian World | 2026-12-30 | Man charged with murder after his mother found dead at south London home | https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home
+- news | The Guardian World | 2026-12-30 | Why does the NHS use private ambulances and how much does it pay for them? | https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health
+- news | The Guardian World | 2026-12-30 | Gucci battles PR disaster after boss says top customers ‘milked like cows’ | https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video
+- news | The Guardian World | 2026-12-30 | Can Gucci boss stay on after ‘self-damaging’ comments about customers? | https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be
+- news | The Guardian World | 2026-12-30 | Hogmanay revellers in Scotland could see snow this New Year’s Eve | https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve
+- news | The Guardian World | 2026-12-30 | Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes | https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike
+- news | The Guardian World | 2026-12-30 | ‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out | https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out
 - official | UN News | 2026-12-29 | World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis | https://news.un.org/feed/view/en/story/2026/12/1169087
 - official | UN News | 2026-12-30 | Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169090
 - official | UN News | 2026-12-30 | UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns | https://news.un.org/feed/view/en/story/2026/12/1169089

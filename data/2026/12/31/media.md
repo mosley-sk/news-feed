@@ -1,0 +1,45 @@
+# media — 2026-12-31 (Tokyo) — 42 items
+# kind | source | published | title | link
+
+- news | Adweek | 2026-12-30 | 6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More | https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/
+- news | Adweek | 2026-12-30 | The Biggest Moments in Creator Marketing in 2026, Month by Month | https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/
+- news | Adweek | 2026-12-30 | Here are TVNewser’s Top 5 Stories of 2026 | https://www.adweek.com/tvnewser/here-are-tvnewsers-top-5-stories-of-2026/
+- news | Adweek | 2026-12-30 | Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales | https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/
+- news | Billboard | 2026-12-30 | Zach Bryan Reveals Wife Samantha Is Expecting Their First Baby: ‘Haven’t Stopped Smiling in Months’ | https://www.billboard.com/music/music-news/zach-bryan-wife-samantha-pregnant-couple-first-baby-1236414952/
+- news | Billboard | 2026-12-30 | Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart | https://www.billboard.com/music/chart-beat/bruno-mars-just-might-number-1-record-hot-rb-songs-chart-1236414955/
+- news | Billboard | 2026-12-30 | Becky G Talks Coachella, New Music & Her Favorite New Year’s Eve Memory | https://www.billboard.com/video/becky-g-interview-2026/
+- news | Billboard | 2026-12-30 | ‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart | https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/
+- news | Billboard | 2026-12-30 | The Songs With the Most Weeks at No. 1 on Every Billboard Airplay Chart | https://www.billboard.com/lists/songs-most-weeks-number-one-every-billboard-airplay-chart/
+- news | Billboard | 2026-12-30 | The Red Clay Strays Face Copyright Lawsuit Claiming ‘Moments’ Took Melody From 2008 Song | https://www.billboard.com/pro/the-red-clay-strays-copyright-lawsuit-moments/
+- news | Billboard | 2026-12-30 | Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple | https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/
+- news | Billboard | 2026-12-30 | Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More | https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/
+- news | Billboard | 2026-12-30 | Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit | https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/
+- news | Billboard | 2026-12-30 | ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’ | https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/
+- news | Deadline | 2026-12-30 | Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027 | https://deadline.com/2026/12/west-end-theater-2027-preview-1237259866/
+- news | Deadline | 2026-12-30 | 10 International TV Reboots & Remakes To Look Out For In 2027 | https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/
+- news | Deadline | 2026-12-30 | ‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’ | https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/
+- news | Deadline | 2026-12-30 | Comedian Chris Spencer Signs With SMAC Entertainment | https://deadline.com/2026/12/chris-spencer-comedian-signs-smac-entertainment-1237260134/
+- news | Deadline | 2026-12-30 | John Leguizamo To Receive American Cinematheque Retrospective | https://deadline.com/2026/12/john-leguizamo-american-cinematheque-retrospective-1237260019/
+- news | Deadline | 2026-12-30 | ‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update | https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/
+- news | Deadline | 2026-12-30 | Movie Casting Conundrums: From Bond Girls To X-Men, ‘Daddy Issues’ To ‘Call Of Duty’, The Biggest Roles To Be Filled In 2027 | https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/
+- news | Deadline | 2026-12-30 | ‘The Rookie’: Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, “All Out” S9 Premiere, Talks Eclipsing ‘Castle’ Run & Who May Do ‘Dancing’ | https://deadline.com/2026/12/the-rookie-nathan-fillion-pete-davidson-season-9-interview-1237255823/
+- news | Deadline | 2026-12-30 | Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98 | https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219/
+- news | Deadline | 2026-12-30 | Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years | https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/
+- news | Deadline | 2026-12-30 | Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart | https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/
+- news | Deadline | 2026-12-30 | Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger | https://deadline.com/2026/12/box-office-in-2027-will-ease-from-this-years-post-covid-high-but-dont-blame-it-all-on-the-paramount-wb-merger-1237259239/
+- news | Podnews | 2026-12-30 | Fan-made podcast leads to star connection | https://podnews.net/update/pika-pals-podcast
+- news | The Ankler | 2026-12-30 | Drake’s Out, Tinashe’s In: How Music Critics Move Markets — and Don’t | https://theankler.com/drake-tinashe-ye-olivia-rodrigo/
+- news | The Ankler | 2026-12-30 | ☀️ HBO’s ‘Harry Potter’ Rank vs. Other Tentpoles | https://theankler.com/hbo-harry-potter-rank-vs-other-tentpoles/
+- news | The Ankler | 2026-12-30 | 🎧 Winners and Losers: Mogul Misery, Movie Miracles & New Money | https://theankler.com/hollywoods-winners-and-losers-of-2026/
+- news | The Ankler | 2026-12-30 | 20 New TV Series That Need to Succeed in 2027 | https://theankler.com/2027-tv-shows-most-anticipated/
+- news | TheWrap | 2026-12-30 | The 15 Best Movie Scenes of 2026 | https://www.thewrap.com/creative-content/what-to-watch/best-2026-movie-scenes/
+- news | TheWrap | 2026-12-30 | Joyce Carol Oates Apologizes for Calling Seth Rogen ‘Thoroughly Unattractive’ After Backlash From His Mother | https://www.thewrap.com/creative-content/movies/joyce-carol-oates-seth-rogen-apology/
+- news | TheWrap | 2026-12-30 | 2027 Movie Release Calendar | https://www.thewrap.com/creative-content/what-to-watch/2027-movie-release-dates-schedule/
+- news | TheWrap | 2026-12-30 | There Are Only 3 Superhero Movies Coming Out in 2027 – Here’s What to Expect | https://www.thewrap.com/creative-content/movies/2027-superhero-movies-release-dates/
+- news | TheWrap | 2026-12-30 | Every Marvel Movie and Show Confirmed for 2027 | https://www.thewrap.com/creative-content/what-to-watch/2027-marvel-movies-shows-calendar/
+- news | TheWrap | 2026-12-30 | NYC Gay Bar Apologizes for Screening ‘Harry Potter’ HBO Series After Death Threats | https://www.thewrap.com/culture-lifestyle/culture/nyc-gay-bar-phoenix-apologizes-harry-potter-death-threats/
+- news | TheWrap | 2026-12-30 | Everything New on Hulu in January 2027 | https://www.thewrap.com/creative-content/what-to-watch/new-on-hulu-january-2027/
+- news | TheWrap | 2026-12-30 | Sidney Kimmel, Billionaire Fashion Mogul, Film Producer and Philanthropist, Dies at 98 | https://www.thewrap.com/creative-content/movies/sidney-kimmel-dead-billionaire-producer-philanthropist-obit/
+- news | TheWrap | 2026-12-30 | 7 New Shows Coming to Apple TV in 2027 | https://www.thewrap.com/creative-content/what-to-watch/new-2027-apple-tv-shows/
+- news | TheWrap | 2026-12-30 | ‘Pendulum’ Review: Joseph Gordon-Levitt Joins a Cult and It Goes as Well as You’d Expect | https://www.thewrap.com/creative-content/movies/pendulum-review-joseph-gordon-levitt-phoebe-dynevor/
+- news | Tubefilter | 2026-12-30 | Uscreen wants to take a personal role in helping creators grow their careers. Meet the coaches making it happen. | https://www.tubefilter.com/2026/12/30/uscreen-creator-coaching-plans-daniel-kosmala/

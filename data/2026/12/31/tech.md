@@ -1,9 +1,10 @@
-# tech — 2026-12-31 (Tokyo) — 56 items
+# tech — 2026-12-31 (Tokyo) — 64 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-30 | Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed | https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/
 - news | Ars Technica | 2026-12-30 | Prediction markets in 2026: We don't offer gambling. Judges: Yes you do. | https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/
 - news | Ars Technica | 2026-12-30 | Customers paid the price for smart gadget companies’ growing pains in 2026 | https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/
+- news | Ars Technica | 2026-12-30 | The Trump Administration doesn't have a science policy; it has four | https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
 - news | Hacker News (200+ points) | 2026-12-28 | Ask HN: Is requiring Full Disk Access for a coding test normal now? | https://news.ycombinator.com/item?id=51090202
 - news | Hacker News (200+ points) | 2026-12-28 | 1700 rave tapes from 1988-1995 uploaded to Internet Archive | https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to
 - news | Hacker News (200+ points) | 2026-12-29 | Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM | https://john-leitch.github.io/win31.html
@@ -11,8 +12,12 @@
 - news | Hacker News (200+ points) | 2026-12-30 | Beating Neural Nets with Code | https://trinkle23897.github.io/beating-neural-nets/
 - news | Hacker News (200+ points) | 2026-12-30 | Show HN: Websites that closed for the holidays for security reasons | https://www.adriankrebs.ch/blog/holiday-shutdowns/
 - news | Hacker News (200+ points) | 2026-12-30 | 'I'd like to speak to a human.' In California, that will soon be a right | https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
+- news | Hacker News (200+ points) | 2026-12-30 | How LLMs work, an intuitive and visual guide | https://www.jonathanlhuang.com/llms/
+- news | Hacker News (200+ points) | 2026-12-30 | Ladybird is now available for Windows | https://ladybird.org/posts/windows-alpha/
+- news | Hacker News (200+ points) | 2026-12-30 | SpaceX covertly used Anthropic AI to train Grok | https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
 - news | IEEE Spectrum | 2026-12-29 | AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
 - news | IEEE Spectrum | 2026-12-30 | Top Tech 2027 | https://spectrum.ieee.org/special-reports/top-tech-2027/
+- news | IEEE Spectrum | 2026-12-30 | 11 Engineering Milestones to Expect in 2027 | https://spectrum.ieee.org/engineering-milestones-in-2027
 - news | MIT Technology Review | 2026-12-30 | Job titles of the future: Neural implant trainer | https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
 - news | MIT Technology Review | 2026-12-30 | Here are the climate highs and lows of 2026 | https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
 - news | MIT Technology Review | 2026-12-30 | Roundtables: Unveiling the 10 Breakthrough Technologies of 2027 | https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
@@ -22,6 +27,7 @@
 - news | TechCrunch | 2026-12-30 | Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare | https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
 - news | TechCrunch | 2026-12-30 | Geothermal promises to start reshaping the grid in 2027 | https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/
 - news | TechCrunch | 2026-12-30 | The worst hacks, breaches, and cyberattacks of 2026 | https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+- news | TechCrunch | 2026-12-30 | Is Kalshi stacked against the little guy? | https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
 - news | Techmeme | 2026-12-30 | Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal) | https://www.techmeme.com/261230/p14#a261230p14
 - news | Techmeme | 2026-12-30 | University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian) | https://www.techmeme.com/261230/p15#a261230p15
 - news | Techmeme | 2026-12-30 | Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal) | https://www.techmeme.com/261230/p16#a261230p16
@@ -37,6 +43,7 @@
 - news | Techmeme | 2026-12-30 | Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times) | https://www.techmeme.com/261230/p26#a261230p26
 - news | Techmeme | 2026-12-30 | Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune) | https://www.techmeme.com/261230/p27#a261230p27
 - news | Techmeme | 2026-12-30 | Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico) | https://www.techmeme.com/261230/p28#a261230p28
+- news | Techmeme | 2026-12-30 | Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters) | https://www.techmeme.com/261230/p29#a261230p29
 - news | The Register | 2026-12-30 | Many are queued, few are chosen in the scrap for public supercomputer time | https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374
 - news | The Register | 2026-12-30 | Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee | https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
 - news | The Register | 2026-12-30 | MariaDB welcomes AI-assisted contributions, but wants humans accountable | https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036
@@ -50,6 +57,7 @@
 - news | The Verge | 2026-12-30 | SwitchBot’s new AI Art Frame made me rethink color E Ink | https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on
 - news | The Verge | 2026-12-30 | Google’s Gemini AI code breach is being investigated by the FBI | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
 - news | The Verge | 2026-12-30 | Snapchat will add a 90-minute time limit for teens as part of child safety settlement | https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+- news | The Verge | 2026-12-30 | Trump signs ban on prediction market gambling involving war and death | https://www.theverge.com/news/1063637/death-bets-prediction-market-law
 - news | Wired | 2026-12-30 | A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying | https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/
 - news | Wired | 2026-12-30 | This Google Earth Alternative for the Mac Is Totally Free to Use | https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/
 - news | Wired | 2026-12-30 | Focal Diva Mezza Utopia Review: A Class of One | https://www.wired.com/review/focal-diva-mezza-utopia/

@@ -1,0 +1,38 @@
+# science — 2026-12-31 (Tokyo) — 35 items
+# kind | source | published | title | link
+
+- news | New Scientist | 2026-12-30 | The best new popular-science books of January 2027 | https://www.newscientist.com/article/2605971-the-best-new-popular-science-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-30 | The surprising truth about how much protein you really need | https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2026-12-30 | Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes | https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html
+- news | Phys.org | 2026-12-30 | Another jaguar spotted in Arizona, raising hope for species in US | https://phys.org/news/2026-12-jaguar-arizona-species.html
+- news | Phys.org | 2026-12-30 | In Antarctica, an ice pilot takes on the frozen ocean | https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html
+- news | Phys.org | 2026-12-30 | As Paraguay River rises, locals ask themselves: Stay or go? | https://phys.org/news/2026-12-paraguay-river-locals-stay.html
+- news | Phys.org | 2026-12-30 | Astronauts successfully replace cooling pump on ISS: NASA | https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html
+- news | Phys.org | 2026-12-30 | How do descendants of refugees fare? | https://phys.org/news/2026-12-descendants-refugees-fare.html
+- news | Phys.org | 2026-12-30 | How life could survive Mars' harsh conditions | https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html
+- news | Phys.org | 2026-12-30 | ArtScape makes Seattle street art searchable | https://phys.org/news/2026-12-artscape-seattle-street-art-searchable.html
+- news | Phys.org | 2026-12-30 | Arctic plants may fail to keep up with rapid warming | https://phys.org/news/2026-12-arctic-rapid.html
+- news | Phys.org | 2026-12-30 | Study proposes framework to guide deployment of orchid–fungal symbioses in the field | https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html
+- news | Phys.org | 2026-12-30 | The anatomy of a simple splash of liquid | https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html
+- news | Phys.org | 2026-12-30 | When machines find the proof, who does the understanding? | https://phys.org/news/2026-12-machines-proof.html
+- news | Phys.org | 2026-12-30 | 'Unrelenting' storms set to slam California | https://phys.org/news/2026-12-unrelenting-storms-slam-california.html
+- news | Phys.org | 2026-12-30 | Exhausted after 2026? Here's how to reset for 2027 | https://phys.org/news/2026-12-exhausted-reset.html
+- news | Phys.org | 2026-12-30 | A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion | https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html
+- news | Phys.org | 2026-12-30 | 'Hot-dust clock' reveals how quasar feedback shapes host galaxies | https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html
+- news | Phys.org | 2026-12-30 | Forming planet WISPIT 2b shows moderately eccentric orbit | https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html
+- news | Phys.org | 2026-12-30 | Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon | https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html
+- news | Phys.org | 2026-12-30 | Gravity shapes seafloor volcanoes on ocean worlds | https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html
+- news | Phys.org | 2026-12-30 | Giant radio bubbles offer clues to the origin of odd radio circles | https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html
+- news | Phys.org | 2026-12-30 | How climate change is complicating lending to some of the world's poorest | https://phys.org/news/2026-12-climate-complicating-world-poorest.html
+- news | Phys.org | 2026-12-30 | Century-old unfinished manuscript asks how money began | https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html
+- news | Phys.org | 2026-12-30 | A new family of exotic particles made entirely of charm quarks | https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html
+- news | Phys.org | 2026-12-30 | Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help) | https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html
+- news | Phys.org | 2026-12-30 | From praise‑singers to hypemen: How Nigeria turned flattery into a business | https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html
+- news | Phys.org | 2026-12-30 | How fights over mates may have given walruses their tusks | https://phys.org/news/2026-12-walruses-tusks.html
+- news | Phys.org | 2026-12-30 | Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force | https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html
+- news | Phys.org | 2026-12-30 | A simple model could explain why some plant roots grow in waves | https://phys.org/news/2026-12-simple-roots.html
+- news | Phys.org | 2026-12-30 | Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin | https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html
+- news | ScienceDaily top science | 2026-12-30 | Scientists discover how discarded strawberry leaves could help fight Parkinson’s | https://www.sciencedaily.com/releases/2026/12/261230080901.htm
+- news | ScienceDaily top science | 2026-12-30 | Do New Year’s resolutions really work? Scientists have a surprising answer | https://www.sciencedaily.com/releases/2026/12/261230080910.htm
+- news | ScienceDaily top science | 2026-12-30 | Life on Mars could be hiding just millimeters beneath the surface | https://www.sciencedaily.com/releases/2026/12/261230080907.htm
+- news | ScienceDaily top technology | 2026-12-30 | Tiny magnetic whirlwinds reveal hidden flaws in quantum devices | https://www.sciencedaily.com/releases/2026/12/261229020619.htm

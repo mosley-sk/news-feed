@@ -1,16 +1,16 @@
 # Candidates — 2026-12-31 (Tokyo) — last 24h
-# 1705 eligible items, 1691 after mutes, 1472 distinct stories; top stories per section below.
+# 2000 eligible items, 1975 after mutes, 1732 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
 
-## world (246 stories)
+## world (261 stories)
+- 9.0 | news | 5 sources: Mashable; The Japan Times; Techmeme; Al Jazeera +1 | 2026-12-30 | Hacker copied code for two Gemini AI models, Google says | https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says
+  > Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based "testing environment". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.
+  also: https://mashable.com/tech/google-gemini-hack https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/
 - 6.0 | news | 3 sources: BBC World; Al Jazeera; France 24 | 2026-12-30 | Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire | https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire
   > Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday.
   also: https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss
-- 6.0 | news | 3 sources: The Japan Times; Al Jazeera; France 24 | 2026-12-30 | Hacker copied code for two Gemini AI models, Google says | https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says
-  > Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based "testing environment". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.
-  also: https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/ https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss
 - 4.5 | news | 2 sources: France 24; Japan Today | 2026-12-29 | US strikes on Cuba: An 'unprecedented' escalation 'in the modern era' | https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era
   > The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of threats and resulted in the deepest rupture in decades between the Western Hemisphere neighbors.…
   also: https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now https://japantoday.com/category/sports/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday
@@ -25,9 +25,6 @@
   also: https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss
 - 4.0 | official | 1 sources: UN News | 2026-12-30 | Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169090
   > More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the…
-- 4.0 | news | 3 sources: France 24; The Guardian World; Al Jazeera | 2026-12-29 | Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system | https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk
-  > American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA)…
-  also: https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss
 - 3.0 | news | 1 sources: The Guardian World | 2026-12-30 | Ukraine hit by huge missile and drone attack as Trump says Putin wants peace | https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire
   > Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a…
 - 3.0 | news | 1 sources: New York Times World | 2026-12-30 | How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse | https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html
@@ -36,8 +33,10 @@
   > Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
 - 3.0 | news | 1 sources: BBC World | 2026-12-29 | Finland's president tells BBC how Putin apologised for downed Russian missile | https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss
   > Alexander Stubb said it is "quite rare" for Vladimir Putin to issue such an apology.
+- 3.0 | news | 1 sources: New York Times World | 2026-12-29 | Putin Apologized For Missile Over Finland. Here’s What We Know | https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html
+  > A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.
 
-## japan (326 stories)
+## japan (343 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-30 | Yen’s sudden spike puts traders on alert for intervention | https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/
   > The Japanese currency jumped to ¥162.05 per dollar after touching a session low of ¥162.79, before paring some of its gains.
 - 5.5 | news | 2 sources: Japan Today; The Japan Times | 2026-12-29 | Miyazaki governor-elect considers appointing monitors for foreign residents | https://japantoday.com/category/politics/update2-miyazaki-governor-elect-mulls-appointing-monitors-for-foreign-residents
@@ -62,7 +61,7 @@
 - 4.0 | news | 1 sources: NHK ニュース 主要 | 2026-12-30 | 円相場 162円台の水準 米のキューバ攻撃で“有事のドル買い” | https://news.web.nhk/newsweb/na/nd-20261230de99523
   > 30日の東京外国為替市場、円相場は1ドル=162円台の円安ドル高水準での取引となりました。
 
-## markets (68 stories)
+## markets (80 stories)
 - 6.0 | news | 1 sources: WSJ Markets | 2026-12-30 | Yen Nears Previous Intervention Zone | https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main
   > The yen has weakened, nearing the zone that previously triggered joint U.S.-Japan currency intervention, Saxo Markets said.
 - 5.0 | news | 1 sources: CNBC Top News | 2026-12-30 | Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says | https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
@@ -81,21 +80,24 @@
   > Treasury yields rose along with their European counterparts after fresh Middle East attacks and U.S. strikes in Cuba revived geopolitical concerns.
 - 3.0 | news | 1 sources: WSJ Markets | 2026-12-29 | U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading | https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main
   > U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.
-- 2.0 | official | 1 sources: Federal Reserve press releases | 2026-12-29 | Agencies release annual asset-size thresholds under Community Reinvestment Act regulations | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm
+- 2.0 | official | 1 sources: Federal Reserve press releases | 2026-12-30 | Minutes of the Federal Open Market Committee, December 8-9, 2026 | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 
-## tech (194 stories)
+## tech (200 stories)
 - 6.5 | news | 2 sources: Techmeme; IndieWire | 2026-12-29 | The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times) | https://www.techmeme.com/261229/p8#a261229p8
   > Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 — In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.
   also: https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/
-- 6.0 | news | 3 sources: The Verge; CNBC Top News; Techmeme | 2026-12-30 | Google’s Gemini AI code breach is being investigated by the FBI | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
-  > The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]
-  also: https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html https://www.techmeme.com/261229/p22#a261229p22
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-30 | MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps | https://arxiv.org/abs/2612.45578
   > Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified,…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-30 | Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters) | https://www.techmeme.com/261230/p7#a261230p7
   > Reuters : Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals — A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition …
+- 4.5 | news | 2 sources: The Verge; CNBC Top News | 2026-12-30 | Google’s Gemini AI code breach is being investigated by the FBI | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+  > The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]
+  also: https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
+- 4.5 | news | 2 sources: Techmeme; Electrek | 2026-12-30 | Tesla lost access to Claude after SpaceX used it to train Grok: report | https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/
+  > Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lost a tool they rely on because of what another Elon Musk company did with it. more…
+  also: https://www.techmeme.com/261230/p26#a261230p26
 - 4.5 | news | 2 sources: Techmeme; Mashable | 2026-12-29 | Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg) | https://www.techmeme.com/261229/p14#a261229p14
-  > Loren Grush / Bloomberg : Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon — SpaceX is requesting permission from the US government to launch a new satellite network around the moon to provide communication services …
+  > Loren Grush / Bloomberg : Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations…
   also: https://mashable.com/science/spacex-moon-satellite-communications
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-30 | V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming | https://arxiv.org/abs/2612.46069
   > Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control.…
@@ -113,30 +115,29 @@
   > Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon
 - 3.0 | news | 1 sources: The Register | 2026-12-30 | Less power, less complexity, less latency: Lambda sings praise for CPO switching | https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
   > OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech
-- 3.0 | blog | 1 sources: Simon Willison | 2026-12-30 | Quoting Helen Toner | https://simonwillison.net/2026/Dec/30/helen-toner/
-  > If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might…
 
-## science (50 stories)
-- 4.0 | news | 1 sources: Phys.org | 2026-12-29 | Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand | https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html
-  > Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches. By 2100, the world could lose half its sandy beaches due to coastal erosion and sea level rise.
-- 4.0 | news | 1 sources: Phys.org | 2026-12-29 | Waste sheep blood could give traditional lime mortars a water-resistant makeover | https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html
-  > Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals and turning them into building materials that stand the test of time. These include egg whites, milk casein and even fresh animal blood.
+## science (85 stories)
+- 4.0 | news | 1 sources: Phys.org | 2026-12-30 | A simple model could explain why some plant roots grow in waves | https://phys.org/news/2026-12-simple-roots.html
+  > As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.
+- 4.0 | news | 1 sources: Phys.org | 2026-12-30 | How climate change is complicating lending to some of the world's poorest | https://phys.org/news/2026-12-climate-complicating-world-poorest.html
+  > From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.
+- 4.0 | news | 3 sources: Phys.org; France 24; Space.com | 2026-12-29 | Two astronauts complete third spacewalk to fix broken ISS pump | https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump
+  > NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk conducted a spacewalk on Tuesday in a third attempt to fix a broken pump on the International Space Station, NASA said.
+  also: https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today
+- 4.0 | news | 1 sources: Phys.org | 2026-12-30 | In Antarctica, an ice pilot takes on the frozen ocean | https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html
+  > After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-30 | Life on Mars could be hiding just millimeters beneath the surface | https://www.sciencedaily.com/releases/2026/12/261230080907.htm
+  > Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.
+- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-30 | Scientists discover how discarded strawberry leaves could help fight Parkinson’s | https://www.sciencedaily.com/releases/2026/12/261230080901.htm
+  > Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease.…
 - 3.0 | news | 1 sources: New Scientist | 2026-12-29 | The first in-body CRISPR treatment is expected to be approved soon | https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
   > Gene-editing cells inside the body will allow a much wider range of conditions to be treated in a relatively simple, affordable way
 - 3.0 | news | 1 sources: New Scientist | 2026-12-29 | Stephen Baxter chooses his favourite science-fiction novel | https://www.newscientist.com/article/2604759-stephen-baxter-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
-  > We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, Stephen Baxter makes a case for a classic tale of alien invasion
+  > We wanted to know what the best science-fiction novel is, so we asked the experts: the writers. Here, Stephen Baxter makes a case for a classic tale of alien…
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-29 | The Earth didn’t just crack, it curved. And it was caught on camera | https://www.sciencedaily.com/releases/2026/12/261221234750.htm
-  > Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.
-- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-29 | Popular sugar substitute linked to brain cell damage and increased stroke risk | https://www.sciencedaily.com/releases/2026/12/261220230338.htm
-  > New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening…
-- 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-29 | Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans | https://www.sciencedaily.com/releases/2026/12/261217201322.htm
-  > Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery…
-- 3.0 | news | 1 sources: Phys.org | 2026-12-29 | Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving | https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html
-  > The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion. Forty years ago, a…
+  > Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved…
 - 3.0 | news | 1 sources: ScienceDaily top technology | 2026-12-29 | Even a broken link can trigger a dangerous AI “meltdown” | https://www.sciencedaily.com/releases/2026/12/261229020623.htm
   > Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass…
-- 2.5 | journal | 1 sources: PNAS | 2026-12-29 | In This Issue | https://www.pnas.org/doi/abs/10.1073/iti5226123?af=R
-  > Proceedings of the National Academy of Sciences, Volume 123, Issue 52, December 2026.
 
 ## physics (167 stories)
 - 5.5 | journal | 1 sources: Physical Review Letters | 2026-12-28 | Quasibound Rings in the Continuum with Photonic Time Crystals | http://link.aps.org/doi/10.1103/vfnr-8rh4
@@ -158,61 +159,61 @@
 - 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-30 | Excitons with collective spin-amplitude dynamics in an itinerant tetrahedral magnet | https://arxiv.org/abs/2612.45614
   > We study spin and charge dynamics of the four-sublattice tetrahedral magnetic state of the single-orbital triangular-lattice Hubbard model at three-quarter filling. Using the random-phase approximation on top of a self-consistent Hartree-Fock solution, we obtain the dynamical spin and charge structure factors from a common spin-charge susceptibility matrix. In addition to low-energy spin waves,…
 
-## biology (42 stories)
+## biology (86 stories)
+- 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-30 | Radiation-programmable T cells with cytoprotective armoring | https://www.biorxiv.org/content/10.64898/2026.12.29.777170v1?rss=1
+  > Engineered T cells directly controlled by precision radiation could transform the combination of cellular therapy and radiotherapy, but are constrained by T cell survival after irradiation. Here, we develop RADiAtion-Controlled Lymphocytes (RADACL), a modular radio-genetic platform that couples radiation-inducible therapeutic activity and cytoprotective armoring. Synthetic DNA damage-responsive…
 - 4.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Lack of cortical travelling waves in wide-field calcium imaging | https://www.biorxiv.org/content/10.64898/2026.12.29.777236v1?rss=1
   > Travelling waves are widely reported in mesoscale cortical activity and are thought to support sensory and cognitive functions. However, cortical circuits are modular, and sequential activation of discrete modules can produce spatiotemporal patterns resembling travelling waves, resulting in misclassification. We developed an algorithm that identifies travelling waves by assessing wavefront…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Enzyme Pre-organization Enables In Vivo Redox Cycle Using Synthetic Cofactors | https://www.biorxiv.org/content/10.64898/2026.12.23.776536v1?rss=1
   > Simple synthetic noncanonical redox cofactors (NRCs) are analogs of nicotinamide adenine dinucleotide (phosphate), NAD(P), that have the potential to support scalable biocatalysis. Their modular chemical scaffolds enable tuning of reduction potentials, envisioned to match each enzyme reaction to its thermodynamic requirements. However, their utility has remained largely confined to in vitro…
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Syn-R-bodies: hijacking a bacterial pH-responsive polymer as a modular platform for the delivery of biological therapeutics | https://www.biorxiv.org/content/10.64898/2026.12.23.776087v1?rss=1
   > Delivery of large biomolecules to the cytosol is limited by inefficient endosomal escape. One process Nature uses to deliver proteins into the cytoplasm is R-bodies, which are thought to escape phagolysosomes to release associated toxins by reversibly changing from a ~0.5-micrometer cylinder to a rigid ~6-micrometer needle-like structure. Here, we develop synthetic R-bodies (Syn-R-bodies) using…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Iterative Subtraction Independent Component Analysis (IS-ICA): An advanced method for thoroughly mapping brain networks from fMRI data | https://www.biorxiv.org/content/10.64898/2026.12.28.777209v1?rss=1
-  > Independent component analysis (ICA) is widely used in functional magnetic resonance imaging (fMRI) data processing. Principal component analysis (PCA) is an essential prerequisite for ICA. If the underlying data structure is approximately low-rank, PCA can in principle achieve near-optimal dimensionality reduction. However, this low-rank assumption is typically violated in fMRI data, where the…
-- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-29 | Changes in Hippocampal Activity Precede Spontaneous Central Apnea During Sleep | https://www.biorxiv.org/content/10.64898/2026.12.25.776737v1?rss=1
-  > Central sleep apnea reflects a transient loss of respiratory motor output, with the unclear contribution of supramedullary structures to its initiation. One of the potentially involved brain structures, the hippocampus, was the focus of our study. We asked whether hippocampal neuronal and network activity changed in association with spontaneous central apnea during natural sleep, particularly…
-- 3.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-29 | Near-Infrared-Activated Nanoparticles for Spatially Controlled Brain Drug Delivery | https://www.biorxiv.org/content/10.64898/2026.12.25.776752v1?rss=1
-  > Achieving spatially selective drug delivery to the brain remains challenging, as conventional systemic administration leads to widespread drug exposure,…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-30 | Not All Bilinguals Are Alike: Cerebellar Language Network Connectivity Varies Across Data-Driven Bilingual Phenotypes | https://www.biorxiv.org/content/10.64898/2026.12.28.777126v1?rss=1
+  > Bilingual experience is multidimensional, but its relationship with intrinsic brain organization in later life remains unclear. We characterized spoken and written proficiency, use, and dominance in 118 cognitively healthy older Chinese-English bilingual or multilingual adults. Graph-based community detection identified three bilingualism-biliteracy phenotypes: Literacy-Imbalanced, Balanced…
+- 3.5 | preprint | 1 sources: bioRxiv neuroscience | 2026-12-30 | Reproducible ALS- and FTD-Specific Transcriptomic Changes: A Brain snRNA-seq Meta-Analysis | https://www.biorxiv.org/content/10.64898/2026.12.23.776318v1?rss=1
+  > Amyotrophic lateral sclerosis (ALS) and behavioral variant frontotemporal dementia (bvFTD) with TDP-43 protein pathology represent a neuropathological disease…
 
-## health (54 stories)
+## health (104 stories)
+- 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-30 | Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model | https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1?rss=1
+  > Predictors of clinical trial outcomes may vary by phase. We developed Murshid804 (Arabic for 'guide'), an AI framework combining multiscale biology, trial protocols and an adapted language model, and evaluated it on 3,427 held-out records from 3,165 Trial Outcome Prediction trials. Before fitting the final integration layer, we excluded 106 validation records from trials used for language-model…
 - 5.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | Ability of the SAFE Loop to Proactively Investigate Medication Safety Issues on Hospital Nursing Units: Intervention Arm of a Cluster Randomized Clinical Trial | https://www.medrxiv.org/content/10.64898/2026.12.28.26371614v1?rss=1
   > Background: Few strategies for improving patient safety proactively engage frontline clinicians and report back to them about changes made. Medication events are a leading safety problem. This analysis assessed the ability of the Safety Action Feedback and Engagement (SAFE) Loop to proactively investigate and mitigate medication safety issues. Methods: As part of a cluster randomized trial, the…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | A biomarker-based rapid triage test to guide admission and discharge decisions during the first clinical assessment of febrile children in rural Africa: study protocol for a multicenter, open-label randomised controlled clinical trial (EChiLiBRiST Trial 1) | https://www.medrxiv.org/content/10.64898/2026.12.28.26371606v1?rss=1
-  > Background: In Africa, fever is the most common reason for seeking paediatric health care. Most episodes are self-limiting, but a small proportion progress to life-threatening disease. Current triage strategies are based on the Integrated Management of Childhood Illness (IMCI) guidelines, but IMCI danger signs have poor accuracy and specificity, so children at risk may be sent home. Soluble…
-- 3.5 | preprint | 1 sources: medRxiv (all) | 2026-12-29 | Platform Adaptive Randomised Trial for NEw and Repurposed Filovirus treatmentS (PARTNERS): protocol for a multi-country, multi-outbreak, adaptive platform randomised controlled trial | https://www.medrxiv.org/content/10.64898/2026.12.28.26371599v1?rss=1
-  > Introduction Filovirus diseases, including Ebola and Marburg virus diseases, cause severe and often fatal disease. Licensed treatments exist only for Ebola virus disease, while reliable evidence for treatment of other filoviruses, including Bundibugyo virus disease, is lacking. The unpredictable timing, size and location of outbreaks complicate the conduct of clinical trials. PARTNERS (Platform…
+- 4.5 | preprint | 1 sources: medRxiv (all) | 2026-12-30 | Cost-Utility and Budget Impact of Kidney Replacement Therapies for End-Stage Kidney Disease in Nigeria: An analysis from the perspective of the National Health Insurance Authority | https://www.medrxiv.org/content/10.64898/2026.12.30.26369925v1?rss=1
+  > Background: Chronic kidney disease affects 20 - 30 million Nigerians, with end-stage kidney disease (ESKD) leading to >80 - 90% mortality when untreated. Kidney replacement therapy (KRT) access remains severely limited, dominated by haemodialysis (HD) in urban centres, while peritoneal dialysis (PD) and kidney transplantation (KT) are marginal. The National Health Insurance Authority (NHIA)…
+- 4.0 | news | 1 sources: STAT News | 2026-12-30 | 8 charts that show just how broken the U.S. health insurance system really is | https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss
+  > STAT's “Out of Pocket, Out of Reach" series is investigating why America's employer-based health insurance is so costly.
+- 3.0 | news | 1 sources: Medical Xpress | 2026-12-30 | Rare 'eye stroke' behind GLP-1 warning linked to common eye trait | https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html
+  > A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.
+- 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-30 | A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors | https://www.sciencedaily.com/releases/2026/12/261229020635.htm
+  > A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors…
+- 3.0 | news | 1 sources: ScienceDaily top health | 2026-12-30 | The secret to exercise’s brain-protecting power may be hiding in your blood | https://www.sciencedaily.com/releases/2026/12/261219225148.htm
+  > Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved…
 - 3.0 | news | 1 sources: STAT News | 2026-12-29 | 3 questions about drug and addiction policy to watch | https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss
   > Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-29 | Brain proteins provide new clues about alcohol use disorder | https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html
-  > In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-29 | A chemistry shortcut toward personalized mRNA cancer vaccines | https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html
-  > Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer…
-- 3.0 | news | 1 sources: Medical Xpress | 2026-12-29 | Age-related macular degeneration linked with broader changes in immunity | https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html
-  > Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune…
-- 1.0 | news | 1 sources: STAT News | 2026-12-29 | Opinion: We taught Americans to quit smoking. We can do the same for drugs | https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss
-  > Access to drug prevention education often depends on where a young person goes to school.
 
-## energy (14 stories)
+## energy (27 stories)
 - 4.5 | journal | 1 sources: Joule | 2026-12-29 | Polymeric hole-selective layers homogenize buried interfaces for efficient and stable inverted perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00479-4?rss=yes
   > Durable perovskite solar cells require uniform internal contacts that extract charge cleanly and endure heat and light. Conventional molecular layers often coat electrodes unevenly, leaving hidden weak spots beneath the absorber. Here, a polymer contact pairs two complementary chemical groups: one anchors firmly to the electrode, while the other aligns the polymer chains flat to build an even…
+- 3.0 | news | 1 sources: Electrek | 2026-12-30 | China revives EV subsidies of nearly $2,000 and cuts off gas cars | https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/
+  > China will pay people to buy an electric car again in 2027, even if they don’t have an old one to trade in. The subsidy covers 6% of the price, up to 13,000 yuan (about $1,950). Gas cars are out. Smaller-engined ones still qualified for money under this year’s national trade-in program, but the 2027 version only covers battery-electric and plug-in hybrid vehicles. more…
+- 3.0 | news | 1 sources: Electrek | 2026-12-30 | Reefer madness: Aussie double-reefer road train gets going with electric power | https://electrek.co/2026/12/30/reefer-madness-aussie-double-reefer-road-train-gets-going-with-electric-power/
+  > Australia’s freight industry has a new way to stay cool, and it’s not burning diesel to do it. New Tech Logistics has put a massive, battery-electric refrigerated Super B-double road train into interstate service, keeping freight chilled across over 1,100 miles and more than 35 hours. more…
 - 3.0 | news | 1 sources: Electrek | 2026-12-29 | EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more | https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/
   > Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing solutions with up to $200 savings at lows, like the heavy-duty 24-inch Two-Stage Cordless Snow Blower with 2x 6.0Ah batteries at $1,499 , and others from $299. From that brand we also spotted the 21-inch Cordless Touch Drive Mower with a 7.5Ah battery at its $599 2026 low , while…
-- 3.0 | news | 1 sources: Electrek | 2026-12-30 | 300 XCMG autonomous, battery-swapping haul trucks get trucks to work | https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/
-  > Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the clock, in temperatures as low as -40° C. The future is now, kids. more…
 - 2.5 | journal | 1 sources: Joule | 2026-12-29 | Interfacial redox cycling enables the production of concentrated propylene glycol via selective alkene oxidation | https://www.cell.com/joule/fulltext/S2542-4351(26)00474-5?rss=yes
   > Electrifying chemical production is more useful when products can be collected at high concentrations. Here, we combined electrochemical peroxide generation with catalytic alkene oxidation across an aqueous-organic interface. The organic phase accommodates the alkene, while propylene glycol accumulates in water. This tandem approach produces concentrated aqueous product streams, reaching 23 wt %…
-- 1.0 | news | 1 sources: Electrek | 2026-12-29 | Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027 | https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/
-  > Lucid is giving shoppers one last chance to save big on its electric vehicles before most of its current incentives disappear in 2027. more…
 
-## space (38 stories)
+## space (42 stories)
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-29 | The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley | https://arxiv.org/abs/2612.42151
   > Building a sample of planets with measured masses and radii is key to understanding the planetary population at the boundary between super-Earths and mini-Neptunes. Our goal is to constrain the masses of the two exoplanet candidates orbiting the M dwarf TOI-2285, which were previously validated using data from the TESS space mission. We obtained high-resolution spectroscopy with the CARMENES…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-29 | Visible region spectral similarity of low-albedo Mars Trojan 1999 UJ7 to T-type asteroids and to the martian moons | https://arxiv.org/abs/2612.43474
   > Visible-band spectrophotometry of (121514) 1999 UJ7, a low-lbedo dynamically stable resident at the L4 Lagrangian point of Mars, was carried out with the OSIRIS imager/spectrograph on the 10.4 m Gran Telescopio Canarias. We classify the linear, generally featureless spectrum as T-type or D-type in the Bus taxonomy or M-/P-class in the recent taxonomy by Mahlke et al. (2022). We also report the…
 - 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-29 | Reconstructing Solar Gravity between Mars and Jupiter with Gaia DR4 Asteroid Orbits | https://arxiv.org/abs/2612.43910
   > We test solar gravity between Mars and Jupiter using 183,497 astrometric positions of 3,437 asteroids from Gaia Data Release 4. We define the fractional gravitational excess as the difference between the inferred inward solar acceleration and its Newtonian prediction, divided by the latter. A constant fractional excess would be indistinguishable from a change in the solar gravitational parameter.…
-- 3.0 | news | 1 sources: The Planetary Society | 2026-12-29 | Planetary defense polarimetry: A new telescope tool to help defend Earth | https://www.planetary.org/articles/a-new-telescope-tool-to-help-defend-earth
-  > This STEP Grant-winning project aims to develop a tool that uses polarization to improve the measurement of asteroids' sizes.
-- 1.0 | news | 1 sources: Space.com | 2026-12-29 | On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage | https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026
-  > On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.
+- 3.0 | news | 1 sources: Space.com | 2026-12-30 | Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond | https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond
+  > As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.
+- 3.0 | news | 1 sources: Space.com | 2026-12-30 | From Hubble to Roman to Webb, 2026 was the year of the space telescope | https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope
+  > The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026
 
 ## audio (9 stories)
 - 4.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-30 | Flow-Based Target Speaker Extraction with Positive and Negative Enrollments | https://arxiv.org/abs/2612.45974
@@ -224,7 +225,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-30 | UniDiar: Joint Diarization of Speakers and Anonymous Sound Events | https://arxiv.org/abs/2612.46179
   > We study how to track individual speakers and recurring non-speech sounds in a conversation without speaker enrollment or a predefined event vocabulary. Within each window, we group speech intervals by speaker and non-speech intervals by sound category. We introduce UniDiar, which predicts both sets of anonymous tracks from single-channel audio. Speaker and event queries interact in a shared…
 
-## music (74 stories)
+## music (84 stories)
 - 7.0 | news | 3 sources: KVR Audio top stories; KVR new plugins & apps; Rekkerd | 2026-12-30 | Swivel Audio releases Sum1 Console and Tape Plug-in - free for a limited time | https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908
   > Swivel Audio has released Sum1 , a plug-in that models different stages of an analog recording and mixing chain across a DAW session. In Channel mode, Sum1 models a 15 ips multitrack tape machine and a console channel. Bus mode applies a group amplifier to the DAW's summed signal. Master mode models the stereo output stage and a 30 ips tape print. With Sum1 on the tracks, buses and master, more…
   also: https://www.kvraudio.com/product/sum1-by-swivel-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43591 https://rekkerd.org/free-sum1-console-and-tape-plugin-by-swivel-audio-limited-time/
@@ -253,39 +254,40 @@
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-30 | Heritage Audio launches LANG ELECTRONICS Inc. 500 Series Collection | https://rekkerd.org/heritage-audio-launches-lang-electronics-inc-500-series-collection/
   > Heritage Audio has announced the release of a new plugin suite that brings the iconic sound of New York, from tracking to final polish. LANG ELECTRONICS Inc.…
 
-## culture (52 stories)
+## culture (82 stories)
+- 3.0 | news | 1 sources: Mashable | 2026-12-30 | Say goodbye (and good riddance) to the tech that died in 2026 | https://mashable.com/tech/ay-goodbye-to-the-tech-that-died-in-2026
+  > Look back at the tech that died in 2026, from OpenAI's Sora app and Amazon Go stores to the Pixel Tablet and Apple's Mac Pro.
 - 3.0 | news | 1 sources: Mashable | 2026-12-29 | The Home Depot is giving away free tools and batteries with purchase. Heres how to cash in on the deal. | https://mashable.com/life/dec-29-free-tool-battery-home-depot-deal
   > Get a free tool or battery with purchase at The Home Depot. Brands include DeWalt, Milwaukee, and Ryobi.
 - 3.0 | news | 1 sources: Rolling Stone | 2026-12-29 | Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction | https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938/
   > Judge's decision comes after her lawyers claim to have found millions of documents they allege the government suppressed at trial
 - 3.0 | news | 1 sources: Mashable | 2026-12-30 | Moon phase today: What the Moon will look like on December 30, 2026 | https://mashable.com/science/moon-phase-today-dec-30-2026
   > See the Moon phase expected for December 30, 2026 as well as when the next Full Moon is expected.
-- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’ | https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/
-  > Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96 years old of natural causes on Dec. 22. “This is the last photo I took on a […]
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-daughter-francesca-tribute-1235684715/
-- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues | https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/
-  > Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues. The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence. […]
-  also: https://www.rollingstone.com/tv-movies/tv-movie-news/chevy-chase-national-lampoon-event-health-issues-recovery-1235685037/
-- 2.5 | news | 2 sources: Rolling Stone; Variety | 2026-12-29 | Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT | https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/
-  > For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts),…
-  also: https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/
+- 2.5 | news | 2 sources: Rolling Stone; IndieWire | 2026-12-30 | Magnolia Acquires ‘Patti Smith: Year of Horses,’ Plans February Theatrical Release | https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981/
+  > Exclusive: Steven Sebring's concert doc captures the punk rock icon's full performance of the album "Horses" at Los Angeles’ Wiltern Theater.
+  also: https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/
+- 2.5 | news | 2 sources: Rolling Stone; CDM (Create Digital Music) | 2026-12-29 | The best for last: 2026 in music | https://cdm.link/the-best-for-last-2026-in-music/
+  > We're ready to sit down and download or physically hold an album, and listen start to finish, and then a second time. It's time again to check in with David…
+  also: https://www.rollingstone.com/music/music-features/best-music-2026-rolling-stone-staff-albums-1235680196/
 
-## film (41 stories)
+## film (63 stories)
+- 4.0 | news | 3 sources: Polygon; IndieWire; Variety | 2026-12-30 | Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie | https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/
+  > Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased 1994 film in which he starred, was shelved. Now, more than 30 years later, Culp is petitioning for the […]
+  also: https://www.polygon.com/avengers-doomsday-fantastic-four-1994-movie-release-petition/ https://www.indiewire.com/news/general-news/original-dr-doom-actor-release-roger-corman-fantastic-four-1235240086/
 - 4.0 | news | 3 sources: Rolling Stone; Variety; The Hollywood Reporter | 2026-12-29 | Mazzy Star Founding Member Suki Ewers Dies at 66 | https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/
   > Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66. The death was announced on the band’s Facebook account Monday, with no cause of death given. “We have lost a true artist,” the statement said of Ewers, who played keyboards, […]
   also: https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/ https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996/
+- 3.0 | news | 1 sources: IndieWire | 2026-12-30 | He Uploaded Thousands of DVD Commentary Tracks Without Studios Ever Filing a Copyright Takedown — Now, Spotify’s Automated Review Systems Are Forcing Him to Stop | https://www.indiewire.com/features/interviews/gibop-over-dvd-movie-commentary-podcast-ended-spotify-ai-1235239773/
+  > The untimely end of Gibop, an RSS feed featuring daily uploads of movie commentary tracks, reflects how media rights holders can fail to be the best caretakers of the art they own.
 - 3.0 | news | 1 sources: IndieWire | 2026-12-29 | ‘Tangles’ Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer’s | https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/
   > Director Leah Nelson tells IndieWire about bringing Sarah Leavitt's very personal graphic novel to life.
 - 3.0 | news | 1 sources: IndieWire | 2026-12-29 | How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise | https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/
   > Luca Guadagnino embraced Amazon’s lawyers' restrictions and worked with anonymous OpenAI insiders to get the dialogue, faces, spaces, and even Sam Altman’s couch right.
-- 3.0 | news | 1 sources: The Hollywood Reporter | 2026-12-29 | Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure | https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/
-  > The theme park giant said that it would "permanently retire" X2 in September.
-- 2.5 | news | 2 sources: IndieWire; Japan Today | 2026-12-29 | New Harry Potter series weaves record ratings magic for HBO | https://japantoday.com/category/entertainment/new-harry-potter-series-weaves-record-ratings-magic-for-hbo
-  > A new television adaptation of Harry Potter has broken streaming records for owner HBO, with 46.8 million viewers watching worldwide in the first three days of its release,…
-  also: https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/
 
-## other (2 stories)
+## other (4 stories)
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-30 | Piaza Navona 34 Face in Roma, Italy | https://www.atlasobscura.com/places/piaza-navona-34-face
+  > Sticking out of a sunlit facade at number 34 Piazza Navona, this small, solemn marble head keeps a silent watch over one of Rome's liveliest squares. According to local lore, it depicts a loose-lipped Renaissance tavern keeper whose eatery once stood on this exact spot. One evening, he began loudly complaining to his guests about how difficult and unpleasant the new pope was—completely unaware…
+- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-30 | Fort Louis in Marigot, Saint Martin | https://www.atlasobscura.com/places/fort-louis
+  > This 1789 fort was built to protect French-controlled waters from raids by the British in the Caribbean. As Europeans vied for power over the islands of the Caribbean, skirmishes and raids between nations became common place. Under the orders of King Louis the XVI of France a prison, fort and bridge was built in the capital city of Marigot in Saint-Martin. This fort overlooks the ocean and…
 - 1.0 | news | 1 sources: Atlas Obscura | 2026-12-29 | Topiary Man of Pearl Alley in Columbus, Ohio | https://www.atlasobscura.com/places/topiary-man-of-pearl-alley
   > About 50 feet above the junction of Pearl and Lynn alleys in downtown Columbus, a green figure with a briefcase strides along the edge of a rooftop, as if he's late for a meeting and about to step off. Most people walking below never look up and never see him. He looks like he's covered in fur, but he's actually a welded steel frame covered in UV-resistant artificial greenery. Curtis Smith, the…
-- 1.0 | news | 1 sources: Atlas Obscura | 2026-12-29 | Romney Manor in Old Road Town, Saint Kitts and Nevis | https://www.atlasobscura.com/places/romney-manor
-  > This 400-year-old plantation once owned by Thomas Jefferson's great, great grandfather Samuel Jefferson is home to an artisanal batik factory. Prior to European conquest of what is now St. Kitts in 1623, the area that is now known as the Romney Estate was the location of Carib Indian Chief Tegreman’s village. Amerindians petroglyphs have been located on the nearby Wingfield Estate, attesting to…
