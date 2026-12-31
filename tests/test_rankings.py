@@ -47,7 +47,8 @@ class RankingTest(unittest.TestCase):
         ]
 
     def test_editorial_filters_and_primary_bonus(self):
-        output = editorial.build(self.fixtures(), NOW, NOW.isoformat())
+        with patch.dict(editorial.QUOTAS, {"japan": 8}):
+            output = editorial.build(self.fixtures(), NOW, NOW.isoformat())
         self.assertEqual(output["items"], 6)
         rows = {r["id"]: r for r in output["sections"]["japan"]["candidates"]}
         self.assertNotIn("ancient", rows)
@@ -60,7 +61,7 @@ class RankingTest(unittest.TestCase):
         self.assertIn("recent", rows)
 
     def test_rank_filters_and_official_bonus(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(rank, "ROOT", Path(tmp)), patch.object(rank, "NOW", NOW), patch.dict(os.environ, {"INTERESTS_YAML": ""}):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(rank, "ROOT", Path(tmp)), patch.object(rank, "NOW", NOW), patch.dict(os.environ, {"INTERESTS_YAML": ""}), patch.dict(rank.QUOTA, {"japan": 8}):
             folder = rank.day_dir(NOW.astimezone(rank.JST).date())
             folder.mkdir(parents=True)
             archive = folder / "items.jsonl"
@@ -122,3 +123,34 @@ class RankingTest(unittest.TestCase):
             self.assertEqual(sum(title.startswith("dominant") for title in titles), 3)
             self.assertEqual(sum(title.startswith("other") for title in titles), 2)
             self.assertEqual(sum(title.startswith("world") for title in titles), 3)
+
+
+    def test_promoted_specialist_sections_and_older_discovery(self):
+        from focus import PROMOTED_SECTIONS
+        rows = [dict(article(section, kind="official"), section=section) for section in PROMOTED_SECTIONS]
+        rows += [dict(article("old-audio", published="2026-11-20"), section="proaudio"),
+                 dict(article("ancient-audio", published="2025-01-01"), section="proaudio"),
+                 dict(article("old-world", published="2026-11-20"), section="world")]
+        doc = editorial.build(rows, NOW, NOW.isoformat())
+        for section in PROMOTED_SECTIONS:
+            self.assertEqual(doc["sections"][section]["candidates"][0]["id"], section)
+            self.assertIn(section, rank.QUOTA)
+        self.assertEqual([it["id"] for it in doc["discoveries"]["proaudio"]], ["old-audio"])
+        self.assertNotIn("world", doc["discoveries"])
+        self.assertEqual(doc["sections"]["proaudio"]["total"], 1)
+
+    def test_single_primary_release_outranks_many_editorial_reposts(self):
+        primary = dict(article("release", kind="official", title="Synth Alpha version 2 release"), section="proaudio")
+        coverage = [dict(article(f"copy{i}", feed=f"copy{i}", title="Audio Beta synth demonstration"), section="proaudio") for i in range(10)]
+        rows = editorial.build([primary, *coverage], NOW, NOW.isoformat())["sections"]["proaudio"]["candidates"]
+        self.assertEqual(rows[0]["id"], "release")
+        self.assertEqual(len(rows), 2)
+
+
+    def test_rolling_build_not_primary_bonus_or_older_discovery(self):
+        rolling = dict(article("nightly", kind="official"), section="proaudio", releaseChannel="rolling")
+        self.assertFalse(rank.official_bonus(rolling))
+        self.assertFalse(rank.discovery_eligible(dict(rolling, published="2026-11-20"), NOW))
+        row = editorial.build([rolling], NOW, NOW.isoformat())["sections"]["proaudio"]["candidates"][0]
+        self.assertEqual(row["score"], 1)
+        self.assertEqual(row["releaseChannel"], "rolling")

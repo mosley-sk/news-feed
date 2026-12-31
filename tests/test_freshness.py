@@ -93,3 +93,25 @@ class FreshnessTest(unittest.TestCase):
             self.assertIsNone(s["newestItemDate"])
             self.assertIsNone(s["checkedAt"])
             self.assertEqual(s["url"], "https://new.example/feed")
+
+
+    def test_studio_core_routing_and_preserved_specialist_freshness(self):
+        from scripts.focus import is_core, PROMOTED_SECTIONS
+        for section in PROMOTED_SECTIONS:
+            self.assertIn(section, collect.SECTIONS)
+            self.assertNotIn(section, collect.ARCHIVE_ONLY)
+            self.assertEqual(collect.stale_limit(dict(FEED, section=section)), 60)
+        self.assertTrue(is_core(dict(FEED, section="security")))
+        self.assertTrue(is_core(dict(FEED, id="reaper-stable", section="reaper")))
+        self.assertFalse(is_core(dict(FEED, section="world")))
+        self.assertFalse(is_core(dict(FEED, section="security", core=False)))
+
+    def test_version_title_prefix(self):
+        s, rows = self.fetch(xml(item("Thu, 24 Dec 2026 12:00:00 GMT", "v2.1")),
+                             dict(FEED, name="Example Synth", title_prefix=True))
+        self.assertTrue(s["ok"])
+        self.assertEqual(rows[0]["title"], "Example Synth: v2.1")
+        self.assertEqual(rows[0]["releaseChannel"], "release")
+        _, rows = self.fetch(xml(item("Thu, 24 Dec 2026 12:00:00 GMT", "Nightly")),
+                             dict(FEED, name="Example Synth", title_prefix=True))
+        self.assertEqual(rows[0]["releaseChannel"], "rolling")

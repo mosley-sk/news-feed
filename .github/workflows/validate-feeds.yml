@@ -9,6 +9,7 @@ on:
       - scripts/collect.py
       - scripts/rank.py
       - scripts/editorial.py
+      - scripts/focus.py
       - scripts/validate_feeds.py
       - 'tests/**'
       - .github/workflows/validate-feeds.yml

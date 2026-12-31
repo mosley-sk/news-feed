@@ -1,11 +1,12 @@
 # news-feed
 
-A free, AI-free news and research collector. A GitHub Actions job reads 340 sources (RSS, Atom and the REAPER changelog)
-on a six-hour full cycle and hourly core-news cycle, saves every new item as plain text, and publishes a reading page with GitHub Pages.
+A free, AI-free news and research collector. A GitHub Actions job reads RSS, Atom and the REAPER changelog
+on a six-hour full cycle and hourly specialist core cycle, saves every new item as plain text, and publishes a reading page with GitHub Pages.
 AI is used only afterwards, on text I choose, for analysis.
 
-Sections: world, Japan, markets, tech & AI, science (general, physics, materials, biology,
-health, energy, space), audio research, music & gear, culture, film, and other.
+Primary focus: studio/music technology, REAPER, pro audio, audio research, computing,
+security, encryption/privacy, digital rights/surveillance, open source, infrastructure,
+development and AI. General news and research remain collected for reference.
 
 ## Where the text lives
 
@@ -33,12 +34,13 @@ Summaries are the short descriptions the feeds publish, trimmed; every item link
 
 ## On-demand research
 
-The full six-hour collection includes 235 specialist sources across rights, privacy,
-longevity, wellness, clinical, opensource, infrastructure, development, computing,
-security, debate, opinion, trends, media, proaudio, video, vfx and reaper. Their items are archived in the same public daily files. They are
-excluded from the reading page article list and both candidate rankings.
-The status report includes all feeds. Until the next full run, new sources may
-appear as "not yet checked" on a core run.
+The full six-hour collection preserves all existing enabled sources and daily archives.
+REAPER, proaudio, rights, privacy, opensource, infrastructure, development, computing
+and security are now included in both rankings and the reading page (historical keys
+unchanged). Longevity, wellness, clinical, debate, opinion, trends, media, video and
+vfx remain archive-only. General world/Japan/market/science sections remain available
+with smaller ranking budgets; their archival collection is unchanged.
+The status report covers all enabled feeds, with carried-forward observations during core scans.
 
 For cultural debates, compare commentary (debate) with surveys (opinion).
 For memes and internet culture, search trends alongside the original culture
@@ -83,7 +85,7 @@ Edit [`feeds.yaml`](feeds.yaml). Each feed needs `id`, `name`, `url`, `section` 
 
 A successful HTTP request and parse (`ok`) does not mean the feed is current. Each status record now includes `newestItemDate` (UTC, most recent usable item publication date, with update/create fallback), `newestItemAgeDays`, `staleAfterDays`, `stale` (true/false/null), and `freshness` (`fresh`, `stale`, `unknown`, or `unavailable`). Dates are scanned before the per-feed item cap and independently of archive deduplication. Dates over 24 hours in the future are ignored; a feed with no usable dates is `unknown`, not fresh. HTTP/parse failures remain `unavailable` and are counted separately from stale feeds. A core run re-ages prior observations without changing their `checkedAt` and never reuses a prior observation for a changed URL. `stale` and `freshnessUnknown` are also top-level counts. Stale feeds are reported, not automatically deleted or prevented from archiving.
 
-Default freshness limits: news 7 days; official and preprint 30 days; journal, institute and blog 60 days; archive-only sections 60 days. Override per feed with `stale_after_days: 90` (positive days), e.g. for infrequently updated releases. The limit is based on the most recent dated item, not the RSS response or fetch time.
+Default freshness limits: news 7 days; official and preprint 30 days; journal, institute and blog 60 days; legacy specialist sections 60 days (preserved on promotion). Override per feed with `stale_after_days: 90` (positive days), e.g. for infrequently updated releases. The limit is based on the most recent dated item, not the RSS response or fetch time.
 
 ## Running it
 
@@ -92,10 +94,21 @@ Actions tab → **Collect feeds** → **Run workflow**, or locally:
 
 ## Neutral News Brief discovery pilot
 
-`data/editorial-candidates.json` is the latest rolling 24-hour neutral discovery snapshot, also saved under `data/YYYY/MM/DD/`. It contains ranked and recent (three-hour) candidates by section, firstSeen/lastSeen and original source publication timestamps, URLs, source names and collection timestamp. No personal interests are used. Both rankings keep their rolling 24-hour discovery window and exclude items whose publication date is more than 72 hours old; missing or unusable publication dates fall back to `firstSeen`. `moj-exams` remains archived but never enters either ranking. `moj-*` and `isa-gn` retain their official provenance and may be included, but receive no automatic official-source score bonus. Scores and clusters are discovery heuristics, not evidence of truth or independent corroboration. Verify all selected claims; use targeted web search for gaps or stale feeds.
+`data/editorial-candidates.json` is the latest rolling 24-hour neutral discovery snapshot, also saved under `data/YYYY/MM/DD/`. It contains ranked and recent (three-hour) candidates by section, firstSeen/lastSeen and original source publication timestamps, URLs, source names and collection timestamp. No personal interests are used. Both rankings keep their rolling 24-hour discovery window and exclude items whose publication date is more than 72 hours old; missing or unusable publication dates fall back to `firstSeen`. `moj-exams` remains archived but never enters either ranking. `moj-*` and `isa-gn` retain their official provenance and may be included, but receive no automatic official-source score bonus. For the studio focus, primary releases and research outrank broad repeated coverage more readily. The neutral snapshot also exposes an optional `discoveries` object: newly observed, dated specialist items older than 72 hours but no older than 180 days, capped at four per section and two per source. These are NOT fresh news; verify relevance and original date. Older discoveries can still be found in the raw archive and through targeted research. Scores and clusters are discovery heuristics, not evidence of truth or independent corroboration. Verify all selected claims; use targeted web search for gaps or stale feeds.
 
-`data/status.json` adds `collectionMode`, `lastFullCollection`, `checkedFeeds`, and per-feed `checkedAt`. Overall freshness does not imply every feed was checked. Full collections remain six-hourly; intermediate runs collect world, Japan, markets, tech, music and audio. Manual workflow dispatch runs a full collection. Actual GitHub scheduling delays are possible. The collection workflow checks out current main at execution time, refreshes it before collection, and uses a normal fast-forward push. If main advances during collection it rebuilds from the new tip (up to three attempts); it never rebases generated archive files or force-pushes. Market quote verification remains separate. The consumer must fall back if snapshots are missing, invalid, stale or incomplete.
+`data/status.json` adds `collectionMode`, `lastFullCollection`, `checkedFeeds`, and per-feed `checkedAt`. Overall freshness does not imply every feed was checked. Full collections remain six-hourly; intermediate runs collect tech, music, security, computing and the REAPER stable changelog; slower release/research feeds use six-hour collection. Explicit `core: false` opts a source out of hourly checks. Manual workflow dispatch runs a full collection. Actual GitHub scheduling delays are possible. The collection workflow checks out current main at execution time, refreshes it before collection, and uses a normal fast-forward push. If main advances during collection it rebuilds from the new tip (up to three attempts); it never rebases generated archive files or force-pushes. Market quote verification remains separate. The consumer must fall back if snapshots are missing, invalid, stale or incomplete.
 
 REAPER specialist feeds with infrequent release or commit activity have longer individual stale limits (180–1460 days); their measured item age remains visible.
 
 The separate **Validate feed freshness** GitHub Actions workflow runs the unit suite and read-only live probes when the collector, ranking scripts, tests or feed configuration changes, or when manually dispatched. It does not publish, alter archives, or use repository secrets.
+
+
+## Studio focus transition (2026-12-31)
+
+44 newly validated RSS/Atom feeds add direct open-source audio releases, Japanese audio
+reporting, security advisories, encryption, backups and local AI. Slow release feeds
+have longer source-specific freshness thresholds, modest item caps and full-cycle
+collection; version-only release titles include the project name. Source parse success
+is not independent verification, nor does a nightly or release candidate establish a
+stable release. The collector is still deterministic and requires no AI. No existing
+source IDs, archive paths, schedule triggers or previous published data were removed.

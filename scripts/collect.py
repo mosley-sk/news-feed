@@ -30,6 +30,11 @@ import feedparser
 import requests
 import yaml
 
+try:
+    from .focus import PROMOTED_SECTIONS, is_core
+except ImportError:  # direct script execution
+    from focus import PROMOTED_SECTIONS, is_core
+
 ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
 WINDOW_DAYS = 5          # days shown on the reading page
@@ -50,9 +55,11 @@ UA = "news-feed/1.0 (+https://github.com/mosley-sk/news-feed; personal RSS reade
 SECTIONS = ["world", "japan", "markets", "tech", "science", "physics", "materials", "biology",
             "health", "energy", "space", "audio", "music", "culture", "film", "other"]
 
-ARCHIVE_ONLY = {"rights", "privacy", "longevity", "wellness", "clinical",
+LEGACY_ARCHIVE_ONLY = {"rights", "privacy", "longevity", "wellness", "clinical",
                 "opensource", "infrastructure", "development", "computing", "security",
                 "debate", "opinion", "trends", "media", "proaudio", "video", "vfx", "reaper"}
+SECTIONS += sorted(PROMOTED_SECTIONS)
+ARCHIVE_ONLY = LEGACY_ARCHIVE_ONLY - PROMOTED_SECTIONS
 
 NOW = datetime.now(timezone.utc)
 
@@ -89,7 +96,7 @@ def entry_date(e) -> str | None:
 
 def stale_limit(feed: dict) -> float:
     """Allow slower feeds to override the default publication-age threshold."""
-    default = (ARCHIVE_FRESHNESS_DAYS if feed["section"] in ARCHIVE_ONLY
+    default = (ARCHIVE_FRESHNESS_DAYS if feed["section"] in LEGACY_ARCHIVE_ONLY
                else FRESHNESS_DAYS.get(feed["kind"], 30))
     value = feed.get("stale_after_days", default)
     if isinstance(value, bool) or not isinstance(value, (int, float)) or not isfinite(value) or value <= 0:
@@ -222,6 +229,15 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
         title = clean(e.get("title", ""))
         if not link or not title or not link.lower().startswith(("https://", "http://")):
             continue  # skip items without a normal web link (e.g. javascript: or data: URLs)
+        release_channel = None
+        if feed.get("title_prefix"):
+            if feed.get("release_stream") == "rolling" or re.search(r"nightly|snapshot|continuous|^b[0-9]+$", title, re.I):
+                release_channel = "rolling"
+            elif re.search(r"beta|alpha|pre[- ]?release|(?:^|[. _-])rc[0-9]*", title, re.I):
+                release_channel = "prerelease"
+            else:
+                release_channel = "release"
+            title = f'{feed["name"]}: {title}'
         summary, announce = arxiv_fix(clean(e.get("summary", "") or e.get("description", "")))
         if announce and announce.startswith("replace"):
             continue  # arXiv revisions of older papers
@@ -257,6 +273,8 @@ def fetch(feed: dict) -> tuple[dict, list[dict]]:
             "kind": feed["kind"],
             "lang": feed.get("lang", "en"),
         })
+        if release_channel:
+            items[-1]["releaseChannel"] = release_channel
         if len(items) >= cap:
             break
     status["ok"] = True
@@ -318,8 +336,7 @@ def main() -> int:
                for d in (today - timedelta(days=i) for i in range(DEDUP_DAYS))}
     seen = {it["id"] for items in history.values() for it in items}
 
-    core_sections = {"world", "japan", "markets", "tech", "music", "audio"}
-    selected = [f for f in feeds if not args.core or f["section"] in core_sections]
+    selected = [f for f in feeds if not args.core or is_core(f)]
     status_path = ROOT / "data" / "status.json"
     prior = json.loads(status_path.read_text(encoding="utf-8")) if args.core and status_path.exists() else {}
     with ThreadPoolExecutor(max_workers=10) as pool:

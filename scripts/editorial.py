@@ -5,13 +5,12 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from rank import tokens, read_jsonl, SIM, instant, candidate_eligible, official_bonus, diverse_candidates
+from rank import tokens, read_jsonl, SIM, instant, candidate_eligible, official_bonus, diverse_candidates, discovery_eligible, QUOTA
+from focus import FOCUS_SECTIONS
 
 ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
-QUOTAS = {"world": 18, "japan": 15, "markets": 12, "tech": 16, "music": 10,
-          "audio": 6, "science": 5, "health": 3, "energy": 3, "space": 3,
-          "culture": 3, "film": 2, "physics": 2, "materials": 2, "biology": 2, "other": 2}
+QUOTAS = dict(QUOTA)
 PRIMARY = {"journal", "institute"}
 ORDER = {"official": 0, "journal": 1, "institute": 2, "news": 3, "preprint": 4, "blog": 5}
 
@@ -47,14 +46,15 @@ def build(items, now, collection_updated):
         kinds = sorted({it["kind"] for it in rows})
         lead = min(rows, key=lambda it: (ORDER.get(it["kind"], 9), -len(it.get("summary") or ""), it["link"]))
         # Coverage is a weak triage hint, not evidence of truth or importance.
-        score = 1 + min(3, len(sources) - 1) + (2 if any(it["kind"] in PRIMARY or official_bonus(it) for it in rows) else 0)
+        breadth = min(1, len(sources) - 1) if lead["section"] in FOCUS_SECTIONS else min(3, len(sources) - 1)
+        score = 1 + breadth + (2 if any(it["kind"] in PRIMARY or official_bonus(it) for it in rows) else 0)
         section = lead["section"]
         first = min(instant(it["firstSeen"]) for it in rows)
         last = max(instant(it["firstSeen"]) for it in rows)
         by_section[section].append({"score": score, "id": lead.get("id"), "title": lead["title"],
             "url": lead["link"], "summary": (lead.get("summary") or "")[:240],
             "published": lead.get("published"), "firstSeen": first.isoformat(), "lastSeen": last.isoformat(),
-            "source": lead["source"], "lang": lead.get("lang", "en"), "kinds": kinds, "sources": sources,
+            "source": lead["source"], "lang": lead.get("lang", "en"), "releaseChannel": lead.get("releaseChannel"), "kinds": kinds, "sources": sources,
             "alternateUrls": list(dict.fromkeys(it["link"] for it in rows if it["link"] != lead["link"]))[:2]})
     sections = {}
     for section, quota in QUOTAS.items():
@@ -63,7 +63,26 @@ def build(items, now, collection_updated):
         sections[section] = {"total": len(rows), "recentTotal": len(recent),
                              "candidates": diverse_candidates(rows, quota, lambda it: it["source"]),
                              "recent": diverse_candidates(recent, quota, lambda it: it["source"])}
-    return {"schemaVersion": 1, "generatedAt": now.isoformat(), "collectionUpdated": collection_updated,
+    discoveries = defaultdict(list)
+    for it in items:
+        if (discovery_eligible(it, now) and it.get("title") and it.get("source")
+                and str(it.get("link", "")).startswith(("https://", "http://"))):
+            discoveries[it["section"]].append({"id": it.get("id"), "title": it["title"],
+                "url": it["link"], "summary": (it.get("summary") or "")[:240],
+                "source": it["source"], "published": it["published"], "firstSeen": it["firstSeen"],
+                "kind": it["kind"], "lang": it.get("lang", "en"), "releaseChannel": it.get("releaseChannel")})
+    discovery_sections = {}
+    for section, rows in discoveries.items():
+        # One feed can never monopolize a discovery list; links are unique.
+        rows.sort(key=lambda it: (-instant(it["published"], allow_naive=True).timestamp(), it["url"]))
+        unique, seen = [], set()
+        for it in rows:
+            if it["url"] not in seen:
+                unique.append(it)
+                seen.add(it["url"])
+        discovery_sections[section] = diverse_candidates(unique, 4, lambda it: it["source"], per_source=2)
+    return {"schemaVersion": 1, "focus": "studio-digital-independence",
+            "discoveryMaxAgeDays": 180, "discoveries": discovery_sections, "generatedAt": now.isoformat(), "collectionUpdated": collection_updated,
             "neutral": True, "windowHours": 24, "recentHours": 3,
             "items": len(valid), "clusters": len(clusters), "sections": sections}
 

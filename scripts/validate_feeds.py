@@ -11,6 +11,7 @@ REQUIRED = ("nhk-main", "nhk-science", "nhk-politics", "nhk-economy",
             "moj-info", "moj-exams", "moj-news", "who-news-gn")
 REVIEW = ("mw-pulse", "mw-top", "kym-news", "kym-editorial", "kym-entries", "who-news",
           "nature", "biogerontology")
+STUDIO_PROBES = ('surge-xt', 'shortcircuit-xt', 'cardinal', 'dexed', 'carla', 'lsp-plugins', 'chow-dsp', 'clap', 'juce', 'supercollider', 'pure-data', 'ardour', 'libre-arts', 'linux-audio', 'audacity', 'sonic-pi', 'plugdata', 'tonejs', 'sfizz', 'sonobus', 'project-zero', 'trailofbits', 'hackernews-security', 'veracrypt', 'cryptomator', 'keepassxc', 'bitwarden', 'restic', 'borgbackup', 'frigate', 'llama-cpp', 'ollama', 'mlx', 'mlx-lm', 'open-webui', 'whispercpp', 'ultimate-vr', 'apple-ml', 'windows-blog', 'synology-advisories', 'msrc-sug', 'japan-icon', 'japan-cmusic', 'mozilla-blog')
 ORIGINAL_JIJI = "https://news.google.com/rss/search?q=site%3Ajiji.com%20when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja"
 
 def main():
@@ -20,7 +21,10 @@ def main():
     if feeds["jiji-gn"]["url"] != ORIGINAL_JIJI:
         required.append(dict(feeds["jiji-gn"], id="jiji-original", url=ORIGINAL_JIJI))
     review = [feeds[id] for id in REVIEW]
-    targets = required + review
+    # The studio additions are also probed; a transient failure is reported without
+    # disabling or rewriting the source. The existing required checks remain intact.
+    studio = [f for f in feeds.values() if f["id"] in STUDIO_PROBES]
+    targets = required + review + studio
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(fetch, targets))
     failing = []
@@ -29,6 +33,9 @@ def main():
         print("PROBE " + json.dumps(status, ensure_ascii=False), flush=True)
         if status["id"] in required_ids and (not status["ok"] or status["freshness"] != "fresh"):
             failing.append(status["id"])
+    studio_ids = set(STUDIO_PROBES)
+    studio_failed = [s["id"] for s, items in results if s["id"] in studio_ids and (not s["ok"] or not items)]
+    print(f"Studio probes: {len(studio)}; failed/no usable items: {studio_failed}")
     print(f"Required probes: {len(required)}; failed/freshness not established: {failing}")
     return int(bool(failing))
 

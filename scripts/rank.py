@@ -19,6 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
+from focus import FOCUS_SECTIONS
 
 ROOT = Path(__file__).resolve().parent.parent
 JST = timezone(timedelta(hours=9))
@@ -30,9 +31,12 @@ SUMMARY_SHORT = 160  # for the rest
 LONG_PER_SECTION = 5
 SIM = 0.3            # token overlap needed to treat two items as the same story
 
-QUOTA = {"world": 12, "japan": 10, "markets": 10, "tech": 14, "science": 10, "physics": 5,
-         "materials": 4, "biology": 6, "health": 8, "energy": 5, "space": 5, "audio": 4,
-         "music": 12, "culture": 6, "film": 5, "other": 4}
+QUOTA = {"reaper": 12, "proaudio": 14, "music": 12, "audio": 8, "tech": 12,
+         "computing": 8, "security": 10, "privacy": 8, "rights": 8,
+         "opensource": 8, "infrastructure": 8, "development": 6,
+         "world": 3, "japan": 3, "markets": 2, "science": 2, "physics": 1,
+         "materials": 1, "biology": 1, "health": 1, "energy": 1, "space": 1,
+         "culture": 1, "film": 1, "other": 1}
 NEWS_KINDS = {"news", "official", "blog"}
 RESEARCH_BASE = {"journal": 2.5, "institute": 2.0, "preprint": 1.5}
 STOP = set("""a an the and or but of to in on at for from by with as is are was were be been being
@@ -63,10 +67,21 @@ def candidate_eligible(item, now):
     return published >= now - timedelta(hours=PUBLICATION_HOURS)
 
 
+def discovery_eligible(item, now):
+    """An explicitly older, newly observed specialist item: never label it fresh news."""
+    if item.get("section") not in FOCUS_SECTIONS or item.get("releaseChannel") == "rolling":
+        return False
+    observed = instant(item.get("firstSeen"))
+    published = instant(item.get("published"), allow_naive=True)
+    return bool(observed and published and now - timedelta(hours=HOURS) <= observed <= now
+                and now - timedelta(days=180) <= published < now - timedelta(hours=PUBLICATION_HOURS))
+
+
 def official_bonus(item):
     """Routine Ministry/ISA notices retain official provenance but no automatic bonus."""
     feed = item.get("feed") or ""
     return (item.get("kind") == "official"
+            and item.get("releaseChannel") != "rolling"
             and feed != "isa-gn" and not feed.startswith("moj-"))
 
 
@@ -180,7 +195,10 @@ def main() -> int:
         if under_radar:
             score = max(RESEARCH_BASE[it["kind"]] for it in research)
         else:
-            score = 1.0 + 1.5 * (len(news_sources) - 1) + (1.0 if any(official_bonus(it) for it in its) else 0.0)
+            focused = any(it["section"] in FOCUS_SECTIONS for it in its)
+            breadth = min(1.0, 0.5 * max(0, len(news_sources) - 1)) if focused else 1.5 * (len(news_sources) - 1)
+            primary = (2.0 if focused else 1.0) if any(official_bonus(it) for it in its) else 0.0
+            score = 1.0 + breadth + primary
             if research:
                 score += 1.0  # a story with a paper behind it
         text = " ".join(it["title"] + " " + (it.get("summary") or "") for it in its)
