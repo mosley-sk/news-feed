@@ -1,4 +1,4 @@
-# biology — 2026-12-31 (Tokyo) — 68 items
+# biology — 2026-12-31 (Tokyo) — 69 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-30 | An open-source, low-cost instrument for real-time impedance-based cell migration assays | https://www.biorxiv.org/content/10.64898/2026.12.18.775311v1?rss=1
@@ -68,4 +68,5 @@
 - preprint | bioRxiv neuroscience | 2026-12-30 | Evolution of activity-dependent regulatory grammar in human cortical neurons | https://www.biorxiv.org/content/10.64898/2026.12.27.776887v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | SubPlots: A Visualization Toolbox for FreeSurfer Subregional Segmentations of the Amygdala, Hippocampus, and Thalamus | https://www.biorxiv.org/content/10.64898/2026.12.15.774116v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics | https://www.biorxiv.org/content/10.64898/2026.12.20.775600v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Decoding and Interpreting Design States from Continuous fMRI during Sketching | https://www.biorxiv.org/content/10.64898/2026.12.19.775303v1?rss=1
 - journal | eLife | 2026-12-30 | Social identity matters in mentoring | https://elifesciences.org/articles/113705

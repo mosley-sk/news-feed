@@ -1,9 +1,10 @@
-# science — 2026-12-31 (Tokyo) — 39 items
+# science — 2026-12-31 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - institute | NIST news | 2026-12-30 | USG Follow-Up Joint Statement on Post Quantum Cryptography | https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography
 - news | New Scientist | 2026-12-30 | The best new popular-science books of January 2027 | https://www.newscientist.com/article/2605971-the-best-new-popular-science-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-30 | The surprising truth about how much protein you really need | https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2026-12-31 | Pig-organ transplants are gaining momentum like never before | https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-30 | Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes | https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html
 - news | Phys.org | 2026-12-30 | Another jaguar spotted in Arizona, raising hope for species in US | https://phys.org/news/2026-12-jaguar-arizona-species.html
 - news | Phys.org | 2026-12-30 | In Antarctica, an ice pilot takes on the frozen ocean | https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html

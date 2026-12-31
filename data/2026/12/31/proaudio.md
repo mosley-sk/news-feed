@@ -1,4 +1,4 @@
-# proaudio — 2026-12-31 (Tokyo) — 150 items
+# proaudio — 2026-12-31 (Tokyo) — 154 items
 # kind | source | published | title | link
 
 - official | Ardour News | 2025-03-11 | Ardour 8.12 released | https://discourse.ardour.org/t/ardour-8-12-released/111500
@@ -48,6 +48,9 @@
 - news | Computer Music Japan | 2026-12-31 | 【12/31まで】世界標準の音楽制作バンドル、Native Instruments「Komplete 26 Standard」50%OFF！ | https://computermusic.jp/2026/12/komplete-26-standard/
 - news | Computer Music Japan | 2026-12-31 | 【1/1夕方5時まで】更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFF！ | https://computermusic.jp/2026/12/superior-drummer-3/
 - news | Computer Music Japan | 2026-12-31 | 【12/31まで】SPACES II（通常52,600円相当）プレゼント！永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFF！ | https://computermusic.jp/2026/12/hollywood-strings-2-2/
+- news | Computer Music Japan | 2026-12-31 | 『Tokyo Scoring Strings 2.0』から機能を厳選したストリングス音源、Impact Soundworks「Tokyo Scoring Strings Essentials」が44%OFF！ | https://computermusic.jp/2026/12/tokyo-scoring-strings-essentials/
+- news | Computer Music Japan | 2026-12-31 | 【数量限定】選べる全10種類！MIオンラインストア2027新春福袋！ | https://computermusic.jp/2026/12/mi-online-store-2027-fuku/
+- news | DTMステーション | 2026-12-31 | エフェクターを自作していた少年が、500人規模の楽器メーカーを築くまで。Amperoを生んだHOTONEの中国本社を訪ねて | https://www.dtmstation.com/archives/82547.html
 - official | Dexed | 2025-11-24 | Dexed: v0.9.9 | https://github.com/asb2m10/dexed/releases/tag/v0.9.9
 - official | Dexed | 2026-11-09 | Dexed: v1.0.1 | https://github.com/asb2m10/dexed/releases/tag/v1.0.1
 - official | Dexed | 2026-11-21 | Dexed: v1.1.0 | https://github.com/asb2m10/dexed/releases/tag/v1.1.0
@@ -118,6 +121,7 @@
 - official | SonoBus | 2026-04-05 | SonoBus: ios_1.7.3 | https://github.com/sonosaurus/sonobus/releases/tag/ios_1.7.3
 - official | SonoBus | 2026-07-21 | SonoBus: android_1.7.4 | https://github.com/sonosaurus/sonobus/releases/tag/android_1.7.4
 - news | Sound On Sound | 2026-12-30 | UJAM release Schmidt Vi | https://www.soundonsound.com/news/ujam-release-schmidt-vi
+- news | Sound On Sound | 2026-12-31 | GC Audio update the Producer Channel | https://www.soundonsound.com/news/gc-audio-update-producer-channel
 - official | SuperCollider | 2025-07-24 | SuperCollider: 3.14.0-rc3 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.0-rc3
 - official | SuperCollider | 2025-07-26 | SuperCollider: 3.14.0 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.0
 - official | SuperCollider | 2025-11-24 | SuperCollider: 3.14.1-rc1 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.1-rc1

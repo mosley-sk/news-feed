@@ -1,4 +1,4 @@
-# infrastructure — 2026-12-31 (Tokyo) — 17 items
+# infrastructure — 2026-12-31 (Tokyo) — 18 items
 # kind | source | published | title | link
 
 - blog | APNIC | 2026-12-30 | Three of the best: New authors | https://blog.apnic.net/2026/12/31/three-of-the-best-new-authors/
@@ -13,6 +13,7 @@
 - official | Frigate | 2026-10-15 | Frigate: 0.18.2 Release | https://github.com/blakeblackshear/frigate/releases/tag/v0.18.2
 - official | Frigate | 2026-11-19 | Frigate: Release 0.18.3 | https://github.com/blakeblackshear/frigate/releases/tag/v0.18.3
 - official | Frigate | 2026-12-08 | Frigate: 0.18.4 Release | https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4
+- news | ServeTheHome | 2026-12-31 | Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review | https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/
 - official | restic | 2025-03-27 | restic: restic 0.18.0 | https://github.com/restic/restic/releases/tag/v0.18.0
 - official | restic | 2025-09-21 | restic: restic 0.18.1 | https://github.com/restic/restic/releases/tag/v0.18.1
 - official | restic | 2026-06-09 | restic: restic 0.19.0 | https://github.com/restic/restic/releases/tag/v0.19.0

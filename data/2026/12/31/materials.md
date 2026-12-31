@@ -1,0 +1,44 @@
+# materials — 2026-12-31 (Tokyo) — 41 items
+# kind | source | published | title | link
+
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | HieraPG: Hierarchical Point-Group Experts for Precise Equivariant Crystal Property Prediction | https://arxiv.org/abs/2612.47200
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system | https://arxiv.org/abs/2612.47208
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | From graph science to damage-tolerant design of lattice structures | https://arxiv.org/abs/2612.47337
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Electron hydrodynamics in materials from first principles | https://arxiv.org/abs/2612.47405
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | AmorphousMat: A Large-Scale Amorphous Materials Database with Crystal-to-Glass Generative Modeling | https://arxiv.org/abs/2612.47486
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design | https://arxiv.org/abs/2612.47541
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning | https://arxiv.org/abs/2612.47590
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Two-stage spectral stabilization of hybrid-functional spinor Hamiltonians for relaxed moire semiconductors | https://arxiv.org/abs/2612.47630
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO$_3$ under Biaxial Strain with Machine-Learning Molecular Dynamics | https://arxiv.org/abs/2612.47636
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Cubanite CuFe$_2$S$_3$: An earth-abundant altermagnet candidate with magnetic order at room temperature | https://arxiv.org/abs/2612.47669
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Tetragonal strain dependence of Fe exchange and noncollinear Rh spin density in FeRh | https://arxiv.org/abs/2612.47708
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Quantifying numerical uncertainty in lattice thermal conductivity predictions | https://arxiv.org/abs/2612.47824
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation | https://arxiv.org/abs/2612.47895
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Stabilizing quasi-hexagonal structure of an elemental ferromagnet via kagome antiferromagnetic superlattices | https://arxiv.org/abs/2612.47946
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | N\'eel-Order-Driven Large Anomalous Hall Effect in a Metallic Near-Room-Temperature Altermagnet | https://arxiv.org/abs/2612.48028
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | How important are the numerical settings? Comparison of modern meta-GGAs for band gap, lattice constant and molecule energies under the same protocol | https://arxiv.org/abs/2612.48079
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Origin of modulus reduction and Bauschinger effect in dual-phase steels | https://arxiv.org/abs/2612.48174
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery | https://arxiv.org/abs/2612.48191
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Surface Engineering of Layered Indium(I) Iodide for Enhanced Ambient Stability and Light Emission | https://arxiv.org/abs/2612.48315
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Theory of the triboelectric series and thermoelectric charging in conductors and insulators at a finite contact | https://arxiv.org/abs/2612.48383
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Directional attenuation of mechanism fields in quadrilateral kirigami | https://arxiv.org/abs/2612.48470
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Competing spin torques and current-polarity-controlled deterministic switching of antiferromagnets | https://arxiv.org/abs/2612.48491
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Highly Flexible Klarite SERS Tape for Ultra-Sensitive Molecular Sensing and Trace-level Polystyrene Nanoplastic Detection | https://arxiv.org/abs/2612.48627
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes | https://arxiv.org/abs/2612.48708
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Twisted Antiferromagnetic Bilayers: An Ideal Platform for Odd-Parity Magnetism | https://arxiv.org/abs/2612.48766
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Tip-enhanced vibrational and electronic coupling in a twisted ReS2/ReSe2 heterostructure | https://arxiv.org/abs/2612.48767
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | ICTC-VoltH: a unified Hamiltonian network for constant-potential molecular dynamics and electronic structure | https://arxiv.org/abs/2612.48838
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system | https://arxiv.org/abs/2612.48995
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | First-Principles Spin Hamiltonians from Maximally Localized Magnon Wannier Functions | https://arxiv.org/abs/2612.49107
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations | https://arxiv.org/abs/2612.47202
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Magnon thermal Hall transport beyond the skyrmion crystal | https://arxiv.org/abs/2612.47587
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Quantum hyperspin Hall insulator | https://arxiv.org/abs/2612.47876
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Flow Distorted Plane Waves | https://arxiv.org/abs/2612.47930
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | The paramagnetic Mott transition and distinct local and nonlocal dynamics in Ni$_4$Nb$_2$O$_9$ | https://arxiv.org/abs/2612.48118
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces | https://arxiv.org/abs/2612.48140
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Photoluminescence of zero-dimensional emitters in anisotropic two-dimensional heterostructures | https://arxiv.org/abs/2612.48157
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Pauli blockade as an optical selection rule: Shift-current spectroscopy of the valley phase in silicon quantum dots | https://arxiv.org/abs/2612.48166
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Asymmetric and Scalable Electronic Hysteresis Induced by Ratchetlike Charge Injections in Van der Waals Heterostructures | https://arxiv.org/abs/2612.48337
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Robust Lifshitz-Reconstructed Quantum Hall States in Bernal-Stacked Tetralayer Graphene | https://arxiv.org/abs/2612.48349
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Ultrafast all-optical chiral control of an atomically thin lens | https://arxiv.org/abs/2612.48400
+- preprint | arXiv cond-mat.mtrl-sci | 2026-12-31 | Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics | https://arxiv.org/abs/2612.48980

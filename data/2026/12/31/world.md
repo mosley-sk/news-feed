@@ -1,4 +1,4 @@
-# world — 2026-12-31 (Tokyo) — 158 items
+# world — 2026-12-31 (Tokyo) — 205 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-30 | Fan violence halts football game in Mogadishu | https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss
@@ -52,6 +52,31 @@
 - news | Al Jazeera | 2026-12-31 | Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan | https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss
 - news | Al Jazeera | 2026-12-31 | Israeli drone strikes Syrian passenger bus in north Lebanon | https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss
 - news | Al Jazeera | 2026-12-31 | UN calls for ‘urgent action’ over Cuba opposition leader’s detention | https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Russia-Ukraine brief ceasefire takes effect after prisoner swap | https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | New report sheds light on Epstein abuses at Zorro Ranch in New Mexico | https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request | https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule | https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends | https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Israeli president condemns racist attacks against Arab minority | https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Starting from nothing: How displaced Yemenis are rebuilding their lives | https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Antonio Guterres bids farewell as the UN Secretary-General | https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Inside the US exit from UNESCO and the $757m left unpaid | https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Brazilian footballer Diogenes dies in speedboat accident | https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | AI in 2027: What experts and investment banks predict | https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Lando Norris, Olympic champions recognised in UK’s New Year Honours list | https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Brazil’s president dismisses US claims about Cuba’s drone programme | https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Cuba is no Venezuela | https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | I study war for a living. Here’s why I’m hopeful about 2027 | https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Why is Palestine uniting football’s fiercest rivals? | https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Israel killed one Palestinian every six hours in 2026, B’Tselem says | https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Trump signs order banning money transfers to Somalia from or through US | https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026 | https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Shamans in Peru urge peace, warn of natural disasters in 2027 | https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Man United end year on a high as confidence returns with back-to-back wins | https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | On the streets of Sudan, hopes of unity fade as war barrels into 2027 | https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Bus crash in eastern Turkiye kills at least 23 people, injures 25 | https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Who can hold the US accountable for the Havana strike? | https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Heaviest snowfall in decades kills at least 25 people in Kashmir | https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss
 - news | BBC Asia | 2026-12-29 | Driver dies after car bursts into flames on Sydney Harbour Bridge | https://www.bbc.co.uk/news/articles/cwvgge4lgny2o?at_medium=RSS&at_campaign=rss
 - news | BBC Asia | 2026-12-31 | Islamabad tries to go 'cashless' as Pakistan faces digital payment issues | https://www.bbc.co.uk/news/articles/ck8ddgprq20mo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Co-pilot who survived Nigeria plane crash dies in hospital | https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss
@@ -75,6 +100,8 @@
 - news | BBC World | 2026-12-30 | Second 48-hour ceasefire between Ukraine and Russia takes effect | https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | The 'quiet' Indian films that made a mark in 2026 | https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | Australian supermarket giant Woolworths says cyber-attack cost it $647m | https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | Al Jazeera cameraman killed in drone strike on hotel in Sudan | https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | Trump signs legislation to ban Chinese cars from US market | https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-30 | Pakistan's music finds listeners beyond political borders | https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | African states condemn US strikes on Cuba | https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | India's astrologers losing customers to AI apps | https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf
@@ -106,6 +133,10 @@
 - news | France 24 | 2026-12-30 | German police charge man with murder after fire triggers apartment collapse | https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse
 - news | France 24 | 2026-12-30 | A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood | https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood
 - news | France 24 | 2026-12-30 | South Africans voice solidarity after US strikes on Cuba | https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba
+- news | France 24 | 2026-12-31 | Premier League: Arsenal extend their lead with victory at Fulham | https://www.france24.com/en/tv-shows/sports/20261231-premier-league-arsenal-extend-their-lead-with-victory-at-fulham
+- news | France 24 | 2026-12-31 | Live: Ceasefire in effect between Ukraine and Russia as US monitors | https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors
+- news | France 24 | 2026-12-31 | Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy | https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy
+- news | France 24 | 2026-12-31 | Guterres hails UN peacekeepers in Lebanon before mandate's expiration | https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires
 - news | NPR World | 2026-12-30 | Historian shares what Cubans want for the island's future | https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future
 - news | NPR World | 2026-12-30 | Five moments that defined the U.S.-Cuba relationship | https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship
 - news | NPR World | 2026-12-30 | Experts challenge Trump's claims about Cuba's drone program after U.S. strike | https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike
@@ -125,6 +156,10 @@
 - news | New York Times World | 2026-12-30 | A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks | https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
 - news | New York Times World | 2026-12-30 | Trump Blocks Somalis From Sending Money Home? | https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
 - news | New York Times World | 2026-12-31 | Who’s in Charge in Cuba | https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html
+- news | New York Times World | 2026-12-31 | Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared. | https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html
+- news | New York Times World | 2026-12-31 | ‘The Quiet American’ Is Popular Again, Even if America Has Changed | https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html
+- news | New York Times World | 2026-12-31 | Cuban Officials Say They Are Digging In for a Fight | https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html
+- news | New York Times World | 2026-12-31 | How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War | https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html
 - news | The Economist: The world this week | 2026-12-30 | Cover Story newsletter: Reflecting on a year of covers | https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers
 - news | The Economist: The world this week | 2026-12-30 | Cartoon: A looming threat for 2027 | https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027
 - news | The Economist: The world this week | 2026-12-30 | The world this week | https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week
@@ -155,7 +190,19 @@
 - news | The Guardian World | 2026-12-31 | Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW | https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb
 - news | The Guardian World | 2026-12-31 | Woolworths announces $1bn in lost sales from cyber-attacks | https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks
 - news | The Guardian World | 2026-12-31 | Trump reportedly mulling new attacks on Iran | https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
+- news | The Guardian World | 2026-12-31 | ‘51 years’ of US-Iran tension: why Trump’s timeline has shifted | https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline
+- news | The Guardian World | 2026-12-31 | Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order | https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order
+- news | The Guardian World | 2026-12-31 | Chinese engines are powering new wave of Russian drones, experts say | https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine
+- news | The Guardian World | 2026-12-31 | ‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast | https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath
+- news | The Guardian World | 2026-12-31 | Greek cabinet ministers barred from testifying in Predator spyware trial | https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance
+- news | The Guardian World | 2026-12-31 | After 30 years, is the ANC’s domination of South African politics fading? | https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading
+- news | The Guardian World | 2026-12-31 | Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country | https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb
+- news | The Guardian World | 2026-12-31 | Tour bus cliff crash kills 23 tourists in eastern Turkey | https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed
+- news | The Guardian World | 2026-12-31 | Wildcats breed in English countryside for first time in more than a century | https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century
+- news | The Guardian World | 2026-12-31 | ‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say | https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions
+- news | The Guardian World | 2026-12-31 | Scientists taking ingenious steps in search for aliens | https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens
 - official | UN News | 2026-12-29 | World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis | https://news.un.org/feed/view/en/story/2026/12/1169087
 - official | UN News | 2026-12-30 | Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169090
 - official | UN News | 2026-12-30 | UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns | https://news.un.org/feed/view/en/story/2026/12/1169089
 - official | UN News | 2026-12-30 | UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw | https://news.un.org/feed/view/en/story/2026/12/1169088
+- official | UN News | 2026-12-30 | UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure | https://news.un.org/feed/view/en/story/2026/12/1169091

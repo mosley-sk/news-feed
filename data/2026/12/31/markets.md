@@ -1,4 +1,4 @@
-# markets — 2026-12-31 (Tokyo) — 60 items
+# markets — 2026-12-31 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-30 | The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods | https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html
@@ -26,6 +26,10 @@
 - news | CNBC Top News | 2026-12-31 | Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk | https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html
 - news | CNBC Top News | 2026-12-31 | Judge rejects Google, Meta, TikTok bid to block California youth social media law | https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html
 - news | CNBC Top News | 2026-12-31 | China's factory activity contracts for a third straight month | https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html
+- news | CNBC Top News | 2026-12-31 | Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion | https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html
+- news | CNBC Top News | 2026-12-31 | Trump signs legislation to ban Chinese cars through at least 2042 | https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html
+- news | CNBC Top News | 2026-12-31 | China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says | https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
+- news | CNBC Top News | 2026-12-31 | Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs | https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html
 - official | Federal Reserve press releases | 2026-12-30 | Minutes of the Federal Open Market Committee, December 8-9, 2026 | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 - news | MarketWatch Top Stories | 2026-12-30 | Learn how to moneymaxx in the new year | https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | The secret to value stocks’ blowout success in 2026 came from an unlikely source | https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories
@@ -41,6 +45,7 @@
 - news | MarketWatch Top Stories | 2026-12-30 | Stocks got cheaper in 2026 without falling. But don’t get too excited yet. | https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ | https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-31 | Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way | https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-31 | Is the stock market open on New Year’s Eve and New Year’s Day? | https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-29 | Businesses Face Rising Prices for Cyber Insurance in 2027 | https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | SK Hynix to Buy About $7 Billion of Equipment From ASML | https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Stock Market Today: Stocks Drop to Session Lows | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main
@@ -61,3 +66,8 @@
 - news | WSJ Markets | 2026-12-31 | Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook | https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-31 | Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy. | https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-31 | Hawkish Fed, Haven Demand Lift Dollar Into Year-End | https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder | https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns | https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Hong Kong Stocks End 2026 11% Lower, Breaking Two-Year Winning Streak | https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Bitcoin Stages Year-End Rally on Quantum Consensus Hopes | https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Copper Jumps After U.S. Imposes New Tariff | https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main

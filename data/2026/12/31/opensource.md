@@ -1,4 +1,4 @@
-# opensource — 2026-12-31 (Tokyo) — 22 items
+# opensource — 2026-12-31 (Tokyo) — 23 items
 # kind | source | published | title | link
 
 - news | 9to5Linux | 2026-12-30 | Armbian Imager 2.6 Released with Profile Editing and Faster Flashing | https://9to5linux.com/armbian-imager-2-6-released-with-profile-editing-and-faster-flashing
@@ -6,6 +6,7 @@
 - news | 9to5Linux | 2026-12-30 | LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29 | https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29
 - news | It's FOSS | 2026-12-30 | 9 Linux Distros That Made It Big in 2026 | https://feed.itsfoss.com/link/24361/17578671/linux-distros-2026
 - news | It's FOSS | 2026-12-30 | Local AI Weekly #16: Small Enough to Keep | https://feed.itsfoss.com/link/24361/17578837/local-ai-weekly-16
+- news | It's FOSS | 2026-12-31 | This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn't Make Any of Them | https://feed.itsfoss.com/link/24361/17579179/linux-laptop-company-erik
 - news | LWN.net | 2026-12-30 | Security updates for Wednesday | https://lwn.net/Articles/1117027/
 - news | LWN.net | 2026-12-30 | Three stable kernels for Wednesday | https://lwn.net/Articles/1117028/
 - news | LWN.net | 2026-12-30 | [$] Paperless-ngx: a document-management system | https://lwn.net/Articles/1107829/

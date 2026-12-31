@@ -1,4 +1,4 @@
-# film — 2026-12-31 (Tokyo) — 50 items
+# film — 2026-12-31 (Tokyo) — 53 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-30 | Magnolia Acquires ‘Patti Smith: Year of Horses,’ Plans February Theatrical Release | https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981/
@@ -31,6 +31,7 @@
 - news | The Hollywood Reporter | 2026-12-31 | Rose Parade Postponed for First Time as Powerful Storm Batters California | https://www.hollywoodreporter.com/tv/tv-news/2027-rose-parade-postponed-first-time-storms-california-1236787672/
 - news | The Hollywood Reporter | 2026-12-31 | Woody Allen Shuts Down Idea He Married His Daughter: “It’s Foolish. It’s Illegal” | https://www.hollywoodreporter.com/news/general-news/woody-allen-married-daughter-shuts-down-idea-foolish-1236787677/
 - news | The Hollywood Reporter | 2026-12-31 | Vampires, the Talamasca and Incest: ‘Mayfair Witches’ EPs on Diverging From ‘Taltos’ and What’s Ahead in Season 3 | https://www.hollywoodreporter.com/tv/tv-news/mayfair-witches-salem-coven-premiere-anne-rice-taltos-incest-1236786515/
+- news | The Hollywood Reporter | 2026-12-31 | Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex | https://www.hollywoodreporter.com/movies/movie-news/margaret-cho-claims-famous-producer-offered-1-million-sex-1236787715/
 - news | Variety | 2026-12-30 | ‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain | https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/
 - news | Variety | 2026-12-30 | French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’ | https://variety.com/2026/film/global/french-box-office-2026-1236986030/
 - news | Variety | 2026-12-30 | The 100 Most-Watched Primetime Telecasts of 2026: Football, World Cup, Oscars — Plus So Many ‘Tracker’ and ‘Marshals’ Episodes | https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065/
@@ -51,3 +52,5 @@
 - news | Variety | 2026-12-30 | ‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List | https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/
 - news | Variety | 2026-12-30 | Rose Parade Postponed Due to Severe Incoming Storms | https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/
 - news | Variety | 2026-12-31 | Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit | https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/
+- news | Variety | 2026-12-31 | Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’ | https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/
+- news | Variety | 2026-12-31 | Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere | https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/

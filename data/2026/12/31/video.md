@@ -1,10 +1,11 @@
-# video — 2026-12-31 (Tokyo) — 41 items
+# video — 2026-12-31 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-30 | Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size | https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/
 - news | DPReview | 2026-12-30 | 2026 by the numbers: 13 cameras, one new site, and almost a thousand articles | https://www.dpreview.com/articles/2026-by-the-numbers-13-cameras-one-new-site-and-almost-a-thousand-articles/
 - news | DPReview | 2026-12-30 | New year, new shots: What are your 2027 resolutions? | https://www.dpreview.com/articles/what-are-your-2027-new-years-photography-resolutions/
 - news | DaVinci Resolve coverage via Google News | 2026-12-24 | Best Video Editing Software in 2027: Top 8 Editors for YouTube, Instagram Reels and Social Media - InfotechLead | https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3ZYUWY4SmZWcjktWG0zdWt1LTlLV3Zid0hoQUE4UXFlX1BkQzF6Tnp5UWNXMkY3ZXR5MWtHSTBhWkdnSTBzZnFqTGQ1V1NQU1otMnRYNUFvaWFCSXNIc2RZVlMwTjdkc0IyU0FBc3FFaVhqSnpjeWhqeUV4aFZWRGxCaFFlc3R2aDdjUXZVQjc?oc=5
+- news | DaVinci Resolve coverage via Google News | 2026-12-28 | Why The Director Of Wanted Is Bringing Traditional Filmmaking Skills Into AI Productions - SoaplandTV | https://news.google.com/rss/articles/CBMivgFBVV95cUxPLUYzV2lTdUtYT19GNFJfWkM3dmlyMmFoYjg5blUxQTBuUktDd3VWdUZvNnpVeUx4X0RjaTdHZ2xUT1ZXZ0FZS2d0bHhfZjBrYmVGeWtDQ2hPUEZCSkY3bGt6X1FsR3hETS1HdzVjRV9mSTJ6dWoxZVpvaFlQYUdMa1FfUXgwaHpsQVpvLWptTDFaazZjcC0yR1o5STN5WFd1UWxhcG5MZ3hyaDdHdTZYU0RHOVlWblR3X3FrRHRB?oc=5
 - news | DaVinci Resolve coverage via Google News | 2026-12-30 | Windows 11 on an Unsupported Core i5-4300M: One Owner’s Experience and Update Risks - Windows Forum | https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRjR6WUtVV1BDQXNWbF8xMnlESkY4QTZZa2xKbXFXQnJnUGtnMlVlX0tPRndCaFQzLXBzRWRrZmdGV21abHQ5Qk0tRWhNSVZNVE4wTkYxWEFkUThORUVwVUNIN3dGVnc5SFdyUTIyTExkLTlOYTBtcFhKMi1OVUxhbTFzZWlma2dRVUthdHRaNjcwN2tBTDVnWHBSQnpIM2dfY0JaQXpTN3Zmc3VXZlJwSEszbU1tcDd0SjB6Q0V6NjZBWEE?oc=5
 - news | Digital Camera World | 2026-12-30 | I’ve tested the Canon EOS R8 Mark II – but in all honesty, I think this 4-year-old camera is better in every way | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/ive-tested-the-canon-eos-r8-mark-ii-but-in-all-honesty-i-think-this-4-year-old-camera-is-better-in-every-way
 - news | Digital Camera World | 2026-12-30 | 8849 Tank 5 review: if you want a rugged phone with a projector, this is the best on the market | https://www.digitalcameraworld.com/tech/android-phones/8849-tank-5-review
@@ -15,7 +16,12 @@
 - news | Digital Camera World | 2026-12-30 | I photographed the "Secret Millionaire" Dr Mike Greene for a networking event – here are his top tips for running a successful photography business | https://www.digitalcameraworld.com/photography/commercial-photography/i-photographed-the-secret-millionaire-dr-mike-greene-for-a-networking-event-here-are-his-top-tips-for-running-a-successful-photography-business
 - news | Digital Camera World | 2026-12-30 | When partying was part of protest: Photographs that capture the gay rights movement in New York | https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/when-partying-was-part-of-protest-photographs-that-capture-the-gay-rights-movement-in-new-york
 - news | Digital Camera World | 2026-12-31 | Photo editing is art. So, why should reality have the final say? | https://www.digitalcameraworld.com/photography/photo-editing/photo-editing-is-art-so-why-should-reality-have-the-final-say
+- news | Digital Camera World | 2026-12-31 | Modern mountain photography – where hours of uphill struggle end with a queue of people waiting to take a selfie! | https://www.digitalcameraworld.com/photography/travel-photography/modern-mountain-photography-where-hours-of-uphill-struggle-end-with-a-queue-of-people-waiting-to-take-a-selfie
+- news | Digital Camera World | 2026-12-31 | These photographers died in 2026 – and they'll all be sadly missed | https://www.digitalcameraworld.com/photography/these-photographers-died-in-2026-and-theyll-all-be-sadly-missed
 - news | Newsshooter | 2026-12-30 | Newsshooter’s Favorite Products of 2026 | https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/
+- news | Newsshooter | 2026-12-31 | Save $190 USD on the Lexar 1TB Professional Go USB 3.2 Gen 2 Portable SSD | https://www.newsshooter.com/2026/12/30/save-190-usd-on-the-lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd/
+- news | Newsshooter | 2026-12-31 | Sennheiser Profile 2-Person Clip-On Wireless Microphone System/Recorder for Camera & Smartphone (2.4 GHz) on sale for $159 USD | https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd/
+- news | Newsshooter | 2026-12-31 | PanterLA: an open machine for developing film at home | https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home/
 - news | No Film School | 2026-12-29 | Don’t Be Afraid of Beating Up Your Film Negative | https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative
 - news | No Film School | 2026-12-30 | SHAPE Dry Camera Bag (36L) | https://nofilmschool.com/shape-dry-camera-bag-36l
 - news | No Film School | 2026-12-30 | Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option | https://nofilmschool.com/shape-dry-camera-bag
@@ -42,3 +48,5 @@
 - news | デジカメ Watch | 2026-12-30 | 岡嶋和幸の「あとで買う」 2,071点目：RICOH GRシリーズ誕生30周年記念写真集 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168744.html
 - news | デジカメ Watch | 2026-12-30 | 週刊アンケート：【結果発表】新製品、いつ買う？ | https://dc.watch.impress.co.jp/docs/enquete/2168583.html
 - news | デジカメ Watch | 2026-12-31 | お正月に撮れる春色の「アイスチューリップ」 伊豆・城ヶ崎海岸の海を望む花壇で見頃間近に | https://dc.watch.impress.co.jp/docs/news/event/2168798.html
+- news | デジカメ Watch | 2026-12-31 | 私はこれを買いました！：うっかり触ったのが運の尽き LUMIX L10（赤城耕一） | https://dc.watch.impress.co.jp/docs/review/buy/2168237.html
+- news | デジカメ Watch | 2026-12-31 | 交換レンズレビュー：絞り開放で常用したくなるAF単焦点レンズ Sigma FP2に似合う小型レンズその5——SG-image AF 35mm F2.2 | https://dc.watch.impress.co.jp/docs/review/lens_review_2/2168745.html

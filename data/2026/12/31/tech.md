@@ -1,4 +1,4 @@
-# tech — 2026-12-31 (Tokyo) — 181 items
+# tech — 2026-12-31 (Tokyo) — 192 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-30 | Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed | https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/
@@ -37,8 +37,10 @@
 - news | Hacker News (200+ points) | 2026-12-30 | IBM ends U.S. visa sponsorship for most positions in its consulting division | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
 - news | Hacker News (200+ points) | 2026-12-30 | SpaceX covertly used Anthropic AI to train Grok | https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
 - news | Hacker News (200+ points) | 2026-12-30 | RSS is the best social media network/platform/protocol, here's why | https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
+- news | Hacker News (200+ points) | 2026-12-30 | USG Follow-Up Joint Statement on Post Quantum Cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/
 - news | Hacker News (200+ points) | 2026-12-30 | NIST – Cryptographic Algorithm Transitions | https://csrc.nist.gov/projects/crypto-transitions
 - news | Hacker News (200+ points) | 2026-12-31 | Anthropic replaced the spyware Umber Finch with another: Glistening Summit | https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/
+- news | Hacker News (200+ points) | 2026-12-31 | Request Your Claude Data | https://declauding.org/
 - news | IEEE Spectrum | 2026-12-29 | AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
 - news | IEEE Spectrum | 2026-12-30 | Top Tech 2027 | https://spectrum.ieee.org/special-reports/top-tech-2027/
 - news | IEEE Spectrum | 2026-12-30 | 11 Engineering Milestones to Expect in 2027 | https://spectrum.ieee.org/engineering-milestones-in-2027
@@ -94,6 +96,10 @@
 - news | Techmeme | 2026-12-31 | Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food (Achol Arok/The Guardian) | https://www.techmeme.com/261230/p38#a261230p38
 - news | Techmeme | 2026-12-31 | Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt "normal pricing" (Aileen Chuang/Bloomberg) | https://www.techmeme.com/261231/p1#a261231p1
 - news | Techmeme | 2026-12-31 | FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times) | https://www.techmeme.com/261231/p2#a261231p2
+- news | Techmeme | 2026-12-31 | Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters) | https://www.techmeme.com/261231/p3#a261231p3
+- news | Techmeme | 2026-12-31 | Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times) | https://www.techmeme.com/261231/p4#a261231p4
+- news | Techmeme | 2026-12-31 | Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless) | https://www.techmeme.com/261231/p5#a261231p5
+- news | Techmeme | 2026-12-31 | OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times) | https://www.techmeme.com/261231/p6#a261231p6
 - news | The Register | 2026-12-30 | Many are queued, few are chosen in the scrap for public supercomputer time | https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374
 - news | The Register | 2026-12-30 | Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee | https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
 - news | The Register | 2026-12-30 | MariaDB welcomes AI-assisted contributions, but wants humans accountable | https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036
@@ -182,3 +188,8 @@
 - official | llama.cpp | 2026-12-30 | llama.cpp: b13843 | https://github.com/ggml-org/llama.cpp/releases/tag/b13843
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13844 | https://github.com/ggml-org/llama.cpp/releases/tag/b13844
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13845 | https://github.com/ggml-org/llama.cpp/releases/tag/b13845
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13848 | https://github.com/ggml-org/llama.cpp/releases/tag/b13848
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13849 | https://github.com/ggml-org/llama.cpp/releases/tag/b13849
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13850 | https://github.com/ggml-org/llama.cpp/releases/tag/b13850
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13851 | https://github.com/ggml-org/llama.cpp/releases/tag/b13851
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13852 | https://github.com/ggml-org/llama.cpp/releases/tag/b13852

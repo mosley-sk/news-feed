@@ -1,4 +1,4 @@
-# computing — 2026-12-31 (Tokyo) — 55 items
+# computing — 2026-12-31 (Tokyo) — 56 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-30 | Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro | https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/
@@ -23,6 +23,7 @@
 - news | PC Watch | 2026-12-30 | 【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由 | https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html
 - news | PC Watch | 2026-12-30 | スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り | https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html
 - blog | The Eclectic Light Company | 2026-12-30 | The best of 2026’s paintings and articles 1 | https://eclecticlight.co/2026/12/30/the-best-of-2026s-paintings-and-articles-1/
+- blog | The Eclectic Light Company | 2026-12-31 | ICYMI: a selection of the best Mac articles of 2026 – 2 | https://eclecticlight.co/2026/12/31/icymi-a-selection-of-the-best-mac-articles-of-2026-2/
 - news | Tom's Hardware | 2026-12-30 | Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models | https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
 - news | Tom's Hardware | 2026-12-30 | Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines | https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception
 - news | Tom's Hardware | 2026-12-30 | Modder uses two RTX 5090 cards in 'SLI' to nearly top the 3DMark Fire Strike Extreme leaderboards | https://www.tomshardware.com/pc-components/gpus/modder-uses-two-rtx-5090-cards-in-sli-to-nearly-top-the-3dmark-fire-strike-extreme-leaderboards-modded-setup-leverages-a-pair-of-gpus-for-a-world-first

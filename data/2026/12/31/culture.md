@@ -1,4 +1,4 @@
-# culture — 2026-12-31 (Tokyo) — 58 items
+# culture — 2026-12-31 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-30 | Protect your online activity for less than $2 a month with this VPN deal | https://mashable.com/tech/dec-30-surfshark-vpn-3-year-subscription
@@ -30,6 +30,13 @@
 - news | Mashable | 2026-12-30 | What is a mog off? Looksmaxxing has officially become a spectator sport | https://mashable.com/life/what-is-mog-off-tiktok-looksmaxxing-trend
 - news | Mashable | 2026-12-30 | Microsoft AI CEOs predictions for 2027 are straight out of science fiction (and that should frighten you) | https://mashable.com/tech/microsoft-ceo-mustafa-suleyman-ai-predictions-2027
 - news | Mashable | 2026-12-31 | Silicon Valley is hiring witches. We asked one why. | https://mashable.com/life/silicon-valley-ai-executives-hiring-witches-astrologers
+- news | Mashable | 2026-12-31 | NYT Connections hints today: Meanings for each word for Dec. 31, 2026 | https://mashable.com/entertainment/nyt-connections-hints-meanings-december-31-2026
+- news | Mashable | 2026-12-31 | NYT Connections hints today: Clues, answers for December 31, 2026 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-31-2026
+- news | Mashable | 2026-12-31 | NYT Strands hints, answers for December 31, 2026 | https://mashable.com/entertainment/strands-nyt-hint-december-31-2026
+- news | Mashable | 2026-12-31 | Wordle today: Answer, hints for December 31, 2026 | https://mashable.com/entertainment/wordle-today-answer-december-31-2026
+- news | Mashable | 2026-12-31 | Hurdle hints and answers for December 31, 2026 | https://mashable.com/entertainment/hurdle-hints-answers-december-31-2026
+- news | Mashable | 2026-12-31 | Moon phase today: What the Moon will look like on December 31, 2026 | https://mashable.com/science/moon-phase-today-dec-31-2026
+- news | Mashable | 2026-12-31 | How to watch USC vs. Ole Miss in the Las Vegas Bowl online for free | https://mashable.com/entertainment/usc-ole-miss-college-football-las-vegas-bowl-2026-live-stream-for-free
 - news | Polygon | 2026-12-30 | ‘Coyote vs. ACME’ Proved Warner Bros. Was Wrong About Looney Tunes | https://www.polygon.com/coyote-vs-acme-looney-tunes-eric-bauza-legacy/
 - news | Polygon | 2026-12-30 | Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released | https://www.polygon.com/avengers-doomsday-fantastic-four-1994-movie-release-petition/
 - news | Polygon | 2026-12-30 | Queen’s Domain 2 May Not Happen, As Creators Have Bigger Plans | https://www.polygon.com/queens-domain-sequel-plans/
@@ -59,3 +66,4 @@
 - news | Rolling Stone | 2026-12-30 | Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribing Dentist as Trial Pushed to April | https://www.rollingstone.com/music/music-news/aaron-carter-son-xanax-prescribing-dentist-trial-delayed-1235685391/
 - news | Rolling Stone | 2026-12-30 | Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’ | https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/
 - news | Rolling Stone | 2026-12-31 | Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame | https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/
+- news | Rolling Stone | 2026-12-31 | Pedro Pascal Fires Back at Online ‘Haters’ Mocking Box Office Bomb | https://www.rollingstone.com/tv-movies/tv-movie-news/pedro-pascal-fires-back-haters-behemoth-box-office-bomb-1235685630/

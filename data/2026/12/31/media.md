@@ -1,4 +1,4 @@
-# media — 2026-12-31 (Tokyo) — 66 items
+# media — 2026-12-31 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-30 | 6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More | https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/
@@ -19,6 +19,8 @@
 - news | Billboard | 2026-12-30 | Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’ | https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/
 - news | Billboard | 2026-12-30 | 12 Latin Songs to Ring in the New Year | https://www.billboard.com/lists/latin-songs-new-years/
 - news | Billboard | 2026-12-31 | Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting | https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/
+- news | Billboard | 2026-12-31 | Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here | https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/
+- news | Billboard | 2026-12-31 | Shihad Saluted With New Zealand’s Order of Merit | https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/
 - news | Deadline | 2026-12-30 | Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027 | https://deadline.com/2026/12/west-end-theater-2027-preview-1237259866/
 - news | Deadline | 2026-12-30 | 10 International TV Reboots & Remakes To Look Out For In 2027 | https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/
 - news | Deadline | 2026-12-30 | ‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’ | https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/
@@ -40,6 +42,8 @@
 - news | Deadline | 2026-12-30 | Indie Releases Ride Year-End Buzz Into 2027 – Specialty Box Office Preview | https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/
 - news | Deadline | 2026-12-30 | Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A. | https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/
 - news | Deadline | 2026-12-31 | Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash | https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/
+- news | Digiday | 2026-12-31 | How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon | https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2026-12-31 | Why 2026 was the year of branded entertainment | https://digiday.com/marketing/why-2026-was-the-year-of-branded-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-30 | Fan-made podcast leads to star connection | https://podnews.net/update/pika-pals-podcast
 - news | The Ankler | 2026-12-30 | Drake’s Out, Tinashe’s In: How Music Critics Move Markets — and Don’t | https://theankler.com/drake-tinashe-ye-olivia-rodrigo/
 - news | The Ankler | 2026-12-30 | ☀️ HBO’s ‘Harry Potter’ Rank vs. Other Tentpoles | https://theankler.com/hbo-harry-potter-rank-vs-other-tentpoles/

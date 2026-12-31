@@ -1,4 +1,4 @@
-# debate — 2026-12-31 (Tokyo) — 102 items
+# debate — 2026-12-31 (Tokyo) — 112 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-30 | Contemporary Writers Have Forgotten How to Write | https://www.city-journal.org/article/mfa-creative-writing-programs-novels
@@ -26,10 +26,15 @@
 - news | National Review via Google News | 2026-12-30 | Democratic Socialists Ignore Cuba’s Communist Failures - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUjJuOGlBSDh4aHNnNkV0bEJkR3ZSYWdiUE1hNno3Vm1fYzgxb21SSTVLVzVqbmVwVzN0WnBTNm54bk91dllWZkVPZ1RwcjY5bDRDWElmSzZnMWRpUkp1SVZ1dHV0N2F4WTNYQ2hXUU9sOVl5NUpkeFpPd0t0Zw?oc=5
 - news | National Review via Google News | 2026-12-30 | Remembering William Barclay Allen, Conservative Scholar - National Review | https://news.google.com/rss/articles/CBMidEFVX3lxTFBxSWxNcXFvYlI3VzlXZm5oMlhjMENuMFQxUTVxdHJLOUJJRThzdmpqenY0YUVIYm1JYlZHY0g2eVEwQ09YZHNMREtDblFic0JVcnptQzAtNkJqZ24yYVZ5Mlh3Q0Y4MEtvZ0s1MHRaVlhIUEJE?oc=5
 - news | National Review via Google News | 2026-12-30 | António Guterres’s Legacy and the U.N.’s Future - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWJGaGJzQk1hd1VTaUlRSU0xaWZiMmprem44cHZETV9fbmQ4QlJEdXdkRFh5cUFoVDh6emFmMmdOYVlyNUFyY0ZSMHpmbHY2OTctOFpoWm5xZzlFS3Y4S3BLOVVrTGNPM05Gc3pvVjA2WVFGUXl2YkdGbVhnbWU0Z3pIcFhIdw?oc=5
+- news | National Review via Google News | 2026-12-30 | Review: ‘Wildwood’ Mixes Animated Wonder with Progressive Politics - National Review | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdktXbktvMndiTXVfdWs4QjRjUkpocm4zbGhWU28ySkE2cVN5aG9VMHYtQjdIN29fWDdYY2N4YXlBbEJBdEhqdlpkUVBpZHMta2ZaYWt6VVlLNTl2SWpla281RjZaZlc3ZEZ5dTdNelo2Q0pIeEE1T2xOQUlxZWpnVGNwT2dNbWZo?oc=5
+- news | National Review via Google News | 2026-12-30 | The Strategic Failures of Trump and Biden’s Crisis Management - National Review | https://news.google.com/rss/articles/CBMijwFBVV95cUxQREgxdnNuRnQwb015YktPUjJzLTlnN0lWeTEwSTg0a2pwRUNaUFU1VGhLNURqWWgxRW9XVEk1Z3lqUFp0SV83dmpqR2FMMGR4VXR2QnhVS0ROb29SZHZ6SmY5N2o2aXlVVXBHTnFjdzhPN1R5YTZxUXExSUEwOS0ybkRlamllemt5Q2RYYXVwZw?oc=5
 - news | National Review via Google News | 2026-12-30 | The Cult of Castro, and the Cult of AI - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxPNGh4RThnU0ZNNE1DUXMwMEpOQkJMcEpsQ0NJZ2o4ci1KWTBXRnducUNsbkZpZ1VvTjNBZFUxX2NqN2QzRWw1X1o5UDNDb1ZsSHJ5bnE3aC01dGU1aEZEVmFkU0JMZVBhVVRJMWZ4eDI4Y1ZiNTBBd1FaX0NEN01wVW5TNmtWTFRkTXc1bEFR?oc=5
 - news | National Review via Google News | 2026-12-30 | Our Most Liberal State Signs Up for Education Freedom Credits - National Review | https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDR3Rks2YnNxTTRUVmtKcGdGR1IyMTBUZEdHNjNEV0JWeUtoTHNSaGNGemJwYVV0LXpzMmdwVnJ2ZTBTblFTR0dfMy1Uc2lodlpYaWlPR1Vadkg5cktxaW9xUXpqeFhmdVlKdlVycjU3aWVOelpfeURNVEdQUnE3cV9XMDJkeDNoVktmY2dhaE5nX19oUUNReU1MRTRPQ19w?oc=5
+- news | National Review via Google News | 2026-12-30 | Media Bemoan the Benefits of Lower Immigration - National Review | https://news.google.com/rss/articles/CBMijAFBVV95cUxOSFlXN2NoRXNQS291ZTBPaVA5VTM3dlhhYnlubVZGeEY5YXJCZGRHY29mQmVySHVUY3RlUFVnRFU3c29JaWJGQ2RuVUVYYUNEX1ZjQ1lPYk9OTXhEZ1ZpTkJLLXNyamxUalViUDVLakRvaXQxaTNjZ3FoejAwYU9GTlhySERfRG5KQUdqUg?oc=5
 - news | National Review via Google News | 2026-12-30 | The Cuba Attack’s Opponents Are as Unpersuasive as Its Advocates - National Review | https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVNVa01HZG5CNzhLWnd3QUMwMXpuYkZNWmc1eGhQSmViWlpBaDZtSm9PRFAwdlNwQ0JiR0NjRkVPMjNhQ25senRRVnItWEktdVpHS2xpRE5CTC0wTTdfU2pKYzJVMS1oLTF6c2RWQUY3bkwxZTVNWkVqTHF4NHJlSmFBbVp3SExqZjdkcDlkNkpwZ3hjd1NHeXp0WGlTLTFEbk1oWWln?oc=5
 - news | National Review via Google News | 2026-12-30 | More on the Unconstitutional Cuba Strikes as a Boon for China and Russia - National Review | https://news.google.com/rss/articles/CBMirwFBVV95cUxNSWVaZVBVZXZTMzNKMDhNbEJVNUtYUWw1Z3F3cWN3TTdyZjVXQm5rLVIzeEtrYnF4emgtOUM1ZlhXeHI5UEp2RlRzQ25uZkxfVGVGd2pwcExxVTZ1X2pwbmhUNnVlb01rNklNV3dWRHZvS1h5VHIyaEtrZ0Rma2U2cmRBRlhPTzliNjNkcVQ0bEMxbUIxeC1XY2dld08xeFRBMVNtXzcwNG5kZ2JxekRV?oc=5
+- news | Quillette | 2026-12-30 | Vivian Bercovici: Is Canada Still a Liberal Democracy? | https://quillette.com/2026/12/30/vivian-bercovici-is-canada-still-a-liberal-democracy/
+- news | Quillette | 2026-12-31 | No Pity for Havana, No Pass for Trump | https://quillette.com/2026/12/31/no-pity-for-havana-no-pass-for-trump-cuba-strike/
 - news | Reason | 2026-12-30 | Brickbat: Better Take the Bus | https://reason.com/2026/12/30/brickbat-better-take-the-bus/
 - news | Reason | 2026-12-30 | Photo: Tesla's Flying Roadster | https://reason.com/2026/12/30/photo-teslas-flying-roadster/
 - news | Reason | 2026-12-30 | Today in Supreme Court History: December 30, 2005 | https://reason.com/volokh/2026/12/30/today-in-supreme-court-history-december-30-2005-8/
@@ -53,8 +58,10 @@
 - news | Reason | 2026-12-30 | The Death of Truth in the Modern Media Age | https://reason.com/volokh/2026/12/30/the-death-of-truth-in-the-modern-media-age/
 - news | Reason | 2026-12-30 | Learning From The Limits to YIMBY Reforms in 2026 | https://reason.com/2026/12/30/learning-from-the-limits-to-yimby-reforms-in-2026/
 - news | Reason | 2026-12-30 | Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It? | https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/
+- news | Reason | 2026-12-31 | Open Thread | https://reason.com/volokh/2026/12/31/open-thread-435/
 - news | Spiked | 2026-12-30 | The BBC has never been so hated | https://www.spiked-online.com/2026/12/30/the-bbc-has-never-been-so-hated/
 - news | Spiked | 2026-12-31 | How flying the England flag became a crime | https://www.spiked-online.com/2026/12/31/how-flying-the-england-flag-became-a-crime/
+- news | Spiked | 2026-12-31 | How the small-boats crisis exposed the emptiness of feminism | https://www.spiked-online.com/2026/12/31/how-the-small-boats-crisis-exposed-the-emptiness-of-feminism/
 - news | The Advocate | 2026-12-30 | 'I can't do anything for you': Transgender woman's sexual assault claim at El Paso ICE facility substantiated | https://www.advocate.com/politics/immigration/transgender-woman-ice-assault-deportation
 - news | The Advocate | 2026-12-30 | Trump giving paid users early access to Truth Social posts is likely illegal | https://www.advocate.com/politics/national/truth-social-trump-api-unconstitutional
 - news | The Advocate | 2026-12-30 | New York gay bar gets death threats for playing new 'Harry Potter' series | https://www.advocate.com/news/nyc-gay-bar-apology-harry-potter-series
@@ -65,6 +72,9 @@
 - news | The Dispatch | 2026-12-30 | Happy New Year! | https://thedispatch.com/newsletter/morning/happy-new-year-2027/
 - news | The Dispatch | 2026-12-30 | Understanding the Risks of Private Equity in Your 401(k) | https://thedispatch.com/newsletter/dispatch-markets/private-equity-401k-risks/
 - news | The Dispatch | 2026-12-30 | Misalignment | https://thedispatch.com/newsletter/boilingfrogs/donald-trump-misalignment-ai-2028/
+- news | The Dispatch | 2026-12-31 | What We Loved in 2026 | https://thedispatch.com/article/what-we-loved-in-2026/
+- news | The Dispatch | 2026-12-31 | What Mattered in Culture in 2026 | https://thedispatch.com/article/culture-2026-year-in-review/
+- news | The Dispatch | 2026-12-31 | Live from Austin: Constitutions, Influential SCOTUS Decisions, and Structural Reform | https://thedispatch.com/podcast/advisoryopinions/live-from-austin-constitutions-influential-scotus-decisions-and-structural-reform/
 - news | The Free Press | 2026-12-30 | The Winners, the Losers, and the Weirdos of 2026 | https://www.thefp.com/p/the-winners-the-losers-and-the-weirdos
 - news | The Free Press | 2026-12-30 | The Free Press Heroes of the Year. Niall Ferguson Grades His Predictions. Plus. . . | https://www.thefp.com/p/the-free-press-heroes-of-the-year
 - news | The Free Press | 2026-12-30 | Jon Ossoff and the Art of Saying Nothing | https://www.thefp.com/p/jon-ossoff-and-the-art-of-saying-president-2028-election
