@@ -1,8 +1,9 @@
-# music — 2026-12-31 (Tokyo) — 86 items
+# music — 2026-12-31 (Tokyo) — 88 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-30 | Venus Theory releases forms:tines FREE Edition for Decent Sampler | https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/
 - news | Bedroom Producers Blog | 2026-12-30 | Plugin Alliance’s five-minute survey gets you $25 off Battalion, Kirchhoff-EQ, and more | https://bedroomproducersblog.com/2026/12/30/plugin-alliance-five-minute-survey/
+- news | CDM (Create Digital Music) | 2026-12-31 | Soundtoys’ Crystallizer is so much more than crystal echoes: sound guide | https://cdm.link/soundtoys-crystallizer-sound-guide/
 - news | Gearnews | 2026-12-30 | My Highlights of 2026: My Equipment, Music, and Media Picks of the Year | https://www.gearnews.com/my-highlights-stefan/
 - news | Gearnews | 2026-12-30 | The Best Combo Amp for Every Budget: Orange, Marshall & More | https://www.gearnews.com/best-combo-amp-for-every-budget-guitar-1/
 - news | KVR Audio effects news | 2026-12-30 | Air-G Audio releases Air-G Tape 2 | https://www.kvraudio.com/news/air-g-audio-releases-air-g-tape-2-70904?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70904
@@ -86,4 +87,5 @@
 - news | Rekkerd | 2026-12-30 | Audio Spices releases Spice Kits drum instrument for Windows & Mac | https://rekkerd.org/audio-spices-releases-spice-kits-drum-instrument-for-windows-mac/
 - news | Rekkerd | 2026-12-30 | FREE: RhyGenerator One MK2 MIDI Rhythm Generator by HoRNet Plugins | https://rekkerd.org/free-rhygenerator-one-mk2-midi-rhythm-generator-by-hornet-plugins/
 - news | Rekkerd | 2026-12-30 | Evolve Dark Matter by Excite Audio on sale for $39 USD | https://rekkerd.org/excite-audio-evolve-dark-matter-virtual-instrument-on-sale/
+- news | Rekkerd | 2026-12-31 | PhotonDSP releases 3D GammaDelay & 3D WideEngine fully interactive 3D virtual audio devices | https://rekkerd.org/photondsp-releases-3d-gammadelay-3d-wideengine-fully-interactive-3d-virtual-audio-devices/
 - news | Synth Anatomy | 2026-12-30 | Arturia Spark 2.5: the final update for the drum machine with the modular heart | https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html

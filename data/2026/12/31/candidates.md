@@ -1,5 +1,5 @@
 # Candidates — 2026-12-31 (Tokyo) — last 24h
-# 1670 eligible items, 1650 after mutes, 1453 distinct stories; top stories per section below.
+# 1739 eligible items, 1719 after mutes, 1521 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -49,7 +49,7 @@
 - 1.0 | official | 1 sources: sfizz | 2026-12-30 | sfizz: Nightly build 2026-12-30 | https://github.com/sfztools/sfizz/releases/tag/nightly-2026-12-30-f867187
   > Programs built on 2026-12-30 from the development version, at the commit f867187 . They may be unstable. They run without installing anything else on Linux…
 
-## music (78 stories)
+## music (80 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-30 | makrofon SPECTER DESKTOP | https://www.kvraudio.com/product/specter-desktop-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43625
   > SPECTER Desktop: every app, out of your head . On headphones, music, games and films play inside your head, with the left and right sides glued to your ears. SPECTER Desktop moves the sound out of your head and onto a natural stage in front of you, like a pair of studio monitors on your desk. It is a standalone app with both engines of the SPECTER plugin, so you need no DAW and no plugin host.…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | Jalopy Music Blood ORNG | https://www.kvraudio.com/product/blood-orng-by-jalopy-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43643
@@ -93,17 +93,19 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-30 | Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech | https://arxiv.org/abs/2612.46818
   > Recognition of dysarthric speech remains challenging, partly because substantial variation in articulation, phonation, speaking rate, and rhythm makes it…
 
-## tech (156 stories)
+## tech (222 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-30 | MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps | https://arxiv.org/abs/2612.45578
   > Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified,…
 - 5.0 | news | 1 sources: Techmeme | 2026-12-30 | Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals (Reuters) | https://www.techmeme.com/261230/p7#a261230p7
   > Reuters : Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals — A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition …
+- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-31 | A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot | https://arxiv.org/abs/2612.47760
+  > Learning-based seam tracking remains vulnerable to the sim-to-real gap, where policies that perform reliably in simulation may fail when deployed on physical robots. Observation fields, task-space actions, coordinate frames, units, timing, command freshness, and controller ownership are often specified by different software layers. We present ABBpy as a modular, auditable, executable, and…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-30 | V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming | https://arxiv.org/abs/2612.46069
   > Vision-guided precision dexterous manipulation demands tight coupling between open-world visual perception and geometrically accurate closed-loop control. Recent weight-space programming methods enable foundation models to synthesize neural controllers without gradient training, yet existing approaches operate blind on fixed scene geometry because reasoning models cannot construct pixel-level…
-- 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-30 | ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling | https://arxiv.org/abs/2612.46953
-  > World-action models (WAMs) couple future world prediction with action generation to ground physical control, yet policies fine-tuned on clean demonstrations degrade sharply under visual scene shifts. Clean demonstrations lack distractors, while uniform video losses reconstruct static backgrounds alongside task motion. Online augmentation adds visual diversity without extra sensors or generative…
+- 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-30 | IBM ends U.S. visa sponsorship for most positions in its consulting division | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
+  > Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 304 # Comments: 249
 - 3.5 | news | 2 sources: Techmeme; Electrek | 2026-12-30 | Tesla lost access to Claude after SpaceX used it to train Grok: report | https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/
-  > Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lost a tool they rely on because of what another Elon Musk company did with it. more…
+  > Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX…
   also: https://www.techmeme.com/261230/p26#a261230p26
 - 3.0 | news | 1 sources: The Verge | 2026-12-30 | Google’s Gemini AI code breach is being investigated by the FBI | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
   > The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a…
@@ -117,8 +119,6 @@
   > Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon
 - 3.0 | news | 1 sources: The Register | 2026-12-30 | Less power, less complexity, less latency: Lambda sings praise for CPO switching | https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
   > OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech
-- 3.0 | blog | 1 sources: Simon Willison | 2026-12-30 | Quoting Helen Toner | https://simonwillison.net/2026/Dec/30/helen-toner/
-  > If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might…
 
 ## computing (43 stories)
 - 4.0 | news | 3 sources: gHacks; The Hacker News; MacRumors | 2026-12-30 | Hacker Stole Google Gemini AI Code | https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/
