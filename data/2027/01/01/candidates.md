@@ -1,5 +1,5 @@
 # Candidates — 2027-01-01 (Tokyo) — last 24h
-# 1502 eligible items, 1488 after mutes, 1313 distinct stories; top stories per section below.
+# 1508 eligible items, 1494 after mutes, 1318 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -89,7 +89,7 @@
 - 1.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-31 | EvSpeech: Learning to Reconstruct Speech with an Event Camera | https://arxiv.org/abs/2612.47419
   > This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle…
 
-## tech (151 stories)
+## tech (154 stories)
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-31 | A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot | https://arxiv.org/abs/2612.47760
   > Learning-based seam tracking remains vulnerable to the sim-to-real gap, where policies that perform reliably in simulation may fail when deployed on physical robots. Observation fields, task-space actions, coordinate frames, units, timing, command freshness, and controller ownership are often specified by different software layers. We present ABBpy as a modular, auditable, executable, and…
 - 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-30 | IBM ends U.S. visa sponsorship for most positions in its consulting division | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
@@ -115,7 +115,7 @@
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-31 | ChatGPT Desktop uploads local code with training and analytics off | https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
   > https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672…
 
-## computing (46 stories)
+## computing (47 stories)
 - 3.0 | news | 1 sources: MacRumors | 2026-12-31 | Apple Declares the Last 15-Inch MacBook Pro Obsolete | https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/
   > Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list , meaning it is generally no longer eligible for hardware service. Apple considers products to be obsolete once more than seven years have passed since it stopped distributing them for sale. Mac laptops may still be eligible for battery-only repairs for up to 10 years, subject to parts…
 - 3.0 | news | 1 sources: Tom's Hardware | 2026-12-31 | NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 | https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027
@@ -134,7 +134,7 @@
 - 1.0 | news | 1 sources: gHacks | 2026-12-31 | glibc Flaw Let Local Users Get Root on Most Linux Distributions for 26 Years | https://www.ghacks.net/2026/12/31/glibc-flaw-cve-2026-136270-linux-root/
   > A glibc flaw tracked as CVE-2026-136270 lets a local user without admin rights get root on default installs of Debian, Ubuntu Desktop, Fedora, RHEL, Amazon…
 
-## security (38 stories)
+## security (39 stories)
 - 6.0 | official | 1 sources: Microsoft Security Update Guide | 2026-12-29 | CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560
   > Updated an acknowledgement. This is an informational change only.
   also: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898

@@ -1,6 +1,7 @@
-# computing — 2027-01-01 (Tokyo) — 20 items
+# computing — 2027-01-01 (Tokyo) — 21 items
 # kind | source | published | title | link
 
+- news | INTERNET Watch | 2026-12-31 | 【注目記事】インターネットを支える「ネットワークエンジニア」の仕事を見てみよう！ 「Interop Tokyo」「Peering Asia」「Internet Week」より | https://internet.watch.impress.co.jp/docs/readitnow/2168302.html
 - news | MacRumors | 2026-12-31 | Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement | https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/
 - news | MacRumors | 2026-12-31 | WhatsApp to Make Lost Photos and Links Easier to Find | https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/
 - news | MacRumors | 2026-12-31 | Apple Declares the Last 15-Inch MacBook Pro Obsolete | https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/

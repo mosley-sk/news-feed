@@ -1,4 +1,4 @@
-# tech — 2027-01-01 (Tokyo) — 35 items
+# tech — 2027-01-01 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-31 | Chromium, The open-source web browser Google Chrome is built from, is in F-Droid | https://f-droid.org/packages/org.chromium.chrome.fdroid/
@@ -7,6 +7,7 @@
 - news | Hacker News (200+ points) | 2026-12-31 | US enacts first law banning prediction market contracts tied to war, terrorism | https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
 - news | Hacker News (200+ points) | 2026-12-31 | ChatGPT Desktop uploads local code with training and analytics off | https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
 - news | Hacker News (200+ points) | 2026-12-31 | Most frontier labs are tracking you, and you cannot stop them | https://awfulaitools.com/blog
+- news | Hacker News (200+ points) | 2026-12-31 | River-1-Base: 2.66T-parameter open-weight model | https://river.ai/river-1-base
 - news | Hacker News (200+ points) | 2026-12-31 | Every new Democrat in the House has campaign money from people at Anthropic | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
 - blog | Hugging Face blog | 2026-12-30 | Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | https://huggingface.co/blog/agentic-resource-discovery
 - news | IEEE Spectrum | 2026-12-31 | Engineer Turns Basic Computer Science Into a Family Board Game | https://spectrum.ieee.org/computer-science-board-game
@@ -25,11 +26,14 @@
 - news | Techmeme | 2026-12-31 | The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal) | https://www.techmeme.com/261231/p17#a261231p17
 - news | Techmeme | 2026-12-31 | Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are "stupid or replaceable" and he will be "more thoughtful" in the future (Jyoti Mann/The Information) | https://www.techmeme.com/261231/p18#a261231p18
 - news | Techmeme | 2026-12-31 | The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg) | https://www.techmeme.com/261231/p19#a261231p19
+- news | Techmeme | 2026-12-31 | SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence) | https://www.techmeme.com/261231/p20#a261231p20
+- news | Techmeme | 2026-12-31 | Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac) | https://www.techmeme.com/261231/p21#a261231p21
 - news | The Register | 2026-12-31 | Acorn A3000 finds new life in a modern desktop companion | https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
 - news | The Register | 2026-12-31 | Pushing 50, Voyager 1 returns to science operations | https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
 - news | The Register | 2026-12-31 | Ladybird browser flies onto Windows | https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719
 - news | The Register | 2026-12-31 | ManxOS steps onto the stage to honor the Isle of Man | https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738
 - news | The Register | 2026-12-31 | NSA names the crypto algos AI has weakened, ruins NYE plans everywhere | https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764
+- news | The Register | 2026-12-31 | No needle needed! Play your records with an iPhone camera and GPT instead | https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770
 - news | The Verge | 2026-12-31 | What made California storms bad enough to postpone the Rose Parade | https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
 - official | llama.cpp | 2026-12-31 | llama.cpp: v1.3.0 | https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13871 | https://github.com/ggml-org/llama.cpp/releases/tag/b13871
