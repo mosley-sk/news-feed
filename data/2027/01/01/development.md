@@ -1,0 +1,10 @@
+# development — 2027-01-01 (Tokyo) — 7 items
+# kind | source | published | title | link
+
+- news | InfoQ | 2026-12-31 | Article: Building a Self-Service Performance Testing Platform | https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-31 | How Artificial Intelligence Changes the Work of Software Engineers | https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-31 | TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops | https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-31 | Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses | https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-31 | Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow | https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2026-12-31 | DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics | https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | The New Stack | 2026-12-31 | OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever” | https://thenewstack.io/brendan-gregg-performance-prompts/

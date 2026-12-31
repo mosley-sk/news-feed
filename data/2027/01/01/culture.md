@@ -1,0 +1,47 @@
+# culture — 2027-01-01 (Tokyo) — 44 items
+# kind | source | published | title | link
+
+- news | Mashable | 2026-12-31 | Take online privacy more seriously in 2027 with this portable VPN Travel Router, now $69 off | https://mashable.com/tech/dec-31-deeper-connect-air-portable-vpn-travel-router
+- news | Mashable | 2026-12-31 | Upgrade your nightstand for 59% off: The Amazon Echo Spot is under $45 right now | https://mashable.com/tech/dec-31-echo-spot-deal
+- news | Mashable | 2026-12-31 | Amazons Echo Dot Max is back at its record-low $49.99 — save 58% | https://mashable.com/tech/dec-31-amazon-echo-dot-max-deal
+- news | Mashable | 2026-12-31 | Award-winning author denies his stories are AI-generated | https://mashable.com/tech/ai-generated-author-kailum-graves-accused-award-winning-australian
+- news | Mashable | 2026-12-31 | Krillion answers today: One in a Krillion questions, answers for Dec. 31, 2026 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-31-2026
+- news | Mashable | 2026-12-31 | Save $20 on the louder, longer-range Apple AirTag (2nd Generation) 4-pack | https://mashable.com/tech/dec-31-apple-airtag-four-pack-deal
+- news | Mashable | 2026-12-31 | Bring your older car into the modern age for just $75 | https://mashable.com/tech/dec-31-9inch-wireless-car-display-with-apple-carplay-android-auto-compatibility
+- news | Mashable | 2026-12-31 | Save $25 on this thoughtful gift for anyone with old film photos | https://mashable.com/tech/dec-31-kodak-slide-n-scan-film-and-slide-scanner
+- news | Mashable | 2026-12-31 | 2027 TV preview: The TV shows you need to know, and where to stream them | https://mashable.com/entertainment/2027-tv-preview
+- news | Mashable | 2026-12-31 | Checking in on the best CES 2026 products: What you can buy and what were still waiting for | https://mashable.com/tech/best-products-ces-2026-one-year-later
+- news | Mashable | 2026-12-31 | Google, Meta, and TikTok lose bid to block social media law | https://mashable.com/tech/google-meta-tiktok-california-bill-social-media-addiction
+- news | Mashable | 2026-12-31 | Whats new to streaming this week? (Jan. 1, 2027) | https://mashable.com/entertainment/new-to-streaming-jan-1-2027
+- news | Mashable | 2026-12-31 | What is Wordle? Heres everything you need to know. | https://mashable.com/article/wordle-word-game-what-is-it-explained
+- news | Mashable | 2026-12-31 | Start 2027 with 2 months of free streaming on Mubi: Heres how to sign up | https://mashable.com/entertainment/dec-31-mubi-free-streaming-deal
+- news | Mashable | 2026-12-31 | Last chance: Take up to 20% off gift cards to Applebees, Crumbl, Gap, Uber, and more | https://mashable.com/life/dec-31-gift-card-deals
+- news | Mashable | 2026-12-31 | Whats open on New Years Eve and New Years Day? Holiday hours at Target, Costco, Walmart, and more. | https://mashable.com/life/new-years-eve-day-holiday-store-hours
+- news | Mashable | 2026-12-31 | Fresh off the griddle: Enjoy all-you-can-eat pancakes at Cracker Barrel today only | https://mashable.com/life/dec-31-cracker-barrel-all-you-can-eat-pancakes-deal
+- news | Mashable | 2026-12-31 | Hackers targeted Anthropic in Christmas AI breach that exposed Google code | https://mashable.com/tech/anthropic-holiday-ai-hack-google-gemini-models
+- news | Mashable | 2026-12-31 | Rare rainbow clouds are lighting up Norways skies, and the internet is mesmerized | https://mashable.com/life/norway-rainbow-mother-of-pearl-clouds-photos
+- news | Mashable | 2026-12-31 | Dont miss this last-chance offer to get 3 months of Kindle+ for 99 cents | https://mashable.com/entertainment/dec-31-kindle-plus-99-cents-deal
+- news | Mashable | 2026-12-31 | I adore the mini Jackery Explorer 100D, and its finally available to buy. Heres how. | https://mashable.com/tech/jackery-explorer-100d-power-station-where-to-buy-first-impressions
+- news | Mashable | 2026-12-31 | How to watch Dick Clarks New Years Rockin Eve: Stream it live from your couch to ring in 2027 | https://mashable.com/entertainment/how-to-watch-dick-clark-new-years-rockin-eve-2027
+- news | Mashable | 2026-12-31 | Wyoming, Virginia declare state of emergency following AI cyberattacks | https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency
+- news | Mashable | 2026-12-31 | How to watch 2026 New Year’s Eve fireworks, 2027 countdown livestreams around the globe | https://mashable.com/life/2026-new-years-eve-fireworks-live-streams-around-world
+- news | Polygon | 2026-12-31 | 6 Must-Watch Horror TV Shows of 2026, Ranked | https://www.polygon.com/best-horror-tv-shows-2026-ranked/
+- news | Polygon | 2026-12-31 | Marvel Fans Fear a Long-Awaited Movie Just Got Canceled | https://www.polygon.com/marvel-armor-wars-cancelled-rumor/
+- news | Polygon | 2026-12-31 | Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time | https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/
+- news | Polygon | 2026-12-31 | GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch | https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/
+- news | Polygon | 2026-12-31 | What Can We Learn From the State of Video Games in 2026? Nothing! | https://www.polygon.com/video-game-industry-2026-analysis/
+- news | Polygon | 2026-12-31 | 10 Worst Movies of 2026, According to Metacritic | https://www.polygon.com/worst-movies-2026-metacritic/
+- news | Polygon | 2026-12-31 | They KEEP asking him to say this... | https://www.polygon.com/video/they-keep-asking-him-to-say-this/
+- news | Polygon | 2026-12-31 | 5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026 | https://www.polygon.com/steam-best-selling-top-played-2026-analysis/
+- news | Polygon | 2026-12-31 | 59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic | https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/
+- news | Polygon | 2026-12-31 | The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It | https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/
+- news | Rolling Stone | 2026-12-31 | Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video | https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/
+- news | Rolling Stone | 2026-12-31 | Atlanta Rapper Lil Tony Arrested on Felony Murder Charges | https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/
+- news | Rolling Stone | 2026-12-31 | GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana | https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/
+- news | Rolling Stone | 2026-12-31 | Underscores Enters the End Zone in ‘Innuendo (I Get U)’ Video | https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/
+- news | Rolling Stone | 2026-12-31 | CNN Livestream: How to Watch Online Without Cable | https://www.rollingstone.com/product-recommendations/lifestyle/how-to-watch-cnn-online-free-1234930832/
+- news | Rolling Stone | 2026-12-31 | Nirvana Bassist Krist Novoselic Calls Socialism a ‘Hipster Thing’ | https://www.rollingstone.com/music/music-news/nirvana-bassist-krist-novoselic-socialism-hipster-thing-1235685870/
+- news | Rolling Stone | 2026-12-31 | Trump Mulls More Strikes in Iran to Start New Year With More Death | https://www.rollingstone.com/politics/politics-news/trump-iran-considers-strikes-new-years-1235685891/
+- news | Rolling Stone | 2026-12-31 | NHL Winter Classic 2027 Livestream: How to Watch Utah vs. Colorado Hockey Game Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nhl-winter-classic-livestream-mammoth-avalanche-free-1235684686/
+- news | Rolling Stone | 2026-12-31 | Pete Townshend Says the Who Are Working on a New Album Due in 2027 | https://www.rollingstone.com/music/music-news/the-who-new-album-2027-pete-townshend-1235685908/
+- news | Rolling Stone | 2026-12-31 | Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’ | https://www.rollingstone.com/music/music-news/lana-del-rey-stove-youve-got-friend-album-track-list-1235685876/

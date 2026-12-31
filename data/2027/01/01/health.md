@@ -1,0 +1,66 @@
+# health — 2027-01-01 (Tokyo) — 63 items
+# kind | source | published | title | link
+
+- news | Medical Xpress | 2026-12-31 | Building your own exercise playlist is sound advice, research shows | https://medicalxpress.com/news/2026-12-playlist-advice.html
+- news | Medical Xpress | 2026-12-31 | Study links overlooked RNA sequences to ALS onset and progression | https://medicalxpress.com/news/2026-12-links-overlooked-rna-sequences-als.html
+- news | Medical Xpress | 2026-12-31 | Finding where breast cancer has spread: AI scans medical records to spot metastatic disease | https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html
+- news | Medical Xpress | 2026-12-31 | Brain cooling during stroke treatment shows mixed results in clinical trials | https://medicalxpress.com/news/2026-12-brain-cooling-treatment-results-clinical.html
+- news | Medical Xpress | 2026-12-31 | New study reveals how key genes help shape the developing human spine | https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html
+- news | Medical Xpress | 2026-12-31 | South Africa confirms Zika virus in traveler from Vietnam | https://medicalxpress.com/news/2026-12-south-africa-zika-virus-vietnam.html
+- journal | NEJM | 2026-11-02 | Management of Moderate Aortic Stenosis in Older Adults — The P in PICOT | https://www.nejm.org/doi/full/10.1056/NEJMe2613400?af=R&rss=currentIssue
+- journal | NEJM | 2026-11-07 | Hyperaldosteronism Remission after Extended Aldosterone Synthase Inhibition | https://www.nejm.org/doi/full/10.1056/NEJMc2611265?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-12 | Zanubrutinib and Rituximab for Previously Untreated Mantle-Cell Lymphoma | https://www.nejm.org/doi/full/10.1056/NEJMoa2610754?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-12 | Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease | https://www.nejm.org/doi/full/10.1056/NEJMoa2606549?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-12 | Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma | https://www.nejm.org/doi/full/10.1056/NEJMoa2610130?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-15 | Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy | https://www.nejm.org/doi/full/10.1056/NEJMoa2613294?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-15 | Bitopertin for Erythropoietic Protoporphyria and X-Linked Protoporphyria | https://www.nejm.org/doi/full/10.1056/NEJMoa2613896?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-26 | Gallbladder Hydrops | https://www.nejm.org/doi/full/10.1056/NEJMicm2610243?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-26 | What Isn’t Yours | https://www.nejm.org/doi/full/10.1056/NEJMp2606877?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-26 | International Physicians and the U.S. Medical Workforce — A Vulnerable Pipeline | https://www.nejm.org/doi/full/10.1056/NEJMp2612756?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-26 | Surrogacy and Abortion in the United States — What’s in the Contract? | https://www.nejm.org/doi/full/10.1056/NEJMp2613404?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer | https://www.nejm.org/doi/full/10.1056/NEJMoa2511031?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Pericarditis | https://www.nejm.org/doi/full/10.1056/NEJMra2604654?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Outbreak of Severe Methemoglobinemia during Maritime Migration | https://www.nejm.org/doi/full/10.1056/NEJMc2613411?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Esophageal Cancer | https://www.nejm.org/doi/full/10.1056/NEJMc2613553?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk | https://www.nejm.org/doi/full/10.1056/NEJMc2613881?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Giredestrant plus Everolimus in Advanced Breast Cancer | https://www.nejm.org/doi/full/10.1056/NEJMc2614033?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Harnessing the Potential of CPR to Save Lives — The RACE to Respond | https://www.nejm.org/doi/full/10.1056/NEJMe2614337?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Copper Deficiency Mimicking Myelodysplastic Neoplasm | https://www.nejm.org/doi/full/10.1056/NEJMicm2609831?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Amlodipine-Induced Gingival Overgrowth | https://www.nejm.org/doi/full/10.1056/NEJMicm2611994?af=R&rss=currentIssue
+- journal | NEJM | 2026-12-30 | Case 37-2026: A 66-Year-Old Woman with Fever, Headache, and Altered Mental Status | https://www.nejm.org/doi/full/10.1056/NEJMcpc2603189?af=R&rss=currentIssue
+- news | STAT News | 2026-12-31 | STAT+: Inside one doctor’s efforts to preserve the lost art of breech births | https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss
+- news | STAT News | 2026-12-31 | Opinion: The most-read First Opinions of 2026 | https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss
+- news | STAT News | 2026-12-31 | STAT+: The top medical advances of 2026 | https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss
+- news | STAT News | 2026-12-31 | 3 trends to watch in trust in science | https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss
+- news | ScienceDaily top health | 2026-12-31 | A tiny chip reveals a hidden weakness in a rare kidney cancer | https://www.sciencedaily.com/releases/2026/12/261230080903.htm
+- news | ScienceDaily top health | 2026-12-31 | Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk | https://www.sciencedaily.com/releases/2026/12/261219011225.htm
+- preprint | medRxiv (all) | 2026-12-31 | A novel homozygous STRIP1 variant is associated with in utero Holoprosencephaly Rhombencephalosynapsis Syndromes | https://www.medrxiv.org/content/10.64898/2026.12.30.26371768v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Molecular and clinical heterogeneity across three shared genetic dimensions of cardiovascular disease | https://www.medrxiv.org/content/10.64898/2026.12.30.26371810v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Use of hyperbaric oxygen therapy in patients diagnosed with surgical site infection after instrumented spinal fusion: A descriptive study using a large Japanese administrative database | https://www.medrxiv.org/content/10.64898/2026.12.31.26371817v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Flexitarian diet and time-restricted eating, alone and combined, for glucose homeostasis and body composition in young men with cardiometabolic risk: a 2x2 factorial randomised controlled trial (FlexiFast) | https://www.medrxiv.org/content/10.64898/2026.12.30.26371784v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Covariate Adjustment in Constrained Treatment-Effect MMRMs: Proportional and Time-Proportional Linear Effect Models for Longitudinal Clinical Trials | https://www.medrxiv.org/content/10.64898/2026.12.30.26371795v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Plasma proteomic associations in Parkinson's disease across globally diverse groups | https://www.medrxiv.org/content/10.64898/2026.12.30.26371793v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Multicenter Study Protocol of Sex-Specific Cancer Risk After Kidney Transplantation | https://www.medrxiv.org/content/10.64898/2026.12.30.26371780v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Rising demand, unchanged unmet need: trends, inequalities and determinants of unmet need for family planning among women in union in Nigeria, 1990-2026 | https://www.medrxiv.org/content/10.64898/2026.12.30.26371788v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Exhaled carbon monoxide in respiratory inpatients: can it be trusted? A prospective controlled study | https://www.medrxiv.org/content/10.64898/2026.12.31.26371822v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Routine campaign data for establishing population denominators on Bioko Island, Equatorial Guinea | https://www.medrxiv.org/content/10.64898/2026.12.30.26371802v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Adolescent psychological distress, diagnosis and subsequent help-seeking in early adulthood: a UK population-based cohort study | https://www.medrxiv.org/content/10.64898/2026.12.31.26371823v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Old fungal foes: Paracoccidioides brasiliensis complex in armadillos and human paracoccidioidomycosis in Ecuador | https://www.medrxiv.org/content/10.64898/2026.12.30.26371767v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Choosing a count-based early-warning rule for dengue: a nested evaluation and calibrated simulation | https://www.medrxiv.org/content/10.64898/2026.12.31.26371824v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | How much information do cycle threshold values add to PCR test counts in infectious disease surveillance? | https://www.medrxiv.org/content/10.64898/2026.12.31.26371818v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Mirabegron Use and Clinical Outcomes in Heart Failure: A Nationwide Cohort Study | https://www.medrxiv.org/content/10.64898/2026.12.31.26371702v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | The Metabolic Neck: Opportunistic CT Angiography Measures and Calculated Cardiovascular Risk in Patients with Acute Neurological Presentations | https://www.medrxiv.org/content/10.64898/2026.12.30.26371805v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Calibration-free estimation of blood pressure using the camera of a smartphone compared against double auscultation: a prospective, single-centre pivotal validation study | https://www.medrxiv.org/content/10.64898/2026.12.31.26371820v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Early Continuous Electroencephalography Neuromonitoring Features Improve Prognostication of Early Favorable Outcomes after Pediatric Severe Traumatic Brain Injury | https://www.medrxiv.org/content/10.64898/2026.12.30.26371809v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | A controlled human malaria infection and transmission (CHMI-T) model for Plasmodium vivax | https://www.medrxiv.org/content/10.64898/2026.12.23.26371359v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Bacteriological spectrum of umbilical cords and omphalitis in neonates from Nigerian healthcare facilities and their antimicrobial susceptibility profiles | https://www.medrxiv.org/content/10.64898/2026.12.31.26370976v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Fractionated escalating prime increases diverse B cells targeting the CD4-binding site in a clinical trial of candidate HIV vaccine 426c.Mod.Core-C4b | https://www.medrxiv.org/content/10.64898/2026.12.30.26369587v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Teaching a Medical AI When to Stand Its Ground: Laptop-Scale Training Succeeds Where Direct Editing Falls Short | https://www.medrxiv.org/content/10.64898/2026.12.31.26371812v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Determinants of stunting among children under five in riverbank settlements of Ogan Ilir Regency, Indonesia | https://www.medrxiv.org/content/10.64898/2026.12.30.26371807v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Using Model Disagreement to Guide Adaptive Verification and Uncertainty-Aware Melanoma Assessment | https://www.medrxiv.org/content/10.64898/2026.12.31.26371825v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies | https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Surgeon-Assisted Event Recognition in Surgical Video Using Multimodal Language Models | https://www.medrxiv.org/content/10.64898/2026.12.30.26371739v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Advancing drug target evaluation with multi-agent artificial intelligence and human genetics | https://www.medrxiv.org/content/10.64898/2026.12.30.26371800v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Biobank-scale Polygenic Risk Prediction with Nonlinear Estimators | https://www.medrxiv.org/content/10.64898/2026.12.30.26371790v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | Changing Geography of Early-Phase Oncology Drug Development in the United States and China, 2005-2025 | https://www.medrxiv.org/content/10.64898/2026.12.31.26371826v1?rss=1
+- preprint | medRxiv (all) | 2026-12-31 | CARS Cart Deployed with AI4Glioma Provides Point-of-Care Glioma Pathology | https://www.medrxiv.org/content/10.64898/2026.12.23.26371323v1?rss=1

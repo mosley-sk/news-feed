@@ -1,0 +1,37 @@
+# media — 2027-01-01 (Tokyo) — 34 items
+# kind | source | published | title | link
+
+- news | Billboard | 2026-12-31 | What Are Our Pop Star New Year’s Resolutions for 2027? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/
+- news | Billboard | 2026-12-31 | 9 Songs Released in 2026 That Should Be Your Mantra for the New Year | https://www.billboard.com/lists/new-year-songs-top-picks-2027-mantra/
+- news | Billboard | 2026-12-31 | John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’ | https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/
+- news | Billboard | 2026-12-31 | 7 Things to Know About ‘The End of the World,’ the 1962 Heartbreak Classic That Sienna Spiro Brought Back to the Hot 100 | https://www.billboard.com/lists/the-end-of-the-world-skeeter-davis-1962-song/
+- news | Billboard | 2026-12-31 | Zara Larsson Addresses Street Fight Rumors After Video Goes Viral | https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/
+- news | Billboard | 2026-12-31 | Madonna Reflects on ‘Confessions II’ Era in Star-Studded Year-End Recap: ‘I Burned 2026 to the Ground!’ | https://www.billboard.com/music/pop/madonna-confessions-ii-2026-year-end-recap-post-1236415589/
+- news | Billboard | 2026-12-31 | The K-Pop Catalog Boom’s New Phase: Stalled Beyond Music Sale & Fractional Investment Momentum | https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/
+- news | Billboard | 2026-12-31 | ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch | https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/
+- news | Billboard | 2026-12-31 | The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’ | https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/
+- news | Deadline | 2026-12-31 | Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years | https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/
+- news | Deadline | 2026-12-31 | Robert Eggers’ ‘Werwulf’ Denied Certification In India | https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/
+- news | Deadline | 2026-12-31 | 2026 Was A “Bleak” Year For Female Directors, According To Annenberg Inclusion Initiative | https://deadline.com/2026/12/2026-bleak-year-female-directors-annenberg-study-1237260334/
+- news | Deadline | 2026-12-31 | Former ‘MasterChef’ Host Gregg Wallace Edits YouTube Video After Viewers Spot His Naked Reflection In Hotel Kettle | https://deadline.com/2026/12/gregg-wallace-youtube-video-naked-reflection-masterchef-1237260740/
+- news | Deadline | 2026-12-31 | Sudanese Drama ‘Blue Card’ Confirms Filming Has Begun; Unveils Partners & First Look | https://deadline.com/2026/12/sudanese-drama-blue-card-filming-partners-first-look-1237260749/
+- news | Deadline | 2026-12-31 | Peter Walker Dies: ‘Somerset’ Actor, Marlboro Man Was 99 | https://deadline.com/2026/12/peter-walker-dead-1237260744/
+- news | Deadline | 2026-12-31 | ‘The Rookie’ Season 9: Eric Winter Previews Tim & Lucy’s Post-Proposal Nightmare, Shares Reaction To His “Blurred Lines” Plea To Fans On Social Media | https://deadline.com/2026/12/the-rookie-season-9-eric-winter-tim-lucy-interview-1237257957/
+- news | Deadline | 2026-12-31 | ‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days | https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/
+- news | Deadline | 2026-12-31 | A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations | https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/
+- news | Deadline | 2026-12-31 | A Look Ahead: What’s Next For Politics & Media In 2027 | https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/
+- news | Deadline | 2026-12-31 | Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70 | https://deadline.com/2026/12/caroline-thompson-dead-1237260827/
+- news | Podnews | 2026-12-31 | Podcasting’s 2026 by the numbers | https://podnews.net/update/2026-by-the-numbers
+- news | The Ankler | 2026-12-31 | Our 10 Most-Read Stories of the Year | https://theankler.com/our-10-most-read-stories-of-the-year/
+- news | The Ankler | 2026-12-31 | Hollywood Is Spending Like There’s No Tomorrow. Why? | https://theankler.com/hollywood-is-spending-like-theres-no-tomorrow-why/
+- news | The Ankler | 2026-12-31 | Hollywood’s Wild Year in 20 Photos | https://theankler.com/hollywood-in-2026-photos-zendaya-connor-storrie/
+- news | TheWrap | 2026-12-31 | A24 Buys Los Angeles’ Los Feliz Theatre, Sets Late 2027 Renovation Plans | https://www.thewrap.com/industry-news/business/a24-buys-los-feliz-theatre/
+- news | TheWrap | 2026-12-31 | The 11 Best Movie Performances of 2026 | https://www.thewrap.com/creative-content/what-to-watch/best-movie-performances-2026/
+- news | TheWrap | 2026-12-31 | Caroline Thompson, ‘Edward Scissorhands’ and ‘The Nightmare Before Christmas’ Screenwriter, Dies at 70 | https://www.thewrap.com/creative-content/movies/caroline-thompson-screenwriter-dies-at-70/
+- news | TheWrap | 2026-12-31 | Robert Eggers’ ‘Werwulf’ Denied Theatrical Release in India | https://www.thewrap.com/creative-content/movies/werwulf-denied-certification-in-india/
+- news | TheWrap | 2026-12-31 | 5 Movies That Finally Got a Streaming Release in 2026 | https://www.thewrap.com/creative-content/movies/long-awaited-movies-finally-streaming-in-2026/
+- news | TheWrap | 2026-12-31 | Margaret Cho Claims a ‘Very Famous Producer Guy’ Offered Her $1 Million for Sex | https://www.thewrap.com/culture-lifestyle/culture/margaret-cho-later-daters-producer-sex-offer/
+- news | TheWrap | 2026-12-31 | ‘Dune: Part Three’ Opens in China After Advance Screenings Were Canceled | https://www.thewrap.com/creative-content/movies/dune-part-three-opens-in-china-dalai-lama/
+- news | TheWrap | 2026-12-31 | The Weird, Wonderful, Woeful Movies That Defined 2026 | https://www.thewrap.com/creative-content/movies/movies-that-defined-2026-film-analysis/
+- news | TheWrap | 2026-12-31 | Everything New on Paramount+ in January 2027 | https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-paramount-january-2027/
+- news | TheWrap | 2026-12-31 | Bob Iger Exits Disney Board With ‘Gratitude & Optimism’ | https://www.thewrap.com/industry-news/business/bob-iger-exits-disney-board/

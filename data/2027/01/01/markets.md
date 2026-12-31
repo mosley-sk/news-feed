@@ -1,0 +1,31 @@
+# markets — 2027-01-01 (Tokyo) — 28 items
+# kind | source | published | title | link
+
+- news | CNBC Top News | 2026-12-30 | Where investors see opportunity in commercial real estate in 2027 | https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html
+- news | CNBC Top News | 2026-12-30 | 3 to 6 months of expenses isn't enough anymore. Here's how much you need in your emergency fund in 2027 | https://www.cnbc.com/select/how-much-money-emergency-fund/
+- news | CNBC Top News | 2026-12-31 | Massive winter storm slams Southern California after bringing blizzard conditions to mountains | https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html
+- news | CNBC Top News | 2026-12-31 | Iran warns it is ready for return to war as Trump said to mull resuming strikes | https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html
+- news | CNBC Top News | 2026-12-31 | Nike: Just buy it — for less, says Mike Khouw | https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html
+- news | CNBC Top News | 2026-12-31 | Your boss can put $5,400 toward your student loans in 2027. Here's what to know | https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html
+- news | CNBC Top News | 2026-12-31 | New Medicaid work requirements are about to go into effect. Many states are not ready | https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html
+- news | CNBC Top News | 2026-12-31 | Energy investing outlook for 2027: Four themes to watch | https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html
+- news | CNBC Top News | 2026-12-31 | Hassett says cyber risks have dropped even as NSA urges faster security upgrades | https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html
+- news | CNBC Top News | 2026-12-31 | 2027 housing market forecast: Mortgage rates, home prices and the AI wild card | https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html
+- news | CNBC Top News | 2026-12-31 | Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more | https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html
+- news | CNBC Top News | 2026-12-31 | Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why | https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html
+- news | CNBC Top News | 2026-12-31 | No Santa and a death cross: 2027 trading kicks off next week on tough footing | https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html
+- news | CNBC Top News | 2026-12-31 | Copper prices jump the most since July 2025 after Trump’s 15% tariff | https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
+- news | CNBC Top News | 2026-12-31 | Our top and bottom 3 stocks this year — and what the laggards need to get back on track | https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html
+- news | MarketWatch Top Stories | 2026-12-31 | How the stock market has been transformed heading into 2027 | https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-31 | The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 | https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-31 | Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. | https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-31 | My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious? | https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-31 | Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback | https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
+- news | WSJ Markets | 2026-12-31 | Stock Market Today: Oil, Treasury Yields Jump on Prospect of Attack on Iran | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Bitcoin Has Flunked Every Test | https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | U.S. Natural Gas Inventories Fall Less Than Expected | https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Tech, Media & Telecom Roundup: Market Talk | https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-e7ef4ce0?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Auto & Transport Roundup: Market Talk | https://www.wsj.com/business/auto-transport-roundup-market-talk-cc25a70e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Energy & Utilities Roundup: Market Talk | https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran | https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | U.S. 10-Year Treasury Yield Ends Year Above 5% | https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main

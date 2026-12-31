@@ -1,0 +1,38 @@
+# tech — 2027-01-01 (Tokyo) — 35 items
+# kind | source | published | title | link
+
+- news | Hacker News (200+ points) | 2026-12-31 | Chromium, The open-source web browser Google Chrome is built from, is in F-Droid | https://f-droid.org/packages/org.chromium.chrome.fdroid/
+- news | Hacker News (200+ points) | 2026-12-31 | Performance Prompts | https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+- news | Hacker News (200+ points) | 2026-12-31 | "Good Enough" Local Inference on Mac | https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/
+- news | Hacker News (200+ points) | 2026-12-31 | US enacts first law banning prediction market contracts tied to war, terrorism | https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
+- news | Hacker News (200+ points) | 2026-12-31 | ChatGPT Desktop uploads local code with training and analytics off | https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+- news | Hacker News (200+ points) | 2026-12-31 | Most frontier labs are tracking you, and you cannot stop them | https://awfulaitools.com/blog
+- news | Hacker News (200+ points) | 2026-12-31 | Every new Democrat in the House has campaign money from people at Anthropic | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
+- blog | Hugging Face blog | 2026-12-30 | Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | https://huggingface.co/blog/agentic-resource-discovery
+- news | IEEE Spectrum | 2026-12-31 | Engineer Turns Basic Computer Science Into a Family Board Game | https://spectrum.ieee.org/computer-science-board-game
+- news | TechCrunch | 2026-12-31 | Nearly 190 new unicorns were minted in 2026 — here they are | https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
+- news | TechCrunch | 2026-12-31 | The next wave of fusion power startups promise to do it cheaper and faster | https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
+- news | TechCrunch | 2026-12-31 | Elizabeth Holmes heads into 2027 still fighting her conviction | https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/
+- news | TechCrunch | 2026-12-31 | The AI graveyard: a running list of projects and startups that didn’t make it | https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+- news | TechCrunch | 2026-12-31 | AI is coming up with math that even experts find strange | https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+- news | Techmeme | 2026-12-31 | Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters) | https://www.techmeme.com/261231/p10#a261231p10
+- news | Techmeme | 2026-12-31 | France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg) | https://www.techmeme.com/261231/p11#a261231p11
+- news | Techmeme | 2026-12-31 | Ethereum researcher Justin Drake urges users to "safely" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin) | https://www.techmeme.com/261231/p12#a261231p12
+- news | Techmeme | 2026-12-31 | In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information) | https://www.techmeme.com/261231/p13#a261231p13
+- news | Techmeme | 2026-12-31 | xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI) | https://www.techmeme.com/261231/p14#a261231p14
+- news | Techmeme | 2026-12-31 | Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth) | https://www.techmeme.com/261231/p15#a261231p15
+- news | Techmeme | 2026-12-31 | OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux) | https://www.techmeme.com/261231/p16#a261231p16
+- news | Techmeme | 2026-12-31 | The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal) | https://www.techmeme.com/261231/p17#a261231p17
+- news | Techmeme | 2026-12-31 | Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are "stupid or replaceable" and he will be "more thoughtful" in the future (Jyoti Mann/The Information) | https://www.techmeme.com/261231/p18#a261231p18
+- news | Techmeme | 2026-12-31 | The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg) | https://www.techmeme.com/261231/p19#a261231p19
+- news | The Register | 2026-12-31 | Acorn A3000 finds new life in a modern desktop companion | https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
+- news | The Register | 2026-12-31 | Pushing 50, Voyager 1 returns to science operations | https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
+- news | The Register | 2026-12-31 | Ladybird browser flies onto Windows | https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719
+- news | The Register | 2026-12-31 | ManxOS steps onto the stage to honor the Isle of Man | https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738
+- news | The Register | 2026-12-31 | NSA names the crypto algos AI has weakened, ruins NYE plans everywhere | https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764
+- news | The Verge | 2026-12-31 | What made California storms bad enough to postpone the Rose Parade | https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
+- official | llama.cpp | 2026-12-31 | llama.cpp: v1.3.0 | https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13871 | https://github.com/ggml-org/llama.cpp/releases/tag/b13871
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13874 | https://github.com/ggml-org/llama.cpp/releases/tag/b13874
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13875 | https://github.com/ggml-org/llama.cpp/releases/tag/b13875
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13876 | https://github.com/ggml-org/llama.cpp/releases/tag/b13876
