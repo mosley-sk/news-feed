@@ -1,7 +1,8 @@
-# tech — 2026-12-31 (Tokyo) — 192 items
+# tech — 2026-12-31 (Tokyo) — 225 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-30 | Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed | https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/
+- news | 404 Media | 2026-12-31 | Earth’s Rotation is Becoming More Unstable, Scientists Discover | https://www.404media.co/earths-rotation-is-becoming-more-unstable-scientists-discover/
 - official | Apple MLX | 2026-08-25 | Apple MLX: v0.32.2 | https://github.com/ml-explore/mlx/releases/tag/v0.32.2
 - official | Apple MLX | 2026-09-29 | Apple MLX: v0.32.3 | https://github.com/ml-explore/mlx/releases/tag/v0.32.3
 - official | Apple MLX | 2026-10-14 | Apple MLX: v0.32.4 | https://github.com/ml-explore/mlx/releases/tag/v0.32.4
@@ -21,11 +22,15 @@
 - news | Ars Technica | 2026-12-30 | Customers paid the price for smart gadget companies’ growing pains in 2026 | https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/
 - news | Ars Technica | 2026-12-30 | The Trump Administration doesn't have a science policy; it has four | https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
 - news | Ars Technica | 2026-12-30 | Do drummers face higher death risk? An analysis of the Spinal Tap curse | https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+- news | Ars Technica | 2026-12-31 | The best cars Ars Technica drove in 2026 | https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/
+- news | Ars Technica | 2026-12-31 | Amazon's “indigenous breads,” thought to be a fungus, were actually bread | https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/
+- news | Hacker News (200+ points) | 2026-12-27 | ARMing Java: digging into an obscure hardware JVM | https://fractalfir.github.io/generated_html/jazelle.html
 - news | Hacker News (200+ points) | 2026-12-28 | Ask HN: Is requiring Full Disk Access for a coding test normal now? | https://news.ycombinator.com/item?id=51090202
 - news | Hacker News (200+ points) | 2026-12-28 | 1700 rave tapes from 1988-1995 uploaded to Internet Archive | https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to
 - news | Hacker News (200+ points) | 2026-12-29 | Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM | https://john-leitch.github.io/win31.html
 - news | Hacker News (200+ points) | 2026-12-29 | String operations are evil | https://boppreh.com/strings
 - news | Hacker News (200+ points) | 2026-12-30 | Beating Neural Nets with Code | https://trinkle23897.github.io/beating-neural-nets/
+- news | Hacker News (200+ points) | 2026-12-30 | Why I love Julia | https://blog.ofdisorder.de/blogs/006.html
 - news | Hacker News (200+ points) | 2026-12-30 | Show HN: Websites that closed for the holidays for security reasons | https://www.adriankrebs.ch/blog/holiday-shutdowns/
 - news | Hacker News (200+ points) | 2026-12-30 | 'I'd like to speak to a human.' In California, that will soon be a right | https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
 - news | Hacker News (200+ points) | 2026-12-30 | Shrooms.md – recreational drugs for your agent | https://github.com/xraymemory/shrooms.md
@@ -40,13 +45,20 @@
 - news | Hacker News (200+ points) | 2026-12-30 | USG Follow-Up Joint Statement on Post Quantum Cryptography | https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/
 - news | Hacker News (200+ points) | 2026-12-30 | NIST – Cryptographic Algorithm Transitions | https://csrc.nist.gov/projects/crypto-transitions
 - news | Hacker News (200+ points) | 2026-12-31 | Anthropic replaced the spyware Umber Finch with another: Glistening Summit | https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/
+- news | Hacker News (200+ points) | 2026-12-31 | Computer, Please | https://computerplease.dev/
 - news | Hacker News (200+ points) | 2026-12-31 | Request Your Claude Data | https://declauding.org/
+- news | Hacker News (200+ points) | 2026-12-31 | WhatsApp's metadata collection undermines end-to-end encryption | https://symbolic.software/blog/2026-12-30-whatsapp/
+- news | Hacker News (200+ points) | 2026-12-31 | Claude Sift Beacon Evidence | https://github.com/DavidBellamy/claude-sift-beacon-evidence
+- news | Hacker News (200+ points) | 2026-12-31 | Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate | https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite
+- news | Hacker News (200+ points) | 2026-12-31 | Tell HN: Happy New Year | https://news.ycombinator.com/item?id=51130763
 - news | IEEE Spectrum | 2026-12-29 | AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
 - news | IEEE Spectrum | 2026-12-30 | Top Tech 2027 | https://spectrum.ieee.org/special-reports/top-tech-2027/
 - news | IEEE Spectrum | 2026-12-30 | 11 Engineering Milestones to Expect in 2027 | https://spectrum.ieee.org/engineering-milestones-in-2027
+- news | IEEE Spectrum | 2026-12-31 | Here’s to a Year of Innovating Interestingly | https://spectrum.ieee.org/weird-times-in-tech
 - news | MIT Technology Review | 2026-12-30 | Job titles of the future: Neural implant trainer | https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
 - news | MIT Technology Review | 2026-12-30 | Here are the climate highs and lows of 2026 | https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
 - news | MIT Technology Review | 2026-12-30 | Roundtables: Unveiling the 10 Breakthrough Technologies of 2027 | https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
+- news | MIT Technology Review | 2026-12-31 | How Copenhagen charts a path forward for clean shipping | https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/
 - official | MLX LM | 2026-04-07 | MLX LM: v0.31.2 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.31.2
 - official | MLX LM | 2026-04-22 | MLX LM: v0.31.3 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.31.3
 - official | MLX LM | 2026-10-15 | MLX LM: v0.32.0 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.0
@@ -100,6 +112,9 @@
 - news | Techmeme | 2026-12-31 | Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times) | https://www.techmeme.com/261231/p4#a261231p4
 - news | Techmeme | 2026-12-31 | Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless) | https://www.techmeme.com/261231/p5#a261231p5
 - news | Techmeme | 2026-12-31 | OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times) | https://www.techmeme.com/261231/p6#a261231p6
+- news | Techmeme | 2026-12-31 | Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy) | https://www.techmeme.com/261231/p7#a261231p7
+- news | Techmeme | 2026-12-31 | 37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac) | https://www.techmeme.com/261231/p8#a261231p8
+- news | Techmeme | 2026-12-31 | Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal) | https://www.techmeme.com/261231/p9#a261231p9
 - news | The Register | 2026-12-30 | Many are queued, few are chosen in the scrap for public supercomputer time | https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374
 - news | The Register | 2026-12-30 | Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee | https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
 - news | The Register | 2026-12-30 | MariaDB welcomes AI-assisted contributions, but wants humans accountable | https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036
@@ -107,7 +122,12 @@
 - news | The Register | 2026-12-30 | International Space Station chills out during the holidays | https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603
 - news | The Register | 2026-12-30 | Airport departure board has lost the GPS plot | https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595
 - news | The Register | 2026-12-30 | SpaceX unveils plans to sling satellites at the the Moon | https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627
+- news | The Register | 2026-12-30 | SpaceX unveils plans to sling satellites at the Moon | https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627
 - news | The Register | 2026-12-30 | Bringing old OSes back to life on modern hardware | https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633
+- news | The Register | 2026-12-31 | Phishers created fake video conference to fool CEO into giving up his password | https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643
+- news | The Register | 2026-12-31 | Airbus wings it to French cloud, but leaves plenty of baggage at AWS | https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442
+- news | The Register | 2026-12-31 | Microsoft Windows woefully behind the times at keeping time | https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847
+- news | The Register | 2026-12-31 | Ruby 4.1.0 addresses the RAMpocalypse | https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658
 - news | The Verge | 2026-12-30 | Google pulls yet another Pixel AI feature that it hyped at launch | https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
 - news | The Verge | 2026-12-30 | The year AI hacked it all | https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
 - news | The Verge | 2026-12-30 | Nvidia funded an explosion of AI companies — now it might leave them hanging | https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
@@ -116,6 +136,9 @@
 - news | The Verge | 2026-12-30 | Snapchat will add a 90-minute time limit for teens as part of child safety settlement | https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
 - news | The Verge | 2026-12-30 | Trump signs ban on prediction market gambling involving war and death | https://www.theverge.com/news/1063637/death-bets-prediction-market-law
 - news | The Verge | 2026-12-30 | The EPA won’t pull the plug on its online archive just yet | https://www.theverge.com/policy/1063798/epa-web-archive-delay
+- news | The Verge | 2026-12-31 | 2026’s biggest power play | https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+- news | The Verge | 2026-12-31 | Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas | https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas
+- news | The Verge | 2026-12-31 | 2026: a year in art on The Verge | https://www.theverge.com/tech/1063368/art-2026-best
 - news | Wired | 2026-12-30 | A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying | https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/
 - news | Wired | 2026-12-30 | This Google Earth Alternative for the Mac Is Totally Free to Use | https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/
 - news | Wired | 2026-12-30 | Focal Diva Mezza Utopia Review: A Class of One | https://www.wired.com/review/focal-diva-mezza-utopia/
@@ -123,6 +146,16 @@
 - news | Wired | 2026-12-30 | The Year That MAHA Crashed and Burned | https://www.wired.com/story/expired-tired-wired-maha-waning-influence/
 - news | Wired | 2026-12-30 | Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot | https://www.wired.com/story/best-pet-hair-vacuums/
 - news | Wired | 2026-12-30 | Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ | https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/
+- news | Wired | 2026-12-31 | The QR Code Backlash Is Back | https://www.wired.com/story/the-qr-code-backlash-is-back/
+- news | Wired | 2026-12-31 | The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More | https://www.wired.com/gallery/best-mobile-phone-carrier/
+- news | Wired | 2026-12-31 | 10 Best Travel Cameras (2026), Tested and Reviewed | https://www.wired.com/gallery/best-travel-cameras/
+- news | Wired | 2026-12-31 | I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes | https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/
+- news | Wired | 2026-12-31 | WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons | https://www.wired.com/story/expired-tired-wired-2026-news-quiz/
+- news | Wired | 2026-12-31 | The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’ | https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/
+- news | Wired | 2026-12-31 | Sennheiser Momentum True Wireless 5 Review: Fit and Finish | https://www.wired.com/review/sennheiser-momentum-true-wireless-5/
+- news | Wired | 2026-12-31 | Razer Basilisk V4 Pro Review: Excellent for Work and Play | https://www.wired.com/review/razer-basilisk-v4-pro/
+- news | Wired | 2026-12-31 | Best Air Purifier of 2027: Tested Picks for Every Room | https://www.wired.com/story/best-air-purifiers/
+- news | Wired | 2026-12-31 | 6 App Settings I Changed for a Better New Year | https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/
 - preprint | arXiv cs.RO (robotics) | 2026-12-31 | What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation | https://arxiv.org/abs/2612.47340
 - preprint | arXiv cs.RO (robotics) | 2026-12-31 | Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction | https://arxiv.org/abs/2612.47388
 - preprint | arXiv cs.RO (robotics) | 2026-12-31 | Pain as a Common Interface Between Failure Models and Robot Policies | https://arxiv.org/abs/2612.47391

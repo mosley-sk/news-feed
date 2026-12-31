@@ -1,5 +1,5 @@
 # Candidates — 2026-12-31 (Tokyo) — last 24h
-# 1575 eligible items, 1557 after mutes, 1378 distinct stories; top stories per section below.
+# 1619 eligible items, 1600 after mutes, 1427 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -43,18 +43,23 @@
 - 1.0 | official | 1 sources: sfizz | 2026-12-30 | sfizz: Nightly build 2026-12-30 | https://github.com/sfztools/sfizz/releases/tag/nightly-2026-12-30-f867187
   > Programs built on 2026-12-30 from the development version, at the commit f867187 . They may be unstable. They run without installing anything else on Linux…
 
-## music (72 stories)
+## music (104 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-30 | makrofon SPECTER DESKTOP | https://www.kvraudio.com/product/specter-desktop-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43625
   > SPECTER Desktop: every app, out of your head . On headphones, music, games and films play inside your head, with the left and right sides glued to your ears. SPECTER Desktop moves the sound out of your head and onto a natural stage in front of you, like a pair of studio monitors on your desk. It is a standalone app with both engines of the SPECTER plugin, so you need no DAW and no plugin host.…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | Jalopy Music Blood ORNG | https://www.kvraudio.com/product/blood-orng-by-jalopy-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43643
   > Blood ORNG is a free, open source kit for making your own audio plug-ins. You write the sound in Blood, or tell a coding agent what you want, and it builds a VST3 for Mac, Windows and Linux, and an Audio Unit on the Mac. MIT license. We're Jalopy Music. Coding agents wrote much of the kit. Read More
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | MSDplugins Razor Blaster Amplifier | https://www.kvraudio.com/product/razor-blaster-amplifier-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43663
+  > Razor Blaster VST3: a free two-channel high-gain head in the style of the solid-state amps behind 90s groove metal. A fast, hard attack, lows that stay tight under palm mutes, and a top end that cuts through a full band. Channel 2 is high gain, channel 1 is clean, each with its own GAIN and MASTER, sharing BASS, MIDDLE, TREBLE, PRESENCE and REVERB. The hidden TRIM panel holds a 6-band EQ and a…
 - 5.0 | news | 3 sources: KVR Audio top stories; KVR new plugins & apps; Rekkerd | 2026-12-30 | Swivel Audio releases Sum1 Console and Tape Plug-in - free for a limited time | https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908
   > Swivel Audio has released Sum1 , a plug-in that models different stages of an analog recording and mixing chain across a DAW session. In Channel mode, Sum1 models a 15 ips multitrack tape machine and a console channel. Bus mode applies a group amplifier to the DAW's summed signal. Master mode models the stereo output stage and a 30 ips tape print. With Sum1 on the tracks, buses and master, more…
   also: https://www.kvraudio.com/product/sum1-by-swivel-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43591 https://rekkerd.org/free-sum1-console-and-tape-plugin-by-swivel-audio-limited-time/
+- 4.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-31 | Northtribe Productions updates Syllasyn to v1.3.0 - adds macOS Universal, Linux & redesigned UI | https://www.kvraudio.com/news/northtribe-productions-updates-syllasyn-to-v1-3-0---adds-macos-universal-linux-and-redesigned-ui-70923?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70923
+  > Northtribe Productions has updated Syllasyn , its offline synthesis-based singing speech synthesizer, to version 1.3.0. The v1.3.0 release expands Syllasyn into a full cross-platform instrument with native macOS Universal (Apple Silicon & Intel) and Linux x86_64 builds alongside Windows 64-bit, accompanied by a redesigned hardware-inspired user interface. New in v1.3.0: macOS Universal Support :…
+  also: https://www.kvraudio.com/product/ft2-pro-by-northtribe-productions?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43640
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-30 | Arturia Spark 2.5: the final update for the drum machine with the modular heart | https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html
-  > Arturia has surprisingly released Spark 2.5, a final update for its drum machine plugin with native Apple Silicon support, VST3, and more. The V Collection is Arturia’s instrument bundle, which is constantly growing. It features [...] The post Arturia Spark 2.5: the final update for the drum machine with the modular heart appeared first on SYNTH ANATOMY .
+  > Arturia has surprisingly released Spark 2.5, a final update for its drum machine plugin with native Apple Silicon support, VST3, and more. The V Collection is…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-30 | Atix Universe releases Rotofield Orbital Panorama Modulation Plugin | https://www.kvraudio.com/news/atix-universe-releases-rotofield-orbital-panorama-modulation-plugin-70909?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70909
-  > Atix Universe has released Rotofield , an orbital panorama modulation plugin designed to move stereo placement beyond traditional left-and-right auto-panning. Built around a radar-guided Rotation core, Rotofield pairs independent AM and FM modulation depths with per-stage phase offsets and switchable Tempo Sync or free-running Hz waveform control to turn static stereo fields into controlled,…
+  > Atix Universe has released Rotofield , an orbital panorama modulation plugin designed to move stereo placement beyond traditional left-and-right auto-panning.…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-30 | Mercuriall Audio updates Ampbox with two free effects: Distortus Maximus and Reverb Next | https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70896
   > To celebrate the New Year, Mercuriall Audio Software has released a holiday update for its Ampbox platform, adding two new free effects modules: Distortus…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-30 | Audio Studio Pro updates NoiseWave to v3.4.0, Aurora to v4.1.0 and COM to v1.4.0 | https://www.kvraudio.com/news/audio-studio-pro-updates-noisewave-to-v3-4-0-aurora-to-v4-1-0-and-com-to-v1-4-0-70879?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70879
@@ -63,16 +68,10 @@
   > Comet Sound has released Af-Loat Chorus , a free chorus plug-in with four controls (Rate, Depth, Width and Mix) and a display that changes in real time as you…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-30 | ADB Records releases ADB Stereo Field v2.0 with eight-band Width Curve and AAX Support | https://www.kvraudio.com/news/adb-records-releases-adb-stereo-field-v2-0-with-eight-band-width-curve-and-aax-support-69757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=69757
   > ADB Records has updated ADB Stereo Field , its free stereo imaging plug-in for Windows, macOS and Linux, to version 2.0. The update adds an eight-band Width…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-30 | MontroneDSP SWARA XT - Hybrid Monosynth | https://www.kvraudio.com/product/swara-xt---hybrid-monosynth-by-montronedsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43627
-  > A sound is only the beginning. Make it move. Two oscillators. 35 sound choices. 37 tuning systems. 16 steps . SWARA XT is a hybrid monophonic synthesizer built…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-30 | Rast Sound releases NewLimit limiter effect plugin for Windows and macOS | https://rekkerd.org/rast-sound-releases-newlimit-limiter-effect-plugin-for-windows-and-macos/
   > Rast Sound has announced the release of a new limiter plugin that is designed to bring a new way to limit. Featuring “Touch” and “Lift”, NewLimit lets users…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-30 | Heritage Audio launches LANG ELECTRONICS Inc. 500 Series Collection | https://rekkerd.org/heritage-audio-launches-lang-electronics-inc-500-series-collection/
-  > Heritage Audio has announced the release of a new plugin suite that brings the iconic sound of New York, from tracking to final polish. LANG ELECTRONICS Inc.…
 
-## audio (10 stories)
-- 5.0 | official | 1 sources: Ultimate Vocal Remover | 2026-12-28 | Ultimate Vocal Remover: Ultimate Vocal Remover 6.0.3 | https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3
-  > Ultimate Vocal Remover 6.0.3 UVR6 is now on the Mac and on Linux! Thank you all so much for the reports, the ideas and the models. This is a big update, and a lot of it is what you asked for. How to Update Open the section for your computer below to see which file to download. Windows Downloads Already on v6.0.0 to v6.0.2? Download the small patch for your build and run it. Your models and…
+## audio (9 stories)
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-31 | SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays | https://arxiv.org/abs/2612.48919
   > Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech enhancement must suppress interfering speakers while retaining the spatial information required for accurate spatial reproduction. This becomes…
 - 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-31 | GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations | https://arxiv.org/abs/2612.48515
@@ -82,22 +81,24 @@
 - 1.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-31 | Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding | https://arxiv.org/abs/2612.47640
   > Decoding semantic representation of speech directly from electroencephalogram (EEG) across multi-day sessions remains a critical challenge due to severe signal non-stationarity and session dependent domain shifts. To achieve robust cross session semantic decoding, we propose a framework that unifies spatio spectral representations with domain adversarial learning. By transforming raw EEG epochs…
 - 1.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-31 | Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR | https://arxiv.org/abs/2612.48071
-  > In prefix-conditioned CTC (CTC-Cond) speculative ASR, right after a target correction, base CTC-Cond's next-round position-1 hit rate drops below 60%,…
+  > In prefix-conditioned CTC (CTC-Cond) speculative ASR, right after a target correction, base CTC-Cond's next-round position-1 hit rate drops below 60%, discarding entire blocks. We pair rolling CTC-Cond dynamic top-64 acoustic shortlists with a 3.32M-param token-history reranker in CUDA Graphs. On TEST_MEETING 2k, paired audits show our reranker lifts post-correction position-1 accuracy by +16.5…
 - 1.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-31 | EvSpeech: Learning to Reconstruct Speech with an Event Camera | https://arxiv.org/abs/2612.47419
   > This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle…
 
-## tech (151 stories)
+## tech (175 stories)
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-31 | A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot | https://arxiv.org/abs/2612.47760
   > Learning-based seam tracking remains vulnerable to the sim-to-real gap, where policies that perform reliably in simulation may fail when deployed on physical robots. Observation fields, task-space actions, coordinate frames, units, timing, command freshness, and controller ownership are often specified by different software layers. We present ABBpy as a modular, auditable, executable, and…
 - 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-30 | IBM ends U.S. visa sponsorship for most positions in its consulting division | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
   > Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 304 # Comments: 249
+- 4.0 | news | 1 sources: MIT Technology Review | 2026-12-31 | How Copenhagen charts a path forward for clean shipping | https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/
+  > Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…
 - 3.5 | news | 2 sources: Techmeme; Electrek | 2026-12-30 | Tesla lost access to Claude after SpaceX used it to train Grok: report | https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/
   > Tesla’s engineers lost access to Anthropic’s Claude for a few days last month because of SpaceX, according to a new report from The New York Times. SpaceX engineers had been secretly using Anthropic’s AI models to train Grok. The report doesn’t accuse Tesla’s engineers of doing anything wrong. They lost a tool they rely on because of what another Elon Musk company did with it. more…
   also: https://www.techmeme.com/261230/p26#a261230p26
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-31 | One Trajectory, Whole-Body Control | https://arxiv.org/abs/2612.47406
   > AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the path in the initial upright frame. The policy tracks the selected endpoint in space and uses the other three as body-relative posture cues. In…
 - 3.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-31 | Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent | https://arxiv.org/abs/2612.47702
-  > Explicit reasoning helps robot-use agents adapt to new instructions, but reasoning before every action makes even familiar tasks slow. We introduce Second Nature, a framework that combines two modes of robotic control in a single model. The agent practices in thinking mode, reasoning through each action, and consolidates its own successful experience into a fast habitual mode that acts without…
+  > Explicit reasoning helps robot-use agents adapt to new instructions, but reasoning before every action makes even familiar tasks slow. We introduce Second…
 - 3.0 | news | 1 sources: The Verge | 2026-12-30 | Google’s Gemini AI code breach is being investigated by the FBI | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
   > The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a…
 - 3.0 | news | 1 sources: The Verge | 2026-12-30 | Nvidia funded an explosion of AI companies — now it might leave them hanging | https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
@@ -108,13 +109,11 @@
   > If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.
 - 3.0 | news | 1 sources: The Register | 2026-12-30 | SpaceX unveils plans to sling satellites at the the Moon | https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627
   > Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon
+  also: https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627
 - 3.0 | news | 1 sources: The Register | 2026-12-30 | Less power, less complexity, less latency: Lambda sings praise for CPO switching | https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365
   > OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-30 | Vegetables are now half as nutritious than 60 years ago | https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html
-  > Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL:…
-  also: https://trinkle23897.github.io/beating-neural-nets/ https://boppreh.com/strings
 
-## computing (30 stories)
+## computing (50 stories)
 - 3.5 | news | 2 sources: gHacks; The Hacker News | 2026-12-29 | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack | https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
   > Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. "The attacker exploited a vulnerability involving an employee
   also: https://www.ghacks.net/2026/12/30/gemini-4-hydrogen-carbon-code-stolen/
@@ -124,16 +123,16 @@
   > The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.
 - 3.0 | news | 1 sources: Tom's Hardware | 2026-12-30 | Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks | https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks
   > Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.
+- 3.0 | news | 1 sources: MacRumors | 2026-12-31 | ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac | https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps/
+  > ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac. When OpenAI brought Codex to the ChatGPT app in May, iPhone users could pick up a coding session running on a paired Mac. The live previews that OpenAI announced on December 28 use Codex Cloud, which runs coding tasks on the company's own computers. To get started, iPhone users…
+- 3.0 | news | 1 sources: Tom's Hardware | 2026-12-31 | Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers | https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
+  > A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked…
 - 1.0 | blog | 1 sources: The Eclectic Light Company | 2026-12-30 | The best of 2026’s paintings and articles 1 | https://eclecticlight.co/2026/12/30/the-best-of-2026s-paintings-and-articles-1/
-  > Painted fans, Tasso's epic. the Golden Bend in Amsterdam, a rainy street at night in Berlin, the urban poor of Paris, a gambling den, a bored painter in Rouen, Art Nouveau stained glass, and Impressionists at dinner.
+  > Painted fans, Tasso's epic. the Golden Bend in Amsterdam, a rainy street at night in Berlin, the urban poor of Paris, a gambling den, a bored painter in Rouen,…
 - 1.0 | news | 1 sources: gHacks | 2026-12-30 | AmcaStealer Malware Breaks Chrome's App-Bound Encryption to Steal Passwords and Cookies on Windows | https://www.ghacks.net/2026/12/30/amcastealer-chrome-app-bound-encryption-bypass/
   > AmcaStealer is a new Windows malware that breaks Chrome's App-Bound Encryption to steal saved passwords, cookies and payment cards. Thank you for being a…
-- 1.0 | news | 1 sources: gHacks | 2026-12-30 | Apple Will Require Parents to Confirm Ages on Under-18 New Apple Accounts in California | https://www.ghacks.net/2026/12/30/apple-account-age-confirmation-california/
-  > Starting January 1, 2027, Apple will require a parent or guardian to confirm the age of users under 18 on all new Apple Accounts in California. Thank you for…
-- 1.0 | news | 1 sources: MacRumors | 2026-12-30 | Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories | https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/
-  > Anker's New Year Sale is in full swing this week, offering direct discounts on the most popular charging accessories of 2026. This event also includes bundle…
 
-## security (37 stories)
+## security (50 stories)
 - 6.0 | official | 1 sources: Microsoft Security Update Guide | 2026-12-29 | CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560
   > Updated an acknowledgement. This is an informational change only.
   also: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898
@@ -178,10 +177,11 @@
   > – : Andreas Rasmussen - Unsplash Wir haben unser Spendenziel erreicht! Für uns ist das eine riesengroße Erleichterung und Ansporn zugleich. Wir danken euch von Herzen für eure Unterstützung, euren Zuspruch und das große Vertrauen, das ihr uns entgegenbringt.
 
 ## opensource (22 stories)
+- 3.5 | news | 2 sources: Phoronix; Tom's Hardware | 2026-12-30 | Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026 | https://www.phoronix.com/review/nvidia-nouveau-eoy2026
+  > As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.
+  also: https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers
 - 3.0 | news | 1 sources: LWN.net | 2026-12-30 | [$] Paperless-ngx: a document-management system | https://lwn.net/Articles/1107829/
   > Has the paperless office come any closer to a reality since LWN last covered the topic ten years ago? The perfect solution hasn't arrived yet, but document-management system Paperless-ngx , which evolved from its parent projects Paperless and Paperless-ng , has moved the ball forward. It offers a number of features for managing scanned documents, such as optical character recognition (OCR),…
-- 3.0 | news | 1 sources: Phoronix | 2026-12-30 | Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026 | https://www.phoronix.com/review/nvidia-nouveau-eoy2026
-  > As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.
 - 3.0 | news | 1 sources: Phoronix | 2026-12-30 | NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video | https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan
   > As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...
 - 3.0 | news | 1 sources: OMG! Ubuntu! | 2026-12-31 | Flathub delivered over 1 BILLION app updates in 2026 | https://www.omgubuntu.co.uk/2026/12/flathub-1-billion-app-updates-2026
@@ -218,17 +218,17 @@
 - 3.0 | news | 1 sources: InfoQ | 2026-12-31 | Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains | https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
   > Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and…
 
-## world (199 stories)
+## world (186 stories)
 - 9.0 | news | 5 sources: BBC World; Al Jazeera; France 24; Japan Today +1 | 2026-12-30 | Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire | https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire
   > Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire. Further prisoner swaps were expected on Thursday.
   also: https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss
-- 4.0 | news | 3 sources: BBC World; Japan Today; Al Jazeera | 2026-12-30 | 'Dune' to show in China after Dalai Lama spat spoils premiere | https://japantoday.com/category/entertainment/%27dune%27-to-show-in-china-after-dalai-lama-spat-spoils-premiere
-  > The new "Dune" movie will be shown in China from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a…
-  also: https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss
 - 4.0 | official | 1 sources: UN News | 2026-12-30 | Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169090
   > More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.
+- 4.0 | news | 3 sources: BBC World; The Japan Times; CNBC Top News | 2026-12-31 | Trump signs legislation to ban Chinese cars through at least 2042 | https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html
+  > Trump signed legislation Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security and job concerns.
+  also: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/
 
-## japan (281 stories)
+## japan (255 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-31 | Bank of Japan might be forced to tighten in 2027 more than forecast | https://www.japantimes.co.jp/business/2026/12/31/markets/yearedner-boj-monetary/
   > Inflation and a weak yen mean that two increases might not be enough and that rates might not pause at 2%.
 - 4.0 | news | 1 sources: 共同通信 | 2026-12-30 | NY円、162円台前半 | https://news.jp/i/1511007671293215057
@@ -275,9 +275,9 @@
   > We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025. All four discovery images show a tail at position angle $236^\circ$. The next night we traced it about 70 arcsec southwest (60,000 km projected) at $239^\circ$ with the UH 2.24 m telescope. No tail appears in 40…
 
 ## culture (50 stories)
-- 4.0 | news | 4 sources: Mashable; Tom's Hardware; Japan Today; France 24 | 2026-12-30 | Hacker copied code for two Gemini AI models, Google says | https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says
-  > Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based "testing environment". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.
-  also: https://mashable.com/tech/google-gemini-hack https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
+- 4.0 | news | 3 sources: Mashable; Tom's Hardware; Japan Today | 2026-12-30 | Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models | https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
+  > Google says that hackers have stolen "copies of code" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.
+  also: https://mashable.com/tech/google-gemini-hack https://japantoday.com/category/tech/google-says-hacker-accessed-code-from-two-ai-models
 
 ## film (48 stories)
 - 4.0 | news | 3 sources: Rolling Stone; IndieWire; Variety | 2026-12-30 | Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief | https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/
