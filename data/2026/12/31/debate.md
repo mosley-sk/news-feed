@@ -1,4 +1,4 @@
-# debate — 2026-12-31 (Tokyo) — 83 items
+# debate — 2026-12-31 (Tokyo) — 102 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-30 | Contemporary Writers Have Forgotten How to Write | https://www.city-journal.org/article/mfa-creative-writing-programs-novels
@@ -10,6 +10,7 @@
 - news | Jacobin | 2026-12-30 | In 2026, Socialists’ Keeping the Faith Paid Off | https://jacobin.com/2026/12/2026-socialist-left-elections-trumpism
 - news | Mother Jones via Google News | 2026-12-10 | She Won $20 Million for Texas Fishermen. Then Trump’s Crackdown Took Their Workers. - Mother Jones | https://news.google.com/rss/articles/CBMilgFBVV95cUxQU203ZkJ5Rzc1TGpOZEl2SEN6V0dXNFhqRTVkSWpzd3dSaVVhaFdLbGQ1XzZTMnJycko5Rk1xMTFNS0cxdGZpRzRldl9yTTk0UTNreVZBQk4wNHdGd0RlZ1ZmYlEtYWtFUW5xVk9nWGk4RG4taWkydU1CTE5ORHVrNTVFMGF6OFo0bVR2QzdiWXNUZXlYUXc?oc=5
 - news | Mother Jones via Google News | 2026-12-28 | Americans Oppose Trump’s Cuba Strikes 2 to 1 - Mother Jones | https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEp2dnFYWHRERnRISTJRWXdzb290aVNJOEhobWw3c19pREpWZ2R2d0EyaG92ZlZKeVQ3R3I5RXIzelNlQmhWbk1Kb1JoandBN3FuU2RHLWR6UjE1d1dQU2FQZE1CcjdPZzRkZWR0OWRMaHJnY0pFSDJrT3A0V2ZzM2NkT1Y5dk1OSkF5elkwQVVibkE?oc=5
+- news | Mother Jones via Google News | 2026-12-29 | The Growing Anti-AI Movement for a Right to “Analog Learning” - Mother Jones | https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUFlclZvcDFYZnhlSkNRQ0ZEbnBCbnVRQlRodmVtVXpoVmU2ZDZZc2RRVDVfOWlzaTFxbndrOVE3a1dxTUFINXd5SEFxYUh6b3gwRkRiNHpab1JOMUZBWFlBZXEyblFUR3dOejlxTGVCcWdLVzhfeEFsenZ3S0R6VnhIRDJOUmNaX0FCY2NBelExMjVTWnBaTHpNUUI2WmQ3M1A5MGJFZ21CVFVwTV9oMmYxcmV4cmFGMVFj?oc=5
 - news | Mother Jones via Google News | 2026-12-30 | Congress Is Blue and Trump Is a Lame Duck - Mother Jones | https://news.google.com/rss/articles/CBMihwFBVV95cUxNY01SQzdPTXhiUjNVcHd6bUVSNXE0SzhSczVBV2o2VHVEWF9XTGhOeEJkRDBROFJCNm5wQ2w3TW10RVJ5TVZkLTNUVmh0cGdCZ3dJTUhFd3h3T3Y2SHlfNV9KbTNVcWEtY1EzSFRCSHl4a2tENmVMMUoyRVRqZkQ3NDM5cHU4NGs?oc=5
 - news | Mother Jones via Google News | 2026-12-30 | She Led the Fight to Ban Discrimination in Organ Transplants—And Finally Won - Mother Jones | https://news.google.com/rss/articles/CBMivwFBVV95cUxOcm5rT3JjOE55UUVMdnQwa2NqN1ExR1JWMXZ3bUNTRWpyVUplUjdHdURuZXFHQjB0VUJRWFdHUWs5bnlqaUtSdjQ3ak1BZDJJNm5WRG9XS2NqdEgzdjhfN2c4T2Q5aWNyWEo4aTIwNUlUU09JQ0FfbkIzRkpkZUM3ZHJIdjd5M3VIZ2paRUJjMFBRWE9mSEpkbGszNHVqdFYyb1NsWXNQV3hkdHNJN2tHQWMwS2cxcGlmTWY3VV9tTQ?oc=5
 - news | Mother Jones via Google News | 2026-12-30 | Hero of 2026: A Plain Little Turtle Named Mack - Mother Jones | https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ1g3YjVWTzktcTd1NXJtamRjbHYwZEFocEJmVzNsLTZ2QlNZdm5KdlFTWmE2UktoMFlJNDJPQnZ3Q2Jid1pHUHZTTUZRN3ZjR0ZvOU9KN1BkSG9rS1dQQ0ZqenpRSjAtMi13UnJYNmQyVUJUczF0QTFqR2l3ZE5JbWFOd3FtUHdHbkFyMGktalNoNUFWcFNz?oc=5
@@ -24,8 +25,10 @@
 - news | National Review via Google News | 2026-12-30 | Trump’s Taiwan Rhetoric Risks Undermining U.S. Deterrence - National Review | https://news.google.com/rss/articles/CBMiakFVX3lxTE5VbEJVUEdQaDRhVkE5UTAyQnlDOUJ6OElFQkVub3lWUlBwSjVFMVpaVG1mV21sVXNRMmNIdlpXSWpuY2lsb1lHTjlkWGk1RkhpQXhpYXotUm9PcEFyRVo4SXpDNTFMNmctN2c?oc=5
 - news | National Review via Google News | 2026-12-30 | Democratic Socialists Ignore Cuba’s Communist Failures - National Review | https://news.google.com/rss/articles/CBMifkFVX3lxTFBXUjJuOGlBSDh4aHNnNkV0bEJkR3ZSYWdiUE1hNno3Vm1fYzgxb21SSTVLVzVqbmVwVzN0WnBTNm54bk91dllWZkVPZ1RwcjY5bDRDWElmSzZnMWRpUkp1SVZ1dHV0N2F4WTNYQ2hXUU9sOVl5NUpkeFpPd0t0Zw?oc=5
 - news | National Review via Google News | 2026-12-30 | Remembering William Barclay Allen, Conservative Scholar - National Review | https://news.google.com/rss/articles/CBMidEFVX3lxTFBxSWxNcXFvYlI3VzlXZm5oMlhjMENuMFQxUTVxdHJLOUJJRThzdmpqenY0YUVIYm1JYlZHY0g2eVEwQ09YZHNMREtDblFic0JVcnptQzAtNkJqZ24yYVZ5Mlh3Q0Y4MEtvZ0s1MHRaVlhIUEJE?oc=5
+- news | National Review via Google News | 2026-12-30 | António Guterres’s Legacy and the U.N.’s Future - National Review | https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWJGaGJzQk1hd1VTaUlRSU0xaWZiMmprem44cHZETV9fbmQ4QlJEdXdkRFh5cUFoVDh6emFmMmdOYVlyNUFyY0ZSMHpmbHY2OTctOFpoWm5xZzlFS3Y4S3BLOVVrTGNPM05Gc3pvVjA2WVFGUXl2YkdGbVhnbWU0Z3pIcFhIdw?oc=5
 - news | National Review via Google News | 2026-12-30 | The Cult of Castro, and the Cult of AI - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxPNGh4RThnU0ZNNE1DUXMwMEpOQkJMcEpsQ0NJZ2o4ci1KWTBXRnducUNsbkZpZ1VvTjNBZFUxX2NqN2QzRWw1X1o5UDNDb1ZsSHJ5bnE3aC01dGU1aEZEVmFkU0JMZVBhVVRJMWZ4eDI4Y1ZiNTBBd1FaX0NEN01wVW5TNmtWTFRkTXc1bEFR?oc=5
 - news | National Review via Google News | 2026-12-30 | Our Most Liberal State Signs Up for Education Freedom Credits - National Review | https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDR3Rks2YnNxTTRUVmtKcGdGR1IyMTBUZEdHNjNEV0JWeUtoTHNSaGNGemJwYVV0LXpzMmdwVnJ2ZTBTblFTR0dfMy1Uc2lodlpYaWlPR1Vadkg5cktxaW9xUXpqeFhmdVlKdlVycjU3aWVOelpfeURNVEdQUnE3cV9XMDJkeDNoVktmY2dhaE5nX19oUUNReU1MRTRPQ19w?oc=5
+- news | National Review via Google News | 2026-12-30 | The Cuba Attack’s Opponents Are as Unpersuasive as Its Advocates - National Review | https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVNVa01HZG5CNzhLWnd3QUMwMXpuYkZNWmc1eGhQSmViWlpBaDZtSm9PRFAwdlNwQ0JiR0NjRkVPMjNhQ25senRRVnItWEktdVpHS2xpRE5CTC0wTTdfU2pKYzJVMS1oLTF6c2RWQUY3bkwxZTVNWkVqTHF4NHJlSmFBbVp3SExqZjdkcDlkNkpwZ3hjd1NHeXp0WGlTLTFEbk1oWWln?oc=5
 - news | National Review via Google News | 2026-12-30 | More on the Unconstitutional Cuba Strikes as a Boon for China and Russia - National Review | https://news.google.com/rss/articles/CBMirwFBVV95cUxNSWVaZVBVZXZTMzNKMDhNbEJVNUtYUWw1Z3F3cWN3TTdyZjVXQm5rLVIzeEtrYnF4emgtOUM1ZlhXeHI5UEp2RlRzQ25uZkxfVGVGd2pwcExxVTZ1X2pwbmhUNnVlb01rNklNV3dWRHZvS1h5VHIyaEtrZ0Rma2U2cmRBRlhPTzliNjNkcVQ0bEMxbUIxeC1XY2dld08xeFRBMVNtXzcwNG5kZ2JxekRV?oc=5
 - news | Reason | 2026-12-30 | Brickbat: Better Take the Bus | https://reason.com/2026/12/30/brickbat-better-take-the-bus/
 - news | Reason | 2026-12-30 | Photo: Tesla's Flying Roadster | https://reason.com/2026/12/30/photo-teslas-flying-roadster/
@@ -48,13 +51,20 @@
 - news | Reason | 2026-12-30 | Donate to the Institute for Justice | https://reason.com/volokh/2026/12/30/donate-to-the-institute-for-justice-2/
 - news | Reason | 2026-12-30 | Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran | https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/
 - news | Reason | 2026-12-30 | The Death of Truth in the Modern Media Age | https://reason.com/volokh/2026/12/30/the-death-of-truth-in-the-modern-media-age/
+- news | Reason | 2026-12-30 | Learning From The Limits to YIMBY Reforms in 2026 | https://reason.com/2026/12/30/learning-from-the-limits-to-yimby-reforms-in-2026/
+- news | Reason | 2026-12-30 | Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It? | https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/
 - news | Spiked | 2026-12-30 | The BBC has never been so hated | https://www.spiked-online.com/2026/12/30/the-bbc-has-never-been-so-hated/
+- news | Spiked | 2026-12-31 | How flying the England flag became a crime | https://www.spiked-online.com/2026/12/31/how-flying-the-england-flag-became-a-crime/
 - news | The Advocate | 2026-12-30 | 'I can't do anything for you': Transgender woman's sexual assault claim at El Paso ICE facility substantiated | https://www.advocate.com/politics/immigration/transgender-woman-ice-assault-deportation
 - news | The Advocate | 2026-12-30 | Trump giving paid users early access to Truth Social posts is likely illegal | https://www.advocate.com/politics/national/truth-social-trump-api-unconstitutional
 - news | The Advocate | 2026-12-30 | New York gay bar gets death threats for playing new 'Harry Potter' series | https://www.advocate.com/news/nyc-gay-bar-apology-harry-potter-series
+- news | The Advocate | 2026-12-30 | University of Florida to sever affiliation with LGBTQ+, other 'identity-based' alumni groups | https://www.advocate.com/politics/states/university-florida-identity-alumni-associations
+- news | The Advocate | 2026-12-30 | MISTR CEO responds after AHF alleges ‘reckless abuse’ of PrEP funds | https://www.advocate.com/news/mistr-prep-ahf-response
+- news | The Advocate | 2026-12-30 | Rep. Mark Takano: How we stopped major anti-LGBTQ+ legislation from becoming law | https://www.advocate.com/opinion/congress-blocked-anti-lgbtq-legislation
 - news | The Dispatch | 2026-12-30 | The Cuban Strikes Were All About Boosting Trump’s Ego | https://thedispatch.com/article/cuba-strikes-trump-ego/
 - news | The Dispatch | 2026-12-30 | Happy New Year! | https://thedispatch.com/newsletter/morning/happy-new-year-2027/
 - news | The Dispatch | 2026-12-30 | Understanding the Risks of Private Equity in Your 401(k) | https://thedispatch.com/newsletter/dispatch-markets/private-equity-401k-risks/
+- news | The Dispatch | 2026-12-30 | Misalignment | https://thedispatch.com/newsletter/boilingfrogs/donald-trump-misalignment-ai-2028/
 - news | The Free Press | 2026-12-30 | The Winners, the Losers, and the Weirdos of 2026 | https://www.thefp.com/p/the-winners-the-losers-and-the-weirdos
 - news | The Free Press | 2026-12-30 | The Free Press Heroes of the Year. Niall Ferguson Grades His Predictions. Plus. . . | https://www.thefp.com/p/the-free-press-heroes-of-the-year
 - news | The Free Press | 2026-12-30 | Jon Ossoff and the Art of Saying Nothing | https://www.thefp.com/p/jon-ossoff-and-the-art-of-saying-president-2028-election
@@ -80,7 +90,16 @@
 - news | The New Republic | 2026-12-30 | Trump Border Czar Says We’ll Just Deport Cubans to Africa Now | https://newrepublic.com/post/219459/trump-border-czar-homan-deport-cubans-africa
 - news | The New Republic | 2026-12-30 | ICE Detainees Have Been Locked Up for Thousands of Years in Total | https://newrepublic.com/post/219460/ice-detainees-locked-up-thousands-years-total
 - news | The New Republic | 2026-12-30 | DOJ Investigates How Chinese Lawyer Tried to Honeytrap U.S. Diplomats | https://newrepublic.com/post/219463/doj-investigates-china-lawyer-tried-honeytrap-us-diplomats
+- news | The New Republic | 2026-12-30 | Trump Shares Vow to Build Hotels in Cuba After Bombing the Country | https://newrepublic.com/post/219466/trump-promise-video-build-hotels-cuba-attack
+- news | The New Republic | 2026-12-30 | Americans Trash Trump’s Vanity Projects Before Shady Last-Minute Vote | https://newrepublic.com/post/219470/americans-trash-donald-trump-vanity-projects-last-minute-vote
+- news | The New Republic | 2026-12-30 | Trump’s Unbelievable Reaction to Nvidia Scandal Says It All | https://newrepublic.com/post/219473/trump-reaction-nvidia-scandal-photo-alice-huang
+- news | The New Republic | 2026-12-30 | Al Green to Introduce Trump Impeachment Files in Last Act | https://newrepublic.com/post/219472/al-green-introduce-trump-impeachment-files-last-act-congress
+- news | UnHerd | 2026-12-31 | How psychotherapy lost its mind | https://unherd.com/2026/12/how-psychotherapy-lost-its-mind/?edition=us
+- news | UnHerd | 2026-12-31 | The triumph of postcolonial America | https://unherd.com/2026/12/the-triumph-of-postcolonial-america/?edition=us
+- news | UnHerd | 2026-12-31 | Man of the Year: Doctor Doom | https://unherd.com/2026/12/man-of-the-year-doctor-doom/?edition=us
+- news | UnHerd | 2026-12-31 | 2027: the year AI takes over | https://unherd.com/2026/12/2027-the-year-ai-takes-over/?edition=us
 - news | Vox | 2026-12-30 | One of the simplest ways to prevent HIV is also one of the most controversial | https://www.vox.com/future-perfect/515995/needle-syringe-exchanges-hiv-prevention-drug-death-aids
 - news | Vox | 2026-12-30 | We had 26 predictions for 2026. Here’s how we did. | https://www.vox.com/future-perfect/515812/fp-annual-predictions-2026-revisited
 - news | Vox | 2026-12-30 | What does a hook feel like for a fish? | https://www.vox.com/podcasts/516024/fish-brains-consciousness-pain-catch-release-fishing
 - news | Vox | 2026-12-30 | 2026, in 7 minutes | https://www.vox.com/videos/516014/2026-in-7-minutes
+- news | Vox | 2026-12-30 | 26 weird and incredible things we learned in 2026 | https://www.vox.com/today-explained-newsletter/515981/26-things-we-learned-in-2026

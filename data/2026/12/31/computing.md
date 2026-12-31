@@ -1,10 +1,27 @@
-# computing — 2026-12-31 (Tokyo) — 26 items
+# computing — 2026-12-31 (Tokyo) — 55 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2026-12-30 | Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro | https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/
 - news | MacRumors | 2026-12-30 | Moft's Innovative Folio Case Comes to the New iPad Mini | https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/
 - news | MacRumors | 2026-12-30 | Free App Turns Your MacBook Into an Accordion | https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/
 - news | MacRumors | 2026-12-30 | Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories | https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/
+- news | MacRumors | 2026-12-30 | Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur | https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/
+- news | MacRumors | 2026-12-30 | Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More | https://www.macrumors.com/guide/what-to-expect-from-apple-2027/
+- blog | Mozilla Hacks | 2025-02-13 | Launching Interop 2025 | https://hacks.mozilla.org/2025/02/interop-2025/
+- blog | Mozilla Hacks | 2025-03-25 | Improving Firefox Stability in the Enterprise by Reducing DLL Injection | https://hacks.mozilla.org/2025/03/improving-firefox-stability-in-the-enterprise-by-reducing-dll-injection/
+- blog | Mozilla Hacks | 2025-08-19 | CRLite: Fast, private, and comprehensive certificate revocation checking in Firefox | https://hacks.mozilla.org/2025/08/crlite-fast-private-and-comprehensive-certificate-revocation-checking-in-firefox/
+- blog | Mozilla Hacks | 2026-02-12 | Launching Interop 2026 | https://hacks.mozilla.org/2026/02/launching-interop-2026/
+- blog | Mozilla Hacks | 2026-02-24 | Goodbye innerHTML, Hello setHTML: Stronger XSS Protection in Firefox 148 | https://hacks.mozilla.org/2026/02/goodbye-innerhtml-hello-sethtml-stronger-xss-protection-in-firefox-148/
+- blog | Mozilla Hacks | 2026-02-26 | Why is WebAssembly a second-class language on the web? | https://hacks.mozilla.org/2026/02/making-webassembly-a-first-class-language-on-the-web/
+- blog | Mozilla Hacks | 2026-03-25 | Firefox Developer Edition and Beta: Try out Mozilla’s .rpm package! | https://hacks.mozilla.org/2026/03/firefox-developer-edition-and-beta-try-out-mozillas-rpm-package/
+- blog | Mozilla Hacks | 2026-05-05 | Trustworthy JavaScript for the Open Web | https://hacks.mozilla.org/2026/05/trustworthy-javascript-for-the-open-web/
+- blog | Mozilla Hacks | 2026-05-07 | Behind the Scenes Hardening Firefox with Claude Mythos Preview | https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/
+- blog | Mozilla Hacks | 2026-05-21 | Announcing Web Serial Support in Firefox | https://hacks.mozilla.org/2026/05/web-serial-support-in-firefox/
+- blog | Mozilla Hacks | 2026-06-23 | PACT: Anonymous Credentials for the Web | https://hacks.mozilla.org/2026/06/pact-anonymous-credentials-for-the-web/
+- blog | Mozilla Hacks | 2026-08-24 | Intent to Ship: JPEG XL | https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl/
+- news | PC Watch | 2026-12-30 | 【AIこんな感じで使ってます】駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日 | https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html
+- news | PC Watch | 2026-12-30 | 【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由 | https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html
+- news | PC Watch | 2026-12-30 | スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り | https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html
 - blog | The Eclectic Light Company | 2026-12-30 | The best of 2026’s paintings and articles 1 | https://eclecticlight.co/2026/12/30/the-best-of-2026s-paintings-and-articles-1/
 - news | Tom's Hardware | 2026-12-30 | Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models | https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
 - news | Tom's Hardware | 2026-12-30 | Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines | https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception
@@ -21,6 +38,18 @@
 - news | Tom's Hardware | 2026-12-30 | Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips | https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips
 - news | Tom's Hardware | 2026-12-30 | Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test | https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test
 - news | Tom's Hardware | 2026-12-30 | AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted
+- official | Windows Insider Blog | 2026-10-23 | Announcing new builds for 23 October 2026 | https://blogs.windows.com/windows-insider/2026/10/23/announcing-new-builds-for-23-october-2026/
+- official | Windows Insider Blog | 2026-10-30 | Announcing new builds for 30 October 2026 | https://blogs.windows.com/windows-insider/2026/10/30/announcing-new-builds-for-30-october-2026/
+- official | Windows Insider Blog | 2026-11-06 | Announcing new builds for 6 November 2026 | https://blogs.windows.com/windows-insider/2026/11/06/announcing-new-builds-for-6-november-2026/
+- official | Windows Insider Blog | 2026-11-13 | Announcing new builds for 13 November 2026 | https://blogs.windows.com/windows-insider/2026/11/13/announcing-new-builds-for-13-november-2026/
+- official | Windows Insider Blog | 2026-11-16 | Announcing new builds for 16 November 2026 | https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/
+- official | Windows Insider Blog | 2026-11-20 | Announcing new builds for 20 November 2026 | https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/
+- official | Windows Insider Blog | 2026-12-04 | Announcing new builds for 4 December 2026 | https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/
+- official | Windows Insider Blog | 2026-12-04 | Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for | https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/
+- official | Windows Insider Blog | 2026-12-14 | Announcing new builds for 14 December 2026 | https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/
+- official | Windows Insider Blog | 2026-12-16 | Announcing Experimental build for 16 December 2026 | https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/
+- official | Windows Insider Blog | 2026-12-21 | Announcing Experimental (26H1) build for 21 December 2026 | https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/
+- official | Windows Insider Blog | 2026-12-21 | Closing out 2026 with gratitude to the Windows Insider community | https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/
 - news | gHacks | 2026-12-30 | Steamletter Sends Alerts When Steam, Epic Games Store or GOG Games Become Free to Keep | https://www.ghacks.net/2026/12/30/steamletter-free-game-alerts-android/
 - news | gHacks | 2026-12-30 | ASUS Touchpad Driver Flaw Has No Fix, and ASUS Now Says to Stop Using the Driver on 239 Laptops | https://www.ghacks.net/2026/12/30/asus-touchpad-driver-flaw-239-laptops/
 - news | gHacks | 2026-12-30 | Google Says an Attacker Copied Gemini 4 Hydrogen and Carbon Code From a Cloud Test Environment | https://www.ghacks.net/2026/12/30/gemini-4-hydrogen-carbon-code-stolen/

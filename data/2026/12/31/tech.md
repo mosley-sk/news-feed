@@ -1,7 +1,22 @@
-# tech — 2026-12-31 (Tokyo) — 75 items
+# tech — 2026-12-31 (Tokyo) — 114 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2026-12-30 | Relatable ‘Immortal’ Jellyfish Reverts to Younger Self When Stressed | https://www.404media.co/immortal-jellyfish-reverts-to-younger-self-when-stressed/
+- official | Apple MLX | 2026-08-25 | Apple MLX: v0.32.2 | https://github.com/ml-explore/mlx/releases/tag/v0.32.2
+- official | Apple MLX | 2026-09-29 | Apple MLX: v0.32.3 | https://github.com/ml-explore/mlx/releases/tag/v0.32.3
+- official | Apple MLX | 2026-10-14 | Apple MLX: v0.32.4 | https://github.com/ml-explore/mlx/releases/tag/v0.32.4
+- official | Apple MLX | 2026-11-25 | Apple MLX: v0.32.5 | https://github.com/ml-explore/mlx/releases/tag/v0.32.5
+- official | Apple MLX | 2026-12-22 | Apple MLX: v0.33.0 | https://github.com/ml-explore/mlx/releases/tag/v0.33.0
+- institute | Apple Machine Learning Research | 2026-12-07 | Rubrics as Privileged Information for Open-Ended Generation | https://machinelearning.apple.com/research/rubrics-privileged-information
+- institute | Apple Machine Learning Research | 2026-12-09 | AI Agents Need Persistent Awareness, Not Just External Memory | https://machinelearning.apple.com/research/persistent-awareness-external-memory
+- institute | Apple Machine Learning Research | 2026-12-10 | A Unified Framework for Probability Estimation of Data-Dependent Events | https://machinelearning.apple.com/research/unified-framework-probability-estimation
+- institute | Apple Machine Learning Research | 2026-12-10 | Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks | https://machinelearning.apple.com/research/knack-sample-efficient-learning
+- institute | Apple Machine Learning Research | 2026-12-10 | ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context | https://machinelearning.apple.com/research/astra-bench
+- institute | Apple Machine Learning Research | 2026-12-16 | PhotoPeel: Decomposing Photos into Multiple Layers | https://machinelearning.apple.com/research/photopeel-layer-decomposition
+- institute | Apple Machine Learning Research | 2026-12-17 | Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search | https://machinelearning.apple.com/research/relevance-gated-personalization
+- institute | Apple Machine Learning Research | 2026-12-17 | Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation | https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding
+- institute | Apple Machine Learning Research | 2026-12-18 | Scaling Laws for Speech-Only Language Models | https://machinelearning.apple.com/research/scaling-laws-speech-models
+- institute | Apple Machine Learning Research | 2026-12-22 | It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning | https://machinelearning.apple.com/research/co-evolving-generative-retriever
 - news | Ars Technica | 2026-12-30 | Prediction markets in 2026: We don't offer gambling. Judges: Yes you do. | https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/
 - news | Ars Technica | 2026-12-30 | Customers paid the price for smart gadget companies’ growing pains in 2026 | https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/
 - news | Ars Technica | 2026-12-30 | The Trump Administration doesn't have a science policy; it has four | https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/
@@ -20,12 +35,28 @@
 - news | Hacker News (200+ points) | 2026-12-30 | Withings' reverses banning GrapheneOS after pressure | https://support.withings.com/hc/en-us/community/posts/54581480694033
 - news | Hacker News (200+ points) | 2026-12-30 | SpaceX covertly used Anthropic AI to train Grok | https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html
 - news | Hacker News (200+ points) | 2026-12-30 | RSS is the best social media network/platform/protocol, here's why | https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
+- news | Hacker News (200+ points) | 2026-12-30 | NIST – Cryptographic Algorithm Transitions | https://csrc.nist.gov/projects/crypto-transitions
 - news | IEEE Spectrum | 2026-12-29 | AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause | https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
 - news | IEEE Spectrum | 2026-12-30 | Top Tech 2027 | https://spectrum.ieee.org/special-reports/top-tech-2027/
 - news | IEEE Spectrum | 2026-12-30 | 11 Engineering Milestones to Expect in 2027 | https://spectrum.ieee.org/engineering-milestones-in-2027
 - news | MIT Technology Review | 2026-12-30 | Job titles of the future: Neural implant trainer | https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
 - news | MIT Technology Review | 2026-12-30 | Here are the climate highs and lows of 2026 | https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
 - news | MIT Technology Review | 2026-12-30 | Roundtables: Unveiling the 10 Breakthrough Technologies of 2027 | https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
+- official | MLX LM | 2026-04-07 | MLX LM: v0.31.2 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.31.2
+- official | MLX LM | 2026-04-22 | MLX LM: v0.31.3 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.31.3
+- official | MLX LM | 2026-10-15 | MLX LM: v0.32.0 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.0
+- official | MLX LM | 2026-10-15 | MLX LM: v0.32.1 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.1
+- official | MLX LM | 2026-10-16 | MLX LM: v0.32.2 | https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.2
+- official | Ollama | 2026-12-24 | Ollama: v0.40.26-rc0 | https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0
+- official | Ollama | 2026-12-24 | Ollama: v0.40.26-rc1 | https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1
+- official | Ollama | 2026-12-25 | Ollama: v0.40.26 | https://github.com/ollama/ollama/releases/tag/v0.40.26
+- official | Ollama | 2026-12-29 | Ollama: v0.41.0-rc0 | https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0
+- official | Ollama | 2026-12-30 | Ollama: v0.41.0-rc1 | https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1
+- official | Open WebUI | 2026-11-25 | Open WebUI: v0.13.5 | https://github.com/open-webui/open-webui/releases/tag/v0.13.5
+- official | Open WebUI | 2026-12-07 | Open WebUI: v0.14.0 | https://github.com/open-webui/open-webui/releases/tag/v0.14.0
+- official | Open WebUI | 2026-12-17 | Open WebUI: v0.14.1 | https://github.com/open-webui/open-webui/releases/tag/v0.14.1
+- official | Open WebUI | 2026-12-18 | Open WebUI: v0.14.2 | https://github.com/open-webui/open-webui/releases/tag/v0.14.2
+- official | Open WebUI | 2026-12-18 | Open WebUI: v0.14.3 | https://github.com/open-webui/open-webui/releases/tag/v0.14.3
 - blog | Simon Willison | 2026-12-30 | Quoting Helen Toner | https://simonwillison.net/2026/Dec/30/helen-toner/
 - news | TechCrunch | 2026-12-30 | The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield | https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
 - news | TechCrunch | 2026-12-30 | How to get the AI pop-ups in your Google Docs to go away | https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
@@ -53,6 +84,9 @@
 - news | Techmeme | 2026-12-30 | The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin) | https://www.techmeme.com/261230/p31#a261230p31
 - news | Techmeme | 2026-12-30 | The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters) | https://www.techmeme.com/261230/p32#a261230p32
 - news | Techmeme | 2026-12-30 | Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk) | https://www.techmeme.com/261230/p33#a261230p33
+- news | Techmeme | 2026-12-30 | A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters) | https://www.techmeme.com/261230/p34#a261230p34
+- news | Techmeme | 2026-12-31 | US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW) | https://www.techmeme.com/261230/p35#a261230p35
+- news | Techmeme | 2026-12-31 | Dario Amodei says Anthropic is "making security its top priority in the new year" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei) | https://www.techmeme.com/261230/p36#a261230p36
 - news | The Register | 2026-12-30 | Many are queued, few are chosen in the scrap for public supercomputer time | https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374
 - news | The Register | 2026-12-30 | Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee | https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588
 - news | The Register | 2026-12-30 | MariaDB welcomes AI-assisted contributions, but wants humans accountable | https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036
@@ -76,3 +110,8 @@
 - news | Wired | 2026-12-30 | The Year That MAHA Crashed and Burned | https://www.wired.com/story/expired-tired-wired-maha-waning-influence/
 - news | Wired | 2026-12-30 | Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot | https://www.wired.com/story/best-pet-hair-vacuums/
 - news | Wired | 2026-12-30 | Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ | https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/
+- official | llama.cpp | 2026-12-30 | llama.cpp: b13841 | https://github.com/ggml-org/llama.cpp/releases/tag/b13841
+- official | llama.cpp | 2026-12-30 | llama.cpp: b13842 | https://github.com/ggml-org/llama.cpp/releases/tag/b13842
+- official | llama.cpp | 2026-12-30 | llama.cpp: b13843 | https://github.com/ggml-org/llama.cpp/releases/tag/b13843
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13844 | https://github.com/ggml-org/llama.cpp/releases/tag/b13844
+- official | llama.cpp | 2026-12-31 | llama.cpp: b13845 | https://github.com/ggml-org/llama.cpp/releases/tag/b13845

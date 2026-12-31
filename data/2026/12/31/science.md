@@ -1,6 +1,7 @@
-# science — 2026-12-31 (Tokyo) — 35 items
+# science — 2026-12-31 (Tokyo) — 39 items
 # kind | source | published | title | link
 
+- institute | NIST news | 2026-12-30 | USG Follow-Up Joint Statement on Post Quantum Cryptography | https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography
 - news | New Scientist | 2026-12-30 | The best new popular-science books of January 2027 | https://www.newscientist.com/article/2605971-the-best-new-popular-science-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | New Scientist | 2026-12-30 | The surprising truth about how much protein you really need | https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
 - news | Phys.org | 2026-12-30 | Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes | https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html
@@ -32,6 +33,9 @@
 - news | Phys.org | 2026-12-30 | Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force | https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html
 - news | Phys.org | 2026-12-30 | A simple model could explain why some plant roots grow in waves | https://phys.org/news/2026-12-simple-roots.html
 - news | Phys.org | 2026-12-30 | Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin | https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html
+- news | Phys.org | 2026-12-31 | Study identifies invasive plants that can intensify wildfires in Chile | https://phys.org/news/2026-12-invasive-wildfires-chile.html
+- news | Science (news) | 2026-12-30 | Honest errors or fraud? AI audits of scientific papers raise host of questions | https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+- news | Science (news) | 2026-12-30 | NSF must pause closing social sciences unit, judge orders | https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders
 - news | ScienceDaily top science | 2026-12-30 | Scientists discover how discarded strawberry leaves could help fight Parkinson’s | https://www.sciencedaily.com/releases/2026/12/261230080901.htm
 - news | ScienceDaily top science | 2026-12-30 | Do New Year’s resolutions really work? Scientists have a surprising answer | https://www.sciencedaily.com/releases/2026/12/261230080910.htm
 - news | ScienceDaily top science | 2026-12-30 | Life on Mars could be hiding just millimeters beneath the surface | https://www.sciencedaily.com/releases/2026/12/261230080907.htm

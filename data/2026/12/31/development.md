@@ -1,4 +1,4 @@
-# development — 2026-12-31 (Tokyo) — 12 items
+# development — 2026-12-31 (Tokyo) — 13 items
 # kind | source | published | title | link
 
 - blog | GitHub Blog | 2026-12-30 | Coding agents, automation, and Git under the hood: Top blog posts of 2026 | https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
@@ -13,3 +13,4 @@
 - news | The New Stack | 2026-12-30 | The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic | https://thenewstack.io/no-claude-license-mitnc/
 - news | The New Stack | 2026-12-30 | A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license. | https://thenewstack.io/telegram-tinyasr-apache-license/
 - news | The New Stack | 2026-12-30 | ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. | https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/
+- news | The New Stack | 2026-12-31 | 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents | https://thenewstack.io/github-stars-ai-agents/

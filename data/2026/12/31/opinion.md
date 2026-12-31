@@ -1,6 +1,7 @@
-# opinion — 2026-12-31 (Tokyo) — 6 items
+# opinion — 2026-12-31 (Tokyo) — 7 items
 # kind | source | published | title | link
 
+- news | Gallup via Google News | 2020-04-30 | Gallup Access: A Workplace Platform for the Employee Experience - Gallup.com | https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PTGp0ZUQzQ19fWjNXMXN4eHRGQkJGV09kV253WGxNS25wOUs1ZkpzcmdhaTRFZ2tNVzFrTGNVWnVhb0JicWFqNGpsUk45RDJj?oc=5
 - news | Gallup via Google News | 2026-10-01 | Record-Low 31% Say College Education Is 'Very Important' - Gallup News | https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2hYYWdhQl9ZUVRLNFUwMWVxVlhyaE5WNjJZOXRhZ0VSYlhoWHlkWWYxR3BoajJ0TXJ2QVhpeXlwZFplVV9aMXlmazQzNmhfbHFDM1Y2clZQTlIwWDAxTHp1cHozdkJfZFBqczZzR1p6bEp2aXNYczU5SjhuSEljTWxJWVZlcnNWRW1F?oc=5
 - news | More in Common polling coverage via Google News | 2026-12-21 | Rudolph would vote Green but Mrs Claus is a Tory - AOL.co.uk | https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZDJ4MEEzcS1renBxcy1mekd3Z2N2M1Y4RUt1NzV2RkJGaDVYNFExTEZjQXM4cnpkWkMwcDJjMzNZRWJuSG5XNnoza0RNcW45ODZ3WVRwQlJPakpQWDBoRXRhNTl3MXUxQmFLWHFVRC11SVRsQnUtMUIxbkRXSjA?oc=5
 - news | More in Common polling coverage via Google News | 2026-12-27 | New MRP megapoll shows how every Scottish seat could vote – see your area - The National Scot | https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3RCNThwc0REQlpVc3c0bERPYVdRbW1aQ2o5SHlUYnVOZUxPNk1ONHBlWDhjX2hUaVBTRVhUMzlzTl85N01tMmlWVlpZbU5uMVVRT1RaVnpCR3NuWFQ5NUFkWGFxLW90eFRyQ1c5ekxyR3ZYUjdGSDRVWFVlb3NwbDdGZXJZaHV6bkdxWGZsSU5Ia1hqaXBWUnlONU4?oc=5

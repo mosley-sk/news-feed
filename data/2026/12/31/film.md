@@ -1,4 +1,4 @@
-# film — 2026-12-31 (Tokyo) — 27 items
+# film — 2026-12-31 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-30 | Magnolia Acquires ‘Patti Smith: Year of Horses,’ Plans February Theatrical Release | https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981/
@@ -6,6 +6,9 @@
 - news | IndieWire | 2026-12-30 | He Uploaded Thousands of DVD Commentary Tracks Without Studios Ever Filing a Copyright Takedown — Now, Spotify’s Automated Review Systems Are Forcing Him to Stop | https://www.indiewire.com/features/interviews/gibop-over-dvd-movie-commentary-podcast-ended-spotify-ai-1235239773/
 - news | IndieWire | 2026-12-30 | Original Dr. Doom Actor Promotes Petition to Release Roger Corman’s Ill-Fated 1994 ‘Fantastic Four’ Movie | https://www.indiewire.com/news/general-news/original-dr-doom-actor-release-roger-corman-fantastic-four-1235240086/
 - news | IndieWire | 2026-12-30 | Inside the Edit of the Most Suspenseful Sequences in ‘Paper Tiger’ | https://www.indiewire.com/features/craft/editor-scott-morris-paper-tiger-making-of-interview-1235237825/
+- news | IndieWire | 2026-12-30 | How John Cho Pulled Off His ‘Dangerous’ Role in ‘Your Mother Your Mother Your Mother’ | https://www.indiewire.com/awards/consider-this/john-cho-interview-your-mother-your-mother-your-mother-1235239875/
+- news | IndieWire | 2026-12-30 | With the Right Lighting, ‘Shaun the Sheep: The Beast of Mossy Bottom’ Brings Halloween to New Year’s Eve (or Any Other Time of Year) | https://www.indiewire.com/features/animation/shaun-the-sheep-beast-of-mossy-bottom-directors-interview-1235240065/
+- news | IndieWire | 2026-12-30 | By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for ‘Hoppers’ | https://www.indiewire.com/features/podcast/daniel-chong-on-hoppers-filmmaker-toolkit-1235232972/
 - news | RogerEbert.com reviews | 2026-12-30 | 40 Movies We Can’t Wait to See in 2027 | https://www.rogerebert.com/features/40-most-anticipated-movies-of-2027
 - news | RogerEbert.com reviews | 2026-12-30 | NBC’s Reboot of “The Rockford Files” Isn’t Flashy, But It Solves the Case | https://www.rogerebert.com/streaming/the-rockford-files-reboot-david-boreanaz-nbc-tv-review-2026
 - news | The Hollywood Reporter | 2026-12-30 | ‘Baywatch’ Review: Stephen Amell Leads a Sequel Splashy Enough to Stay Afloat, but Too Frothy to Leave an Impression | https://www.hollywoodreporter.com/tv/tv-reviews/baywatch-review-stephen-amell-shay-mitchell-fox-1236787264/
@@ -18,6 +21,16 @@
 - news | The Hollywood Reporter | 2026-12-30 | Chopard Will Honor Two Rising Stars and Host a Green Room Under New Golden Globes Partnership | https://www.hollywoodreporter.com/tv/tv-news/chopard-golden-globes-partnership-2027-green-room-award-1236787439/
 - news | The Hollywood Reporter | 2026-12-30 | Sidney Kimmel, Fashion Mogul Turned Film Financier and Producer, Dies at 98 | https://www.hollywoodreporter.com/movies/movie-news/sidney-kimmel-dead-producer-financier-crazy-rich-asians-1236787497/
 - news | The Hollywood Reporter | 2026-12-30 | The 28 Most Anticipated TV Shows of 2027 | https://www.hollywoodreporter.com/lists/most-anticipated-tv-shows-2027/
+- news | The Hollywood Reporter | 2026-12-30 | How ‘Werwulf’ Became Focus’ Latest Swing to Deliver Chills | https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568/
+- news | The Hollywood Reporter | 2026-12-30 | Amanda Seyfried Explains Why She Initially Didn’t Think She Could Appear in ‘Mamma Mia! 2’ | https://www.hollywoodreporter.com/movies/movie-news/amanda-seyfried-mamma-mia-2-didnt-want-to-do-1236787542/
+- news | The Hollywood Reporter | 2026-12-30 | Clint Eastwood’s Final Resting Place Revealed | https://www.hollywoodreporter.com/news/general-news/clint-eastwood-dead-final-resting-place-1236787600/
+- news | The Hollywood Reporter | 2026-12-30 | Where to Watch ‘Wife Swap: The Real Housewives Edition’ Season 2 With Lisa Barlow, Phaedra Parks and More | https://www.hollywoodreporter.com/tv/tv-news/watch-wife-swap-real-housewives-edition-season-2-free-cast-1236786870/
+- news | The Hollywood Reporter | 2026-12-30 | ‘The Wire’ Reunion Shoot Dispute Escalates as Harlem Building’s Attorney Pushes Back | https://www.hollywoodreporter.com/tv/tv-news/the-wire-reunion-shoot-harlem-building-attorney-push-back-1236787640/
+- news | The Hollywood Reporter | 2026-12-30 | Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records | https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651/
+- news | The Hollywood Reporter | 2026-12-31 | Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99 | https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/
+- news | The Hollywood Reporter | 2026-12-31 | Rose Parade Postponed for First Time as Powerful Storm Batters California | https://www.hollywoodreporter.com/tv/tv-news/2027-rose-parade-postponed-first-time-storms-california-1236787672/
+- news | The Hollywood Reporter | 2026-12-31 | Woody Allen Shuts Down Idea He Married His Daughter: “It’s Foolish. It’s Illegal” | https://www.hollywoodreporter.com/news/general-news/woody-allen-married-daughter-shuts-down-idea-foolish-1236787677/
+- news | The Hollywood Reporter | 2026-12-31 | Vampires, the Talamasca and Incest: ‘Mayfair Witches’ EPs on Diverging From ‘Taltos’ and What’s Ahead in Season 3 | https://www.hollywoodreporter.com/tv/tv-news/mayfair-witches-salem-coven-premiere-anne-rice-taltos-incest-1236786515/
 - news | Variety | 2026-12-30 | ‘La Bola Negra’ Becomes the Second Highest-Grossing Spanish Movie of All Time in Spain | https://variety.com/2026/film/global/la-bola-negra-second-biggest-spanish-hit-ever-in-spain-1236986018/
 - news | Variety | 2026-12-30 | French Box Office Bounces Back in 2026 With 18.9% Rise, Led by ‘Spider-Man: Brand New Day’ | https://variety.com/2026/film/global/french-box-office-2026-1236986030/
 - news | Variety | 2026-12-30 | The 100 Most-Watched Primetime Telecasts of 2026: Football, World Cup, Oscars — Plus So Many ‘Tracker’ and ‘Marshals’ Episodes | https://variety.com/2026/tv/news/most-watched-tv-2026-marshals-super-bowl-oscars-world-cup-1236984065/
@@ -28,3 +41,13 @@
 - news | Variety | 2026-12-30 | LGBTQ+ Consultancy Firm The Queer Agenda Launched by Former NewFest Executive Director David Hatkoff (EXCLUSIVE) | https://variety.com/2026/film/columns/lgbtq-consultancy-firm-queer-agenda-newfest-david-hatkoff-1236986078/
 - news | Variety | 2026-12-30 | What’s New on Netflix for January 2027 | https://variety.com/feature/whats-on-netflix-movies-shows-1203517873/
 - news | Variety | 2026-12-30 | ‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor Go on a New Age Retreat in a Sinister Cult Thriller | https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/
+- news | Variety | 2026-12-30 | Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief | https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/
+- news | Variety | 2026-12-30 | James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri | https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/
+- news | Variety | 2026-12-30 | Best Movies of 2026 Now Streaming: ‘Spider-Man: Brand New Day,’ ‘The Drama,’ ‘Obsession,’ ‘Project Hail Mary’ and More | https://variety.com/lists/best-movies-of-2026-streaming/
+- news | Variety | 2026-12-30 | Variety’s 121 Most Powerful Executives in Entertainment | https://variety.com/lists/most-powerful-executives-entertainment-variety-121/
+- news | Variety | 2026-12-30 | Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers | https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/
+- news | Variety | 2026-12-30 | Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’ | https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/
+- news | Variety | 2026-12-30 | Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees | https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/
+- news | Variety | 2026-12-30 | ‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List | https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/
+- news | Variety | 2026-12-30 | Rose Parade Postponed Due to Severe Incoming Storms | https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/
+- news | Variety | 2026-12-31 | Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit | https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/

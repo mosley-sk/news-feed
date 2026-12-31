@@ -1,4 +1,4 @@
-# world — 2026-12-31 (Tokyo) — 141 items
+# world — 2026-12-31 (Tokyo) — 158 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-30 | Fan violence halts football game in Mogadishu | https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss
@@ -44,7 +44,16 @@
 - news | Al Jazeera | 2026-12-30 | Sudan presents UN with evidence of drone attacks from Ethiopia | https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | How are Cubans reacting to the US attack on Havana? | https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss
 - news | Al Jazeera | 2026-12-30 | Liverpool come back to rout 10-man Aston Villa 5-2 in thriller | https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss
+- news | Al Jazeera | 2026-12-30 | Israeli president condemns racism after attacks on Palestinian citizens | https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Iran war live: More tankers catch fire after hitting Strait of Hormuz mines | https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Hong Kong lights up skies with its largest-ever drone show | https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Why does Gadarif matter in Sudan’s war? | https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | California hit with record breaking storm, impacting millions | https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan | https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Israeli drone strikes Syrian passenger bus in north Lebanon | https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | UN calls for ‘urgent action’ over Cuba opposition leader’s detention | https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss
 - news | BBC Asia | 2026-12-29 | Driver dies after car bursts into flames on Sydney Harbour Bridge | https://www.bbc.co.uk/news/articles/cwvgge4lgny2o?at_medium=RSS&at_campaign=rss
+- news | BBC Asia | 2026-12-31 | Islamabad tries to go 'cashless' as Pakistan faces digital payment issues | https://www.bbc.co.uk/news/articles/ck8ddgprq20mo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Co-pilot who survived Nigeria plane crash dies in hospital | https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Resident investigated after eight killed in German building collapse | https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Corsican crime figure shot dead in French Riviera | https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss
@@ -65,6 +74,7 @@
 - news | BBC World | 2026-12-30 | Watch: On the ground in Cuba after US strikes | https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | Second 48-hour ceasefire between Ukraine and Russia takes effect | https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-30 | The 'quiet' Indian films that made a mark in 2026 | https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | Australian supermarket giant Woolworths says cyber-attack cost it $647m | https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-30 | Pakistan's music finds listeners beyond political borders | https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | African states condemn US strikes on Cuba | https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-30 | India's astrologers losing customers to AI apps | https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf
@@ -95,6 +105,7 @@
 - news | France 24 | 2026-12-30 | Ukraine war: The battle goes underground | https://www.france24.com/en/ukraine-war-the-battle-goes-underground
 - news | France 24 | 2026-12-30 | German police charge man with murder after fire triggers apartment collapse | https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse
 - news | France 24 | 2026-12-30 | A look back at those we lost in 2026, from Dolly Parton to Jesse Jackson and Clint Eastwood | https://www.france24.com/en/culture/20261230-look-back-at-those-we-lost-in-2026-from-dolly-parton-to-jesse-jackson-and-clint-eastwood
+- news | France 24 | 2026-12-30 | South Africans voice solidarity after US strikes on Cuba | https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba
 - news | NPR World | 2026-12-30 | Historian shares what Cubans want for the island's future | https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future
 - news | NPR World | 2026-12-30 | Five moments that defined the U.S.-Cuba relationship | https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship
 - news | NPR World | 2026-12-30 | Experts challenge Trump's claims about Cuba's drone program after U.S. strike | https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike
@@ -113,6 +124,7 @@
 - news | New York Times World | 2026-12-30 | The Lives They Lived | https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html
 - news | New York Times World | 2026-12-30 | A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks | https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html
 - news | New York Times World | 2026-12-30 | Trump Blocks Somalis From Sending Money Home? | https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html
+- news | New York Times World | 2026-12-31 | Who’s in Charge in Cuba | https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html
 - news | The Economist: The world this week | 2026-12-30 | Cover Story newsletter: Reflecting on a year of covers | https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers
 - news | The Economist: The world this week | 2026-12-30 | Cartoon: A looming threat for 2027 | https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027
 - news | The Economist: The world this week | 2026-12-30 | The world this week | https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week
@@ -138,6 +150,11 @@
 - news | The Guardian World | 2026-12-30 | ‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out | https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out
 - news | The Guardian World | 2026-12-30 | Yemen’s Houthis claim attacks on Saudi ports, airport and power station | https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station
 - news | The Guardian World | 2026-12-30 | Nick Park, Sarah Storey and Lando Norris recognised in new year honours | https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris
+- news | The Guardian World | 2026-12-30 | UK study finds Black and Asian women much less likely to have successful IVF | https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study
+- news | The Guardian World | 2026-12-31 | Millions of workers to gain stronger unfair dismissal rights from Friday | https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday
+- news | The Guardian World | 2026-12-31 | Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW | https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb
+- news | The Guardian World | 2026-12-31 | Woolworths announces $1bn in lost sales from cyber-attacks | https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks
+- news | The Guardian World | 2026-12-31 | Trump reportedly mulling new attacks on Iran | https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
 - official | UN News | 2026-12-29 | World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis | https://news.un.org/feed/view/en/story/2026/12/1169087
 - official | UN News | 2026-12-30 | Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo | https://news.un.org/feed/view/en/story/2026/12/1169090
 - official | UN News | 2026-12-30 | UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns | https://news.un.org/feed/view/en/story/2026/12/1169089

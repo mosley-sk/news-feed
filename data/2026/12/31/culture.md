@@ -1,4 +1,4 @@
-# culture — 2026-12-31 (Tokyo) — 43 items
+# culture — 2026-12-31 (Tokyo) — 58 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-30 | Protect your online activity for less than $2 a month with this VPN deal | https://mashable.com/tech/dec-30-surfshark-vpn-3-year-subscription
@@ -24,6 +24,12 @@
 - news | Mashable | 2026-12-30 | Get up to 70% off sex toys, lingerie, and bondage gear during Lovehoneys end-of-year sale | https://mashable.com/life/dec-30-lovehoney-sale-2026
 - news | Mashable | 2026-12-30 | Some of the best 2027 planners are on sale for up to 60% off — shop Papier, Moleskine, Muji, and more | https://mashable.com/life/dec-30-planners-2027-deals
 - news | Mashable | 2026-12-30 | Snapchat joins historic social media safety settlement, announces app changes | https://mashable.com/tech/snapchat-social-media-safety-settlement
+- news | Mashable | 2026-12-30 | The Best of CES 2027 Awards are coming, and were judging. Heres how to enter. | https://mashable.com/tech/best-of-ces-2027-awards-entry-requirements-how-to
+- news | Mashable | 2026-12-30 | Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation | https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing
+- news | Mashable | 2026-12-30 | Bets on war, deaths, terrorism banned under new law | https://mashable.com/tech/trump-bans-death-betting-prediction-markets
+- news | Mashable | 2026-12-30 | What is a mog off? Looksmaxxing has officially become a spectator sport | https://mashable.com/life/what-is-mog-off-tiktok-looksmaxxing-trend
+- news | Mashable | 2026-12-30 | Microsoft AI CEOs predictions for 2027 are straight out of science fiction (and that should frighten you) | https://mashable.com/tech/microsoft-ceo-mustafa-suleyman-ai-predictions-2027
+- news | Mashable | 2026-12-31 | Silicon Valley is hiring witches. We asked one why. | https://mashable.com/life/silicon-valley-ai-executives-hiring-witches-astrologers
 - news | Polygon | 2026-12-30 | ‘Coyote vs. ACME’ Proved Warner Bros. Was Wrong About Looney Tunes | https://www.polygon.com/coyote-vs-acme-looney-tunes-eric-bauza-legacy/
 - news | Polygon | 2026-12-30 | Doctor Doom Actor Officially Calls for Shelved Fantastic Four Movie to Be Released | https://www.polygon.com/avengers-doomsday-fantastic-four-1994-movie-release-petition/
 - news | Polygon | 2026-12-30 | Queen’s Domain 2 May Not Happen, As Creators Have Bigger Plans | https://www.polygon.com/queens-domain-sequel-plans/
@@ -34,6 +40,10 @@
 - news | Polygon | 2026-12-30 | Every Delisted Game in 2026 | https://www.polygon.com/all-delisted-games-2026/
 - news | Polygon | 2026-12-30 | Marvel's Ghost Rider Reboot Officially Casts Its Villain | https://www.polygon.com/marvels-ghost-rider-reboot-officialy-casts-its-villain/
 - news | Polygon | 2026-12-30 | Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming | https://www.polygon.com/the-martian-matt-damon-leaving-tubi-january-2027/
+- news | Polygon | 2026-12-30 | Inside the Great Deku Tree dungeon walkthrough in Ocarina of Time | https://www.polygon.com/zelda-ocarina-of-time-remake-oot-great-deku-tree-walkthrough-fairy-slingshot/
+- news | Polygon | 2026-12-30 | The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games | https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/
+- news | Polygon | 2026-12-30 | All gang hideout locations in GTA 6 | https://www.polygon.com/gta-6-gang-hideout-operations-locations/
+- news | Polygon | 2026-12-30 | Water Temple dungeon walkthrough in Ocarina of Time | https://www.polygon.com/zelda-ocarina-of-time-remake-oot-water-temple-dungeon-walkthrough/
 - news | Rolling Stone | 2026-12-30 | The Country Albums That Should Have Made Your 2026 Best List | https://www.rollingstone.com/music/music-country/best-country-albums-2026-podcast-1235684399/
 - news | Rolling Stone | 2026-12-30 | Best Music of 2026: Staff Picks | https://www.rollingstone.com/music/music-features/best-music-2026-rolling-stone-staff-albums-1235680196/
 - news | Rolling Stone | 2026-12-30 | The Anti-Abortion Movement Is Cracking Up | https://www.rollingstone.com/politics/politics-features/anti-abortion-movement-reeling-midterms-1235680069/
@@ -44,3 +54,8 @@
 - news | Rolling Stone | 2026-12-30 | Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date | https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/
 - news | Rolling Stone | 2026-12-30 | Rolling Stone Editors’ Picks, December 2026: Our Favorite Products, Sips, and Services of the Month | https://www.rollingstone.com/product-recommendations/lifestyle/shop-best-products-to-buy-online-december-2026-1235685079/
 - news | Rolling Stone | 2026-12-30 | Neil Young Plotting Return to Road With Canadian Tour | https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/
+- news | Rolling Stone | 2026-12-30 | The Sky Ferreira-Charli XCX Demo Accusations: A Complete Timeline | https://www.rollingstone.com/music/music-features/charli-xcx-sky-ferreira-wuthering-heights-what-happened-1235684661/
+- news | Rolling Stone | 2026-12-30 | The Billionaire Sugar Magnate Cheering Trump’s War on Cuba | https://www.rollingstone.com/politics/political-commentary/cuba-trump-war-pepe-fanjul-1235684983/
+- news | Rolling Stone | 2026-12-30 | Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribing Dentist as Trial Pushed to April | https://www.rollingstone.com/music/music-news/aaron-carter-son-xanax-prescribing-dentist-trial-delayed-1235685391/
+- news | Rolling Stone | 2026-12-30 | Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’ | https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/
+- news | Rolling Stone | 2026-12-31 | Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame | https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/

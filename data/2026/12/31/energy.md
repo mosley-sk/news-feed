@@ -1,4 +1,4 @@
-# energy — 2026-12-31 (Tokyo) — 14 items
+# energy — 2026-12-31 (Tokyo) — 18 items
 # kind | source | published | title | link
 
 - news | Canary Media | 2026-12-30 | Where the US stands on clean energy, in 10 charts | https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition
@@ -15,3 +15,7 @@
 - news | Electrek | 2026-12-30 | EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more | https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger/
 - news | Electrek | 2026-12-30 | Toyota’s next Yaris could become an affordable EV | https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev/
 - news | Electrek | 2026-12-30 | EV predictions for 2027: China nears 90%, US bets on Ford and Rivian | https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2/
+- news | Electrek | 2026-12-30 | Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version | https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version/
+- news | Electrek | 2026-12-30 | Podcast: our predictions in electrification in 2027 | https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027/
+- news | Electrek | 2026-12-30 | BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028 | https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/
+- news | Electrek | 2026-12-30 | China just rolled out a massive 25 MW offshore wind turbine | https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/

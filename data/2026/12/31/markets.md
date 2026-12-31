@@ -1,4 +1,4 @@
-# markets — 2026-12-31 (Tokyo) — 50 items
+# markets — 2026-12-31 (Tokyo) — 60 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-30 | The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods | https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html
@@ -23,6 +23,9 @@
 - news | CNBC Top News | 2026-12-30 | Prediction market traders are split on rate outlook for 2027 | https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html
 - news | CNBC Top News | 2026-12-30 | This tiny Asian country is set to be the first to fly tourists in air taxis | https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
 - news | CNBC Top News | 2026-12-30 | Stock futures are flat as traders limp into final trading day of 2026: Live updates | https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html
+- news | CNBC Top News | 2026-12-31 | Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk | https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html
+- news | CNBC Top News | 2026-12-31 | Judge rejects Google, Meta, TikTok bid to block California youth social media law | https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html
+- news | CNBC Top News | 2026-12-31 | China's factory activity contracts for a third straight month | https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html
 - official | Federal Reserve press releases | 2026-12-30 | Minutes of the Federal Open Market Committee, December 8-9, 2026 | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm
 - news | MarketWatch Top Stories | 2026-12-30 | Learn how to moneymaxx in the new year | https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | The secret to value stocks’ blowout success in 2026 came from an unlikely source | https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories
@@ -37,6 +40,7 @@
 - news | MarketWatch Top Stories | 2026-12-30 | ‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have? | https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | Stocks got cheaper in 2026 without falling. But don’t get too excited yet. | https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-30 | Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ | https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
+- news | MarketWatch Top Stories | 2026-12-31 | Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way | https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories
 - news | WSJ Markets | 2026-12-29 | Businesses Face Rising Prices for Cyber Insurance in 2027 | https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | SK Hynix to Buy About $7 Billion of Equipment From ASML | https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Stock Market Today: Stocks Drop to Session Lows | https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main
@@ -51,3 +55,9 @@
 - news | WSJ Markets | 2026-12-30 | Energy & Utilities Roundup: Market Talk | https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade | https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main
 - news | WSJ Markets | 2026-12-30 | Opinion | Delaware May Give Companies Another Reason to Flee | https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Gold Drops as Fed Minutes Boost Rate Hike Expectations | https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws | https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Oil Prices Bounce Back on Worries About Fresh U.S. Strikes | https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook | https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy. | https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main
+- news | WSJ Markets | 2026-12-31 | Hawkish Fed, Haven Demand Lift Dollar Into Year-End | https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main

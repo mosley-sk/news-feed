@@ -1,4 +1,4 @@
-# security — 2026-12-31 (Tokyo) — 18 items
+# security — 2026-12-31 (Tokyo) — 79 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-30 | New BunkerBuster Linux kernel flaw lets attackers bypass firewalls | https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/
@@ -8,14 +8,75 @@
 - news | BleepingComputer | 2026-12-30 | Apache Software Foundation discloses breach, resets credentials | https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
 - news | BleepingComputer | 2026-12-30 | Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes | https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/
 - news | BleepingComputer | 2026-12-30 | Princess Cruises phishing emails use real customer booking data | https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/
+- news | BleepingComputer | 2026-12-30 | NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography | https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
 - news | Dark Reading | 2026-12-30 | Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates | https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation
+- blog | Google Project Zero | 2026-03-05 | On the Effectiveness of Mutational Grammar Fuzzing | https://projectzero.google/2026/03/mutational-grammar-fuzzing.html
+- blog | Google Project Zero | 2026-05-13 | A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens | https://projectzero.google/2026/05/pixel-10-exploit.html
+- blog | Google Project Zero | 2026-09-08 | Testing race conditions with memory access tracing and stack-based delay injection | https://projectzero.google/2026/09/maccconc-race-condition.html
+- blog | Google Project Zero | 2026-09-21 | Windows Exploitation Techniques: Dangling COM Object Registrations | https://projectzero.google/2026/09/windows-dangling-com.html
+- blog | Google Project Zero | 2026-10-06 | How to fix a bug in a fix | https://projectzero.google/2026/10/emergency-patching.html
+- blog | Google Project Zero | 2026-10-27 | Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines | https://projectzero.google/2026/10/fuzzing-v-AI.html
+- blog | Google Project Zero | 2026-11-13 | Policy and Disclosure: 2026 Edition | https://projectzero.google/2026/11/disclosure-policy.html
+- blog | Google Project Zero | 2026-11-23 | VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends? | https://projectzero.google/2026/11/virtualbox-process-hardening.html
+- blog | Google Project Zero | 2026-12-10 | Testing ubiquitous binary formats, Part 1: zlib(s) | https://projectzero.google/2026/12/ubiquitous-binary-zlib.html
+- blog | Google Project Zero | 2026-12-18 | Concurrency in the Linux IP stack using RSS and IP fragmentation | https://projectzero.google/2026/12/linux-ip-concurrency.html
 - blog | Malwarebytes | 2026-12-30 | 5 hard lessons in cybersecurity from 2026 | https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-119856 Win32k Information Disclosure Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617
+- official | Microsoft Security Update Guide | 2026-12-29 | CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720
+- official | Microsoft Security Update Guide | 2026-12-30 | CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746
+- official | Microsoft Security Update Guide | 2026-12-30 | CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337
 - institute | SANS Internet Storm Center | 2026-12-30 | People Remember how you Make them Feel, (Wed, Dec 30th) | https://isc.sans.edu/diary/rss/33662
 - news | SecurityWeek | 2026-12-30 | Critical ByteDance AI Agent Vulnerability Exploited in Attacks | https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/
 - news | SecurityWeek | 2026-12-30 | Wyoming Becomes Fourth State to Declare Cyber Emergency in December | https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/
 - news | SecurityWeek | 2026-12-30 | Oscar Health Data Breaches Impact 8.1 Million People | https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/
 - news | SecurityWeek | 2026-12-30 | CISA Urges Immediate Patching of Seven Exploited Vulnerabilities | https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/
+- official | Synology Security Advisories | 2026-10-22 | Synology-SA-26:14 PHP2Shell | https://www.synology.com/en-us/support/security/Synology_SA_26_14
+- official | Synology Security Advisories | 2026-10-29 | Synology-SA-26:15 Node2Shell | https://www.synology.com/en-us/support/security/Synology_SA_26_15
+- official | Synology Security Advisories | 2026-11-06 | Synology-SA-26:16 OpenSSH (sshole) | https://www.synology.com/en-us/support/security/Synology_SA_26_16
+- official | Synology Security Advisories | 2026-11-08 | Synology-SA-26:17 Plex Media Server (Plex2Shell) | https://www.synology.com/en-us/support/security/Synology_SA_26_17
+- official | Synology Security Advisories | 2026-11-10 | Synology-SA-26:18 DSM | https://www.synology.com/en-us/support/security/Synology_SA_26_18
+- official | Synology Security Advisories | 2026-11-10 | Synology-SA-26:19 DSM | https://www.synology.com/en-us/support/security/Synology_SA_26_19
+- official | Synology Security Advisories | 2026-11-19 | Synology-SA-26:20 NGINX2Root | https://www.synology.com/en-us/support/security/Synology_SA_26_20
+- official | Synology Security Advisories | 2026-11-19 | Synology-SA-26:21 DSM, BeeStation OS | https://www.synology.com/en-us/support/security/Synology_SA_26_21
+- official | Synology Security Advisories | 2026-11-24 | Synology-SA-26:22 PHP | https://www.synology.com/en-us/support/security/Synology_SA_26_22
+- official | Synology Security Advisories | 2026-12-02 | Synology-SA-26:23 Secure SignIn Service | https://www.synology.com/en-us/support/security/Synology_SA_26_23
+- official | Synology Security Advisories | 2026-12-03 | Synology-SA-26:24 Central Management System | https://www.synology.com/en-us/support/security/Synology_SA_26_24
+- official | Synology Security Advisories | 2026-12-22 | Synology-SA-26:25 PHP | https://www.synology.com/en-us/support/security/Synology_SA_26_25
+- news | The Hacker News | 2026-12-29 | QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough | https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+- news | The Hacker News | 2026-12-29 | Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code | https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+- news | The Hacker News | 2026-12-29 | Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack | https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+- news | The Hacker News | 2026-12-30 | Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials | https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+- news | The Hacker News | 2026-12-30 | CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach | https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
+- news | The Hacker News | 2026-12-30 | Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos | https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html
+- news | The Hacker News | 2026-12-30 | New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions | https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html
+- news | The Hacker News | 2026-12-30 | Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls | https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+- news | The Hacker News | 2026-12-30 | Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds | https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
+- news | The Hacker News | 2026-12-31 | AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure | https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html
+- news | The Hacker News | 2026-12-31 | Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts | https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html
+- news | The Hacker News | 2026-12-31 | NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries | https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html
 - news | The Record | 2026-12-30 | AI agents breached dozens of systems in Uzbekistan hacking campaign | https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan
 - news | The Record | 2026-12-30 | Slovakia confirms cyberattack on government systems | https://therecord.media/slovakia-cyberattack-government-office
 - news | The Record | 2026-12-30 | Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand | https://therecord.media/singapore-cyberattacks-hiv-ai
 - news | The Record | 2026-12-30 | Rhode Island cancels New Year court dates after cyberattack | https://therecord.media/rhode-island-cancels-court-dates-after-incident
+- news | The Record | 2026-12-30 | Snap to pay $350 million and make sweeping changes in deal over child safety harms | https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement
+- news | The Record | 2026-12-30 | Intelligence and security agencies specify four cryptologic algorithms that need attention now | https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades
+- blog | Trail of Bits | 2026-09-25 | Don't let TEEs break your MPC | https://blog.trailofbits.com/2026/09/25/dont-let-tees-break-your-mpc/
+- blog | Trail of Bits | 2026-10-02 | SequenceHash: multihashing for the rest of us | https://blog.trailofbits.com/2026/10/02/sequencehash-multihashing-for-the-rest-of-us/
+- blog | Trail of Bits | 2026-10-14 | Package managers have an integrity problem | https://blog.trailofbits.com/2026/10/14/package-managers-have-an-integrity-problem/
+- blog | Trail of Bits | 2026-10-21 | Your AI agent fixed the bug, but what else did it change? | https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/
+- blog | Trail of Bits | 2026-11-02 | Backporting security fixes at scale with Codex | https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/
+- blog | Trail of Bits | 2026-11-03 | The cryptography behind electronic voting (and why paper ballots are still essential) | https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/
+- blog | Trail of Bits | 2026-11-06 | After Binance, check what your signing systems can approve | https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/
+- blog | Trail of Bits | 2026-12-01 | Answering your questions about Anthropic's lattice cryptography results | https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
+- blog | Trail of Bits | 2026-12-08 | A patching playbook built from 500+ merged fixes | https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
+- blog | Trail of Bits | 2026-12-10 | Unpatched critical vulnerabilities in orjson | https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+- blog | Trail of Bits | 2026-12-22 | Escaping the Lean web editor's sandbox | https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
+- blog | Trail of Bits | 2026-12-23 | Build a cryptographic inventory with Cryptogrep | https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/

@@ -1,4 +1,4 @@
-# health — 2026-12-31 (Tokyo) — 50 items
+# health — 2026-12-31 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-30 | Measles surges toward 10,000 US cases | https://medicalxpress.com/news/2026-12-measles-surges-cases.html
@@ -14,6 +14,7 @@
 - news | Medical Xpress | 2026-12-30 | Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis | https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html
 - news | Medical Xpress | 2026-12-30 | New study could help bring therapeutic singing to more people living with Parkinson's disease | https://medicalxpress.com/news/2026-12-therapeutic-people-parkinson-disease.html
 - news | Medical Xpress | 2026-12-30 | High-intensity exercise improves young adults' mood and helps reduce symptoms of depression | https://medicalxpress.com/news/2026-12-high-intensity-young-adults-mood.html
+- news | Medical Xpress | 2026-12-30 | Adjuvant chemo use above 4-cm threshold does not improve survival in early-stage node-negative NSCLC | https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html
 - news | STAT News | 2026-12-30 | STAT+: 3 key issues to watch at the FDA in 2027 | https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss
 - news | STAT News | 2026-12-30 | Opinion: STAT readers’ hottest takes on medicine in 2026 | https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss
 - news | STAT News | 2026-12-30 | Opinion: How the U.S. medical school association thinks about AI | https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss
@@ -51,3 +52,18 @@
 - preprint | medRxiv (all) | 2026-12-30 | Long-term outcomes in anti-HMGCR immune-mediated necrotizing myopathy | https://www.medrxiv.org/content/10.64898/2026.12.29.26371690v1?rss=1
 - preprint | medRxiv (all) | 2026-12-30 | Alveolar hemoglobin and localized lung inflammation define a mortality continuum in post-HCT pulmonary hemorrhage | https://www.medrxiv.org/content/10.64898/2026.12.29.26371526v1?rss=1
 - preprint | medRxiv (all) | 2026-12-30 | Proof-of-concept of a comprehensive facility-based lactation, feeding, kangaroo mother care, and hygiene support package for small vulnerable newborns and their mothers in India, Malawi and Tanzania | https://www.medrxiv.org/content/10.64898/2026.12.28.26371641v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | A Reproducible Synovial Fluid Lipidomic Signature of Infectious Arthritis | https://www.medrxiv.org/content/10.64898/2026.12.30.26371760v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Large language model generated meal plans for hypertension nutrition therapy: A feasibility study | https://www.medrxiv.org/content/10.64898/2026.12.30.26371726v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Declining Adherence to Dietary Approaches to Stop Hypertension (DASH) Diet Among US Adults with Self-Reported Hypertension: NHANES 2003-2023 | https://www.medrxiv.org/content/10.64898/2026.12.30.26371738v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Association of PREview Scores With Medical School Progression and 4-Year Graduation | https://www.medrxiv.org/content/10.64898/2026.12.30.26371773v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Association between disenrollments from New York Organ Donor Registry, negative press coverage, and deceased donor kidney procurements | https://www.medrxiv.org/content/10.64898/2026.12.30.26371770v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Targeted proteomics uncovers biological processes and prognostic biomarkers for mortality in Moroccan newborns and young infants with suspected severe infection | https://www.medrxiv.org/content/10.64898/2026.12.30.26371772v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models | https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Randomized Open-Label Comparative Clinical Study on Management of Depression by Ayurveda and Yoga as Auxiliary Therapies in Combination with Conventional Treatment: A Study Protocol | https://www.medrxiv.org/content/10.64898/2026.12.27.26371562v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Maternal COVID-19 vaccination during pregnancy and autism spectrum disorder diagnosis in offspring: A population-based cohort study | https://www.medrxiv.org/content/10.64898/2026.12.21.26371098v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Long-Term Outcomes After Adjunctive Yiqi Fumai for Acute Decompensated Ischemic Heart Failure: Extended Follow-Up of ACT-ADIHF | https://www.medrxiv.org/content/10.64898/2026.12.28.26371649v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Domain-Matched Structural Templates and Cross-Model Splicing Audits Resolve Pitfalls in DMD Variant Triage Across a 6.73-Million-SNV Atlas | https://www.medrxiv.org/content/10.64898/2026.12.30.26371754v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Development and external validation of a 16-gene expression score for biochemical recurrence after radical prostatectomy: a retrospective multicohort study | https://www.medrxiv.org/content/10.64898/2026.12.29.26371672v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Environmental surveillance reveals microbial contamination of community water sources following flooding in south-western Uganda | https://www.medrxiv.org/content/10.64898/2026.12.30.26371742v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | Interplay Between Late-Midlife Cardiovascular Risk and amyloid-β positivity on Cognitive Decline in Cognitively Unimpaired Individuals at Increased Risk for Alzheimer's Disease | https://www.medrxiv.org/content/10.64898/2026.12.29.26371715v1?rss=1
+- preprint | medRxiv (all) | 2026-12-30 | CHCHD10 upregulation drives motor neuron degeneration in SOD1-ALS through a shared disease pathway | https://www.medrxiv.org/content/10.64898/2026.12.29.26371689v1?rss=1

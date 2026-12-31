@@ -1,4 +1,4 @@
-# music — 2026-12-31 (Tokyo) — 81 items
+# music — 2026-12-31 (Tokyo) — 86 items
 # kind | source | published | title | link
 
 - news | Bedroom Producers Blog | 2026-12-30 | Venus Theory releases forms:tines FREE Edition for Decent Sampler | https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/
@@ -68,6 +68,11 @@
 - news | KVR new plugins & apps | 2026-12-30 | Nemesis DSP Acoustichypnotic 1.0 | https://www.kvraudio.com/product/acoustichypnotic-1-0-by-nemesis-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43638
 - news | KVR new plugins & apps | 2026-12-30 | Nemesis DSP SynthStringFX 1.0 | https://www.kvraudio.com/product/synthstringfx-1-0-by-nemesis-dsp?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43639
 - news | KVR new plugins & apps | 2026-12-30 | Northtribe Productions FT2 Pro | https://www.kvraudio.com/product/ft2-pro-by-northtribe-productions?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43640
+- news | KVR new plugins & apps | 2026-12-30 | Sonictoolz 2-Knob Delay | https://www.kvraudio.com/product/2-knob-delay-by-sonictoolz?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43641
+- news | KVR new plugins & apps | 2026-12-31 | Superlover Music Labs NIGHT PLANT · Sound Expansion 1 for the SUPER-Q App | https://www.kvraudio.com/product/night-plant-sound-expansion-1-for-the-super-q-app-by-superlover-music-labs?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43642
+- news | KVR new plugins & apps | 2026-12-31 | Jalopy Music Blood ORNG | https://www.kvraudio.com/product/blood-orng-by-jalopy-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43643
+- news | KVR new plugins & apps | 2026-12-31 | Mulula VGM Loops/Lovac Beat RAGELINE: Jungle + Drum & Bass Instrument | https://www.kvraudio.com/product/rageline-jungle-and-drum-and-bass-instrument-by-mulula-vgm-loops-lovac-beat?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43644
+- news | KVR new plugins & apps | 2026-12-31 | Nolvra VCHAIN | https://www.kvraudio.com/product/vchain-by-nolvra?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43645
 - news | MusicRadar | 2026-12-30 | Rob Thomas explains the genius of Clive Davis and his influence on Santana's Smooth | https://www.musicradar.com/artists/best-of-2026-we-were-debating-whether-george-michael-or-bon-jovi-should-sing-it-but-carlos-was-like-i-like-this-guys-voice-clive-loved-the-idea-of-getting-this-older-guitar-player-together-with-newer-generations-rob-thomas-explains-the-genius-of-clive-davis-clone
 - news | MusicRadar | 2026-12-30 | “I came away from the first session thinking, ‘Well, I like him, but he’s a bit pushy’”: Paul McCartney hails Andrew Watt as the perfect foil | https://www.musicradar.com/artists/best-of-2026-i-came-away-from-the-first-session-thinking-well-i-like-him-but-hes-a-bit-pushy-but-pushys-not-a-bad-thing-in-a-producer-its-just-enthusiasm-its-infectious-paul-mccartney-hails-andrew-watt-as-the-perfect-foil-for-creating-his-new-album-clone
 - news | MusicRadar | 2026-12-30 | Did the Beatles really pioneer hard rock as early as 1965? John Lennon certainly thought so | https://www.musicradar.com/artists/best-of-2026-its-one-of-the-earliest-heavy-metal-records-made-pauls-contribution-was-the-way-ringo-played-the-drums-did-the-beatles-really-pioneer-hard-rock-as-early-as-1965-john-lennon-certainly-thought-so-clone

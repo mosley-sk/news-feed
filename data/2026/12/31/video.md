@@ -1,4 +1,4 @@
-# video — 2026-12-31 (Tokyo) — 32 items
+# video — 2026-12-31 (Tokyo) — 41 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-30 | Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size | https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/
@@ -13,12 +13,16 @@
 - news | Digital Camera World | 2026-12-30 | "One breath, one press of the shutter": This lone rhino stopped in a shaft of sunlight and the photographer was ready | https://www.digitalcameraworld.com/photography/awards-and-competitions/one-breath-one-press-of-the-shutter-this-lone-rhino-stopped-in-a-shaft-of-sunlight-and-the-photographer-was-ready
 - news | Digital Camera World | 2026-12-30 | DJI outsold all the Japanese camera manufacturers COMBINED by a million units. So how does the industry bounce back? | https://www.digitalcameraworld.com/cameras/dji-outsold-all-the-japanese-camera-manufacturers-combined-by-a-million-units-so-how-does-the-industry-bounce-back
 - news | Digital Camera World | 2026-12-30 | I photographed the "Secret Millionaire" Dr Mike Greene for a networking event – here are his top tips for running a successful photography business | https://www.digitalcameraworld.com/photography/commercial-photography/i-photographed-the-secret-millionaire-dr-mike-greene-for-a-networking-event-here-are-his-top-tips-for-running-a-successful-photography-business
+- news | Digital Camera World | 2026-12-30 | When partying was part of protest: Photographs that capture the gay rights movement in New York | https://www.digitalcameraworld.com/photography/galleries-and-exhibitions/when-partying-was-part-of-protest-photographs-that-capture-the-gay-rights-movement-in-new-york
+- news | Digital Camera World | 2026-12-31 | Photo editing is art. So, why should reality have the final say? | https://www.digitalcameraworld.com/photography/photo-editing/photo-editing-is-art-so-why-should-reality-have-the-final-say
+- news | Newsshooter | 2026-12-30 | Newsshooter’s Favorite Products of 2026 | https://www.newsshooter.com/2026/12/30/newsshooters-favorite-products-of-2026/
 - news | No Film School | 2026-12-29 | Don’t Be Afraid of Beating Up Your Film Negative | https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative
 - news | No Film School | 2026-12-30 | SHAPE Dry Camera Bag (36L) | https://nofilmschool.com/shape-dry-camera-bag-36l
 - news | No Film School | 2026-12-30 | Keep Your Cameras Safe and Dry as You Travel With This New Camera Bag Option | https://nofilmschool.com/shape-dry-camera-bag
 - news | No Film School | 2026-12-30 | This Affordable New Shotgun Microphone Could Be a Sneaky Pick for DIY Shooters | https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun
 - news | No Film School | 2026-12-30 | Writing Habits That'll Last Past January | https://nofilmschool.com/writing-habits-past-january
 - news | No Film School | 2026-12-30 | A Glossary of Terms For Directing Your Chase Scenes | https://nofilmschool.com/directing-your-chase-scenes
+- news | No Film School | 2026-12-30 | Writing Subtext When Characters Can't Say What They Mean | https://nofilmschool.com/writing-subtext
 - news | PetaPixel | 2026-12-30 | Google Is Removing the ‘Legitimately Helpful’ Camera Coach From Pixel Phones | https://petapixel.com/2026/12/30/google-is-removing-the-legitimately-helpful-camera-coach-from-pixel-phones/
 - news | PetaPixel | 2026-12-30 | Photographer David LaChapelle Sues eBay for $14.4 Million Over Listings of His Celebrity Photos | https://petapixel.com/2026/12/30/photographer-david-lachapelle-sues-ebay-for-14-4-million-over-listings-of-his-celebrity-photos/
 - news | PetaPixel | 2026-12-30 | Insta360’s Long-Awaited Mirrorless Camera Eyes the Entry-Level Market | https://petapixel.com/2026/12/30/insta360s-long-awaited-mirrorless-camera-eyes-the-entry-level-market/
@@ -28,8 +32,13 @@
 - news | PetaPixel | 2026-12-30 | Library of Congress Finishes Digitizing Historic Photo Archive Documenting the Great Depression | https://petapixel.com/2026/12/30/library-of-congress-finishes-digitizing-historic-photo-archive-documenting-the-great-depression/
 - news | PetaPixel | 2026-12-30 | Women in South Korea Compete to Share the Worst Photos Their Boyfriends Ever Took | https://petapixel.com/2026/12/30/women-in-south-korea-compete-to-share-the-worst-photos-their-boyfriends-ever-took/
 - news | PetaPixel | 2026-12-30 | After Five Million Wildlife Camera Trap Photos in 15 Years, Researchers Spot a Sixth Jaguar | https://petapixel.com/2026/12/30/after-five-million-wildlife-camera-trap-photos-in-15-years-researchers-spot-a-sixth-jaguar/
+- news | PetaPixel | 2026-12-30 | PGYTech’s New SD Card Reader Clips To Your Camera Bag | https://petapixel.com/2026/12/30/pgytechs-new-sd-card-reader-clips-to-your-camera-bag/
+- news | PetaPixel | 2026-12-30 | Sony in 2026: Sony’s Best Year in a Long Time | https://petapixel.com/2026/12/30/sony-in-2026-sonys-best-year-in-a-long-time/
 - news | ProVideo Coalition | 2026-12-30 | Adobe Firefly Combines Multi-Model Video Generation With Clip Editing | https://www.provideocoalition.com/adobe-firefly-ai-video-generator/
 - news | ProVideo Coalition | 2026-12-30 | AI everywhere, camera innovations, the future of filmmaking and more for 2027 – A PVC Roundtable Discussion | https://www.provideocoalition.com/ai-cameras-storytelling-2027-pvc-roundtable-discussion/
 - news | ProVideo Coalition | 2026-12-30 | Fujifilm Tether App 1.35.0 Adds X-T6 Compatibility | https://www.provideocoalition.com/fujifilm-tether-app-1-35-0-x-t6-compatibility/
 - news | RedShark News | 2026-12-30 | Moviola vs. Avid vs. Premiere: three-way edit | https://www.redsharknews.com/moviola-avid-premiere-editing-challenge
 - news | Y.M.Cinema | 2026-12-30 | Insta360’s Mirrorless Camera Strategy: Its Own Lens Mount, IBIS, and Computational Photography | https://ymcinema.com/2026/12/30/insta360-mirrorless-camera-strategy/
+- news | デジカメ Watch | 2026-12-30 | 岡嶋和幸の「あとで買う」 2,071点目：RICOH GRシリーズ誕生30周年記念写真集 - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168744.html
+- news | デジカメ Watch | 2026-12-30 | 週刊アンケート：【結果発表】新製品、いつ買う？ | https://dc.watch.impress.co.jp/docs/enquete/2168583.html
+- news | デジカメ Watch | 2026-12-31 | お正月に撮れる春色の「アイスチューリップ」 伊豆・城ヶ崎海岸の海を望む花壇で見頃間近に | https://dc.watch.impress.co.jp/docs/news/event/2168798.html

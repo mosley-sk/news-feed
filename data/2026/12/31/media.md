@@ -1,4 +1,4 @@
-# media — 2026-12-31 (Tokyo) — 42 items
+# media — 2026-12-31 (Tokyo) — 66 items
 # kind | source | published | title | link
 
 - news | Adweek | 2026-12-30 | 6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More | https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/
@@ -15,6 +15,10 @@
 - news | Billboard | 2026-12-30 | Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More | https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/
 - news | Billboard | 2026-12-30 | Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit | https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/
 - news | Billboard | 2026-12-30 | ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’ | https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/
+- news | Billboard | 2026-12-30 | The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup) | https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/
+- news | Billboard | 2026-12-30 | Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’ | https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/
+- news | Billboard | 2026-12-30 | 12 Latin Songs to Ring in the New Year | https://www.billboard.com/lists/latin-songs-new-years/
+- news | Billboard | 2026-12-31 | Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting | https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/
 - news | Deadline | 2026-12-30 | Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027 | https://deadline.com/2026/12/west-end-theater-2027-preview-1237259866/
 - news | Deadline | 2026-12-30 | 10 International TV Reboots & Remakes To Look Out For In 2027 | https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/
 - news | Deadline | 2026-12-30 | ‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’ | https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/
@@ -27,6 +31,15 @@
 - news | Deadline | 2026-12-30 | Texans-Eagles Clash Helps Amazon Score Biggest Christmas Eve Game In Over 30 Years | https://deadline.com/2026/12/texans-eagles-amazon-christmas-eve-football-ratings-1237260252/
 - news | Deadline | 2026-12-30 | Italian Box Office Jumps 32% In 2026 As ‘The Odyssey’ Tops Chart | https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/
 - news | Deadline | 2026-12-30 | Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger | https://deadline.com/2026/12/box-office-in-2027-will-ease-from-this-years-post-covid-high-but-dont-blame-it-all-on-the-paramount-wb-merger-1237259239/
+- news | Deadline | 2026-12-30 | Box Office In 2027 Will Ease From This Year’s Post-Covid High, But Don’t Blame It All On The Paramount-WB Merger | https://deadline.com/2026/12/box-office-2027-preview-1237259239/
+- news | Deadline | 2026-12-30 | ‘Hoppers’: Read The Screenplay Behind Pixar’s Box Office Hit That Finds Humor And Heart In Environmental Activism | https://deadline.com/2026/12/hoppers-script-read-the-screenplay-pixar-movie-1237259594/
+- news | Deadline | 2026-12-30 | Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit | https://deadline.com/2026/12/trump-newsom-ice-lawsuit-1237260340/
+- news | Deadline | 2026-12-30 | King’s New Year Honors List: Netflix UK Chief Anne Mensah And ‘Wallace & Gromit’ Creator Nick Park Feted | https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/
+- news | Deadline | 2026-12-30 | ‘The Wire’ Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement | https://deadline.com/2026/12/the-wire-karen-alleged-employer-weill-cornell-statement-1237260348/
+- news | Deadline | 2026-12-30 | Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix | https://deadline.com/2026/12/record-breaking-nfl-football-christmas-day-netflix-1237260298/
+- news | Deadline | 2026-12-30 | Indie Releases Ride Year-End Buzz Into 2027 – Specialty Box Office Preview | https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/
+- news | Deadline | 2026-12-30 | Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A. | https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/
+- news | Deadline | 2026-12-31 | Streaming Report Cards 2026: As Industry Hits The Black, Some Red Lights Could Soon Flash | https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/
 - news | Podnews | 2026-12-30 | Fan-made podcast leads to star connection | https://podnews.net/update/pika-pals-podcast
 - news | The Ankler | 2026-12-30 | Drake’s Out, Tinashe’s In: How Music Critics Move Markets — and Don’t | https://theankler.com/drake-tinashe-ye-olivia-rodrigo/
 - news | The Ankler | 2026-12-30 | ☀️ HBO’s ‘Harry Potter’ Rank vs. Other Tentpoles | https://theankler.com/hbo-harry-potter-rank-vs-other-tentpoles/
@@ -42,4 +55,15 @@
 - news | TheWrap | 2026-12-30 | Sidney Kimmel, Billionaire Fashion Mogul, Film Producer and Philanthropist, Dies at 98 | https://www.thewrap.com/creative-content/movies/sidney-kimmel-dead-billionaire-producer-philanthropist-obit/
 - news | TheWrap | 2026-12-30 | 7 New Shows Coming to Apple TV in 2027 | https://www.thewrap.com/creative-content/what-to-watch/new-2027-apple-tv-shows/
 - news | TheWrap | 2026-12-30 | ‘Pendulum’ Review: Joseph Gordon-Levitt Joins a Cult and It Goes as Well as You’d Expect | https://www.thewrap.com/creative-content/movies/pendulum-review-joseph-gordon-levitt-phoebe-dynevor/
+- news | TheWrap | 2026-12-30 | Sportskeeda Retracts Melania Trump ‘Escort’ Story Amid Pushback | https://www.thewrap.com/media-platforms/journalism/sportskeeda-retracts-melania-trump-story/
+- news | TheWrap | 2026-12-30 | Former Trump Comms Director Says Taking Role Was ‘Sin of Pride and Ego’ | https://www.thewrap.com/media-platforms/politics/former-trump-comms-director-sin-of-pride-and-ego/
+- news | TheWrap | 2026-12-30 | Clint Eastwood Death Certificate Reveals Cause of Death, Final Resting Place | https://www.thewrap.com/creative-content/movies/clint-eastwood-cause-of-death-final-resting-place/
+- news | TheWrap | 2026-12-30 | Netflix Delivers Most-Watched NFL Christmas Game Ever With 36 Million Viewers for Bills-Broncos Matchup | https://www.thewrap.com/media-platforms/tv/netflix-nfl-christmas-gameday-ratings-2026/
+- news | TheWrap | 2026-12-30 | Federal Judge Dismisses ‘Avatar’ Lawsuit By Actor Claiming Her Likeness Was Used to Create Neytiri | https://www.thewrap.com/creative-content/movies/federal-judge-dismisses-avatar-lawsuit-by-actor-claiming-her-likeness-was-used-to-create-neytiri/
+- news | TheWrap | 2026-12-30 | Rose Parade Takes First-Ever Rain Delay as L.A. Braces For Severe Thunderstorms | https://www.thewrap.com/culture-lifestyle/culture/rose-parade-takes-first-ever-rain-delay-as-l-a-braces-for-severe-thunderstorms/
+- news | TheWrap | 2026-12-31 | NY Times Responds to Musk Calling Paper ‘Worst Piece of S—t Rag’ Over SpaceX, Tesla AI Report | https://www.thewrap.com/industry-news/tech/ny-times-responds-to-musk-calling-paper-worst-rag-over-spacex-tesla-ai-report/
+- news | TheWrap | 2026-12-31 | Amanda Seyfried Gushes Over ‘Mamma Mia’ One-Piece: ‘The Only Thing I Was Willing to Wear’ | https://www.thewrap.com/creative-content/movies/amanda-seyfried-gushes-over-mamma-mia-one-piece/
 - news | Tubefilter | 2026-12-30 | Uscreen wants to take a personal role in helping creators grow their careers. Meet the coaches making it happen. | https://www.tubefilter.com/2026/12/30/uscreen-creator-coaching-plans-daniel-kosmala/
+- news | Tubefilter | 2026-12-30 | Mark Rober spent a month teaching Netflix editors how to nail the YouTube vibe | https://www.tubefilter.com/2026/12/30/mark-rober-netflix-schooled-behind-the-scenes-editing-for-netflix/
+- news | Tubefilter | 2026-12-30 | Top 50 Most Viewed YouTube Channels Worldwide • Week Of 12/27/2026 | https://www.tubefilter.com/2026/12/30/top-50-most-viewed-youtube-channels-worldwide-week-of-12-27-2026/
+- news | Tubefilter | 2026-12-30 | Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026 | https://www.tubefilter.com/2026/12/30/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-27-2026/

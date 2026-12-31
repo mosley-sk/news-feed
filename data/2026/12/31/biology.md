@@ -1,4 +1,4 @@
-# biology — 2026-12-31 (Tokyo) — 44 items
+# biology — 2026-12-31 (Tokyo) — 68 items
 # kind | source | published | title | link
 
 - preprint | bioRxiv bioengineering | 2026-12-30 | An open-source, low-cost instrument for real-time impedance-based cell migration assays | https://www.biorxiv.org/content/10.64898/2026.12.18.775311v1?rss=1
@@ -14,6 +14,13 @@
 - preprint | bioRxiv bioengineering | 2026-12-30 | A synthetic cis-regulatory grammar | https://www.biorxiv.org/content/10.64898/2026.12.24.776527v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-30 | Design of biomolecular condensates to partition enzymes and metabolites for acetoin bioproduction | https://www.biorxiv.org/content/10.64898/2026.12.24.776658v1?rss=1
 - preprint | bioRxiv bioengineering | 2026-12-30 | Reusable Biosampler Cartridge for Open-Filter and Closed-Cartridge Environmental DNA Extraction | https://www.biorxiv.org/content/10.64898/2026.12.24.776682v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | A framework for the development of serum-free media for bovine dedifferentiated fat cells in cultivated meat | https://www.biorxiv.org/content/10.64898/2026.12.28.777175v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | Solvophilicity of polymerases and Cas nucleases enables ultrarapid synthetic evolution of nucleic acid diagnostic and gene editing systems | https://www.biorxiv.org/content/10.64898/2026.12.27.776894v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | Integrating Transcriptomic and Morphological Profiling for Developmental Toxicity Assessment in 3D Stem Cell-Derived Embryoid Bodies | https://www.biorxiv.org/content/10.64898/2026.12.26.776419v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | The use of Magnetic Resonance for Magnetic Field Timecourse Recording at sub-TR resolution: MR-MFTR | https://www.biorxiv.org/content/10.64898/2026.12.26.776889v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | The Muscle Cuff Regenerative Peripheral Nerve Interface Remains Viable for Long-Term Biological Amplification of Peripheral Nerve Signals | https://www.biorxiv.org/content/10.64898/2026.12.27.775904v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | Collagen uncrimping amplifies nuclear strain relative to local collagen fiber strain in the sclera | https://www.biorxiv.org/content/10.64898/2026.12.18.773670v1?rss=1
+- preprint | bioRxiv bioengineering | 2026-12-30 | Mechanical Overload of Articular Cartilage Induces Rate-Dependent and Spatially Inhomogeneous Collagen Denaturation | https://www.biorxiv.org/content/10.64898/2026.12.26.776866v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | Ion diffusion and migration in dendritic spines | https://www.biorxiv.org/content/10.64898/2026.12.24.776705v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | Not All Bilinguals Are Alike: Cerebellar Language Network Connectivity Varies Across Data-Driven Bilingual Phenotypes | https://www.biorxiv.org/content/10.64898/2026.12.28.777126v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | Shared dominant and distinct higher-order neural response patterns in autism during naturalistic viewing | https://www.biorxiv.org/content/10.64898/2026.12.27.776933v1?rss=1
@@ -44,4 +51,21 @@
 - preprint | bioRxiv neuroscience | 2026-12-30 | Automated Landmark Detection on Rodent Skulls Using Photogrammetry and Deep Learning for Stereotactic Neurosurgery | https://www.biorxiv.org/content/10.64898/2026.12.27.776937v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | Scale-dependent recruitment of neuronal activity in prefrontal and visual cortex under patterned optogenetic perturbation | https://www.biorxiv.org/content/10.64898/2026.12.24.776609v1?rss=1
 - preprint | bioRxiv neuroscience | 2026-12-30 | Spatial and temporal brain dynamics for stroke patient stratification | https://www.biorxiv.org/content/10.64898/2026.12.25.776810v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Transient whole-brain neural dynamics during auditory processing are associated with externalising behaviour in childhood | https://www.biorxiv.org/content/10.64898/2026.12.29.777328v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | LENS: edge-set enrichment and leading-edge localization for connectome-wide association studies | https://www.biorxiv.org/content/10.64898/2026.12.16.774729v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | The Genetic Architecture of Drosophila Brain Circuit Asymmetry | https://www.biorxiv.org/content/10.64898/2026.12.28.777197v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Ephaptic coupling can change neural gain in the visual cortex | https://www.biorxiv.org/content/10.64898/2026.12.27.776948v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Sex- and Genotype-Dependent Asymmetric Changes in Cerebral Blood Flow Following Traumatic Stress and Unilateral Acute Brain Injury in Rats | https://www.biorxiv.org/content/10.64898/2026.12.21.775943v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | A cortical rate code for the identity and timing of sensory inputs | https://www.biorxiv.org/content/10.64898/2026.12.28.777196v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | JETPAK: Saddling Mice For Untethered Large-Scale Neural Recording | https://www.biorxiv.org/content/10.64898/2026.12.28.777179v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Low-dimensional reasoning uses high-dimensional knowledge | https://www.biorxiv.org/content/10.64898/2026.12.28.777088v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Hemispheric weighting of mismatch responses to five speech cues: An MEG study | https://www.biorxiv.org/content/10.64898/2026.12.29.777096v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | PER2 phosphorylation defines a molecular link between the circadian clock and mood regulation | https://www.biorxiv.org/content/10.64898/2026.12.21.775938v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | AAV9P31 enables efficient brain transduction in B6C3 mice by systemic intravenous administration | https://www.biorxiv.org/content/10.64898/2026.12.28.777033v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Face neurons resist optogenetic perturbation while processing faces | https://www.biorxiv.org/content/10.64898/2026.12.22.776082v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Trial by Trial Cue Congruency Modulates Processing Dynamics and Decision Choices in Economic Inequality | https://www.biorxiv.org/content/10.64898/2026.12.17.774939v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | EEG-FilterCheck: Sub-Hertz and Phase-Response Shortcuts Hijack Modern EEG Foundation Models | https://www.biorxiv.org/content/10.64898/2026.12.26.776872v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | Evolution of activity-dependent regulatory grammar in human cortical neurons | https://www.biorxiv.org/content/10.64898/2026.12.27.776887v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | SubPlots: A Visualization Toolbox for FreeSurfer Subregional Segmentations of the Amygdala, Hippocampus, and Thalamus | https://www.biorxiv.org/content/10.64898/2026.12.15.774116v1?rss=1
+- preprint | bioRxiv neuroscience | 2026-12-30 | An integrated MATLAB pipeline for standardized tDCS E-field analysis: From FEM modeling to volume- and surface-level metrics | https://www.biorxiv.org/content/10.64898/2026.12.20.775600v1?rss=1
 - journal | eLife | 2026-12-30 | Social identity matters in mentoring | https://elifesciences.org/articles/113705

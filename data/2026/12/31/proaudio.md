@@ -1,11 +1,153 @@
-# proaudio — 2026-12-31 (Tokyo) — 8 items
+# proaudio — 2026-12-31 (Tokyo) — 150 items
 # kind | source | published | title | link
 
+- official | Ardour News | 2025-03-11 | Ardour 8.12 released | https://discourse.ardour.org/t/ardour-8-12-released/111500
+- official | Ardour News | 2025-04-06 | What's coming in Ardour 9.0 | https://discourse.ardour.org/t/whats-coming-in-ardour-9-0/111645
+- official | Ardour News | 2025-12-02 | Development update: 9.0-rc1 tagged | https://discourse.ardour.org/t/development-update-9-0-rc1-tagged/112635
+- official | Ardour News | 2025-12-19 | Development update: 9.0-rc2 tagged (+ string freeze) | https://discourse.ardour.org/t/development-update-9-0-rc2-tagged-string-freeze/112696
+- official | Ardour News | 2026-02-05 | Ardour 9.0 released | https://discourse.ardour.org/t/ardour-9-0-released/112897
+- official | Ardour News | 2026-02-21 | Ardour 9.1 released | https://discourse.ardour.org/t/ardour-9-1-released/112995
+- official | Ardour News | 2026-02-24 | Ardour 9.2 released | https://discourse.ardour.org/t/ardour-9-2-released/113007
+- official | Ardour News | 2026-05-19 | Ardour 9.5 released | https://discourse.ardour.org/t/ardour-9-5-released/113305
+- official | Ardour News | 2026-08-25 | Ardour 9.8 released | https://discourse.ardour.org/t/ardour-9-8-released/113582
+- official | Ardour News | 2026-10-27 | Ardour development and AI | https://discourse.ardour.org/t/ardour-development-and-ai/113750
+- official | Ardour News | 2026-10-30 | Podcast with Ardour Developers | https://discourse.ardour.org/t/podcast-with-ardour-developers/113758
+- official | Ardour News | 2026-12-03 | Ardour 9.11 Released | https://discourse.ardour.org/t/ardour-9-11-released/113861
+- official | Audacity | 2026-09-02 | Audacity: Audacity 3.7.9 | https://github.com/audacity/audacity/releases/tag/Audacity-3.7.9
+- official | Audacity | 2026-09-03 | Audacity: Audacity-4.0.0 | https://github.com/audacity/audacity/releases/tag/Audacity-4.0.0
+- official | Audacity | 2026-09-30 | Audacity: Audacity-4.0.1 | https://github.com/audacity/audacity/releases/tag/Audacity-4.0.1
+- official | Audacity | 2026-11-02 | Audacity: Audacity 4.0.2 | https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2
+- official | Audacity | 2026-12-18 | Audacity: Audacity 4.1.0 Beta 1 | https://github.com/audacity/audacity/releases/tag/Audacity-4.1.0-beta-1
+- official | CLAP | 2025-11-26 | CLAP: 1.2.7 | https://github.com/free-audio/clap/releases/tag/1.2.7
+- official | CLAP | 2026-05-20 | CLAP: 1.2.8 | https://github.com/free-audio/clap/releases/tag/1.2.8
+- official | CLAP | 2026-06-18 | CLAP: 1.2.9 | https://github.com/free-audio/clap/releases/tag/1.2.9
+- official | CLAP | 2026-07-13 | CLAP: 1.2.10 | https://github.com/free-audio/clap/releases/tag/1.2.10
+- official | CLAP | 2026-12-05 | CLAP: 1.2.11 | https://github.com/free-audio/clap/releases/tag/1.2.11
+- official | Cardinal | 2024-09-24 | Cardinal: 24.09 | https://github.com/DISTRHO/Cardinal/releases/tag/24.09
+- official | Cardinal | 2024-12-15 | Cardinal: 24.12 | https://github.com/DISTRHO/Cardinal/releases/tag/24.12
+- official | Cardinal | 2025-06-22 | Cardinal: 25.06 | https://github.com/DISTRHO/Cardinal/releases/tag/25.06
+- official | Cardinal | 2026-01-31 | Cardinal: 26.01 | https://github.com/DISTRHO/Cardinal/releases/tag/26.01
+- official | Cardinal | 2026-02-28 | Cardinal: 26.02 | https://github.com/DISTRHO/Cardinal/releases/tag/26.02
+- official | Carla | 2023-08-04 | Carla: v2.5.6 | https://github.com/falkTX/Carla/releases/tag/v2.5.6
+- official | Carla | 2023-09-30 | Carla: v2.5.7 | https://github.com/falkTX/Carla/releases/tag/v2.5.7
+- official | Carla | 2024-01-18 | Carla: v2.5.8 | https://github.com/falkTX/Carla/releases/tag/v2.5.8
+- official | Carla | 2024-09-22 | Carla: v2.5.9 | https://github.com/falkTX/Carla/releases/tag/v2.5.9
+- official | Carla | 2025-07-31 | Carla: v2.5.10 | https://github.com/falkTX/Carla/releases/tag/v2.5.10
+- official | ChowDSP Utils | 2022-12-23 | ChowDSP Utils: v2.0.0 Release | https://github.com/Chowdhury-DSP/chowdsp_utils/releases/tag/v2.0.0
+- official | ChowDSP Utils | 2023-03-05 | ChowDSP Utils: v2.1.0 Release | https://github.com/Chowdhury-DSP/chowdsp_utils/releases/tag/v2.1.0
+- official | ChowDSP Utils | 2024-02-20 | ChowDSP Utils: v2.2.0 Release | https://github.com/Chowdhury-DSP/chowdsp_utils/releases/tag/v2.2.0
+- official | ChowDSP Utils | 2024-11-13 | ChowDSP Utils: v2.3.0 Release | https://github.com/Chowdhury-DSP/chowdsp_utils/releases/tag/v2.3.0
+- official | ChowDSP Utils | 2025-11-29 | ChowDSP Utils: v2.4.0 Release | https://github.com/Chowdhury-DSP/chowdsp_utils/releases/tag/v2.4.0
+- news | Computer Music Japan | 2026-12-31 | 【12/31まで】最強のインテリジェントオートEQ、Soundtheory「Gullfoss」が50％OFF！ | https://computermusic.jp/2026/12/soundtheory-gullfoss/
+- news | Computer Music Japan | 2026-12-31 | 【12/31まで】SPACES II（通常52,600円相当）プレゼント！6種類のファンファジーオーケストラ音源バンドル、EASTWEST「HOLLYWOOD FANTASY ORCHESTRA BUNDLE」が72%OFF！ | https://computermusic.jp/2026/12/hollywood-fantasy-orchestra-bundle/
+- news | Computer Music Japan | 2026-12-31 | SSLの高級コンソールの精度、トーン、ワークフローをDAWにもたらすバンドル、Solid State Logic「SSL Greatest Hits Bundle」が87%OFF！ | https://computermusic.jp/2026/12/ssl-greatest-hits-bundle/
+- news | Computer Music Japan | 2026-12-31 | 【12/31まで】AI搭載ギター・トーン・クリエイション・ソフトウェア＆プラグイン、Positive Grid「BIAS X」が43%OFF！ | https://computermusic.jp/2026/12/bias-x-2/
+- news | Computer Music Japan | 2026-12-31 | 【12/31まで】圧倒的な音圧と、損なわれない原音のクリアさ。これ1台で完結するマスタリング・ツール、Musik Hack「Master Plan 2」リリース！ | https://computermusic.jp/2026/12/master-plan-2-2/
+- news | Computer Music Japan | 2026-12-31 | 刷新されたプリセットブラウザと、多彩な音作りの新機能を搭載したベストセラードラムがパワーアップ、XLN Audio「Addictive Drums 2.10」リリース！ | https://computermusic.jp/2026/12/addictive-drums-2-10/
+- news | Computer Music Japan | 2026-12-31 | 【12/31夕方まで】業界標準のピッチ補正ソフト、Celemony Melodyneシリーズのフラグシップモデル「Melodyne 5 Studio」が最大80%OFF！ | https://computermusic.jp/2026/12/melodyne-5-studio/
+- news | Computer Music Japan | 2026-12-31 | 【12/31まで】世界標準の音楽制作バンドル、Native Instruments「Komplete 26 Standard」50%OFF！ | https://computermusic.jp/2026/12/komplete-26-standard/
+- news | Computer Music Japan | 2026-12-31 | 【1/1夕方5時まで】更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFF！ | https://computermusic.jp/2026/12/superior-drummer-3/
+- news | Computer Music Japan | 2026-12-31 | 【12/31まで】SPACES II（通常52,600円相当）プレゼント！永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFF！ | https://computermusic.jp/2026/12/hollywood-strings-2-2/
+- official | Dexed | 2025-11-24 | Dexed: v0.9.9 | https://github.com/asb2m10/dexed/releases/tag/v0.9.9
+- official | Dexed | 2026-11-09 | Dexed: v1.0.1 | https://github.com/asb2m10/dexed/releases/tag/v1.0.1
+- official | Dexed | 2026-11-21 | Dexed: v1.1.0 | https://github.com/asb2m10/dexed/releases/tag/v1.1.0
+- official | Dexed | 2026-11-27 | Dexed: Release v1.1.1 | https://github.com/asb2m10/dexed/releases/tag/v1.1.1
+- official | Dexed | 2026-12-30 | Dexed: Nightly | https://github.com/asb2m10/dexed/releases/tag/Nightly
 - news | FOH | 2026-12-30 | Midnight Star Performs in San Diego with Avante Audio System | https://fohonline.com/featured/midnight-star-performs-in-san-diego-with-avante-audio-system/
+- news | ICON | 2026-12-20 | 往年のカセットMTRを彷彿とさせる4トラック・レコーダー、Templo Devices 4 TRACKがデビュー…… MIDI入出力も搭載 | https://icon.jp/archives/29190
+- news | ICON | 2026-12-21 | 今年を象徴するプロダクトを決定する『Rock oN AWARD 2027』の投票受付がスタート…… レビュー投稿者には買い物時に使えるポイントを最大1500P進呈 | https://icon.jp/archives/29202
+- news | ICON | 2026-12-22 | Waves、耳障りな音の共鳴をAIで抑制するプラグイン、Curves Equator（通常価格：12,650円）を無償配布中…… 72時間限定 | https://icon.jp/archives/29210
+- news | ICON | 2026-12-23 | ゲーム機のようなコントローラーで、モジュラーシンセを遠隔操作できるシステム、ADDAC System ADDAC322がデビュー | https://icon.jp/archives/29214
+- news | ICON | 2026-12-24 | NI MASSIVEの機能とUIを拡張するフロント・エンド、“GIGANTIC”が登場…… サンプラー／グラニュラー・エンジンも搭載、プリセットは完全互換 | https://icon.jp/archives/29232
+- news | ICON | 2026-12-25 | teenage engineering、“EP-133 K.O. II bonus pack”を100セット限定で発売…… 49,800円でEP-133とEP/BC-1をダブル・ゲットできるチャンス | https://icon.jp/archives/29247
+- news | ICON | 2026-12-25 | LEWITT CONNECT 6 製品開発ストーリー 〜 PCとスマートフォンの間で音を送受信できる、先進の“Dual USB”オーディオ・インターフェースのすべて | https://icon.jp/archives/29255
+- news | ICON | 2026-12-26 | コンボリューション機能を備えた“クリエイティブ・ディストーション”、iZotope Trash（通常価格：16,200円）が無償配布中…… 1月3日まで | https://icon.jp/archives/29296
+- news | ICON | 2026-12-27 | 2つの映像を自在にブレンドできる“遊べるビデオ・ミキサー”、LZX Industries TV Mixがデビュー…… スタンドアロン版とEurorack版の2タイプが発売 | https://icon.jp/archives/29306
+- news | ICON | 2026-12-28 | Eventide H3000のReverse Shiftを元に開発されたプラグイン、CatSiesta PurlEbbがリリース…… スティーヴ・ヴァイが好んだ“あのエフェクト”を再現 | https://icon.jp/archives/29332
+- news | ICON | 2026-12-29 | 電磁波を“聴く”ための7角形磁気アンテナ、Priezor…… 実験音楽レーベルのLOMが開発したパッシブ・デバイス | https://icon.jp/archives/29340
+- news | ICON | 2026-12-30 | SynthToys、Elektronマシンを2台収納できる“メカ感”あふれる新作ケースを発表…… マシンが透けて見えるフタも付属 | https://icon.jp/archives/29350
+- official | JUCE | 2026-11-02 | JUCE: 9.0.5 | https://github.com/juce-framework/JUCE/releases/tag/9.0.5
+- official | JUCE | 2026-11-19 | JUCE: 9.0.6 | https://github.com/juce-framework/JUCE/releases/tag/9.0.6
+- official | JUCE | 2026-12-07 | JUCE: 7.0.15-security | https://github.com/juce-framework/JUCE/releases/tag/7.0.15-security
+- official | JUCE | 2026-12-07 | JUCE: 8.0.18-security | https://github.com/juce-framework/JUCE/releases/tag/8.0.18-security
+- official | JUCE | 2026-12-07 | JUCE: 9.0.7 | https://github.com/juce-framework/JUCE/releases/tag/9.0.7
+- official | LSP Plugins | 2026-06-13 | LSP Plugins: Release 1.2.33 | https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.33
+- official | LSP Plugins | 2026-08-15 | LSP Plugins: Release 1.2.34 | https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.34
+- official | LSP Plugins | 2026-08-23 | LSP Plugins: Release 1.2.35 | https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.35
+- official | LSP Plugins | 2026-11-01 | LSP Plugins: LSP Plugins 1.2.37 | https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.37
+- official | LSP Plugins | 2026-12-20 | LSP Plugins: Release 1.2.38 | https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.38
+- blog | Libre Arts | 0001-01-01 | Search | https://librearts.org/search/
+- blog | Libre Arts | 2011-05-19 | Donate | https://librearts.org/donate/
+- blog | Libre Arts | 2024-11-02 | About | https://librearts.org/about/
+- blog | Libre Arts | 2024-11-12 | Services | https://librearts.org/services/
+- blog | Libre Arts | 2025-11-09 | Weekly recap — 9 November 2025 | https://librearts.org/2025/10/week-recap-9-november-2025/
+- blog | Libre Arts | 2026-02-23 | Elektroid 3.3 released | https://librearts.org/2026/02/elektroid-3-3/
+- blog | Libre Arts | 2026-03-03 | Meet oscmix, RME Fireface control app | https://librearts.org/2026/03/introducing-oscmix/
+- blog | Libre Arts | 2026-04-13 | Meet Open Apollo, UAD Apollo drivers for Linux | https://librearts.org/2026/04/introducing-open-apollo/
+- blog | Libre Arts | 2026-04-24 | GIMP at LGM2026 | https://librearts.org/2026/04/gimp-at-lgm2026/
+- blog | Libre Arts | 2026-05-01 | GSoC2026: what to expect | https://librearts.org/2026/04/gsoc2026-projects/
+- blog | Libre Arts | 2026-05-20 | ALSA Scarlett GUI 1.0beta9 | https://librearts.org/2026/05/alsa-scarlett-gui-1-beta9/
+- blog | Libre Arts | 2026-09-15 | Elektroid 3.4 released | https://librearts.org/2026/09/elektroid-3-4/
+- blog | Linux Audio Planet | 2026-09-15 | Vee One Suite 1.5.0 - An End-of-Summer'26 Release | https://www.rncbc.org/drupal/node/2960
+- blog | Linux Audio Planet | 2026-09-22 | GStreamer Conference 2026: List of Talks, Abstracts, and Speakers Biographies now available | https://gstreamer.freedesktop.org/news/#2026-09-22T13:00:00Z
+- blog | Linux Audio Planet | 2026-09-25 | concerts & exhibition 27.9.2026 Life on a Leaf Turku (FI) | http://elektronengehirn.blogspot.com/2026/09/cocnerts-exhibition-2792026-life-on.html
+- blog | Linux Audio Planet | 2026-10-01 | Ubuntu Studio 26.10 Beta Released | https://ubuntustudio.org/2026/10/ubuntu-studio-26-10-beta-released/
+- blog | Linux Audio Planet | 2026-10-01 | Starless, a community-built OS for the MOD Dwarf. | https://mod.audio/starless-a-community-built-os-for-the-mod-dwarf/
+- blog | Linux Audio Planet | 2026-10-02 | A "Hardware" USB Midi Host from a Raspberry Pi Zero | http://mountainbikesandtrombones.blogspot.com/2026/10/a-hardware-usb-midi-host-from-raspberry.html
+- blog | Linux Audio Planet | 2026-10-04 | West Coast, with penguins: Aaltoverb on Linux; Aalto 2 coming soon | https://cdm.link/aalto2-aaltoverb-linux/
+- blog | Linux Audio Planet | 2026-10-08 | With Latest Update, Alexa Refuses to Pass the Aux | https://hackaday.com/2026/10/08/with-latest-update-alexa-refuses-to-pass-the-aux/
+- blog | Linux Audio Planet | 2026-10-08 | GStreamer 1.28.8 stable bug fix release | https://gstreamer.freedesktop.org/news/#2026-10-08T18:00:00Z
+- blog | Linux Audio Planet | 2026-10-10 | Super Mario 64 Comes to the Microsoft Zune | https://hackaday.com/2026/10/09/super-mario-64-comes-to-the-microsoft-zune/
+- blog | Linux Audio Planet | 2026-10-13 | UA Volt Gen 2, Max: built-in dynamics and preamp tone, displays, more | https://cdm.link/ua-volt-gen-2-max/
+- blog | Linux Audio Planet | 2026-10-15 | Ubuntu Studio 26.10 Released! | https://ubuntustudio.org/2026/10/ubuntu-studio-26-10-released/
 - news | Mix via Google News | 2026-12-30 | Mix’s Top 20 Articles of 2026, Part 3: 12-9 - Mixonline | https://news.google.com/rss/articles/CBMie0FVX3lxTE5scFVKbzVUbDlrcU5aeEM0Zm1ZMTdfWDdFZzNMU1lWWkhCa05GTUJmNm9PSm5fTENRLXdhN0REU0d0bnB3V19TcW5ZNkFyNDlXbnhvZVVyQkgyYjBpNWV3ZlMyblJOdHk2S25DYzJuUl82Q3oyYnU1dHhucw?oc=5
+- official | Pure Data | 2026-06-17 | Pure Data: 0.56-5 | https://github.com/pure-data/pure-data/releases/tag/0.56-5
+- official | Pure Data | 2026-09-25 | Pure Data: 0.57-0test1 | https://github.com/pure-data/pure-data/releases/tag/0.57-0test1
+- official | Pure Data | 2026-10-05 | Pure Data: 0.57-0 | https://github.com/pure-data/pure-data/releases/tag/0.57-0
+- official | Pure Data | 2026-11-27 | Pure Data: 0.57-1test1 | https://github.com/pure-data/pure-data/releases/tag/0.57-1test1
+- official | Pure Data | 2026-12-17 | Pure Data: 0.57-1 | https://github.com/pure-data/pure-data/releases/tag/0.57-1
+- official | Shortcircuit XT | 2026-12-26 | Shortcircuit XT: Nightly | https://github.com/surge-synthesizer/shortcircuit-xt/releases/tag/Nightly
+- official | Sonic Pi | 2026-12-20 | Sonic Pi: Sonic Pi Desktop 5.1 | https://github.com/sonic-pi-net/sonic-pi/releases/tag/desktop-v5.1.0
+- official | Sonic Pi | 2026-12-21 | Sonic Pi: plugin-v6.2.0 | https://github.com/sonic-pi-net/sonic-pi/releases/tag/plugin-v6.2.0
+- official | Sonic Pi | 2026-12-22 | Sonic Pi: plugin-v6.2.1 | https://github.com/sonic-pi-net/sonic-pi/releases/tag/plugin-v6.2.1
+- official | Sonic Pi | 2026-12-24 | Sonic Pi: plugin-v6.2.2 | https://github.com/sonic-pi-net/sonic-pi/releases/tag/plugin-v6.2.2
+- official | Sonic Pi | 2026-12-25 | Sonic Pi: plugin-v6.2.3 | https://github.com/sonic-pi-net/sonic-pi/releases/tag/plugin-v6.2.3
+- official | SonoBus | 2023-11-30 | SonoBus: sonobus 1.7.1 | https://github.com/sonosaurus/sonobus/releases/tag/1.7.1
+- official | SonoBus | 2023-12-11 | SonoBus: sonobus 1.7.2 | https://github.com/sonosaurus/sonobus/releases/tag/1.7.2
+- official | SonoBus | 2026-03-30 | SonoBus: android_1.7.3 | https://github.com/sonosaurus/sonobus/releases/tag/android_1.7.3
+- official | SonoBus | 2026-04-05 | SonoBus: ios_1.7.3 | https://github.com/sonosaurus/sonobus/releases/tag/ios_1.7.3
+- official | SonoBus | 2026-07-21 | SonoBus: android_1.7.4 | https://github.com/sonosaurus/sonobus/releases/tag/android_1.7.4
 - news | Sound On Sound | 2026-12-30 | UJAM release Schmidt Vi | https://www.soundonsound.com/news/ujam-release-schmidt-vi
+- official | SuperCollider | 2025-07-24 | SuperCollider: 3.14.0-rc3 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.0-rc3
+- official | SuperCollider | 2025-07-26 | SuperCollider: 3.14.0 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.0
+- official | SuperCollider | 2025-11-24 | SuperCollider: 3.14.1-rc1 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.1-rc1
+- official | SuperCollider | 2025-11-24 | SuperCollider: 3.14.1-rc2 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.1-rc2
+- official | SuperCollider | 2025-11-24 | SuperCollider: 3.14.1 | https://github.com/supercollider/supercollider/releases/tag/Version-3.14.1
+- official | Surge XT | 2025-09-11 | Surge XT: last_cpp17 | https://github.com/surge-synthesizer/surge/releases/tag/last_cpp17
+- official | Surge XT | 2026-12-21 | Surge XT: Release v1.4.0 | https://github.com/surge-synthesizer/surge/releases/tag/v1.4.0
+- official | Surge XT | 2026-12-26 | Surge XT: Release v1.4.1 | https://github.com/surge-synthesizer/surge/releases/tag/v1.4.1
+- official | Surge XT | 2026-12-28 | Surge XT: Release v1.4.2 | https://github.com/surge-synthesizer/surge/releases/tag/v1.4.2
+- official | Surge XT | 2026-12-30 | Surge XT: Nightly | https://github.com/surge-synthesizer/surge/releases/tag/Nightly
 - news | Synthtopia | 2026-12-30 | Korg Electribe EMX-1 Workflow Comes To Ableton Live | https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/
 - news | Synthtopia | 2026-12-30 | L/RRY 1.0 Turns The M-VAVE FM-1 Into A Stereo-Field Morphing Synthesizer | https://www.synthtopia.com/content/2026/12/30/lrry-1-0-m-vave-fm-1-stereo-field-morphing-synthesizer/
 - news | Synthtopia | 2026-12-30 | New Software Synth, Natal, Turns Zodiac Signs Into Generative Music | https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/
 - news | Synthtopia | 2026-12-30 | AudioKit Pro Releases Super 808 Drum Machine For iPhone, iPad And Mac | https://www.synthtopia.com/content/2026/12/30/audiokit-pro-releases-super-808-drum-machine-for-iphone-ipad-and-mac/
 - news | Synthtopia | 2026-12-30 | Panel Designer Offers Free Browser-Based Tool For Custom Eurorack Panels | https://www.synthtopia.com/content/2026/12/30/panel-designer-offers-free-browser-based-tool-for-custom-eurorack-panels/
+- news | Synthtopia | 2026-12-30 | WeatherGen Turns Live Weather Into Generative Ambient Music | https://www.synthtopia.com/content/2026/12/30/weathergen-turns-live-weather-into-generative-ambient-music/
+- news | Synthtopia | 2026-12-30 | The Usual Suspects Opens BlueGiant, Goldfinger Synth Emulators To Public Beta | https://www.synthtopia.com/content/2026/12/30/usual-suspects-bluegiant-goldfinger-synth-emulators-public-beta/
+- news | Synthtopia | 2026-12-31 | STECKFELD Brings Modular Synthesis To TrimUI And Anbernic Handhelds | https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/
+- official | Tone.js | 2019-02-11 | Tone.js: 13.4.9 | https://github.com/Tonejs/Tone.js/releases/tag/13.4.9
+- official | Tone.js | 2019-08-27 | Tone.js: 13.8.24 | https://github.com/Tonejs/Tone.js/releases/tag/13.8.24
+- official | Tone.js | 2019-08-27 | Tone.js: 13.8.25 | https://github.com/Tonejs/Tone.js/releases/tag/13.8.25
+- official | Tone.js | 2020-07-29 | Tone.js: 14.7.39 | https://github.com/Tonejs/Tone.js/releases/tag/14.7.39
+- official | Tone.js | 2026-07-12 | Tone.js: 15.1.22 | https://github.com/Tonejs/Tone.js/releases/tag/15.1.22
+- official | plugdata | 2026-02-25 | plugdata: v0.9.3-1 | https://github.com/plugdata-team/plugdata/releases/tag/v0.9.3-1
+- official | plugdata | 2026-03-06 | plugdata: v0.9.3-2 | https://github.com/plugdata-team/plugdata/releases/tag/v0.9.3-2
+- official | plugdata | 2026-11-25 | plugdata: v0.9.4-test1 | https://github.com/plugdata-team/plugdata/releases/tag/v0.9.4-test1
+- official | plugdata | 2026-12-14 | plugdata: v0.9.4-test2 | https://github.com/plugdata-team/plugdata/releases/tag/v0.9.4-test2
+- official | plugdata | 2026-12-20 | plugdata: v0.9.4 | https://github.com/plugdata-team/plugdata/releases/tag/v0.9.4
+- official | sfizz | 2023-04-15 | sfizz: Release 1.2.1 | https://github.com/sfztools/sfizz/releases/tag/1.2.1
+- official | sfizz | 2023-08-26 | sfizz: 1.2.2 | https://github.com/sfztools/sfizz/releases/tag/1.2.2
+- official | sfizz | 2024-01-15 | sfizz: Release 1.2.3 | https://github.com/sfztools/sfizz/releases/tag/1.2.3
+- official | sfizz | 2026-12-30 | sfizz: Nightly build 2026-12-30 | https://github.com/sfztools/sfizz/releases/tag/nightly-2026-12-30-f867187
+- official | sfizz | 2026-12-30 | sfizz: Release 2.0.0-rc1 | https://github.com/sfztools/sfizz/releases/tag/2.0.0-rc1
