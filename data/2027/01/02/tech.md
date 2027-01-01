@@ -1,0 +1,32 @@
+# tech — 2027-01-02 (Tokyo) — 29 items
+# kind | source | published | title | link
+
+- news | 404 Media | 2027-01-01 | Our favorite moments of 2026 | https://www.404media.co/our-favorite-moments-of-2026/
+- news | Ars Technica | 2027-01-01 | Physical AI’s big year came with warning signs of a possible slowdown | https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/
+- news | Ars Technica | 2027-01-01 | Strange prehistoric squid was the chunkiest of its kind | https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/
+- news | Ars Technica | 2027-01-01 | Disney rings in the new year with full trailer for Ahsoka S2 | https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/
+- news | Ars Technica | 2027-01-01 | Meet the NSA's top secret hidden figures: the Queens of Code | https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/
+- news | Ars Technica | 2027-01-01 | Bacterial debris can reset cells' internal clocks | https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
+- news | Hacker News (200+ points) | 2027-01-01 | Dow dumped record amount of likely cancer-causing toxin into Mississippi River | https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
+- news | Hacker News (200+ points) | 2027-01-01 | A toy phone sold on Amazon had a hidden program in it to check in and send texts | https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
+- news | Hacker News (200+ points) | 2027-01-01 | Tell HN: You can't ever change your Anthropic email | https://news.ycombinator.com/item?id=51145835
+- news | Hacker News (200+ points) | 2027-01-01 | localhost has automatic subdomains | https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+- news | Hacker News (200+ points) | 2027-01-01 | Silicon Valley's obsession with AI looks a lot like religion (2024) | https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
+- news | Hacker News (200+ points) | 2027-01-01 | TRELLIS.3 | https://microsoft.github.io/TRELLIS.3/
+- news | TechCrunch | 2027-01-01 | SPACs are back, and robot makers are lining up to use them | https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
+- news | TechCrunch | 2027-01-01 | How to regain control of your feed if you’re sticking with social media | https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
+- news | Techmeme | 2027-01-01 | A draft for China's new AI law says "critical AI", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press) | https://www.techmeme.com/270101/p6#a270101p6
+- news | Techmeme | 2027-01-01 | Some US data center developers are offering cash payments and "rebates" to residents to back their projects, as well as hiring "local liaisons" to persuade them (Zehra Munir/Financial Times) | https://www.techmeme.com/270101/p7#a270101p7
+- news | Techmeme | 2027-01-01 | Virginia declares an emergency over "escalating cyber threats", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News) | https://www.techmeme.com/270101/p8#a270101p8
+- news | Techmeme | 2027-01-01 | Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development "until we can center the safety of the American people and humanity" (Financial Times) | https://www.techmeme.com/270101/p9#a270101p9
+- news | Techmeme | 2027-01-01 | Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support) | https://www.techmeme.com/270101/p10#a270101p10
+- news | Techmeme | 2027-01-01 | AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget) | https://www.techmeme.com/270101/p11#a270101p11
+- news | The Register | 2027-01-01 | Meet Blood, an agent-first programming language coders actually enjoy | https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776
+- news | The Verge | 2027-01-01 | Meet the new tech laws of 2027 | https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+- news | The Verge | 2027-01-01 | What to expect at CES 2027 | https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
+- news | The Verge | 2027-01-01 | Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain | https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein
+- news | The Verge | 2027-01-01 | Anthropic says it ‘unintentionally’ sent chat and location data to a third party | https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+- news | The Verge | 2027-01-01 | Google raises Pixel 11 prices by up to $350 | https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+- news | Wired | 2027-01-01 | Best Portable Blenders of 2027: Ninja, Nutribullet | https://www.wired.com/story/best-portable-blenders-2027/
+- news | Wired | 2027-01-01 | Best Humidifier for Home, Travel & More (2026) | https://www.wired.com/story/best-humidifiers/
+- news | Wired | 2027-01-01 | Hyte Y50 Review: A PC Case With Endless Aura | https://www.wired.com/review/hyte-y50/
