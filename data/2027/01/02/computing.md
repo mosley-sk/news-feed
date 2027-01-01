@@ -1,10 +1,11 @@
-# computing — 2027-01-02 (Tokyo) — 28 items
+# computing — 2027-01-02 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2027-01-01 | CarPlay Ultra's Rollout Stalled Completely in 2026 | https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/
 - news | MacRumors | 2027-01-01 | These Will Be Apple's First New Products of 2027 | https://www.macrumors.com/2027/01/01/apple-first-2027-products/
 - news | MacRumors | 2027-01-01 | Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027 | https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/
 - news | MacRumors | 2027-01-01 | Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales | https://www.macrumors.com/2027/01/01/apples-new-year-blowout/
+- news | MacRumors | 2027-01-01 | 20 Years Ago, Apple Teased the Biggest Product Launch in Its History | https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/
 - blog | The Eclectic Light Company | 2027-01-01 | This year in paintings: William Holman Hunt, Arcimboldo, Gainsborough, William Blake, et al. | https://eclecticlight.co/2027/01/01/this-year-in-paintings-william-holman-hunt-arcimboldo-gainsborough-william-blake-et-al/
 - news | Tom's Hardware | 2027-01-01 | Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline | https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb
 - news | Tom's Hardware | 2027-01-01 | $2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans | https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added
@@ -24,6 +25,7 @@
 - news | Tom's Hardware | 2027-01-01 | Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD | https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review
 - news | Tom's Hardware | 2027-01-01 | China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers | https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers
 - news | Tom's Hardware | 2027-01-01 | AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November | https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5
+- news | Tom's Hardware | 2027-01-01 | AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192 | https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192
 - news | gHacks | 2027-01-01 | Thick as Thieves Goes Open Source, and the Full 27.5GB Game Content Is on GitHub | https://www.ghacks.net/2027/01/01/thick-as-thieves-open-source-github/
 - news | gHacks | 2027-01-01 | NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly | https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/
 - news | gHacks | 2027-01-01 | Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card | https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/

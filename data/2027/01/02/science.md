@@ -1,0 +1,61 @@
+# science — 2027-01-02 (Tokyo) — 58 items
+# kind | source | published | title | link
+
+- journal | Nature Communications | 2026-12-28 | Photoactivated chemical sensing payload for drone-enabled remote environmental monitoring | https://www.nature.com/articles/s41467-026-80450-7
+- journal | Nature Communications | 2026-12-28 | Infrared spectroscopy of the CN and CD stretches of substituted polycyclic aromatic hydrocarbons | https://www.nature.com/articles/s41467-026-80206-3
+- journal | Nature Communications | 2026-12-28 | Health and economic impacts of Health Japan 21 Third Term cardiovascular risk targets through 2040 | https://www.nature.com/articles/s41467-026-80779-z
+- journal | Nature Communications | 2026-12-28 | Effect of organised prostate cancer testing in men on diagnostic waiting times, testing frequency, and tests performance: A mixed-methods study | https://www.nature.com/articles/s41467-026-80706-2
+- journal | Nature Communications | 2026-12-29 | Circadian clocks time targets of disease in human brain organoids | https://www.nature.com/articles/s41467-026-79793-y
+- journal | Nature Communications | 2026-12-29 | Reconfigurable valley-locked waveguide modes in mass-modulated Dirac superlattices | https://www.nature.com/articles/s41467-026-80646-x
+- journal | Nature Communications | 2026-12-30 | Observing stratospheric residence time from opposing transport timescales | https://www.nature.com/articles/s41467-026-80162-y
+- journal | Nature Communications | 2026-12-31 | Fine-tuning eat-me signal by phosphatidylserine unsaturation safeguards murine erythroid differentiation | https://www.nature.com/articles/s41467-026-79973-w
+- news | New Scientist | 2027-01-01 | Read an extract from Stories of Your Life and Others by Ted Chiang | https://www.newscientist.com/article/2605180-read-an-extract-from-stories-of-your-life-and-others-by-ted-chiang/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2027-01-01 | The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry | https://www.newscientist.com/article/2604780-the-new-scientist-book-clubs-verdict-on-the-age-of-alchemy-a-fantastic-romp-through-chemistry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | New Scientist | 2027-01-01 | Why the 2027 total solar eclipse will be especially spectacular | https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+- news | Phys.org | 2027-01-01 | Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient | https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html
+- news | Phys.org | 2027-01-01 | Early farmers in Spain baked stone to make blades 7,400 years ago | https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html
+- news | Phys.org | 2027-01-01 | Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition | https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html
+- news | Phys.org | 2027-01-01 | New imaging technology spots genes that shape soybean roots | https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html
+- news | Phys.org | 2027-01-01 | Common bacteria can mess with the timing of biological clocks, new study finds | https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html
+- journal | Science Advances | 2027-01-01 | Rare species advantage in Antarctic lakes | https://www.science.org/doi/abs/10.1126/sciadv.aeg5603?af=R
+- journal | Science Advances | 2027-01-01 | Thirteen years later, fault deformation and persistent low stress in the maximum slip area of the 2011 Mw 9.1 Tohoku-Oki earthquake | https://www.science.org/doi/abs/10.1126/sciadv.aeh4793?af=R
+- journal | Science Advances | 2027-01-01 | Multiomics analysis identifies intrinsic Trp53-driven metastatic breast cancer subtypes | https://www.science.org/doi/abs/10.1126/sciadv.aeb5815?af=R
+- journal | Science Advances | 2027-01-01 | Metamorphic dehydration reactions trigger slow slip events in subduction zones | https://www.science.org/doi/abs/10.1126/sciadv.aed9019?af=R
+- journal | Science Advances | 2027-01-01 | An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes | https://www.science.org/doi/abs/10.1126/sciadv.aee7870?af=R
+- journal | Science Advances | 2027-01-01 | Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control | https://www.science.org/doi/abs/10.1126/sciadv.aef0968?af=R
+- journal | Science Advances | 2027-01-01 | Origin and gene regulatory landscape of developing zebrafish meninges | https://www.science.org/doi/abs/10.1126/sciadv.aef2255?af=R
+- journal | Science Advances | 2027-01-01 | A mechanical theory for the formation of short association fibers in the brain | https://www.science.org/doi/abs/10.1126/sciadv.aef8487?af=R
+- journal | Science Advances | 2027-01-01 | Step-flow epitaxy of ultraflat multilayer 2D Bi2O2Se single-crystalline films | https://www.science.org/doi/abs/10.1126/sciadv.aeg2081?af=R
+- journal | Science Advances | 2027-01-01 | Osmium isotope evidence for enhanced oxidative weathering of sedimentary rocks in the early Paleogene hothouse world | https://www.science.org/doi/abs/10.1126/sciadv.aeg5467?af=R
+- journal | Science Advances | 2027-01-01 | Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture | https://www.science.org/doi/abs/10.1126/sciadv.aeg6802?af=R
+- journal | Science Advances | 2027-01-01 | Heterotypic osteoclast-tumor syncytia contribute to bone metastasis via RANKL-JAK/STAT signaling | https://www.science.org/doi/abs/10.1126/sciadv.aeg7535?af=R
+- journal | Science Advances | 2027-01-01 | Structure of HIV-1 Env glycoprotein on virions reveals an alternative gp41 subunit organization and native membrane coupling | https://www.science.org/doi/abs/10.1126/sciadv.aeg7829?af=R
+- journal | Science Advances | 2027-01-01 | Uncovering hydraulic discontinuities in global rivers with SWOT | https://www.science.org/doi/abs/10.1126/sciadv.aeh4091?af=R
+- journal | Science Advances | 2027-01-01 | Landscape evolution equations inferred from repeat topography measurements | https://www.science.org/doi/abs/10.1126/sciadv.aeh4482?af=R
+- journal | Science Advances | 2027-01-01 | A BNST CRH circuit gates defensive state transitions via phasic serotonin signaling | https://www.science.org/doi/abs/10.1126/sciadv.aeh4491?af=R
+- journal | Science Advances | 2027-01-01 | Crystallinity-controlled nanocapsules enable sustained delivery of bioactive volatile compounds for plant defense | https://www.science.org/doi/abs/10.1126/sciadv.aeh6073?af=R
+- journal | Science Advances | 2027-01-01 | ALDH2 drives immunotherapy resistance in colorectal cancer by inducing SPP1 secretion to regulate macrophage polarization | https://www.science.org/doi/abs/10.1126/sciadv.aeh6178?af=R
+- journal | Science Advances | 2027-01-01 | Loneliness in two forager-farmer populations of the Bolivian Amazon: A test of the modernization-mismatch hypothesis | https://www.science.org/doi/abs/10.1126/sciadv.aeh6527?af=R
+- journal | Science Advances | 2027-01-01 | Seasonal ice breakup increases the seismically measured force of waterfalls | https://www.science.org/doi/abs/10.1126/sciadv.aeh8941?af=R
+- journal | Science Advances | 2027-01-01 | Staged diffusion in urban mobility and its quantum walk characterization | https://www.science.org/doi/abs/10.1126/sciadv.aeh9104?af=R
+- journal | Science Advances | 2027-01-01 | Beyond the 100- and 41-kyr dichotomy: ∼76- and ∼52-kyr signals and forbidden periodicities in Quaternary glacial cycles | https://www.science.org/doi/abs/10.1126/sciadv.aei2979?af=R
+- journal | Science Advances | 2027-01-01 | FBH1 reverses stalled replication forks via sequential unwinding of nascent strands | https://www.science.org/doi/abs/10.1126/sciadv.aei4788?af=R
+- journal | Science Advances | 2027-01-01 | Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy | https://www.science.org/doi/abs/10.1126/sciadv.aei5806?af=R
+- journal | Science Advances | 2027-01-01 | Shape-shifting amorphous spherules drive human pathological calcification | https://www.science.org/doi/abs/10.1126/sciadv.aei6270?af=R
+- journal | Science Advances | 2027-01-01 | Women in male-dominated fields experience greater “lived tightness” | https://www.science.org/doi/abs/10.1126/sciadv.aei8598?af=R
+- journal | Science Advances | 2027-01-01 | Siglec-G on B cells restrains the germinal center response by controlling T cell help during positive selection | https://www.science.org/doi/abs/10.1126/sciadv.aei9245?af=R
+- journal | Science Advances | 2027-01-01 | Precession dominates hydroclimate variability at the edge of the tropics | https://www.science.org/doi/abs/10.1126/sciadv.aej0236?af=R
+- journal | Science Advances | 2027-01-01 | Individual-level variable selection with false discovery rate control for genetic studies under continuous heterogeneity | https://www.science.org/doi/abs/10.1126/sciadv.aej1766?af=R
+- journal | Science Advances | 2027-01-01 | An epitranscriptomic barrier to antigen presentation disrupts coordinated tumor immunity in osteosarcoma | https://www.science.org/doi/abs/10.1126/sciadv.aej2660?af=R
+- journal | Science Advances | 2027-01-01 | Hepatic FBXO21 integrates nutritional and circadian dynamics to control glucose homeostasis | https://www.science.org/doi/abs/10.1126/sciadv.aej6797?af=R
+- journal | Science Advances | 2027-01-01 | A frequency-agile microwave-optical interface for superconducting qubits | https://www.science.org/doi/abs/10.1126/sciadv.aej9536?af=R
+- journal | Science Advances | 2027-01-01 | Stepwise assembly and mechanical stability of nsP3 helical scaffolds in Chikungunya virus | https://www.science.org/doi/abs/10.1126/sciadv.aek0479?af=R
+- journal | Science Advances | 2027-01-01 | Testing the superradiant phase transition in Dirac Landau polaritons | https://www.science.org/doi/abs/10.1126/sciadv.aek1372?af=R
+- journal | Science Advances | 2027-01-01 | An unrecognized host response to microbial exposure resets circadian timing | https://www.science.org/doi/abs/10.1126/sciadv.aek1492?af=R
+- journal | Science Advances | 2027-01-01 | Spherical nucleic acid vaccines with kinetically tuned vacuolar processing drive superior CD8+ T cell quality and tumor rejection | https://www.science.org/doi/abs/10.1126/sciadv.aek1797?af=R
+- journal | Science Advances | 2027-01-01 | Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions | https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R
+- journal | Science Advances | 2027-01-01 | Functional diversification of LC3B and LC3C depends on distinct cellular and biophysical properties | https://www.science.org/doi/abs/10.1126/sciadv.aek3753?af=R
+- journal | Science Advances | 2027-01-01 | Bioinspired programmable soft actuators with orthogonal morphology and stiffness regulation | https://www.science.org/doi/abs/10.1126/sciadv.aek4041?af=R
+- journal | Science Advances | 2027-01-01 | Codon-specific tRNA hydroxylation by ALKBH8 drives chronic inflammation and represents a senomorphic target for healthy aging | https://www.science.org/doi/abs/10.1126/sciadv.aek6211?af=R
+- news | ScienceDaily top science | 2027-01-01 | For the first time, scientists pinpoint two types of brain cells linked to depression | https://www.sciencedaily.com/releases/2026/12/261222040400.htm
+- news | ScienceDaily top technology | 2027-01-01 | CERN may have just uncovered the hidden structure of empty space | https://www.sciencedaily.com/releases/2026/12/261215010435.htm

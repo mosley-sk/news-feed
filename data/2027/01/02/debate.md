@@ -1,0 +1,34 @@
+# debate — 2027-01-02 (Tokyo) — 31 items
+# kind | source | published | title | link
+
+- news | Compact | 2027-01-01 | AI Execs Are Trying to End Capitalism | https://www.compactmag.com/article/ai-execs-are-trying-to-destroy-capitalism/
+- news | Jacobin | 2027-01-01 | Mamdani’s Pro-Worker Economic Development Strategy at Year One | https://jacobin.com/2027/01/mamdani-nyc-pro-worker-economic-development
+- news | Jacobin | 2027-01-01 | Sevgi Soysal’s Politics of Everyday Life | https://jacobin.com/2027/01/literature-soysal-turkey-politics-feminism
+- news | Jacobin | 2027-01-01 | Anti-Racism Needs Working-Class Politics | https://jacobin.com/2027/01/anti-racism-garvey-randolph-democratic-socialism
+- news | Mother Jones via Google News | 2027-01-01 | Hero of 2026: Rasputin Dance Every Day - Mother Jones | https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEZJREU2MUQxanZTUFlsdjJieW1NTUVMMGRmbGxwSU42TUFuYTMxdnkwTU1JVnp5MS1YTk14N0dxVWx6ODNRWGhwc25Hemx5dDhycUhyWUg4X0lQZWJsdmp2bmk5c19hOG1XRGV2a1Jaa3UwUnprNFpPRWdfZmtZbzNwdVhUYXBWRURkYTFLM1d2eUNLRm1WbA?oc=5
+- news | National Review via Google News | 2026-12-30 | Support National Review’s Enduring Commitment to the Pro-Life Cause - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxOOEs3d0NqS3YxUTU0Y3F0RjVPeDc3cThQT3JjdlBNOXFqWlZ3Q3RJT2QyWWx0dk5TNUJYSGZ5TmxLbjBuMmVBNUxTOWJ3dDlqWTYzaXoxUnRtYy11SFhkVTNhT2VJUHoyc1RBSWFQMVd0WW9qem9GRlNIb2MzMjRMSTlmQm1UMGw3SW5zQ2pn?oc=5
+- news | National Review via Google News | 2026-12-31 | Why Civic Education Should Teach U.S. Economic History - National Review | https://news.google.com/rss/articles/CBMioAFBVV95cUxNWTNlTVdvQjdfZjdDSWplOGxJektqMkhhSER4VHVlNnV1emlvYzFHeEtnZE9QVW1BMG9uVEg4TkpTa19aYS1GZjVqRDBES2VFcXpSVlo1UmxOYXBnUnlxRGRCTXV4eS14cV9leUpDT0pFVGszNlZxTm1qbTRUUkt1RTl3dkttRk9DZGw3ZWQ4MHlqT25yRDkwVE9Id3FsbVZK?oc=5
+- news | National Review via Google News | 2026-12-31 | Impoverished Indian Farmers Ask to Be Euthanized: Why Not? - National Review | https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlFpZ0FsaDJsNV92LWU4MF9jZVFhWm9zZGo2eUJkOWFBdGN5YjNBTzNpWUltUGd2c3U5VFd0SXVHejBpWjQtZmxJSkJMR0JyT0Z4N3k5MC1FVzFCa3o1VW94d1VlWWRoQ2JhcVlsdDFqVEJKbjZDdEZma0RkLUVoQnlzSE5OQWUzalFHN2s1cWZ1TEFWbFEzTFp3?oc=5
+- news | National Review via Google News | 2026-12-31 | The Supreme Court Should Expand Its Docket (Starting with Petersen - National Review | https://news.google.com/rss/articles/CBMirAFBVV95cUxQYS0yUnVzcHlVbk41azAzcUowMEVpeEpHNUt0YWNYWmxMNEZBNExVWC16WmM2SjAxZWhJanRFaE9Mc3pOQUF1LW5aUnN3R2d0WDJmRUVEUkdnWHgxMXhseHpvNGljUDJVd1lBU3FaOVpNSi1ZaFhQV1JXVDBGYnM0VGhSaW5PQVQ4d3EzRnNvQmVYR3ByM20tZS1vaHNYN1hFVHFoZEd6dFFLVUFN?oc=5
+- news | National Review via Google News | 2027-01-01 | Review: ‘Club Kid’ a Shallow Take on Fatherhood - National Review | https://news.google.com/rss/articles/CBMieEFVX3lxTE5oWXV5U1JNc1Vsa05pR3NXNGFGRjdXdUlUZV9keGdOcHlNNHhxeXUzRFJxOG5FRUNmWDlpU0wzSWtyR2Zua0N5MkNMa0JObURnN3RsM016QkZGVGw0aklsQlQxdW9meFdzMWx5WUx5YXBfWFVEU0ZmTw?oc=5
+- news | National Review via Google News | 2027-01-01 | Becerra’s Choice of Estrada Undermines Education Reform in California - National Review | https://news.google.com/rss/articles/CBMijAFBVV95cUxNWF9SamhwcEIydkJ4WnAtSUdxYjlETTRyUXRCaVFWMG56cjI4VjhKeDZEbnNZSDVPY1JoVE11WjVEeXJIbHVFbGgxd3ROcEFkcEk0WVFqMGk2VXc1WHcwWVgwYjhhZDQ2WGdxa3lCM2Zza1BxaHlKRWo2V0Z3U0NtSHZkY0dhNlAtTVlnZw?oc=5
+- news | Reason | 2027-01-01 | Brickbat: High Price of Glamour | https://reason.com/2027/01/01/brickbat-high-price-of-glamour/
+- news | Reason | 2027-01-01 | Review: The Government's War on Exotic Reptiles | https://reason.com/2027/01/01/monsters-of-god/
+- news | Reason | 2027-01-01 | Congress' Chip Crackdown Is Just Getting Started | https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/
+- news | Reason | 2027-01-01 | Today in Supreme Court History: January 1, 1863 | https://reason.com/volokh/2027/01/01/today-in-supreme-court-history-january-1-1863-9/
+- news | Reason | 2027-01-01 | Our Copyright Laws Are Too Complex. Just Ask Dick Tracy. | https://reason.com/2027/01/01/our-copyright-laws-are-too-complex-just-ask-dick-tracy/
+- news | Reason | 2027-01-01 | Gavin Newsom's Legacy: Lots of Talk, Not Much Action | https://reason.com/2027/01/01/gavin-newsoms-legacy-lots-of-talk-not-much-action/
+- news | Reason | 2027-01-01 | Happy Prime New Year! | https://reason.com/volokh/2027/01/01/happy-prime-new-year/
+- news | Reason | 2027-01-01 | Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal | https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/
+- news | Spiked | 2027-01-01 | 2026: a new Springtime of Nations? | https://www.spiked-online.com/2027/01/01/2026-a-new-springtime-of-nations/
+- news | The Dispatch | 2027-01-01 | The Limits of Coalition Politics | https://thedispatch.com/newsletter/gfile/post-trump-right-coalition-politics/
+- news | The Free Press | 2027-01-01 | Trump’s Plan for Gaza | https://www.thefp.com/p/trumps-plan-for-gaza
+- news | The Free Press | 2027-01-01 | TGIF: Not the Pope’s Personal Pet | https://www.thefp.com/p/tgif-not-the-popes-personal-pet
+- news | The Free Press | 2027-01-01 | The Rise and Fall of the American Girl Doll | https://www.thefp.com/p/the-rise-and-fall-of-the-american-girl-doll
+- news | The Free Press | 2027-01-01 | Think of Your New Year’s Resolution as a Nuclear Reactor | https://www.thefp.com/p/new-year-resolution-nuclear-reactor-rebbe
+- news | The Free Press | 2027-01-01 | I Spent Five Years in a Cuban Prison. Now I Dream of Going Home. | https://www.thefp.com/p/cuba-dissident-united-states-strike-freedom
+- news | The Free Press | 2027-01-01 | Nobody Said Motherhood Was Easy | https://www.thefp.com/p/nobody-said-motherhood-was-easy
+- news | The Nation | 2027-01-01 | Make 2027 the Year of Renewed and Emboldened American Anti-Imperialism | https://www.thenation.com/article/politics/anti-imperialism-marco-rubio/
+- news | The Nation | 2027-01-01 | Happy Blue Year! | https://www.thenation.com/article/politics/happy-blue-year/
+- news | Vox | 2027-01-01 | How to live a more analog life in 2027 | https://www.vox.com/advice/515464/screen-time-digital-detox-tips
+- news | Vox | 2027-01-01 | Hate Pap smears? Your insurance now has to pay for an alternative. | https://www.vox.com/future-perfect/515462/cervical-cancer-screening-insurance-updates

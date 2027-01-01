@@ -1,0 +1,32 @@
+# culture — 2027-01-02 (Tokyo) — 29 items
+# kind | source | published | title | link
+
+- news | Mashable | 2027-01-01 | Get 6 Apple Find My-compatible trackers for less than $11 each | https://mashable.com/tech/jan-1-keysmart-smartcard-works-with-apple-find-my-wireless-charging-6-pack
+- news | Mashable | 2027-01-01 | Give your work laptop the Windows 11 Pro treatment for just $9.97 | https://mashable.com/tech/jan-1-microsoft-windows-11-pro
+- news | Mashable | 2027-01-01 | Only 2 days left to ditch monthly cloud storage fees for good | https://mashable.com/tech/jan-1-scramble-cloud-cloud-storage-lifetime-subscription-20tb
+- news | Mashable | 2027-01-01 | The 7 creators well be watching in 2027 | https://mashable.com/life/creators-to-watch-2027
+- news | Mashable | 2027-01-01 | 2027 movie preview: Every film youll want to know about now | https://mashable.com/entertainment/2027-movie-preview
+- news | Mashable | 2027-01-01 | Prime members can get a free e-book every month with Amazon First Reads | https://mashable.com/article/what-is-amazon-first-reads
+- news | Mashable | 2027-01-01 | Krillion answers today: One in a Krillion questions, answers for Jan. 1, 2027 | https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-jan-1-2027
+- news | Mashable | 2027-01-01 | Its 2027. Do you understand the Erosion Bird meme yet? | https://mashable.com/life/2027-erosion-opium-bird-meme-explained
+- news | Mashable | 2027-01-01 | Californias new social media law takes effect today. Heres what it means for teens. | https://mashable.com/tech/california-social-media-law-what-it-bans
+- news | Mashable | 2027-01-01 | Watch Teslas new humanoid robots play a soccer match | https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance
+- news | Mashable | 2027-01-01 | Public Domain Day 2027 list: Dracula, Frankensteins monster, Babar, and more classics | https://mashable.com/life/public-domain-2027-list-dracula-frankenstein-pluto
+- news | Polygon | 2027-01-01 | 37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions | https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/
+- news | Polygon | 2027-01-01 | The 50 Most Anticipated Games of 2027 | https://www.polygon.com/most-anticipated-games-2027/
+- news | Polygon | 2027-01-01 | BG3's Romances Finally Get a Fan-Demanded Update After 3 Years | https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/
+- news | Polygon | 2027-01-01 | How to Join the Vindictus: Defying Fate Open Beta Test | https://www.polygon.com/vindictus-defying-fate-open-beta-details/
+- news | Polygon | 2027-01-01 | 2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max | https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/
+- news | Polygon | 2027-01-01 | 10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked | https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/
+- news | Polygon | 2027-01-01 | ‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027 | https://www.polygon.com/public-domain-list-2027/
+- news | Polygon | 2027-01-01 | 3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces | https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/
+- news | Rolling Stone | 2027-01-01 | Hilary Duff Closes Comeback Year With ‘What Dreams Are Made Of’ on ‘New Year’s Rockin’ Eve’ | https://www.rollingstone.com/music/music-news/hilary-duff-new-years-rockin-eve-performance-1235685296/
+- news | Rolling Stone | 2027-01-01 | Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve in Chicago | https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/
+- news | Rolling Stone | 2027-01-01 | Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73 | https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/
+- news | Rolling Stone | 2027-01-01 | Dave Chappelle’s Homophobic Joke About Andy Cohen’s Engagement Falls Flat | https://www.rollingstone.com/tv-movies/tv-movie-news/dave-chappelle-andy-cohen-engagement-joke-new-years-eve-1235687339/
+- news | Rolling Stone | 2027-01-01 | London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler | https://www.rollingstone.com/music/music-news/london-new-years-eve-dolly-parton-bonnie-tyler-tribute-1235687344/
+- news | Rolling Stone | 2027-01-01 | Peach Bowl Livestream: How to Watch BYU vs. Georgia Game for Free Online | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-byu-georgia-peach-bowl-online-free-livestream-2027-1235685920/
+- news | Rolling Stone | 2027-01-01 | The Best and Most Outrageous Moments From Andy Cohen and Anderson Cooper’s NYE | https://www.rollingstone.com/tv-movies/tv-movie-news/andy-cohen-anderson-cooper-nye-best-outrageous-moments-1235687357/
+- news | Rolling Stone | 2027-01-01 | Chappell Roan Says ‘Fun’ New Album is ‘80% Written’: ‘I’m Happy Again’ | https://www.rollingstone.com/music/music-news/chappell-roan-new-album-80-written-fan-letter-1235687366/
+- news | Rolling Stone | 2027-01-01 | Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift | https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/
+- news | Rolling Stone | 2027-01-01 | Adéla, Myke Towers, Stillz, and All the Songs You Need to Know This Week | https://www.rollingstone.com/music/music-features/adela-myke-towers-songs-you-need-to-know-1235687413/

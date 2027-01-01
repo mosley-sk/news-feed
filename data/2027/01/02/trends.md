@@ -1,0 +1,64 @@
+# trends — 2027-01-02 (Tokyo) — 61 items
+# kind | source | published | title | link
+
+- news | Boing Boing | 2027-01-01 | Axios investigation finds more undisclosed user tracking in Claude and ChatGPT | https://boingboing.net/2027/01/01/axios-investigation-finds-more-undisclosed-user-tracking-in-claude-and-chatgpt.html
+- news | GIGAZINE | 2027-01-01 | 無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能 | https://gigazine.net/news/20270101-9router/
+- news | GIGAZINE | 2027-01-01 | 「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選 | https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/
+- news | GIGAZINE | 2027-01-01 | 世界石投げ選手権大会での不正行為スキャンダル | https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/
+- news | Google Trends Japan | 2027-01-01 | アル・ナスル 対 アル・ヒラル | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%AB%E3%83%BB%E3%83%8A%E3%82%B9%E3%83%AB+%E5%AF%BE+%E3%82%A2%E3%83%AB%E3%83%BB%E3%83%92%E3%83%A9%E3%83%AB&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | grok | https://trends.google.com/trends/explore?geo=JP&q=grok&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | ヒストリエ | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%92%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A8&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | 時計館の殺人 | https://trends.google.com/trends/explore?geo=JP&q=%E6%99%82%E8%A8%88%E9%A4%A8%E3%81%AE%E6%AE%BA%E4%BA%BA&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | リーズ u 対 エヴァートン | https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AA%E3%83%BC%E3%82%BA+u+%E5%AF%BE+%E3%82%A8%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%88%E3%83%B3&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | 福岡県議会 海外視察 | https://trends.google.com/trends/explore?geo=JP&q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E8%AD%B0%E4%BC%9A+%E6%B5%B7%E5%A4%96%E8%A6%96%E5%AF%9F&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | 田中碧 | https://trends.google.com/trends/explore?geo=JP&q=%E7%94%B0%E4%B8%AD%E7%A2%A7&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | 日本郵便 | https://trends.google.com/trends/explore?geo=JP&q=%E6%97%A5%E6%9C%AC%E9%83%B5%E4%BE%BF&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | 丸亀製麺 | https://trends.google.com/trends/explore?geo=JP&q=%E4%B8%B8%E4%BA%80%E8%A3%BD%E9%BA%BA&date=2027-01-02+2027-01-02
+- news | Google Trends Japan | 2027-01-01 | 大雪情報 | https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E9%9B%AA%E6%83%85%E5%A0%B1&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | flyers vs sharks | https://trends.google.com/trends/explore?geo=US&q=flyers+vs+sharks&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | devils vs ducks | https://trends.google.com/trends/explore?geo=US&q=devils+vs+ducks&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | siena basketball | https://trends.google.com/trends/explore?geo=US&q=siena+basketball&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | kyngstonn viliamu-asa | https://trends.google.com/trends/explore?geo=US&q=kyngstonn+viliamu-asa&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | dean butler | https://trends.google.com/trends/explore?geo=US&q=dean+butler&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | dick vitale | https://trends.google.com/trends/explore?geo=US&q=dick+vitale&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | heisman trophy | https://trends.google.com/trends/explore?geo=US&q=heisman+trophy&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | college football bracket | https://trends.google.com/trends/explore?geo=US&q=college+football+bracket&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | playoff bracket | https://trends.google.com/trends/explore?geo=US&q=playoff+bracket&date=2027-01-02+2027-01-02
+- news | Google Trends US | 2027-01-01 | deb haaland | https://trends.google.com/trends/explore?geo=US&q=deb+haaland&date=2027-01-02+2027-01-02
+- news | Hypebeast | 2027-01-01 | Two Looks in One: The PUMA Speedcat "Year of the Goat" Goes Detachable | https://hypebeast.com/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info
+- news | Hypebeast | 2027-01-01 | GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames” | https://hypebeast.com/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info
+- news | Hypebeast | 2027-01-01 | House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft | https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info
+- news | Memebase | 2027-01-01 | ‘What are your New Year’s resolutions?: People on the Internet share their goals to achieve in 2027 | https://cheezburger.com/47808517/what-are-your-new-years-resolutions-people-on-the-internet-share-their-goals-to-achieve-in-2027
+- news | Memebase | 2027-01-01 | 2027 Memes for Starting The New Year With a New You (January 1, 2027) | https://cheezburger.com/47819781/2027-memes-for-starting-the-new-year-with-a-new-you-january-1-2027
+- news | Memebase | 2027-01-01 | 'New Year, New Me': Fitness Memes to Warm Up Those Starting January 1 With a Gym Membership | https://cheezburger.com/47816965/new-year-new-me-fitness-memes-to-warm-up-those-starting-january-1-with-a-gym-membership
+- news | Memebase | 2027-01-01 | 'Then We Would Share a Meme That Said I Can Haz CheezBurguer': 20 Simpsons Memes to Celebrate The Best Animated Show | https://cheezburger.com/47815429/then-we-would-share-a-meme-that-said-i-can-haz-cheezburguer-20-simpsons-memes-to-celebrate-the-best
+- news | Memebase | 2027-01-01 | 27 Romantic Memes For Happy Couples Starting The New Year Stronger Than Ever | https://cheezburger.com/47846917/27-romantic-memes-for-happy-couples-starting-the-new-year-stronger-than-ever
+- news | Memebase | 2027-01-01 | The Best Relationship Memes of The Week (January 1, 2027) | https://cheezburger.com/47835909/the-best-relationship-memes-of-the-week-january-1-2027
+- news | Memebase | 2027-01-01 | A Leftover Plate of Hilarious Cooking Memes for Amateur Chefs (January 1, 2027) | https://cheezburger.com/47833093/a-leftover-plate-of-hilarious-cooking-memes-for-amateur-chefs-january-1-2027
+- news | Memebase | 2027-01-01 | 20 Teacher Memes for Educators Enjoying Their Last Days of Winter Break (January 1, 2027) | https://cheezburger.com/47821829/20-teacher-memes-for-educators-enjoying-their-last-days-of-winter-break-january-1-2027
+- news | Memebase | 2027-01-01 | 'Laughter is the best medicine': 31 Laughs That Will Guide You On Your Inner Journey to a Happy Brain into the New Year (January 1, 2027) | https://cheezburger.com/47851013/laughter-is-the-best-medicine-31-laughs-that-will-guide-you-on-your-inner-journey-to-a-happy-brain
+- news | Real Sound | 2027-01-01 | Straight Angeli、4月にメジャー1st EPをリリース 新曲「初恋のディストーション」配信も | https://realsound.jp/2027/01/post-2632975.html
+- news | SoraNews24 | 2027-01-01 | Hayao Miyazaki sends New Year’s message to Studio Ghibli fans with Year of the Sheep artwork | https://soranews24.com/2027/01/02/hayao-miyazaki-sends-new-years-message-to-studio-ghibli-fans-with-year-of-the-sheep-artwork/
+- news | The Daily Dot | 2027-01-01 | Woman Says Her Bridesmaid Kept Making Excuses Until She Finally Cut Her Out of the Wedding | https://dailydot.com/bride-eight-year-friendship-ends-bridesmaid-drama/
+- news | The Daily Dot | 2027-01-01 | Redditor Says Former Dating Partner Wants Them Off a Group Trip Without Refunding Their Money | https://dailydot.com/redditor-says-former-dating-partner-wants-them-off-a-group-trip-without-refunding-their-money/
+- news | The Daily Dot | 2027-01-01 | Man Says His Sister Took Credit for His Christmas Gifts to Her Kids for 4 Years, Then He Told Them the Truth | https://dailydot.com/man-says-his-sister-took-credit-for-his-christmas-gifts-to-her-kids-for-4-years-then-he-told-them-the-truth/
+- news | The Daily Dot | 2027-01-01 | Man Says His Hinge Match Called Him ‘Weird’ for Complimenting Her Outfits | https://dailydot.com/man-says-his-hinge-match-called-him-weird-for-complimenting-her-outfits/
+- news | Togetter | 2027-01-01 | 深夜に認知症の母から“道に父の着物を置いてきたので取ってきて” と頼まれた→翌日その場所に行ったらこんなものが「民話のようだ」 | https://togetter.com/li/2793496
+- news | Togetter | 2027-01-01 | 90年代前半、ジャンプに連載された『ボンボン坂高校演劇部』子供の頃はあっさりした絵柄みたいだったのが、今見ると激烈な上手さ→美少女絵のエッチなギャグ漫画が話題に | https://togetter.com/li/2793520
+- news | Togetter | 2027-01-01 | 元ニートが障害者雇用で5年働き「生きるのって簡単。自炊と家事と仕事だけで満足できる」と悟ったことを書いたはてな匿名ダイアリーに共感が集まる | https://togetter.com/li/2793570
+- news | Togetter | 2027-01-01 | うちのばあちゃんって可愛いという理由でちいかわのかまぼこを買う心はあるのに、容赦なく刻んだりする「原作リスペクトしてるやんけ！」 | https://togetter.com/li/2793576
+- news | Togetter | 2027-01-01 | コミケでウキウキで買ったNTRエロ本が導入部分のみで「本編は年明けにFANZAで出します！！」と書いてあってほんまにくだらん→「DLC商法やん」「そんなもん買わせんなよ…」 | https://togetter.com/li/2793595
+- news | Togetter | 2027-01-01 | 高2の始業式、肌荒れを隠すためにコンシーラーしていたら、先生にバレて全校生徒がいる体育館で1人で立たされることに…メイク落としでニキビだらけの顔を拭かれて怒られた | https://togetter.com/li/2793687
+- news | Togetter | 2027-01-01 | 紅白歌合戦の西川貴教さんへの海外からの感想「公共放送ですか？」「彼はヴィクトリアズ・シークレットのエンジェルになるべき」「これが日本の年末年始か」など | https://togetter.com/li/2793692
+- news | Togetter | 2027-01-01 | カロリーメイトって何をごちゃごちゃ言ってんの→言われてみれば確かに気になるパッケージのこの部分「知りたい！」 | https://togetter.com/li/2793707
+- news | Togetter | 2027-01-01 | 親戚の集まりで中学生の子が突然「この中で一番金額が高いお年玉くれた人にはキャッシュバックします！！」と言い出し、先の読めない展開になってきた→賛否分かれるやり方 | https://togetter.com/li/2793731
+- news | Togetter | 2027-01-01 | 年越しで日本最北端の「宗谷岬」に行ったら、「本当の変態さん」がいた→驚異の年越し姿に衝撃が走る | https://togetter.com/li/2793733
+- news | オモコロ | 2027-01-01 | 全国のお雑煮を調べたらバリエーションありすぎたので食べ比べよう！！！！！ | https://omocoro.jp/video/604203/
+- news | オモコロ | 2027-01-01 | 【345】ラジオ・モンゴルナイトフィーバー 「深夜の歩道橋で仁王立ちして見た、まんまるの月」 | https://omocoro.jp/radio/604225/
+- news | ロケットニュース24 | 2027-01-01 | ヴィレヴァン『ゴールド福袋（1万1000円）』の中身を大公開！ テーマが「宇宙」とかイヤな予感しかしない…!! | https://rocketnews24.com/2027/01/01/2886573/
+- news | ロケットニュース24 | 2027-01-01 | サーティワンの福袋が驚きの内容！ 昨年から500円値上げも余裕で回収、さらには可愛いポッピングシャワー型LEDライトまで付いてくる / 福袋2027 | https://rocketnews24.com/2027/01/01/2894485/
+- news | ロケットニュース24 | 2027-01-01 | 【福袋2027】買い物カートに積まれたお酒が圧巻！ イオンの「福カート」が買いやすくなって降臨 | https://rocketnews24.com/2027/01/01/2895296/
+- news | ロケットニュース24 | 2027-01-01 | 【4コマ】魔王軍はホワイト企業 2221話目「年末の城下町㉑」 | https://rocketnews24.com/2027/01/01/2894112/
+- news | ロケットニュース24 | 2027-01-01 | 今年の『しまむら福袋』はセット装備がアツい！ 元旦から大行列に並んで本当に良かった / 福袋2027 | https://rocketnews24.com/2027/01/01/2895519/
+- news | ロケットニュース24 | 2027-01-01 | GODIVA（ゴディバ）の「ハッピーバッグ」がビッカビカすぎて縁起がいい！ 中身は「ちょっと地味」と見せかけて、クオリティはやっぱり最高だった / 福袋2027 | https://rocketnews24.com/2027/01/01/2894961/
+- news | ロケットニュース24 | 2027-01-01 | なんて優雅なの♡ 英国王室御用達ブランド「WEDGWOOD」の福袋は想像と違ったけど、結果は大満足だった【福袋2027】 | https://rocketnews24.com/2027/01/02/2895297/
