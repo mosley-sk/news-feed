@@ -1,4 +1,4 @@
-# media — 2027-01-01 (Tokyo) — 61 items
+# media — 2027-01-01 (Tokyo) — 62 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-31 | What Are Our Pop Star New Year’s Resolutions for 2027? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/
@@ -43,6 +43,7 @@
 - news | Digiday | 2027-01-01 | From agent ads to human loyalty: Publishers make their 2027 bold calls | https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Digiday | 2027-01-01 | Why indie agencies are handing over their operation to AI agents | https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-31 | Podcasting’s 2026 by the numbers | https://podnews.net/update/2026-by-the-numbers
+- news | Podnews | 2027-01-01 | Velvet - a free tool for better-sounding MP3 podcasts | https://podnews.net/update/velvet-mp3
 - news | The Ankler | 2026-12-31 | Our 10 Most-Read Stories of the Year | https://theankler.com/our-10-most-read-stories-of-the-year/
 - news | The Ankler | 2026-12-31 | Hollywood Is Spending Like There’s No Tomorrow. Why? | https://theankler.com/hollywood-is-spending-like-theres-no-tomorrow-why/
 - news | The Ankler | 2026-12-31 | Hollywood’s Wild Year in 20 Photos | https://theankler.com/hollywood-in-2026-photos-zendaya-connor-storrie/

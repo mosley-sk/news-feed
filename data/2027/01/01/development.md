@@ -1,4 +1,4 @@
-# development — 2027-01-01 (Tokyo) — 18 items
+# development — 2027-01-01 (Tokyo) — 19 items
 # kind | source | published | title | link
 
 - news | InfoQ | 2026-12-31 | Article: Building a Self-Service Performance Testing Platform | https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
@@ -7,6 +7,7 @@
 - news | InfoQ | 2026-12-31 | Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses | https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-31 | Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow | https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - news | InfoQ | 2026-12-31 | DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics | https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+- news | InfoQ | 2027-01-01 | LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills | https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
 - official | OpenAI Codex | 2026-12-27 | OpenAI Codex: 0.181.0-alpha.27 | https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27
 - official | OpenAI Codex | 2026-12-27 | OpenAI Codex: 0.181.0-alpha.28 | https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28
 - official | OpenAI Codex | 2026-12-27 | OpenAI Codex: 0.181.0-alpha.29 | https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29

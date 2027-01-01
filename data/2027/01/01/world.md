@@ -1,4 +1,4 @@
-# world — 2027-01-01 (Tokyo) — 154 items
+# world — 2027-01-01 (Tokyo) — 175 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-31 | Why was JD Vance missing when Trump announced the Cuba strikes? | https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss
@@ -48,6 +48,19 @@
 - news | Al Jazeera | 2027-01-01 | California Supreme Court blocks Newsom’s bid to commute all death sentences | https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss
 - news | Al Jazeera | 2027-01-01 | Biggest sporting events of 2027: AFCON, Cricket World Cup and more | https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss
 - news | Al Jazeera | 2027-01-01 | Tesla showcases humanoids amid growing fears over AI-related job losseds | https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Ukraine’s Zelenskyy urges country to stand strong against Russia | https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Photos: World welcomes 2027 with fireworks, music and tradition | https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Putin hails war effort as Russians wish for peace | https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit | https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Hezbollah supporters protest disarmament on New Year’s Eve in Beirut | https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Iraqi PM’s rift with key Shia alliance deepens amid disarmament push | https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Latin America’s failure to stand together on Cuba emboldens Trump | https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Nigerian capital welcomes 2027 with first New Year fireworks | https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | As Sudan war shifts to Ethiopian border, fears of a wider conflict mount | https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Eisenkot is carrying on Netanyahu’s settlement project | https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets | https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Iran to host foreign ministers of five nations for regional security talks | https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | From Havana: Cuba on edge amid fears of another US attack | https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss
 - news | BBC World | 2026-12-31 | Former Liberia vice-president ordered back to prison over drug charges | https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help | https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | UK woman trafficked to Epstein ranch, New Mexico investigation alleges | https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss
@@ -69,6 +82,7 @@
 - news | DW World | 2026-12-31 | After US airstrikes, an uneasy calm in Havana | https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-31 | India's space start-ups struggle to lift off commercially | https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-31 | Pakistan: Dozens killed as Baloch rebels target army post | https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2027-01-01 | Turkey: LGBTQ+ community under pressure expects worse in 2027 | https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-31 | Crans-Montana fire: One year on, Switzerland remembers the victims | https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims
 - news | France 24 | 2026-12-31 | Ukrainians welcome 48-hour New Year truce but fear what comes next | https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next
 - news | France 24 | 2026-12-31 | The videos and stories that made us smile in 2026 | https://www.france24.com/en/video/20261231-the-videos-and-stories-that-made-us-smile-in-2026
@@ -94,6 +108,9 @@
 - news | France 24 | 2026-12-31 | 🔴 Follow live: Macron delivers his final New Year's speech as French president | https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech
 - news | France 24 | 2026-12-31 | Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana | https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana
 - news | France 24 | 2026-12-31 | Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire | https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire
+- news | France 24 | 2027-01-01 | Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire | https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire
+- news | France 24 | 2027-01-01 | Live: Russia and Ukraine mark New Year as truce appears to hold | https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold
+- news | France 24 | 2027-01-01 | France’s 2027 presidential election has the country and Europe on edge | https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge
 - news | NPR World | 2026-12-31 | Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners | https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire
 - news | NPR World | 2026-12-31 | India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir | https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir
 - news | NPR World | 2026-12-31 | California storm disrupts New Year's plans. And, missed chances to investigate Epstein | https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker
@@ -150,6 +167,10 @@
 - news | The Guardian World | 2027-01-01 | Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft | https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb
 - news | The Guardian World | 2027-01-01 | Risks for economy and environment if datacentre rollout bungled, MP warns | https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins
 - news | The Guardian World | 2027-01-01 | EVs cause electricity use in Great Britain to climb for third year in a row | https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning
+- news | The Guardian World | 2027-01-01 | Record numbers sought help with energy debt in 2026, says Citizens Advice | https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise
+- news | The Guardian World | 2027-01-01 | ‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies | https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb
+- news | The Guardian World | 2027-01-01 | UK launches tariffs on high-carbon imports to level playing field for domestic firms | https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports
+- news | The Guardian World | 2027-01-01 | ‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills | https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills
 - official | UN News | 2026-12-31 | Gaza and West Bank: Palestinians still facing death and violence | https://news.un.org/feed/view/en/story/2026/12/1169096
 - official | UN News | 2026-12-31 | Gaza farmers slowly return to damaged fields | https://news.un.org/feed/view/en/story/2026/12/1169094
 - official | UN News | 2026-12-31 | General Assembly adopts trimmed $3.39 billion budget for 2027 | https://news.un.org/feed/view/en/story/2026/12/1169093

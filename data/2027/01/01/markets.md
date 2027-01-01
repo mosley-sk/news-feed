@@ -1,4 +1,4 @@
-# markets — 2027-01-01 (Tokyo) — 40 items
+# markets — 2027-01-01 (Tokyo) — 42 items
 # kind | source | published | title | link
 
 - news | CNBC Top News | 2026-12-30 | Where investors see opportunity in commercial real estate in 2027 | https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html
@@ -22,6 +22,8 @@
 - news | CNBC Top News | 2026-12-31 | FAA strikes deal for potential stake in AI firm Air Space Intelligence | https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
 - news | CNBC Top News | 2026-12-31 | Trump hikes Canada auto tariffs to 35% | https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
 - news | CNBC Top News | 2026-12-31 | Planning commission approves Trump's DC golf course project despite overwhelming public opposition | https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html
+- news | CNBC Top News | 2027-01-01 | The strongest El Niño in decades is set to push up shipping and food prices in 2027 | https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
+- news | CNBC Top News | 2027-01-01 | Will the Iran war end in 2027? Why experts see a prolonged standoff | https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
 - news | MarketWatch Top Stories | 2026-12-31 | How the stock market has been transformed heading into 2027 | https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-31 | The bond market is flashing a 5% warning for stocks and the economy ahead of 2027 | https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories
 - news | MarketWatch Top Stories | 2026-12-31 | Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better. | https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories

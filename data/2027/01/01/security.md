@@ -1,4 +1,4 @@
-# security — 2027-01-01 (Tokyo) — 42 items
+# security — 2027-01-01 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-31 | Zoho confirms data breach after hackers compromise employee accounts | https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
@@ -21,6 +21,7 @@
 - official | Debian Security Advisories | 2026-12-30 | DSA-6741-1 imagemagick - security update | https://lists.debian.org/debian-security-announce/2026/msg00665.html
 - official | Debian Security Advisories | 2026-12-30 | DSA-6740-1 collectd - security update | https://lists.debian.org/debian-security-announce/2026/msg00664.html
 - official | Debian Security Advisories | 2026-12-30 | DSA-6739-1 linux - security update | https://lists.debian.org/debian-security-announce/2026/msg00663.html
+- official | Debian Security Advisories | 2027-01-01 | DSA-6743-1 linux - security update | https://lists.debian.org/debian-security-announce/2027/msg00000.html
 - blog | Objective-See | 2026-01-01 | The Mac Malware of 2025 | https://objective-see.org/blog/blog_0x84.html
 - blog | Objective-See | 2026-02-15 | ClickFix: Stopped at ⌘+V | https://objective-see.org/blog/blog_0x85.html
 - blog | Objective-See | 2026-03-27 | Building a Firewall ...via Endpoint Security!? | https://objective-see.org/blog/blog_0x86.html
@@ -31,6 +32,9 @@
 - blog | Objective-See | 2026-12-28 | Umber Finch 🐦 | https://objective-see.org/blog/blog_0x8B.html
 - news | The Hacker News | 2026-12-31 | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 - news | The Hacker News | 2027-01-01 | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories | https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+- news | The Hacker News | 2027-01-01 | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation | https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
+- news | The Hacker News | 2027-01-01 | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens | https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+- news | The Hacker News | 2027-01-01 | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets | https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
 - news | The Record | 2026-12-31 | France pulls the plug on state websites amid ‘unprecedented’ hacks | https://therecord.media/france-cyberattacks-website-offline
 - news | The Record | 2026-12-31 | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand | https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
 - official | Ubuntu Security Notices | 2026-12-30 | USN-9936-1: Graphviz vulnerabilities | https://ubuntu.com/security/notices/USN-9936-1

@@ -1,4 +1,4 @@
-# proaudio — 2027-01-01 (Tokyo) — 47 items
+# proaudio — 2027-01-01 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | AV Watch | 2026-12-31 | Netflix映画「シティーハンター2」4月10日世界独占配信。初ビジュアル「元旦アート」 | https://av.watch.impress.co.jp/docs/news/2168659.html
@@ -7,6 +7,8 @@
 - news | AV Watch | 2027-01-01 | スピーカーの空き端子に接続し、ノイズを吸収するというアクセサリ「Matrix 1」。ZeroPoint Matrixから | https://av.watch.impress.co.jp/docs/news/2168808.html
 - news | AV Watch | 2027-01-01 | Kiwi Ears、1DD＋4BAのハイブリッド有線イヤフォン「Stardust」。13200円から | https://av.watch.impress.co.jp/docs/news/2168830.html
 - news | Computer Music Japan | 2026-12-31 | 【12/31まで】業界標準の音源ライブラリ、Native Instruments「Komplete 26」が50%OFF！さらに日本限定特典としてiZotopeなどのプラグインがもらえる！ | https://computermusic.jp/2026/12/komplete-26-blackfriday2026/
+- news | Computer Music Japan | 2027-01-01 | 【1/1昼過ぎまで】高度なオールインワンメーターリングシステム、Solid State Logic「SSL Meter Pro」が65%OFF！ | https://computermusic.jp/2027/01/ssl-meter-pro/
+- news | Computer Music Japan | 2027-01-01 | 【1/1まで】簡単操作でFender Stratocasterを奏でるエレキギター専用音源、AMPLE SOUND「AMPLE GUITAR SC」が20%OFF！ | https://computermusic.jp/2027/01/ample-sound-ample-guitar-sc-iii/
 - news | Computer Music Japan | 2027-01-01 | ボーカルに必要な全ての機能を一つのプラットフォームに統合したインテリジェントなボーカル・プラグインスイート、iZotope「Nectar 5」クロスグレードが29%OFF！ | https://computermusic.jp/2027/01/nectar5/
 - news | Computer Music Japan | 2027-01-01 | 【1/1昼過ぎまで】伝説のSSLコンプレッサーを本家が再現、Solid State Logic「SSL Native Bus Compressor 2」が81％OFF！ | https://computermusic.jp/2027/01/ssl-native-bus-compressor-2/
 - news | Computer Music Japan | 2027-01-01 | 【1/1夕方まで】あらゆるスタイルの伝説的ドラムキット、アーティスト・モデルを多数収録したバーチャルドラム音源、Steven Slate Drums「SSD5.5」が59%OFF！ | https://computermusic.jp/2027/01/steven-slate-drums-ssd5-2/
@@ -40,6 +42,7 @@
 - news | FOH | 2026-12-31 | BTS | https://fohonline.com/articles/showtime/bts/
 - news | ICON | 2026-12-31 | 英国のレコード・レーベルが取り組む往年の名機のイミュレーション…… Central Processing Unitのクリス・スミス氏が語る、実機の再現へのこだわり | https://icon.jp/archives/29356
 - news | Mix via Google News | 2026-12-31 | Mix’s Top 20 Articles of 2026, Part 4: 8-5 - Mixonline | https://news.google.com/rss/articles/CBMiekFVX3lxTE01VUJwbDVyeHV2MUVxdHdnTVItQlJTa2UtR1QyQ1p4WEh3c2ExUWNxRVBJbUtiR2NDQ0I2QUpFNlZCc3FiQlFYb0RwZ0h5Z1NrTTkwQTFyTGN3Z2E0ZEMtVVZUSjNubWNjUTdMVmQ3WEUyV01CNUlzczZ3?oc=5
+- news | Sound On Sound | 2027-01-01 | Fryette launch the ZMACS 8X8 | https://www.soundonsound.com/news/fryette-launch-zmacs-8x8
 - news | Synthtopia | 2026-12-30 | Patch Grid Adds Visual Patch Editing For Sequential ProphetX And AS-1 | https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/
 - news | Synthtopia | 2026-12-31 | Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3 | https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/
 - news | Synthtopia | 2026-12-31 | New M-VAVE FM-1 Firmware Options Bring String Machines, Tape, Rave Sounds & More | https://www.synthtopia.com/content/2026/12/31/new-m-vave-fm-1-firmware-options-bring-string-machines-tape-rave-sounds-more/

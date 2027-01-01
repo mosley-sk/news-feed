@@ -1,4 +1,4 @@
-# trends — 2027-01-01 (Tokyo) — 170 items
+# trends — 2027-01-01 (Tokyo) — 203 items
 # kind | source | published | title | link
 
 - news | Boing Boing | 2026-12-31 | Measles cases surge to 9,934 in America's worst year for decades | https://boingboing.net/2026/12/31/measles-cases-surge-to-9934-in-americas-worst-year-for-decades.html
@@ -23,6 +23,7 @@
 - news | GIGAZINE | 2026-12-31 | なぜ薬は苦いのか？ | https://gigazine.net/news/20270101-why-medicine-bitter/
 - news | GIGAZINE | 2027-01-01 | 2026年発売のプレイすべきゲーム10選 | https://gigazine.net/news/20270101-top-ten-games-2026/
 - news | GIGAZINE | 2027-01-01 | 宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに | https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/
+- news | GIGAZINE | 2027-01-01 | 「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好 | https://gigazine.net/news/20270101-grok-5-beta/
 - news | Google Trends Japan | 2026-12-31 | vivant 一挙放送 | https://trends.google.com/trends/explore?geo=JP&q=vivant+%E4%B8%80%E6%8C%99%E6%94%BE%E9%80%81&date=2027-01-01+2027-01-01
 - news | Google Trends Japan | 2026-12-31 | 森保一 | https://trends.google.com/trends/explore?geo=JP&q=%E6%A3%AE%E4%BF%9D%E4%B8%80&date=2027-01-01+2027-01-01
 - news | Google Trends Japan | 2026-12-31 | 絵馬 | https://trends.google.com/trends/explore?geo=JP&q=%E7%B5%B5%E9%A6%AC&date=2027-01-01+2027-01-01
@@ -43,6 +44,16 @@
 - news | Google Trends Japan | 2027-01-01 | 吉村崇 | https://trends.google.com/trends/explore?geo=JP&q=%E5%90%89%E6%9D%91%E5%B4%87&date=2027-01-01+2027-01-01
 - news | Google Trends Japan | 2027-01-01 | 競艇 | https://trends.google.com/trends/explore?geo=JP&q=%E7%AB%B6%E8%89%87&date=2027-01-01+2027-01-01
 - news | Google Trends Japan | 2027-01-01 | 爆笑問題 | https://trends.google.com/trends/explore?geo=JP&q=%E7%88%86%E7%AC%91%E5%95%8F%E9%A1%8C&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 東京ドーム | https://trends.google.com/trends/explore?geo=JP&q=%E6%9D%B1%E4%BA%AC%E3%83%89%E3%83%BC%E3%83%A0&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 萩本欽一 | https://trends.google.com/trends/explore?geo=JP&q=%E8%90%A9%E6%9C%AC%E6%AC%BD%E4%B8%80&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 鬼龍院翔 | https://trends.google.com/trends/explore?geo=JP&q=%E9%AC%BC%E9%BE%8D%E9%99%A2%E7%BF%94&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 天皇皇后両陛下 | https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A9%E7%9A%87%E7%9A%87%E5%90%8E%E4%B8%A1%E9%99%9B%E4%B8%8B&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 箱根駅伝 スタート | https://trends.google.com/trends/explore?geo=JP&q=%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D+%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | アンメット | https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%B3%E3%83%A1%E3%83%83%E3%83%88&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 欽ちゃん | https://trends.google.com/trends/explore?geo=JP&q=%E6%AC%BD%E3%81%A1%E3%82%83%E3%82%93&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 富永啓生 | https://trends.google.com/trends/explore?geo=JP&q=%E5%AF%8C%E6%B0%B8%E5%95%93%E7%94%9F&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | psplus フリープレイ | https://trends.google.com/trends/explore?geo=JP&q=psplus+%E3%83%95%E3%83%AA%E3%83%BC%E3%83%97%E3%83%AC%E3%82%A4&date=2027-01-01+2027-01-01
+- news | Google Trends Japan | 2027-01-01 | 岡本綾子 | https://trends.google.com/trends/explore?geo=JP&q=%E5%B2%A1%E6%9C%AC%E7%B6%BE%E5%AD%90&date=2027-01-01+2027-01-01
 - news | Google Trends US | 2026-12-31 | ty dieffenbach | https://trends.google.com/trends/explore?geo=US&q=ty+dieffenbach&date=2027-01-01+2027-01-01
 - news | Google Trends US | 2026-12-31 | nuggets vs timberwolves | https://trends.google.com/trends/explore?geo=US&q=nuggets+vs+timberwolves&date=2027-01-01+2027-01-01
 - news | Google Trends US | 2026-12-31 | jake renfro | https://trends.google.com/trends/explore?geo=US&q=jake+renfro&date=2027-01-01+2027-01-01
@@ -63,6 +74,16 @@
 - news | Google Trends US | 2027-01-01 | dallas new years eve | https://trends.google.com/trends/explore?geo=US&q=dallas+new+years+eve&date=2027-01-01+2027-01-01
 - news | Google Trends US | 2027-01-01 | millie bobby brown | https://trends.google.com/trends/explore?geo=US&q=millie+bobby+brown&date=2027-01-01+2027-01-01
 - news | Google Trends US | 2027-01-01 | official countdown to new year | https://trends.google.com/trends/explore?geo=US&q=official+countdown+to+new+year&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | west coast new years countdown | https://trends.google.com/trends/explore?geo=US&q=west+coast+new+years+countdown&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | kron4 | https://trends.google.com/trends/explore?geo=US&q=kron4&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | new home | https://trends.google.com/trends/explore?geo=US&q=new+home&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | p valley season 3 | https://trends.google.com/trends/explore?geo=US&q=p+valley+season+3&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | time count down | https://trends.google.com/trends/explore?geo=US&q=time+count+down&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | adam sandler | https://trends.google.com/trends/explore?geo=US&q=adam+sandler&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | the walking dead | https://trends.google.com/trends/explore?geo=US&q=the+walking+dead&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | canelo | https://trends.google.com/trends/explore?geo=US&q=canelo&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | dui checkpoints | https://trends.google.com/trends/explore?geo=US&q=dui+checkpoints&date=2027-01-01+2027-01-01
+- news | Google Trends US | 2027-01-01 | non emergency number | https://trends.google.com/trends/explore?geo=US&q=non+emergency+number&date=2027-01-01+2027-01-01
 - news | Hypebeast | 2026-12-31 | MF DOOM and Madlib Finally Crack the Hot R&B/Hip-Hop Songs Chart With "ALL CAPS" | https://hypebeast.com/2026/12/mf-doom-madlib-madvillain-all-caps-billboard-hot-r-b-hip-hop-songs-chart-debut
 - news | Hypebeast | 2026-12-31 | Everything Coming To and Leaving Netflix in January 2027 | https://hypebeast.com/2026/12/new-netflix-tv-shows-films-movies-january-2027
 - news | Hypebeast | 2026-12-31 | Jacques Marie Mage's "Moloko Velocet" Is Made for ‘A Clockwork Orange’ Obsessives | https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info
@@ -78,6 +99,8 @@
 - news | Hypebeast | 2027-01-01 | Ja Morant Welcomes the New Year With a Nike Ja 4 "Triple White" Release | https://hypebeast.com/2026/12/nike-ja-4-triple-white-im4135-101-release-info
 - news | Hypebeast | 2027-01-01 | ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige | https://hypebeast.com/2026/12/ancellm-wism-aging-flight-jacket-collaboration-release-info
 - news | Hypebeast | 2027-01-01 | Anakin and Young Ahsoka Reunite in the Final ‘Ahsoka’ Season 2 Trailer | https://hypebeast.com/2026/12/star-wars-ahsoka-season-2-final-trailer-hayden-christensen-anakin-disney-plus
+- news | Hypebeast | 2027-01-01 | The Air Jordan 6 Returns to Black and Gold for the "Year of the Goat" | https://hypebeast.com/2027/1/air-jordan-6-year-of-the-goat-jf1952-060-release-info
+- news | Hypebeast | 2027-01-01 | The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style | https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info
 - news | Know Your Meme — editorials | 2026-12-31 | Cast Your Vote For December 2026's Meme Of The Month! | https://knowyourmeme.com/editorials/poll/cast-your-vote-for-december-2026s-meme-of-the-month
 - news | Know Your Meme — editorials | 2026-12-31 | What Does 'Lion Behavior' Mean? How 'Lion' Became A Slang Term And Catchphrase In Memes Explained | https://knowyourmeme.com/editorials/guides/what-does-lion-behavior-mean-how-lion-became-a-slang-term-and-catchphrase-in-memes-explained
 - news | Kotaku | 2026-12-31 | The 10 Upcoming Winter 2027 Anime You Should Be Most Excited For | https://kotaku.com/the-10-upcoming-winter-2027-anime-you-should-be-most-excited-for-2001014816
@@ -112,6 +135,7 @@
 - news | Real Sound | 2027-01-01 | H ZETTRIO、音楽番組『SPEED MUSIC ソクドノオンガク』ショーケースライブの夏、秋、冬公演開催 | https://realsound.jp/2027/01/post-2633551.html
 - news | Real Sound | 2027-01-01 | マカロニえんぴつ、全国11都市16公演のホール＆アリーナツアー開催 チケット最速先行受付も開始 | https://realsound.jp/2027/01/post-2633129.html
 - news | Real Sound | 2027-01-01 | ジェニーハイ、元日にビクターエンタテインメントより再メジャーデビュー 今春作品リリース予定 | https://realsound.jp/2027/01/post-2632967.html
+- news | Real Sound | 2027-01-01 | 2026年の『紅白』がもっともこえようとしていたのは何か ピンク・レディー、小林旭、吉田拓郎ら復活組の存在感と“原点回帰” | https://realsound.jp/2027/01/post-2630502.html
 - news | SoraNews24 | 2026-12-31 | Akihabara milk stands close, ending decades of tradition on two Tokyo train station platforms | https://soranews24.com/2026/12/31/akihabara-milk-stands-close-ending-decades-of-tradition-on-two-tokyo-train-station-platforms/
 - news | SoraNews24 | 2026-12-31 | Happy New Year from SoraNews24! | https://soranews24.com/2027/01/01/happy-new-year-from-soranews24-10/
 - news | The Daily Dot | 2026-12-31 | Woman Says She Discovered Her Boyfriend Had a Secret Baby With Another Woman While She Was 3 Months Pregnant | https://dailydot.com/woman-says-she-discovered-her-boyfriend-had-a-secret-baby-with-another-woman-while-she-was-3-months-pregnant/
@@ -150,10 +174,16 @@
 - news | Togetter | 2027-01-01 | 親から「言い方がきつい」と度重なる注意、生まれつき言い方がきつい人なんていないから、「あなた達が私にそういう言い方で接してたからでは？」と今でも腑に落ちない | https://togetter.com/li/2793342
 - news | Togetter | 2027-01-01 | 8歳女児が『紅白おもしろかった。筋肉ムキムキの白い孔雀みたいな人が一番おもしろかった』と言っていた「子供は素直だ」「西川アニキがちびっ子に人気で嬉しいよ」 | https://togetter.com/li/2793349
 - news | Togetter | 2027-01-01 | 妻から「ぶりの切り身を買ってこい」と言われ六本木のスーパーに行ったら、“切り身2切れで9500円”だったので買わずに退散→異様にお高い「氷見の寒ブリ」って何者？ | https://togetter.com/li/2793369
+- news | Togetter | 2027-01-01 | 夜勤で、パートが「今日、年末だね」と言ってしまったために大騒ぎになり「お前ェェェェェ！！パートコラァ！！！」となった→介護の現場で「年末」が禁句中の禁句なワケ | https://togetter.com/li/2793378
+- news | Togetter | 2027-01-01 | 『紅白』で審査員を務めた朝井リョウさんが、バインダーを持ち込み、「真面目に審査する」というボケを完遂「ずっとふざけてる」「良くも悪くもこれが朝井リョウ」 | https://togetter.com/li/2793372
+- news | Togetter | 2027-01-01 | 狩野英孝効果すげえな…櫻田山神社へと続く初詣渋滞がもはや地元の風物詩となっている模様「栗原のスターすぎる」「えぐ！あんな山奥（失礼）がこんなことになんの！？」 | https://togetter.com/li/2793390
+- news | Togetter | 2027-01-01 | 甥っ子に「1000円から10万円の激アツお年玉ルーレット」をやらせたら、結果が3000円で甥っ子が爆泣きし、おじさんは爆沸き「ルーレットなしなら10,000円」 | https://togetter.com/li/2793392
+- news | Togetter | 2027-01-01 | 大阪の片田舎でヤンキー男が初詣帰りの夫婦に「何見とんじゃワレ！」と胸ぐらを掴むも、旦那の方が「そら見るやろ、お兄ちゃん男前やもん」との返し、男は照れて立ち去った | https://togetter.com/li/2793406
 - news | オモコロ | 2026-12-31 | 2026年の目標が達成できていたのか、答え合わせをする | https://omocoro.jp/bros/kiji/603826/
 - news | オモコロ | 2026-12-31 | 【謹賀新年】2027年もお年賀寄せ書きメッセージが期間限定配信 | https://omocoro.jp/onigiri/kiji/604039/
 - news | オモコロ | 2026-12-31 | 【休】かまみく「あけおめ！みくのしんの玄関が公衆便所になりました！」 | https://omocoro.jp/radio/604517/
 - news | オモコロ | 2027-01-01 | 【毎日更新】2027年1月前半の原宿日報 | https://omocoro.jp/onigiri/kiji/604577/
+- news | オモコロ | 2027-01-01 | 【4コマ漫画】にゆみくじ | https://omocoro.jp/comic/604587/
 - news | ロケットニュース24 | 2026-12-31 | 【福袋2027】芋焼酎好きならチェックすべし！ 若潮酒造の5999円の福箱は特別感がすごかった | https://rocketnews24.com/2026/12/31/2886887/
 - news | ロケットニュース24 | 2026-12-31 | ロケットニュース読者の体験怪談 寄忌耳（キキミミ）外伝第6話「螺旋階段」 | https://rocketnews24.com/2026/12/31/2882171/
 - news | ロケットニュース24 | 2026-12-31 | 【福袋2027】実用的でかわいい！ディズニーストアの4000円福袋を昨年と比較したら、今年は個人的にアタリだった | https://rocketnews24.com/2026/12/31/2894581/
@@ -171,3 +201,6 @@
 - news | ロケットニュース24 | 2027-01-01 | 【2027福袋】激戦の『マクドナルドの福袋（4200円）』の中身を公開！ 今年も「実質タダ」だが食事券の “ある罠” に気を付けて!! | https://rocketnews24.com/2027/01/01/2895211/
 - news | ロケットニュース24 | 2027-01-01 | 【福袋2027】築地銀だこの「ぜったいお得な!! 福袋」を開けてみた / 今や高級品と呼べるたこ焼を我らに届ける希望の光か？ | https://rocketnews24.com/2027/01/01/2895182/
 - news | ロケットニュース24 | 2027-01-01 | 【2027福袋】9年ぶりに「ケンタ福袋」を買ったら別物になっていた！ 引換券に全振りした潔すぎる内容に歓喜 | https://rocketnews24.com/2027/01/01/2895226/
+- news | ロケットニュース24 | 2027-01-01 | 激戦を勝ち抜いた「スタバ福袋2027」の中身を最速レビュー / ロケニュー編集部22名が応募して当選は3名！ | https://rocketnews24.com/2027/01/01/2895265/
+- news | ロケットニュース24 | 2027-01-01 | 【年男】「未年生まれは入園無料」なので47歳がよみうりランドに行ってみたら、本当に1800円が0円に！ 勢いで「新年初バンジー」を飛ぼうとしたら…… | https://rocketnews24.com/2027/01/01/2895427/
+- news | ロケットニュース24 | 2027-01-01 | 【初体験】元日の明治神宮に初詣したら、聞きしに勝る人の多さにおったまげ！ 1100円の雑煮や企業CMに驚きまくった | https://rocketnews24.com/2027/01/01/2895388/

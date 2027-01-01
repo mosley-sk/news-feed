@@ -1,4 +1,4 @@
-# computing — 2027-01-01 (Tokyo) — 38 items
+# computing — 2027-01-01 (Tokyo) — 40 items
 # kind | source | published | title | link
 
 - official | Android Developers Blog | 2026-12-10 | Start building audio experiences for intelligent eyewear today | https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today
@@ -24,6 +24,8 @@
 - news | MacRumors | 2026-12-31 | Hands-On With Apple's Home Collection Accessories | https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/
 - news | MacRumors | 2026-12-31 | What's on Your Apple Wish List for 2027? | https://www.macrumors.com/guide/2027-apple-wishlist/
 - news | MacRumors | 2027-01-01 | How to Turn Your 2026 Photos Into a Movie on iPhone | https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/
+- news | MacRumors | 2027-01-01 | Apple Just Broke a Tradition It Held for 19 Years | https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/
+- blog | The Eclectic Light Company | 2027-01-01 | RTF editor DelightEd can now zoom | https://eclecticlight.co/2027/01/01/rtf-editor-delighted-can-now-zoom/
 - news | Tom's Hardware | 2026-12-31 | Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279 | https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale
 - news | Tom's Hardware | 2026-12-31 | Lexar NQ780 2TB SSD review: Fast enough, but steep pricing | https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review
 - news | Tom's Hardware | 2026-12-31 | Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme | https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years

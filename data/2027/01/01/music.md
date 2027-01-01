@@ -1,7 +1,8 @@
-# music — 2027-01-01 (Tokyo) — 24 items
+# music — 2027-01-01 (Tokyo) — 26 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-31 | Best Guitar Gear 2026: My Favourites From This Year | https://www.gearnews.com/best-guitar-gear-2026-favourites-from-this-year/
+- news | Gearnews | 2027-01-01 | Happy New Year 2027: Gearnews Wishes You a Music-Filled Year | https://www.gearnews.com/happy-new-year-2027-gearnews/
 - news | KVR Audio effects news | 2026-12-31 | OT Audio updates OT DeClicker to v3.10 – Voice mode, rebuilt crackle detection, runs live in OBS Studio | https://www.kvraudio.com/news/ot-audio-updates-ot-declicker-to-v3-10-voice-mode-rebuilt-crackle-detection-runs-live-in-obs-studio-70921?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70921
 - news | KVR Audio effects news | 2026-12-31 | ChilledPunks releases CP Studio 2027 - free DAW for Windows | https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844
 - news | KVR Audio top stories | 2026-12-28 | Bunker Samples releases three new Soundbox titles | https://www.kvraudio.com/news/bunker-samples-releases-three-new-soundbox-titles-70888?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70888
@@ -24,4 +25,5 @@
 - news | KVR new plugins & apps | 2027-01-01 | Synapse Kits SynapseKits Soundgreatifier | https://www.kvraudio.com/product/synapsekits-soundgreatifier-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43685
 - news | KVR new plugins & apps | 2027-01-01 | Studio9 Plugins LA9A Levelling Compressor | https://www.kvraudio.com/product/la9a-levelling-compressor-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43686
 - news | MusicRadar | 2026-12-31 | How the Boo Radleys wrote one of the most optimistic radio hits of the ‘90s, with fresh insight from its singer | https://www.musicradar.com/artists/best-of-2026-it-was-too-successful-really-we-werent-cut-out-for-it-we-were-fish-out-of-water-how-the-boo-radleys-wrote-one-of-the-most-optimistic-radio-hits-of-the-90s-with-fresh-insight-from-its-singer-clone
+- news | Rekkerd | 2027-01-01 | Happy New Year! | https://rekkerd.org/happy-new-year-2027/
 - news | Synth Anatomy | 2026-12-31 | Best hardware experimental Synthesizer releases 2026 | https://synthanatomy.com/2026/12/best-hardware-experimental-synthesizer-releases-2026.html

@@ -1,4 +1,4 @@
-# tech — 2027-01-01 (Tokyo) — 120 items
+# tech — 2027-01-01 (Tokyo) — 122 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-31 | Chromium, The open-source web browser Google Chrome is built from, is in F-Droid | https://f-droid.org/packages/org.chromium.chrome.fdroid/
@@ -45,6 +45,8 @@
 - news | Techmeme | 2027-01-01 | Anthropic's Rahul Patil apologizes for "two privacy incidents" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai) | https://www.techmeme.com/261231/p27#a261231p27
 - news | Techmeme | 2027-01-01 | Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law) | https://www.techmeme.com/270101/p1#a270101p1
 - news | Techmeme | 2027-01-01 | Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong) | https://www.techmeme.com/270101/p2#a270101p2
+- news | Techmeme | 2027-01-01 | Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press) | https://www.techmeme.com/270101/p3#a270101p3
+- news | Techmeme | 2027-01-01 | Many longtime skeptics now say AI can create new ideas, like "tensor geometry", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times) | https://www.techmeme.com/270101/p4#a270101p4
 - news | The Register | 2026-12-31 | Acorn A3000 finds new life in a modern desktop companion | https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
 - news | The Register | 2026-12-31 | Pushing 50, Voyager 1 returns to science operations | https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
 - news | The Register | 2026-12-31 | Ladybird browser flies onto Windows | https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719

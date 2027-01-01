@@ -1,4 +1,4 @@
-# debate — 2027-01-01 (Tokyo) — 83 items
+# debate — 2027-01-01 (Tokyo) — 84 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-31 | Robert Duvall’s American Art | https://www.city-journal.org/article/robert-duvall-life-movies
@@ -45,6 +45,7 @@
 - news | Reason | 2026-12-31 | The 5th Circuit Mulls a Texas Law That Vaguely Aims To Protect Minors From 'Harmful Material' on Social Media | https://reason.com/2026/12/31/the-5th-circuit-mulls-a-texas-law-that-vaguely-aims-to-protect-minors-from-harmful-material-on-social-media/
 - news | Reason | 2027-01-01 | The 2026 Year End Report | https://reason.com/volokh/2026/12/31/the-2026-year-end-report/
 - news | Reason | 2027-01-01 | Tingting Liu's LinkedIn Post is 100% AI | https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/
+- news | Reason | 2027-01-01 | Open Thread | https://reason.com/volokh/2027/01/01/open-thread-436/
 - news | Spiked | 2026-12-31 | Jason Arday: the making of a martyr | https://www.spiked-online.com/2026/12/31/jason-arday-the-making-of-a-martyr/
 - news | Spiked | 2026-12-31 | Our best articles of 2026 | https://www.spiked-online.com/2026/12/31/our-best-articles-of-2026/
 - news | The Advocate | 2026-12-30 | Gay kiss receives homophobic backlash at soccer stadium, boyfriends respond | https://www.advocate.com/news/gay-kiss-soccer-stadium

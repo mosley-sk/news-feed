@@ -1,4 +1,4 @@
-# video — 2027-01-01 (Tokyo) — 46 items
+# video — 2027-01-01 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-31 | LumaFold Turns the iPhone Duo Into a Foldable Two-Color Light | https://www.cined.com/lumafold-iphone-duo-foldable-two-color-light-app/
@@ -19,6 +19,7 @@
 - news | Digital Camera World | 2026-12-31 | Leica proved in 2026 that tradition and innovation can coexist – here's what I want to see in 2027 | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/leica-proved-in-2026-that-tradition-and-innovation-can-coexist-heres-what-i-want-to-see-in-2027
 - news | Digital Camera World | 2027-01-01 | Screen-free digital cameras are a growing trend – but this can feel like cutting off our nose to spite our face | https://www.digitalcameraworld.com/cameras/screen-free-digital-cameras-are-a-growing-trend-but-this-can-feel-like-cutting-off-our-nose-to-spite-our-face
 - news | Digital Camera World | 2027-01-01 | Ignoring the postcard vista: Why the best landscape photographs happen when you look sideways at the scene | https://www.digitalcameraworld.com/photography/composition/ignoring-the-postcard-vista-why-the-best-landscape-photographs-happen-when-you-look-sideways-at-the-scene
+- news | Digital Camera World | 2027-01-01 | 3 things I want to see in photography in 2027 | https://www.digitalcameraworld.com/photography/3-things-i-want-to-see-in-photography-in-2027
 - news | Newsshooter | 2027-01-01 | TYPHOON DIY digital cinema camera | https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/
 - news | Newsshooter | 2027-01-01 | 3D Film Parts Tilta Nucleus M2 hand unit ergo grip | https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/
 - news | No Film School | 2026-12-31 | The Exact Timestamps to Sync Iconic Movie & TV Moments With Midnight | https://nofilmschool.com/movie-midnight-countdown
@@ -39,7 +40,9 @@
 - news | PetaPixel | 2026-12-31 | Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’ | https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/
 - news | ProVideo Coalition | 2026-12-31 | Insta360 Is Developing Its First Interchangeable-Lens Mirrorless Camera | https://www.provideocoalition.com/insta360-first-mirrorless-camera/
 - news | ProVideo Coalition | 2027-01-01 | One guy, one AI, one Sci-Fi war short film | https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film/
+- news | ProVideo Coalition | 2027-01-01 | New features in After Effects in 2026 | https://www.provideocoalition.com/aenew2026/
 - news | RedShark News | 2026-12-31 | Most awarded cameras of 2026 | https://www.redsharknews.com/most-awarded-cameras-2026
+- news | RedShark News | 2027-01-01 | GoPro Starman merger vote moves to February 18 | https://www.redsharknews.com/gopro-starman-merger-vote-february-18
 - news | VIDEO SALON via Google News | 2021-06-23 | VSW064「ライブ配信映像強化計画〜NDI&PTZカメラ入門」（講師：泉 悠斗） - VIDEO SALON | https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zUERLeGhhek11VHhGdzgwM3dtTU1zVVVSTncyc3huWWNKUmwxS3ZZQlVkcXFvRnR1XzJzQzhkVm1HVFJqWmItNUVn?oc=5
 - news | Y.M.Cinema | 2026-12-31 | Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera? | https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera/
 - news | デジカメ Watch | 2026-12-31 | カメラバカにつける薬 in デジカメ Watch：ライカ警察が消えた？ 2027年にトイカメラが来てる話 | https://dc.watch.impress.co.jp/docs/comic/clinic/2168265.html

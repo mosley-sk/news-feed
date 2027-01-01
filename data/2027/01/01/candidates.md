@@ -1,5 +1,5 @@
 # Candidates — 2027-01-01 (Tokyo) — last 24h
-# 1627 eligible items, 1613 after mutes, 1419 distinct stories; top stories per section below.
+# 1362 eligible items, 1349 after mutes, 1170 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -13,7 +13,7 @@
 - 1.0 | blog | 1 sources: Cockos — REAPER general discussion | 2026-12-31 | How to tame a wide piano? | https://forum.cockos.com/showthread.php?t=313792&goto=newpost
   > Howdy everyone and happy end of 2026. Lately my default piano has been the Numa Player Koln preset. But this week I used it as the backing music to a spoken word project, and while it sounded great through my home studio setup, when I played it to for worship team at church the piano had all...
 
-## proaudio (37 stories)
+## proaudio (35 stories)
 - 6.0 | official | 1 sources: Drumlabooh | 2026-12-31 | Drumlabooh: 15.0.0 | https://github.com/psemiletov/drumlabooh/releases/tag/15.0.0
   > Drumlabooh 15.0.0 This is the biggest update in years, although most of the changes are "under the hood." As for what you'll notice right away, I've added a drumkit featuring the Indian twin drum, tabla, with mapping laid out for two-handed playing. Another visible addition is the "Vel Sens" slider, replacing the "Ignore MIDI velocity" toggle to control how strongly MIDI note velocity (hit…
 - 4.0 | news | 1 sources: Synthtopia | 2026-12-31 | The Monkees’ Moog Modular Synthesizer Brought Electronic Sounds To The Mainstream | https://www.synthtopia.com/content/2026/12/31/the-monkees-moog-modular-synthesizer-brought-electronic-sounds-to-the-mainstream/
@@ -44,7 +44,7 @@
 - 1.0 | news | 1 sources: ICON | 2026-12-31 | 英国のレコード・レーベルが取り組む往年の名機のイミュレーション…… Central Processing Unitのクリス・スミス氏が語る、実機の再現へのこだわり | https://icon.jp/archives/29356
   > 英国のレコード・レーベルであるCentral Processing Unitが、MC-202をはじめとする往年の名機のイミュレーション・ソフトウェアの販売を開始しています。 MC-202を再現した“CPU MICRON” […]
 
-## music (57 stories)
+## music (54 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | Jun Murakami JmRemote Hub | https://www.kvraudio.com/product/jmremote-hub-by-jun-murakami?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43684
   > https://youtu.be/amGEFjrp39I Control Your Plugins from a Phone / Tablet Control my audio plugins from a phone or tablet on the same Wi-Fi. There is no app to install on the phone: it opens a page in its browser. Unlike existing MIDI control apps, the phone shows exactly the same UI as the plugin, and everything, including the meters, analyzers and all parameters, is fed back in real time. Read…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | MSDplugins Razor Blaster Amplifier | https://www.kvraudio.com/product/razor-blaster-amplifier-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43663
@@ -59,32 +59,32 @@
   > Master Out is a Max for Live audio effect for mastering dub techno in Ableton Live. It brings an eight-band EQ, bus and three-band compression, oversampled…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-31 | ChilledPunks releases CP Studio 2027 - free DAW for Windows | https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844
   > ChilledPunks has released CP Studio 2027 , Our Brand new DAW for Windows with instruments and effects built in. It is aimed at beatmakers and producers working…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-31 | FREE: LXC-90 stereo reverb and RMA PAN-WR88 channel strip | https://rekkerd.org/free-lxc-90-stereo-reverb-and-rma-pan-wr88-channel-strip/
-  > Luigi Favaro wrote in to share about two free effect plugins for Windows, macOS and Linux (VST3, AU and LV2). LXC-90 is a stereo reverb in the spirit of the…
-- 4.0 | news | 1 sources: Rekkerd | 2026-12-31 | AMXOS brings Ghostprint and Grave Static to Akai MPC + AMX Nimbus and Stereo Utility released | https://rekkerd.org/amxos-brings-ghostprint-and-grave-static-to-akai-mpc-amx-nimbus-and-stereo-utility-released/
-  > AMXOS has released two stereo effects for standalone Akai MPC hardware and MPC 3 Desktop. Joining them on Windows and macOS are a new four-band upward expander…
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-31 | MIDIMood updates Kameleono to v2.5 with native Apple Silicon support | https://www.kvraudio.com/news/midimood-updates-kameleono-to-v2-5-with-native-apple-silicon-support-70915?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70915
   > MIDIMood has updated Kameleono , its MIDI multi-effect plugin with an arpeggiator, sequencer and chord player, to version 2.5. New : Runs natively on Apple…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-30 | makrofon updates Specter to v2.2 with webcam head tracking for any headphones | https://www.kvraudio.com/news/makrofon-updates-specter-to-v2-2-with-webcam-head-tracking-for-any-headphones-70917?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70917
   > makrofon has released version 2.2 of Specter , its headphone soundstage plug-in for VST3 and AU. Specter makes headphones sound like a pair of speakers in…
 - 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-31 | Northtribe Productions updates Syllasyn to v1.3.0 - adds macOS Universal, Linux & redesigned UI | https://www.kvraudio.com/news/northtribe-productions-updates-syllasyn-to-v1-3-0---adds-macos-universal-linux-and-redesigned-ui-70923?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70923
   > Northtribe Productions has updated Syllasyn , its offline synthesis-based singing speech synthesizer, to version 1.3.0. The v1.3.0 release expands Syllasyn…
+- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-30 | NerveAudio updates Magnetar to v2.0 "Mark II" with sound generation, audio file interpretation and MPE | https://www.kvraudio.com/news/nerveaudio-updates-magnetar-to-v2-0-mark-ii-with-sound-generation-audio-file-interpretation-and-mpe-70920?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70920
+  > NerveAudio has released Magnetar Mark II (v2.0), a free update to its polyphonic drone and sound-sculpture synthesizer for macOS and Windows (VST3, AU,…
+- 4.0 | news | 1 sources: KVR Audio instruments news | 2026-12-30 | Sinai Audio updates Orthrus to v1.0.5 - 14-day free trial and Temporal Grains opening preset | https://www.kvraudio.com/news/sinai-audio-updates-orthrus-to-v1-0-5---14-day-free-trial-and-temporal-grains-opening-preset-70918?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70918
+  > Sinai Audio has updated Orthrus , a dual-layer sampler where one sound sculpts the other, to version 1.0.5. Changes in 1.0.5 Free trial extended from 7 days to…
 
-## audio (22 stories)
+## audio (13 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2027-01-01 | From Signals to Evidence: Interpretable Underwater Acoustic Target Sensing with Large Language Model - Part III: Cooperative Sensing via Semantic Fusion | https://arxiv.org/abs/2612.50604
   > In underwater acoustic sensing, existing methods typically map recorded signals directly to decisions or confidence scores, offering limited insight into the physical evidence behind their outputs. The companion Parts I and II establish a sensing framework from signals to evidence with large language models (LLMs) at a single node. Distributed sensor networks further provide complementary views,…
-- 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-31 | SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays | https://arxiv.org/abs/2612.48919
-  > Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech enhancement must suppress interfering speakers while retaining the spatial information required for accurate spatial reproduction. This becomes…
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2027-01-01 | Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model | https://arxiv.org/abs/2612.49848
   > We propose a continuous time modeling framework for video moment retrieval (VMR) with multimodal large language models (MLLMs), which localize temporal segments corresponding to a natural-language query. Unlike prior MLLM-based approaches that generate timestamps as discrete text tokens, we replace timestamp text with a special token and decode it through a dedicated Time Decoder to directly…
 - 3.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2027-01-01 | FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery | https://arxiv.org/abs/2612.50110
   > Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench…
-- 3.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-31 | GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations | https://arxiv.org/abs/2612.48515
-  > In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structured lyrics, and optionally generates, verifies, and corrects ABC scores for melodic refinement. Producer is an autoregressive text-to-music model…
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2027-01-01 | How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R | https://arxiv.org/abs/2612.49651
-  > Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake…
+  > Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake detection. It remains unclear how much of this anti-spoofing capability can be distilled into substantially smaller models. We study this question through task-agnostic representational knowledge distillation from a frozen XLS-R 1B teacher into…
+- 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2027-01-01 | Interaction Models: Foundations, Advances, and Opportunities | https://arxiv.org/abs/2612.51085
+  > Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: When and how should new information influence what a model says and does? Research addressing this question remains fragmented across speech,…
+- 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2027-01-01 | Robust Streaming ASR with Decoupled Separation and Recognition | https://arxiv.org/abs/2612.49410
+  > Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic…
 
-## tech (145 stories)
+## tech (141 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2027-01-01 | Serving {\pi}0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes | https://arxiv.org/abs/2612.50598
   > Vision-language-action (VLA) policies such as {\pi}0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve {\pi}0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16)…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2027-01-01 | Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation | https://arxiv.org/abs/2612.49881
@@ -112,7 +112,7 @@
   > Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL:…
   also: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html https://river.ai/river-1-base
 
-## computing (52 stories)
+## computing (53 stories)
 - 3.0 | news | 1 sources: MacRumors | 2026-12-31 | Apple Declares the Last 15-Inch MacBook Pro Obsolete | https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/
   > Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list , meaning it is generally no longer eligible for hardware service. Apple considers products to be obsolete once more than seven years have passed since it stopped distributing them for sale. Mac laptops may still be eligible for battery-only repairs for up to 10 years, subject to parts…
 - 3.0 | news | 1 sources: Tom's Hardware | 2026-12-31 | NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 | https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027
@@ -130,7 +130,7 @@
 - 1.0 | news | 1 sources: gHacks | 2026-12-31 | Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch | https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/
   > Intel Computing Improvement Program, an optional data collection app from Intel, wrote 11.5GB to a laptop's SSD in one day, according to measurements by the…
 
-## security (31 stories)
+## security (34 stories)
 - 3.0 | news | 1 sources: BleepingComputer | 2026-12-31 | Anthropic confirms failed cyberattacks amid Google AI breach | https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
   > Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
 - 3.0 | official | 1 sources: Ubuntu Security Notices | 2026-12-31 | USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities | https://ubuntu.com/security/notices/USN-9944-1
@@ -159,16 +159,17 @@
   > Researchers at Symbolic Software reverse-engineered WhatsApp for Mac and found that the app, finding 198 data fields in a single conversation that could be used to "compile a detailed history of your relationship with another person without reading a single message."
 
 ## rights (4 stories)
+- 1.5 | news | 2 sources: Committee to Protect Journalists; Al Jazeera | 2026-12-31 | Al Jazeera cameraman Eltayib Hassan killed in drone strike in Sudan | https://cpj.org/2026/12/al-jazeera-cameraman-eltayib-hassan-killed-in-drone-strike-in-sudan/
+  > Washington, D.C., December 31, 2026—The Committee to Protect Journalists condemns the killing of Al Jazeera cameraman Eltayib Hassan in a drone strike on a hotel in the eastern Sudanese city of Gedaref, in what his colleagues describe as a targeted attack on his room. CPJ calls for an independent investigation to identify those responsible and...
+  also: https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss
 - 1.0 | news | 1 sources: netzpolitik.org (German) | 2026-12-31 | Schulstreiks: Schüler*innen gegen Wehrpflicht | https://netzpolitik.org/2026/schulstreiks-schuelerinnen-gegen-wehrpflicht/
   > Der Schüler Valentin sprach auf dem 40. Chaos Communication Congress vom Protest gegen die Wehrpflicht. – CC-BY 4.0 : 40c3 Junge Menschen wehren sich gegen eine mögliche Wehrpflicht. Auf dem 40. Chaos Communication Congress erzählte der 18-jährige Valentin, wie sich Schüler*innen dazu in Schulstreiks organisieren und mit welchen Repressionen sie zu kämpfen haben.
 - 1.0 | news | 1 sources: ProPublica | 2026-12-31 | I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. | https://www.propublica.org/article/faith-healing-child-deaths-oregon-idaho
   > The post I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them. appeared first on ProPublica .
 - 1.0 | blog | 1 sources: Schneier on Security | 2026-12-31 | Dutch Court Bans Meta Smart Glasses | https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html
   > A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.
-- 1.0 | news | 1 sources: netzpolitik.org (German) | 2026-12-31 | Spendenaktion: Ihr seid die beste Community der Welt! | https://netzpolitik.org/2026/spendenaktion-ihr-seid-die-beste-community-der-welt/
-  > – : Andreas Rasmussen - Unsplash Wir haben unser Spendenziel erreicht! Für uns ist das eine riesengroße Erleichterung und Ansporn zugleich. Wir danken euch von Herzen für eure Unterstützung, euren Zuspruch und das große Vertrauen, das ihr uns entgegenbringt.
 
-## opensource (16 stories)
+## opensource (17 stories)
 - 3.0 | news | 1 sources: Phoronix | 2026-12-31 | Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life | https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection
   > While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 "m68k" hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now…
 - 3.0 | news | 1 sources: Phoronix | 2026-12-31 | NVIDIA VA-API Driver "Ultra Direct Edition" Brings Zero-Copy Decoding, No CUDA | https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct
@@ -186,7 +187,7 @@
 - 1.0 | news | 1 sources: Phoronix | 2026-12-31 | Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year | https://www.phoronix.com/review/intel-arc-battlemage-linux-2026
   > Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel…
 
-## infrastructure (6 stories)
+## infrastructure (5 stories)
 - 3.0 | official | 1 sources: Frigate | 2026-12-31 | Frigate: 0.19.0 Beta 1 | https://github.com/blakeblackshear/frigate/releases/tag/v0.19.0-beta1
   > Beta docs: https://docs-dev.frigate.video/ Images ghcr.io/blakeblackshear/frigate:0.19.0-beta1 ghcr.io/blakeblackshear/frigate:0.19.0-beta1-standard-arm64 ghcr.io/blakeblackshear/frigate:0.19.0-beta1-tensorrt ghcr.io/blakeblackshear/frigate:0.19.0-beta1-rk ghcr.io/blakeblackshear/frigate:0.19.0-beta1-rocm ghcr.io/blakeblackshear/frigate:0.19.0-beta1-tensorrt-jp6…
 - 1.0 | blog | 1 sources: OpenMediaVault | 2026-12-31 | New updates available | https://www.openmediavault.org/blog/2026/12/new-updates-available-2c7b8fef/
@@ -197,10 +198,8 @@
   > D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range. D-Link is best known for campus, small business, and home networking gear, The post D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on…
 - 1.0 | news | 1 sources: ServeTheHome | 2027-01-01 | STH Q4 2026 Letter from the Editor Everything is Different | https://www.servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different/
   > In our STH Q4 2026 Letter from the Editor we go into all that has happend in Q3 from the changing industry, to the behind-the-scenes The post STH Q4 2026 Letter from the Editor Everything is Different appeared first on ServeTheHome .
-- 1.0 | news | 1 sources: ServeTheHome | 2026-12-31 | Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review | https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/
-  > Today we are checking out Cable Matters' 10Gb Ethernet to USB adapter, a compact USB Type-C to 10GBASE-T adapter based on the Realtek RTL8159 chipset The post…
 
-## development (13 stories)
+## development (11 stories)
 - 3.0 | news | 1 sources: InfoQ | 2026-12-31 | Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses | https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
   > Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu
 - 3.0 | news | 1 sources: InfoQ | 2026-12-31 | TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops | https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
@@ -209,11 +208,12 @@
   > OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential The post OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever” appeared first on The New Stack .
 - 3.0 | news | 1 sources: The New Stack | 2026-12-31 | Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month | https://thenewstack.io/gemini-flash-price-doubles/
   > Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers The post Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month appeared first on The New Stack .
-- 3.0 | news | 1 sources: InfoQ | 2026-12-31 | Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains | https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
-  > Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches three security issues, including a _payload.json leak. Vue ^3.5.46 is now required. By Daniel Curtis
-- 3.0 | official | 1 sources: Node.js | 2026-12-30 | Node.js 27.0.0-alpha.0.6.0 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0
+- 3.0 | news | 1 sources: InfoQ | 2027-01-01 | LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills | https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  > JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain. Users should check skill folders and rotate credentials. By Olimpiu Pop
+- 1.0 | blog | 1 sources: Stack Overflow | 2027-01-01 | Engineering coffee orders over GraphQL | https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/
+  > Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers…
 
-## world (177 stories)
+## world (156 stories)
 - 6.0 | news | 3 sources: The Guardian World; France 24; Japan Today | 2026-12-31 | Trump signs bill banning Chinese car sales in US until at least 2042 | https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill
   > Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. The legislation, signed on Wednesday alongside new tariffs on copper imports, bans the…
   also: https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years https://japantoday.com/category/business/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers
@@ -224,9 +224,9 @@
   > U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa.
   also: https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
 
-## japan (304 stories)
-- 6.0 | news | 1 sources: The Japan Times | 2026-12-31 | Bank of Japan might be forced to tighten in 2027 more than forecast | https://www.japantimes.co.jp/business/2026/12/31/markets/yearedner-boj-monetary/
-  > Inflation and a weak yen mean that two increases might not be enough and that rates might not pause at 2%.
+## japan (242 stories)
+- 6.0 | news | 1 sources: Japan Today | 2027-01-01 | Takaichi renews pledge to fight inflation in 2027 with consumption tax cut | https://japantoday.com/category/politics/update2-japan-pm-renews-pledge-to-fight-inflation-in-2027-with-consumption-tax-cut
+  > Japanese Prime Minister Sanae Takaichi pledged in her New Year's statement on Friday to continue taking "seamless measures to counter rising prices," including a planned temporary reduction in…
 - 4.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-31 | Trump hits refined copper imports with 15% import tariff | https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/
   > Trump has used tariffs as a pillar of his foreign and trade policies despite judicial setbacks and concerns over their inflationary impact.
   also: https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss
@@ -234,27 +234,27 @@
   > At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported ‌on Thursday when survivors managed to…
   also: https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/
 
-## markets (45 stories)
+## markets (38 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-31 | Copper prices jump the most since July 2025 after Trump’s 15% tariff | https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
   > Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-31 | Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more | https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html
   > Follow along as CNBC highlights the biggest moves of the day.
 
-## science (17 stories)
+## science (16 stories)
 - 4.0 | institute | 1 sources: MIT News (research) | 2026-12-31 | AI-powered approach could unlock more powerful magnets for fusion energy | https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
   > MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.
 - 3.0 | news | 1 sources: ScienceDaily top science | 2026-12-31 | A grad student’s “crazy” idea led to a major breakthrough in aging research | https://www.sciencedaily.com/releases/2026/12/261221080228.htm
   > Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.
 
-## physics (161 stories)
+## physics (83 stories)
 - 4.5 | preprint | 1 sources: arXiv physics.app-ph | 2027-01-01 | Generalized Rayleigh high-frequency theory for the 2D Helmholtz equation in a half-space subject to a radiation condition at infinity and a Dirichlet condition on 1D periodically-uneven boundaries II. Numerical results | https://arxiv.org/abs/2612.50843
   > My previous contribution generalized Rayleigh's theory of reflection gratings to 1D profiles of general shape. This was based on the use of an outgoing and evanescent plane wave representation of the diffracted field response of the grating to an incoming (propagative) TE plane wave, involved the employment of this representation in the Dirichlet boundary condition in order to solve for the…
 
-## materials (85 stories)
-- 4.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2026-12-31 | Tetragonal strain dependence of Fe exchange and noncollinear Rh spin density in FeRh | https://arxiv.org/abs/2612.47708
-  > We investigate how tetragonal strain modifies magnetic exchange and the spin density on Rh in antiferromagnetic FeRh. Although the net Rh moment vanishes, the equilibrium spin density exhibits intra-atomic antiferromagnetic order. Hybridization with oppositely polarized Fe neighbors produces regions of opposite spin polarization within the same Rh atom. When the Fe moments tilt, the spin density…
+## materials (44 stories)
+- 3.5 | preprint | 1 sources: arXiv cond-mat.mtrl-sci | 2027-01-01 | Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks | https://arxiv.org/abs/2612.50677
+  > Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in…
 
-## biology (45 stories)
+## biology (44 stories)
 - 4.5 | preprint | 1 sources: bioRxiv bioengineering | 2026-12-31 | Modular Protein Design for Filament Assembly with Tunable Conformations | https://www.biorxiv.org/content/10.64898/2026.12.30.777639v1?rss=1
   > Across diverse biological systems, proteins assemble into filaments that serve as fundamental building blocks for higher-order architectures and contribute to their distinctive properties. Yet adaptable molecular strategies for assembling existing folded proteins into extended filaments with tunable conformations remain limited. Here, we introduce a modular protein design strategy that integrates…
 
@@ -267,16 +267,16 @@
 - 4.5 | journal | 1 sources: Joule | 2026-12-31 | Reactivity-tamed blade-coating-adapted passivation strategy for 26.5%-efficient perovskite solar cells | https://www.cell.com/joule/fulltext/S2542-4351(26)00476-9?rss=yes
   > Zhou et al. develop a blade-coating-adapted molecular passivation strategy by matching passivator reactivity to the extended reaction window of scalable coating. A fluorinated cyclohexylamine-based passivator retains effective defect passivation while limiting excessive surface reconstruction, enabling 26.5%-efficient small-area perovskite solar cells and a 22.2%-efficient 20.8 cm2 module. The…
 
-## space (32 stories)
-- 5.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2026-12-31 | The Discovery and Characterization of the Active Asteroid 311P/PANSTARRS (P/2013 P5) | https://arxiv.org/abs/2612.49143
-  > We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025. All four discovery images show a tail at position angle $236^\circ$. The next night we traced it about 70 arcsec southwest (60,000 km projected) at $239^\circ$ with the UH 2.24 m telescope. No tail appears in 40…
+## space (15 stories)
+- 3.5 | preprint | 1 sources: arXiv astro-ph.EP (planets) | 2027-01-01 | Translunar Mean-Motion Resonance Zones, Heteroclinic Transport, and Circumterrestrial Interlopers | https://arxiv.org/abs/2612.49500
+  > The translunar realm - the region beyond the Moon yet within Earth's Hill sphere, a circumterrestrial analogue of the trans-Neptunian region - is dominated by a complex network of lunar and solar mean-motion resonances (MMRs). We study the $1{:}2$, $1{:}3$, and $1{:}4$ exterior lunar MMRs in the Earth-Moon planar circular restricted three-body problem (PCR3BP) via apogee Poincar\'e maps in the…
 
-## culture (58 stories)
+## culture (55 stories)
 - 4.5 | news | 2 sources: Mashable; Japan Today | 2026-12-31 | Anthropic CEO says hack prevented, days after Google code stolen | https://japantoday.com/category/tech/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen
   > Anthropic CEO Dario Amodei said on Wednesday that the company had blocked an attempted hack of its systems, just one day after Google disclosed that code from two…
   also: https://mashable.com/tech/anthropic-holiday-ai-hack-google-gemini-models
 
-## film (37 stories)
+## film (35 stories)
 - 4.0 | news | 3 sources: Variety; The Hollywood Reporter; Rolling Stone | 2026-12-31 | New Year’s Eve Streaming Guide: Where to Watch Tonight’s Best Specials and Countdowns Live Online | https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177/
   > Ryan Seacrest, Anderson Cooper, Andy Cohen and some of the biggest names in music will help ring in 2027 on Thursday night, as the major broadcast and cable networks roll out their annual New Year’s Eve programming. This year’s festivities will see Lainey Wilson headline the Times Square celebration for ABC’s “Dick Clark’s New Year’s […]
   also: https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/ https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-anderson-cooper-andy-cohen-2027-free-cnn-1236787445/
