@@ -1,5 +1,5 @@
 # Candidates — 2027-01-01 (Tokyo) — last 24h
-# 1362 eligible items, 1349 after mutes, 1170 distinct stories; top stories per section below.
+# 1385 eligible items, 1371 after mutes, 1190 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -44,7 +44,7 @@
 - 1.0 | news | 1 sources: ICON | 2026-12-31 | 英国のレコード・レーベルが取り組む往年の名機のイミュレーション…… Central Processing Unitのクリス・スミス氏が語る、実機の再現へのこだわり | https://icon.jp/archives/29356
   > 英国のレコード・レーベルであるCentral Processing Unitが、MC-202をはじめとする往年の名機のイミュレーション・ソフトウェアの販売を開始しています。 MC-202を再現した“CPU MICRON” […]
 
-## music (54 stories)
+## music (69 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | Jun Murakami JmRemote Hub | https://www.kvraudio.com/product/jmremote-hub-by-jun-murakami?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43684
   > https://youtu.be/amGEFjrp39I Control Your Plugins from a Phone / Tablet Control my audio plugins from a phone or tablet on the same Wi-Fi. There is no app to install on the phone: it opens a page in its browser. Unlike existing MIDI control apps, the phone shows exactly the same UI as the plugin, and everything, including the meters, analyzers and all parameters, is fed back in real time. Read…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | MSDplugins Razor Blaster Amplifier | https://www.kvraudio.com/product/razor-blaster-amplifier-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43663
@@ -84,7 +84,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2027-01-01 | Robust Streaming ASR with Decoupled Separation and Recognition | https://arxiv.org/abs/2612.49410
   > Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic…
 
-## tech (141 stories)
+## tech (148 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2027-01-01 | Serving {\pi}0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes | https://arxiv.org/abs/2612.50598
   > Vision-language-action (VLA) policies such as {\pi}0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve {\pi}0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16)…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2027-01-01 | Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation | https://arxiv.org/abs/2612.49881
@@ -130,7 +130,7 @@
 - 1.0 | news | 1 sources: gHacks | 2026-12-31 | Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch | https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/
   > Intel Computing Improvement Program, an optional data collection app from Intel, wrote 11.5GB to a laptop's SSD in one day, according to measurements by the…
 
-## security (34 stories)
+## security (35 stories)
 - 3.0 | news | 1 sources: BleepingComputer | 2026-12-31 | Anthropic confirms failed cyberattacks amid Google AI breach | https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
   > Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
 - 3.0 | official | 1 sources: Ubuntu Security Notices | 2026-12-31 | USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities | https://ubuntu.com/security/notices/USN-9944-1
@@ -143,6 +143,8 @@
 - 3.0 | official | 1 sources: Debian Security Advisories | 2026-12-30 | DSA-6742-1 activemq - security update | https://lists.debian.org/debian-security-announce/2026/msg00666.html
   > https://security-tracker.debian.org/tracker/DSA-6742-1
   also: https://lists.debian.org/debian-security-announce/2026/msg00665.html https://lists.debian.org/debian-security-announce/2026/msg00664.html
+- 3.0 | news | 1 sources: The Hacker News | 2027-01-01 | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years | https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+  > Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days…
 - 3.0 | news | 1 sources: SecurityWeek | 2026-12-31 | In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor | https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
   > Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds…
 - 3.0 | news | 1 sources: SecurityWeek | 2026-12-31 | US Government Names Crypto Algorithms at Risk From AI Discoveries | https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
@@ -151,8 +153,6 @@
   > Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI…
 - 3.0 | news | 1 sources: The Hacker News | 2026-12-31 | Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices | https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html
   > Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.…
-- 2.0 | institute | 1 sources: SANS Internet Storm Center | 2026-12-31 | SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st) | https://isc.sans.edu/diary/rss/33664
-  > As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the…
 
 ## privacy (1 stories)
 - 1.0 | news | 1 sources: Privacy Guides | 2026-12-31 | 198 WhatsApp Data Fields Can Be Used to "Compile a Detailed History of Your Relationship With Another Person" | https://www.privacyguides.org/news/2026/12/31/198-whatsapp-data-fields-can-be-used-to-compile-a-detailed-history-of-your-relationship-with-another-person/
@@ -224,7 +224,7 @@
   > U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa.
   also: https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html
 
-## japan (242 stories)
+## japan (239 stories)
 - 6.0 | news | 1 sources: Japan Today | 2027-01-01 | Takaichi renews pledge to fight inflation in 2027 with consumption tax cut | https://japantoday.com/category/politics/update2-japan-pm-renews-pledge-to-fight-inflation-in-2027-with-consumption-tax-cut
   > Japanese Prime Minister Sanae Takaichi pledged in her New Year's statement on Friday to continue taking "seamless measures to counter rising prices," including a planned temporary reduction in…
 - 4.5 | news | 2 sources: The Japan Times; Al Jazeera | 2026-12-31 | Trump hits refined copper imports with 15% import tariff | https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/

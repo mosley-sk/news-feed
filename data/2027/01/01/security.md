@@ -1,4 +1,4 @@
-# security — 2027-01-01 (Tokyo) — 46 items
+# security — 2027-01-01 (Tokyo) — 47 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-31 | Zoho confirms data breach after hackers compromise employee accounts | https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
@@ -35,6 +35,7 @@
 - news | The Hacker News | 2027-01-01 | CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation | https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
 - news | The Hacker News | 2027-01-01 | Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens | https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
 - news | The Hacker News | 2027-01-01 | Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets | https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
+- news | The Hacker News | 2027-01-01 | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years | https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
 - news | The Record | 2026-12-31 | France pulls the plug on state websites amid ‘unprecedented’ hacks | https://therecord.media/france-cyberattacks-website-offline
 - news | The Record | 2026-12-31 | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand | https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
 - official | Ubuntu Security Notices | 2026-12-30 | USN-9936-1: Graphviz vulnerabilities | https://ubuntu.com/security/notices/USN-9936-1

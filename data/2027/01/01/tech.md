@@ -1,4 +1,4 @@
-# tech — 2027-01-01 (Tokyo) — 122 items
+# tech — 2027-01-01 (Tokyo) — 129 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-31 | Chromium, The open-source web browser Google Chrome is built from, is in F-Droid | https://f-droid.org/packages/org.chromium.chrome.fdroid/
@@ -9,12 +9,15 @@
 - news | Hacker News (200+ points) | 2026-12-31 | Most frontier labs are tracking you, and you cannot stop them | https://awfulaitools.com/blog
 - news | Hacker News (200+ points) | 2026-12-31 | River-1-Base: 2.66T-parameter open-weight model | https://river.ai/river-1-base
 - news | Hacker News (200+ points) | 2026-12-31 | Every new Democrat in the House has campaign money from people at Anthropic | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
+- news | Hacker News (200+ points) | 2026-12-31 | The Last Shelf – A Project to Decentralize Anna's Archive | https://thelastshelf.org/
 - news | Hacker News (200+ points) | 2026-12-31 | Grok 5 | https://spacexsi.com/news/grok-5
 - news | Hacker News (200+ points) | 2026-12-31 | Ask HN: Good alternatives to Claude? | https://news.ycombinator.com/item?id=51139409
 - news | Hacker News (200+ points) | 2026-12-31 | Tattle HN: Opus 5.5 is aggressivly checking licenses | https://news.ycombinator.com/item?id=51139671
 - news | Hacker News (200+ points) | 2026-12-31 | What Do People Do All Day? | https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
+- news | Hacker News (200+ points) | 2027-01-01 | Codex Desktop sends raw Git diffs to analytics with analytics disabled | https://github.com/openai/codex/issues/71902
 - blog | Hugging Face blog | 2026-12-30 | Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | https://huggingface.co/blog/agentic-resource-discovery
 - news | IEEE Spectrum | 2026-12-31 | Engineer Turns Basic Computer Science Into a Family Board Game | https://spectrum.ieee.org/computer-science-board-game
+- news | MIT Technology Review | 2027-01-01 | Until breathing feels good | https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/
 - official | Ollama | 2026-12-31 | Ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162) | https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2
 - blog | Simon Willison | 2026-12-31 | Grok 5 and River-1-Base | https://simonwillison.net/2026/Dec/31/grok-5-river-1/
 - blog | Simon Willison | 2026-12-31 | unkernel | https://simonwillison.net/2026/Dec/31/unkernel/
@@ -47,6 +50,7 @@
 - news | Techmeme | 2027-01-01 | Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong) | https://www.techmeme.com/270101/p2#a270101p2
 - news | Techmeme | 2027-01-01 | Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press) | https://www.techmeme.com/270101/p3#a270101p3
 - news | Techmeme | 2027-01-01 | Many longtime skeptics now say AI can create new ideas, like "tensor geometry", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times) | https://www.techmeme.com/270101/p4#a270101p4
+- news | Techmeme | 2027-01-01 | Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times) | https://www.techmeme.com/270101/p5#a270101p5
 - news | The Register | 2026-12-31 | Acorn A3000 finds new life in a modern desktop companion | https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
 - news | The Register | 2026-12-31 | Pushing 50, Voyager 1 returns to science operations | https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
 - news | The Register | 2026-12-31 | Ladybird browser flies onto Windows | https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719
@@ -54,7 +58,10 @@
 - news | The Register | 2026-12-31 | NSA names the crypto algos AI has weakened, ruins NYE plans everywhere | https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764
 - news | The Register | 2026-12-31 | No needle needed! Play your records with an iPhone camera and GPT instead | https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770
 - news | The Register | 2027-01-01 | Linux Mint and Deepin both turn 27 amid distro release flurry | https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731
+- news | The Register | 2027-01-01 | The rise of the alt AI accelerators | https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280
 - news | The Verge | 2026-12-31 | What made California storms bad enough to postpone the Rose Parade | https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
+- news | Wired | 2027-01-01 | How to Start (and Keep) a Healthy Habit (2027) | https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/
+- news | Wired | 2027-01-01 | The 17 Best EVs Coming in 2027 | https://www.wired.com/story/best-evs-coming-in-2027/
 - preprint | arXiv cs.RO (robotics) | 2027-01-01 | Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent | https://arxiv.org/abs/2612.49170
 - preprint | arXiv cs.RO (robotics) | 2027-01-01 | PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation | https://arxiv.org/abs/2612.49205
 - preprint | arXiv cs.RO (robotics) | 2027-01-01 | Ora: Real-Time, Long-Context Robot Intelligence | https://arxiv.org/abs/2612.49210
