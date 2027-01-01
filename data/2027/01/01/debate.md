@@ -1,18 +1,21 @@
-# debate — 2027-01-01 (Tokyo) — 61 items
+# debate — 2027-01-01 (Tokyo) — 83 items
 # kind | source | published | title | link
 
 - news | City Journal | 2026-12-31 | Robert Duvall’s American Art | https://www.city-journal.org/article/robert-duvall-life-movies
+- news | City Journal | 2026-12-31 | He Carried the Flag, and America Told Its Story | https://www.city-journal.org/article/noah-coughlan-runner-america-flag
 - news | Compact | 2026-12-31 | We Live in the Unabomber’s World | https://www.compactmag.com/article/we-live-in-the-unabombers-world/
 - news | Compact | 2026-12-31 | How Democracy Returned to the Teamsters | https://www.compactmag.com/article/how-democracy-returned-to-the-teamsters/
 - news | Jacobin | 2026-12-31 | France’s Javier Milei | https://jacobin.com/2026/12/lisnard-france-election-far-right
 - news | Jacobin | 2026-12-31 | Unenroll From the Instaversity | https://jacobin.com/2026/12/unenroll-from-the-instaversity
 - news | Jacobin | 2026-12-31 | Congress Can Cut Off Trump’s War Funding | https://jacobin.com/2026/12/democrats-dsa-antiwar-congress-iran-cuba
 - news | Jacobin | 2026-12-31 | Capital Is a Political Idea | https://jacobin.com/2026/12/political-theory-economic-science-capital
+- news | Jacobin | 2027-01-01 | The World Upon Lula’s Shoulders | https://jacobin.com/2027/01/the-world-upon-lulas-shoulders
 - news | Mother Jones via Google News | 2018-04-12 | Drinking may have given me cancer. The alcohol industry has worked hard to downplay it. - Mother Jones | https://news.google.com/rss/articles/CBMihwFBVV95cUxQVUE5Mnk5dVotSlYwak03WWdhTWYzbE9NSnRNdXhPX0tfa1BPZXRONEVVM2RfYmstcmY5azRzd0syY2JNRmdQUkJaRm1PNUNFaW40a0ZobGdxTzNkdV8tVmFpd2VaRl9iNzRhOHgxOUF3ZUlYYWVzX2hkRFBhZXJwQWdaMldMWGs?oc=5
 - news | Mother Jones via Google News | 2026-12-31 | Seven Good Things That Happened to the Planet in 2026 (Yes, Really) - Mother Jones | https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWFCYjFSM0VlYTQ5LWdYZFpyQmlsR1o2SjlRczRKUlFhU2FQSHFjYkZrbzYzblFrTHNxVkJaallxdE5lcTlHZUQ5WE5EMnZUSFkxd1dPaGVvMU1GOWwzUmctejlOMVpPZ1N6M3Azc09JT1ktZTBXdEU5dGo1ZlVQak1ndEtzeVYwOWwzWEJFLXNwOXJSTkZSdVhxcXdQNUFoSHZnYVhVQXNrZEZWRDBwc3ByOA?oc=5
 - news | Mother Jones via Google News | 2026-12-31 | Monster of 2026: Scammy Sales - Mother Jones | https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2lDSGkwa2phT0s1NWcxcUpiVXJoQ2tPeF9sZnc0UGdGMW5WYUQ1UmpkVDZoZFJHOFdGNWluRlJNdk5QS3RIY2dpTnZNaXlBLXZuNVc5ZnJkdU5NYTdENmE3VW1HdGJJeWVXeEZ0Q0NXRjdhLWt3eGt5NjdSZExMcy1hdEVPNzA1?oc=5
 - news | Mother Jones via Google News | 2026-12-31 | Hero of 2026: East Potomac Park’s Guerrilla Golfers - Mother Jones | https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0E4WDFVVWRhV0FDZ1RjbVYtaHhEQUhIb1dKcE9nVVViRVRSZDNMa2JEdHVyLVo5NGMyZUhYU0ZIYU1JYWNZdUxHa2E0LVZQZ1JhQ3NFbjFGUE9nVUxIOEtkcGJVUE9VdFBKem12aW12U2pxRXFJTWlfMEcwLVhZUTB6M3hITllzY0l0YVFMUDFhUQ?oc=5
 - news | Mother Jones via Google News | 2026-12-31 | Law Enforcement Officers Racked Up Over 400 Sex Crime Charges This Year - Mother Jones | https://news.google.com/rss/articles/CBMingFBVV95cUxOSXY5a01fbHR4WjBpT0M1Mm5kTzFKelhHVDZSdk5YWlo1UmJ3dXRXa1NhT1lualU2MFVVa1A0M1hnZnduZUwzaWlrWkpqWHp1NkFtZm9VZThJbDA2UjhVYjZQQXdybDdPb1MxWDNCMUV5RTJZREFCZElPUEY4Q0JQdjQyY3J1SV9IaGVOM01hTWdBVjNvZkZXWWR6X3VvUQ?oc=5
+- news | National Review via Google News | 2026-12-28 | ‘Greedflation’ Still Isn’t a Real Thing - National Review | https://news.google.com/rss/articles/CBMigAFBVV95cUxQblU3NkhORjU5Yi01X0JfeXpmR0I3N0lDbGZSU3NuN0JiSm9vZzEwT2w3eWgyUjFrSjVNUkRkVFhSVFRsWWdSX2FjbDU3RThkdzdoWDNZU0lvdWdqZGFBcFNzNTdybXVPWVA0d2ZKdW1hQVcyZXNiQWJhZUV3Q0I3eg?oc=5
 - news | National Review via Google News | 2026-12-31 | Our Favorite Books: What We Were Reading in 2026 - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTVzWngxWFZDQ1A0eC1BNnB2VkhVWVZJUVMxc21WRGVkNlRRSG42d0FocGpUd1lUanV3aHdzeGFiNHhSZXJFUno3ZEE3RFRGbF9Nek9vSF9sZjk2WlAzTVA5UFlSRjJITzR1cDVocGttMFlLSUthYmVkQ2tKLXkzV1ZPQ2JrLWxhVmtNOGNR?oc=5
 - news | National Review via Google News | 2026-12-31 | Van Gogh, the King of Tureens, and the Revenge Dress Power Art Auctions to New Heights - National Review | https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHpGZGN0X1czTjhYNTJ0OHVfQ2hVanhmOWxpbHFJLTZXZnZmQzItYTFuT19MTDh0aGV2ZHZHaVNfVFF3NUlGV21Pd1FHQ3JZeWtkOHY3cENUeTFGZ2VObGJ5QlBYTkJmaC0tSVpkY1cxRENJRFplU2hqbG44blJFS2dRcnlpejRnU3JqdGNBZE9YQUV1TGg0ZExnODZJTTE2OVJSdXR5dUR1WGV0ZlNSN0NDcXNOamxqR0pqQ0ltNW4?oc=5
 - news | National Review via Google News | 2026-12-31 | Don’t Lift the Social Security Tax Cap - National Review | https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVFRM2xNei1rRTNwSmxybE5YcXZlV2tEMUI0NmNWR3hTRXp4YVJiUElvd3pXYjdFU19kdEhJd1JSNGxzdl8wejZidDhUTTZSLWtDWmk3UWJfT1ZxaExBUXd4M0dhcjVBSnB3anZVOVdkbkxnNHFmWVU1c1k0MllsYlBtUQ?oc=5
@@ -20,6 +23,8 @@
 - news | National Review via Google News | 2026-12-31 | A Market Civilization - National Review | https://news.google.com/rss/articles/CBMia0FVX3lxTE9nRC1Lc0FQUFcxWW5YYWJLdWtNQUlRazZDSW1GcmJYcWJjbGdHNWZXdzJpNzlmd1FkcGVxSDhDZUVnMjFaYmJrTnRIclJiQVBZMmwzOUpDcXAzUEVFcGxEdnFpS09keTJTUUFv?oc=5
 - news | National Review via Google News | 2026-12-31 | How Trump’s Interventions Are Worse Than Iraq - National Review | https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmo3T002U1FxcDRndnppNl9OTThLYjM1Mjhha2F1dHBmckJwemhXQkFrLXQ3S2pZd3NXcGJIV3ZQanowWXd1OWh3T1l5R19ieDJxQ0pzdWIzYURjM0xQcG91d2M1bEpwc3pJS2lScEI3TG5XdUtvai0yQTlIVXdlSWhjalNBdmx0MzZPSA?oc=5
 - news | National Review via Google News | 2026-12-31 | Trump ‘Seriously Weighing’ a Return to War With Iran - National Review | https://news.google.com/rss/articles/CBMiowFBVV95cUxOWVJYQVNkbk5wR2xTZzJjdnVfWnpxeWQ3Qzc4X2w0U2kxeE5YQy15Vmo3Sm1LYW1lY2U0c3BaZDFGRkhOTW93NzkxcEJGNC1XVHJERWNhbWFNN1hNWS1IblFxOUp3THRzS0h5b1A1eWRIbjBfRVZXT19Hb1RmaU5HckZXVTgtSHFGY3hVS0VFUTQ3eUJ5QWc1UmhtSUJ1Z2p1cUpJ?oc=5
+- news | National Review via Google News | 2027-01-01 | The Ten Best Films of 2026, Until Further Notice - National Review | https://news.google.com/rss/articles/CBMijgFBVV95cUxNUzNScTlkTE1rQ3FKSk4wNHQzTUdHSWJtRkZ1d3VJLTQwMTRjc0Z6M0pvcnI2T1NkMlZNcHczSHF3QTYxU3Y2V0hiR2hfODREckYxZGQycmtEU0lsNm9pLUxEYTZXWW1WNXhTblRvSU93WnVMX0Z3cHlCUFlWblliVU5FaGFxTUhVTmkwWTJB?oc=5
+- news | Quillette | 2026-12-31 | Quillette’s Most Watched and Heard—2026 | https://quillette.com/2026/12/31/quillettes-most-watched-and-heard-2026/
 - news | Reason | 2026-12-31 | Brickbat: In the General Vicinity | https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/
 - news | Reason | 2026-12-31 | The Government Finally Gave Me Its Files On Me | https://reason.com/2026/12/31/the-government-finally-gave-me-its-files-on-me/
 - news | Reason | 2026-12-31 | An Astronaut Took Tree Seeds to the Moon and Back. They Were Planted on Earth—and Then Forgotten About. | https://reason.com/2026/12/31/moon-trees-rediscovered/
@@ -34,14 +39,25 @@
 - news | Reason | 2026-12-31 | NYT AI-Aided Analysis of 1,000 SCOTUS Appearances Completely Misses The Point | https://reason.com/volokh/2026/12/31/nyt-ai-aided-analysis-of-1000-scotus-appearances-completely-misses-the-point/
 - news | Reason | 2026-12-31 | RFK Jr.'s HHS Is Easing Peptide Restrictions. Many Users Are Still Stuck in the Gray Market. | https://reason.com/2026/12/31/rfk-jr-s-hhs-is-easing-peptide-restrictions-many-users-are-still-stuck-in-the-gray-market/
 - news | Reason | 2026-12-31 | Russian Government's Argument Against Liability in U.S. Courts for Ukrainian's Death in the Russo-Ukrainian War | https://reason.com/volokh/2026/12/31/russian-governments-argument-against-liability-in-u-s-courts-for-ukrainians-death-in-the-russo-ukrainian-war/
+- news | Reason | 2026-12-31 | The Case for Selling American AI Chips to China | https://reason.com/2026/12/31/the-case-for-selling-american-ai-chips-to-china/
+- news | Reason | 2026-12-31 | Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It | https://reason.com/2026/12/31/nvidias-open-weight-ai-model-could-upend-the-industry-if-congress-lets-it/
+- news | Reason | 2026-12-31 | Is Virginia Required to Participate in Federal School-Choice Tax Credit Program? | https://reason.com/volokh/2026/12/31/is-virginia-required-to-participate-in-federal-school-choice-tax-credit-program/
+- news | Reason | 2026-12-31 | The 5th Circuit Mulls a Texas Law That Vaguely Aims To Protect Minors From 'Harmful Material' on Social Media | https://reason.com/2026/12/31/the-5th-circuit-mulls-a-texas-law-that-vaguely-aims-to-protect-minors-from-harmful-material-on-social-media/
+- news | Reason | 2027-01-01 | The 2026 Year End Report | https://reason.com/volokh/2026/12/31/the-2026-year-end-report/
+- news | Reason | 2027-01-01 | Tingting Liu's LinkedIn Post is 100% AI | https://reason.com/volokh/2026/12/31/tingting-lius-linkedin-post-is-100-ai/
 - news | Spiked | 2026-12-31 | Jason Arday: the making of a martyr | https://www.spiked-online.com/2026/12/31/jason-arday-the-making-of-a-martyr/
 - news | Spiked | 2026-12-31 | Our best articles of 2026 | https://www.spiked-online.com/2026/12/31/our-best-articles-of-2026/
 - news | The Advocate | 2026-12-30 | Gay kiss receives homophobic backlash at soccer stadium, boyfriends respond | https://www.advocate.com/news/gay-kiss-soccer-stadium
 - news | The Advocate | 2026-12-31 | Andy Cohen is ringing in the new year as an engaged man | https://www.advocate.com/news/people/andy-cohen-kevin-sobieski-engaged
 - news | The Advocate | 2026-12-31 | California police arrest suspect in multiple attacks, including West Hollywood assault | https://www.advocate.com/news/crime/attack-suspect-kevin-lopez-arrested
+- news | The Advocate | 2026-12-31 | Missouri governor pushes for permanent restrictions on trans healthcare, sports access | https://www.advocate.com/politics/states/missouri-governor-transgender-health-sports
+- news | The Advocate | 2026-12-31 | Ohio governor signs bill with language protecting parents who reject their trans children | https://www.advocate.com/politics/states/ohio-law-parents-transgender-children
+- news | The Dispatch | 2027-01-01 | A Cooking Egg | https://thedispatch.com/article/christianity-mortality-new-year/
+- news | The Dispatch | 2027-01-01 | What We Got Wrong in December | https://thedispatch.com/article/what-we-got-wrong-in-december/
 - news | The Free Press | 2026-12-31 | Niall Ferguson: Live! | https://www.thefp.com/p/niall-ferguson-live
 - news | The Free Press | 2026-12-31 | More Dinner Parties, Less Shopping, and Other 2027 Resolutions | https://www.thefp.com/p/more-dinner-parties-less-shopping
 - news | The Free Press | 2026-12-31 | Tough Love: My Brothers’ Kids Don’t Know I Exist | https://www.thefp.com/p/tough-love-my-brothers-kids-dont-know-i-exist
+- news | The Free Press | 2026-12-31 | Harry Potter and the Ordeal at the Phoenix | https://www.thefp.com/p/harry-potter-gay-bar-phoenix-new-york
 - news | The Nation | 2026-12-31 | Cuba Is the Logical Endgame of Trump’s Mobster Presidency | https://www.thenation.com/article/world/cuba-trump-mobster-goodfellas/
 - news | The Nation | 2026-12-31 | Quote of the Year | https://www.thenation.com/article/politics/quote-of-the-year/
 - news | The New Republic | 2026-12-31 | Harmeet Dhillon’s Destructive Reign at DOJ | https://newrepublic.com/article/219253/wrecker-year-harmeet-dhillon-2026
@@ -60,5 +76,11 @@
 - news | The New Republic | 2026-12-31 | Nancy Mace Urged to Repay Congress for Thousands in Excess Expenses | https://newrepublic.com/post/219485/nancy-mace-pay-back-thousands-congress-house-ethics
 - news | The New Republic | 2026-12-31 | Trump Official Says New Year’s Economy Will Be Just Like Last Year’s | https://newrepublic.com/post/219489/trump-official-2027-new-year-economy-like-last-year
 - news | The New Republic | 2026-12-31 | “A Dictator and a Pedophile”: C-SPAN Callers Go Wild Ripping Trump | https://newrepublic.com/post/219487/dictator-pedophile-c-span-callers-trump-cuba-epstein
+- news | The New Republic | 2027-01-01 | Scott Colom and the Political Ghosts of Mississippi | https://newrepublic.com/article/219124/scott-colom-mississippi-history-political-ghosts
+- news | The New Republic | 2027-01-01 | This Historic New Congress Is Even More Diverse Than You’ve Been Told | https://newrepublic.com/article/218201/new-congress-historic-diversity-atheism-nonreligious-members
+- news | UnHerd | 2027-01-01 | Why Marxists are lazy | https://unherd.com/2027/01/why-marxists-are-lazy/?edition=us
+- news | UnHerd | 2027-01-01 | 27 ways to survive the Hinge of History | https://unherd.com/2027/01/27-ways-to-survive-the-hinge-of-history/?edition=us
+- news | UnHerd | 2027-01-01 | Harry Potter has re-enchanted Britain | https://unherd.com/2027/01/harry-potter-has-re-enchanted-britain/?edition=us
+- news | UnHerd | 2027-01-01 | Inside a ‘rape’ kangaroo court at Cornell | https://unherd.com/2027/01/inside-a-rape-kangaroo-court-at-cornell/?edition=us
 - news | Vox | 2026-12-31 | 27 things we think will happen in 2027 | https://www.vox.com/future-perfect/515817/2027-predictions-presidential-candidates-ai-health-forecasts
 - news | Vox | 2026-12-31 | Can AI solve the HIV problems humans haven’t been able to? | https://www.vox.com/future-perfect/516145/ai-hiv-care-chatbot-treatment-sean-young

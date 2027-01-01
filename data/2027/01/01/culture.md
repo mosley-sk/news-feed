@@ -1,4 +1,4 @@
-# culture — 2027-01-01 (Tokyo) — 44 items
+# culture — 2027-01-01 (Tokyo) — 65 items
 # kind | source | published | title | link
 
 - news | Mashable | 2026-12-31 | Take online privacy more seriously in 2027 with this portable VPN Travel Router, now $69 off | https://mashable.com/tech/dec-31-deeper-connect-air-portable-vpn-travel-router
@@ -25,16 +25,28 @@
 - news | Mashable | 2026-12-31 | How to watch Dick Clarks New Years Rockin Eve: Stream it live from your couch to ring in 2027 | https://mashable.com/entertainment/how-to-watch-dick-clark-new-years-rockin-eve-2027
 - news | Mashable | 2026-12-31 | Wyoming, Virginia declare state of emergency following AI cyberattacks | https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency
 - news | Mashable | 2026-12-31 | How to watch 2026 New Year’s Eve fireworks, 2027 countdown livestreams around the globe | https://mashable.com/life/2026-new-years-eve-fireworks-live-streams-around-world
+- news | Mashable | 2026-12-31 | Hacker says she deleted 75,000 secret camera videos of women and replaced them with footage of herself on the toilet | https://mashable.com/life/martha-root-hacker-deletes-secretly-filmed-videos-women
+- news | Mashable | 2026-12-31 | Ive tested dozens of smart glasses. This is the best in the world. | https://mashable.com/tech/best-smart-glasses
+- news | Mashable | 2027-01-01 | NYT Connections hints today: Meanings for each word for Jan. 1, 2027 | https://mashable.com/entertainment/nyt-connections-hints-meanings-january-1-2027
+- news | Mashable | 2027-01-01 | NYT Connections hints today: Clues, answers for January 1, 2027 | https://mashable.com/entertainment/nyt-connections-hint-answer-today-january-1-2027
+- news | Mashable | 2027-01-01 | NYT Strands hints, answers for January 1, 2027 | https://mashable.com/entertainment/strands-nyt-hint-january-1-2027
+- news | Mashable | 2027-01-01 | Wordle today: Answer, hints for January 1, 2027 | https://mashable.com/entertainment/wordle-today-answer-january-1-2027
+- news | Mashable | 2027-01-01 | Hurdle hints and answers for January 1, 2027 | https://mashable.com/entertainment/hurdle-hints-answers-january-1-2027
+- news | Mashable | 2027-01-01 | Moon phase today: What the Moon will look like on January 1, 2027 | https://mashable.com/science/moon-phase-today-jan-1-2027
 - news | Polygon | 2026-12-31 | 6 Must-Watch Horror TV Shows of 2026, Ranked | https://www.polygon.com/best-horror-tv-shows-2026-ranked/
 - news | Polygon | 2026-12-31 | Marvel Fans Fear a Long-Awaited Movie Just Got Canceled | https://www.polygon.com/marvel-armor-wars-cancelled-rumor/
 - news | Polygon | 2026-12-31 | Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time | https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/
 - news | Polygon | 2026-12-31 | GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch | https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/
 - news | Polygon | 2026-12-31 | What Can We Learn From the State of Video Games in 2026? Nothing! | https://www.polygon.com/video-game-industry-2026-analysis/
 - news | Polygon | 2026-12-31 | 10 Worst Movies of 2026, According to Metacritic | https://www.polygon.com/worst-movies-2026-metacritic/
+- news | Polygon | 2026-12-31 | The Next Evolution in Laptop Tech Starts With Your Screen | https://www.polygon.com/asus-rog-nebula-zephyrus-g14-g16-laptop-next-evolution-screen/
 - news | Polygon | 2026-12-31 | They KEEP asking him to say this... | https://www.polygon.com/video/they-keep-asking-him-to-say-this/
 - news | Polygon | 2026-12-31 | 5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026 | https://www.polygon.com/steam-best-selling-top-played-2026-analysis/
 - news | Polygon | 2026-12-31 | 59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic | https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/
 - news | Polygon | 2026-12-31 | The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It | https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/
+- news | Polygon | 2026-12-31 | The Video Games We Played the Most in 2026 | https://www.polygon.com/most-played-video-games-2026-hours/
+- news | Polygon | 2026-12-31 | Eye of Sauron and The One Ring location in Fortnite Infinite Season 1 | https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/
+- news | Polygon | 2027-01-01 | 10 Perfect 'Peanuts' Comics to Help You Ring in the New Year | https://www.polygon.com/best-peanuts-new-years-day-comics/
 - news | Rolling Stone | 2026-12-31 | Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video | https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/
 - news | Rolling Stone | 2026-12-31 | Atlanta Rapper Lil Tony Arrested on Felony Murder Charges | https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/
 - news | Rolling Stone | 2026-12-31 | GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana | https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/
@@ -45,3 +57,12 @@
 - news | Rolling Stone | 2026-12-31 | NHL Winter Classic 2027 Livestream: How to Watch Utah vs. Colorado Hockey Game Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nhl-winter-classic-livestream-mammoth-avalanche-free-1235684686/
 - news | Rolling Stone | 2026-12-31 | Pete Townshend Says the Who Are Working on a New Album Due in 2027 | https://www.rollingstone.com/music/music-news/the-who-new-album-2027-pete-townshend-1235685908/
 - news | Rolling Stone | 2026-12-31 | Lana Del Rey Finally Announces Sister Albums ‘Stove’ and ‘You’ve Got a Friend’ | https://www.rollingstone.com/music/music-news/lana-del-rey-stove-youve-got-friend-album-track-list-1235685876/
+- news | Rolling Stone | 2026-12-31 | How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ With Ella Langley, Miranda Lambert, More | https://www.rollingstone.com/tv-movies/tv-movie-news/where-to-watch-nashville-new-years-eve-2026-2027-1235684268/
+- news | Rolling Stone | 2026-12-31 | Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’ | https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/
+- news | Rolling Stone | 2026-12-31 | Where to Watch CNN’s New Year’s Eve Special With Anderson Cooper and Andy Cohen | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-cnn-new-years-eve-anderson-cooper-andy-cohen-2026-2027-1235684898/
+- news | Rolling Stone | 2026-12-31 | How to Watch NBC’s 2026 New Year’s Eve Broadcast Online for Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nbc-new-years-eve-special-2026-2027-online-free-stream-1235685303/
+- news | Rolling Stone | 2026-12-31 | Where to Watch ‘Dick Clark’s New Year’s Rockin Eve’ Online Free | https://www.rollingstone.com/tv-movies/tv-movie-news/watch-dick-clark-new-years-rockin-eve-2026-2027-free-stream-1235685275/
+- news | Rolling Stone | 2026-12-31 | Parke’s Viral Core Collection Is Finally Back for 2027. Here’s How to Shop the Drop | https://www.rollingstone.com/product-recommendations/style/parke-core-collection-drop-2027-where-when-to-buy-online-1235685382/
+- news | Rolling Stone | 2026-12-31 | Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident | https://www.rollingstone.com/tv-movies/tv-movie-news/kiefer-sutherland-charged-misdemeanor-assault-battery-uber-1235685980/
+- news | Rolling Stone | 2027-01-01 | Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’ | https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/
+- news | Rolling Stone | 2027-01-01 | Alicia Keys to Host 2027 Grammys | https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/

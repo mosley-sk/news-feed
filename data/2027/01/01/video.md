@@ -1,4 +1,4 @@
-# video — 2027-01-01 (Tokyo) — 31 items
+# video — 2027-01-01 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | CineD | 2026-12-31 | LumaFold Turns the iPhone Duo Into a Foldable Two-Color Light | https://www.cined.com/lumafold-iphone-duo-foldable-two-color-light-app/
@@ -16,10 +16,16 @@
 - news | Digital Camera World | 2026-12-31 | Jill Waterman has photographed every New Year’s Eve since 1984 on black-and-white film –across 43 years, 42 cities and 26 countries | https://www.digitalcameraworld.com/photography/street-photography/jill-waterman-has-photographed-every-new-years-eve-since-1984-on-black-and-white-film-across-43-years-42-cities-and-26-countries
 - news | Digital Camera World | 2026-12-31 | Does your iMac or MacBook crash when editing? Here’s how I fix it | https://www.digitalcameraworld.com/photography/photo-editing/does-your-imac-or-macbook-crash-when-editing-heres-how-i-fix-it
 - news | Digital Camera World | 2026-12-31 | A boy on a post, a whip in the air and a herd in the dust: This award-winning photograph makes masterful use of silhouetting | https://www.digitalcameraworld.com/photography/awards-and-competitions/a-boy-on-a-post-a-whip-in-the-air-and-a-herd-in-the-dust-this-award-winning-photograph-makes-masterful-use-of-silhouetting
+- news | Digital Camera World | 2026-12-31 | Leica proved in 2026 that tradition and innovation can coexist – here's what I want to see in 2027 | https://www.digitalcameraworld.com/cameras/mirrorless-cameras/leica-proved-in-2026-that-tradition-and-innovation-can-coexist-heres-what-i-want-to-see-in-2027
+- news | Digital Camera World | 2027-01-01 | Screen-free digital cameras are a growing trend – but this can feel like cutting off our nose to spite our face | https://www.digitalcameraworld.com/cameras/screen-free-digital-cameras-are-a-growing-trend-but-this-can-feel-like-cutting-off-our-nose-to-spite-our-face
+- news | Digital Camera World | 2027-01-01 | Ignoring the postcard vista: Why the best landscape photographs happen when you look sideways at the scene | https://www.digitalcameraworld.com/photography/composition/ignoring-the-postcard-vista-why-the-best-landscape-photographs-happen-when-you-look-sideways-at-the-scene
+- news | Newsshooter | 2027-01-01 | TYPHOON DIY digital cinema camera | https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/
+- news | Newsshooter | 2027-01-01 | 3D Film Parts Tilta Nucleus M2 hand unit ergo grip | https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/
 - news | No Film School | 2026-12-31 | The Exact Timestamps to Sync Iconic Movie & TV Moments With Midnight | https://nofilmschool.com/movie-midnight-countdown
 - news | No Film School | 2026-12-31 | Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix | https://nofilmschool.com/pixeltools-hot-splice
 - news | No Film School | 2026-12-31 | 50 Iconic Opening Lines in Movie History | https://nofilmschool.com/iconic-opening-lines-in-movies
 - news | No Film School | 2026-12-31 | A Case for This Pelican Protector Carry-On Being the Best Travel Case for Videographers | https://nofilmschool.com/pelican-1510-protector-carry-on-case
+- news | No Film School | 2026-12-31 | 6 Things I Learned as a Filmmaker in 2026 | https://nofilmschool.com/jo-light-first-indie-feature
 - news | PRONEWS | 2026-12-31 | Happy New Year 2027 | https://jp.pronews.com/column/202701010003812063.html
 - news | PetaPixel | 2026-12-31 | 20 Winners From the Global Lens Photography Awards That You’ll Love | https://petapixel.com/2026/12/31/20-awe-inspiring-winners-from-the-global-lens-photography-awards/
 - news | PetaPixel | 2026-12-31 | Legendary Photographer Bill Cunningham’s Early New York Images to Go on Display | https://petapixel.com/2026/12/31/legendary-photographer-bill-cunninghams-early-new-york-images-to-go-on-display/
@@ -29,6 +35,15 @@
 - news | PetaPixel | 2026-12-31 | The Sony a7 V Is the Best-Selling Camera of 2026 | https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026/
 - news | PetaPixel | 2026-12-31 | The P-35 Pinhole Camera Promises Dreamy Analog Photos for Photographers of All Skill Levels | https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels/
 - news | PetaPixel | 2026-12-31 | Can Nikon Afford a Seven-Year Flagship Cycle? | https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle/
+- news | PetaPixel | 2026-12-31 | SmugMug Adds Support for Content Credentials | https://petapixel.com/2026/12/31/smugmug-adds-support-for-content-credentials/
+- news | PetaPixel | 2026-12-31 | Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’ | https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/
 - news | ProVideo Coalition | 2026-12-31 | Insta360 Is Developing Its First Interchangeable-Lens Mirrorless Camera | https://www.provideocoalition.com/insta360-first-mirrorless-camera/
+- news | ProVideo Coalition | 2027-01-01 | One guy, one AI, one Sci-Fi war short film | https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film/
 - news | RedShark News | 2026-12-31 | Most awarded cameras of 2026 | https://www.redsharknews.com/most-awarded-cameras-2026
+- news | VIDEO SALON via Google News | 2021-06-23 | VSW064「ライブ配信映像強化計画〜NDI&PTZカメラ入門」（講師：泉 悠斗） - VIDEO SALON | https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zUERLeGhhek11VHhGdzgwM3dtTU1zVVVSTncyc3huWWNKUmwxS3ZZQlVkcXFvRnR1XzJzQzhkVm1HVFJqWmItNUVn?oc=5
 - news | Y.M.Cinema | 2026-12-31 | Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera? | https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera/
+- news | デジカメ Watch | 2026-12-31 | カメラバカにつける薬 in デジカメ Watch：ライカ警察が消えた？ 2027年にトイカメラが来てる話 | https://dc.watch.impress.co.jp/docs/comic/clinic/2168265.html
+- news | デジカメ Watch | 2026-12-31 | 岡嶋和幸の「あとで買う」 2,072点目：新年一発目は自分への誕生日プレゼント選び - デジカメ Watch | https://dc.watch.impress.co.jp/docs/column/okajima/2168806.html
+- news | デジカメ Watch | 2027-01-01 | 平林美紀 写真展：ひつじ百景 〜私が出会ったひつじたち〜 | https://dc.watch.impress.co.jp/docs/news/exhibition/2168810.html
+- news | デジカメ Watch | 2027-01-01 | キャンペーン：「TTArtisan」「7Artisans」「Schneider」交換レンズの福袋 「楽天初売り2027」に焦点工房が参加 ポイント2倍や100円OFFクーポンも | https://dc.watch.impress.co.jp/docs/news/campaign/2168832.html
+- news | デジカメ Watch | 2027-01-01 | 新製品レビュー：軽快な操作感で最新機能を堪能：EOS R8 Mark II 10万〜20万円台で買える現行フルサイズミラーレスカメラ（その1） | https://dc.watch.impress.co.jp/docs/review/newproduct/2168807.html

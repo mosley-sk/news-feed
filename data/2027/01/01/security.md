@@ -1,4 +1,4 @@
-# security — 2027-01-01 (Tokyo) — 9 items
+# security — 2027-01-01 (Tokyo) — 42 items
 # kind | source | published | title | link
 
 - news | BleepingComputer | 2026-12-31 | Zoho confirms data breach after hackers compromise employee accounts | https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
@@ -6,7 +6,40 @@
 - news | BleepingComputer | 2026-12-31 | Anthropic confirms failed cyberattacks amid Google AI breach | https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
 - news | BleepingComputer | 2026-12-31 | Virginia declares state of emergency over escalating AI cyberattacks | https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
 - news | Dark Reading | 2026-12-31 | Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security | https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security
+- official | Debian Security Advisories | 2026-12-22 | DSA-6730-1 lemonldap-ng - security update | https://lists.debian.org/debian-security-announce/2026/msg00653.html
+- official | Debian Security Advisories | 2026-12-22 | DSA-6729-1 mediawiki - security update | https://lists.debian.org/debian-security-announce/2026/msg00652.html
+- official | Debian Security Advisories | 2026-12-23 | DSA-6731-1 spip - security update | https://lists.debian.org/debian-security-announce/2026/msg00655.html
+- official | Debian Security Advisories | 2026-12-23 | DSA-6727-2 sudo - regression update | https://lists.debian.org/debian-security-announce/2026/msg00654.html
+- official | Debian Security Advisories | 2026-12-24 | DSA-6732-1 haproxy - security update | https://lists.debian.org/debian-security-announce/2026/msg00656.html
+- official | Debian Security Advisories | 2026-12-27 | DSA-6733-1 emacs - security update | https://lists.debian.org/debian-security-announce/2026/msg00657.html
+- official | Debian Security Advisories | 2026-12-28 | DSA-6735-1 mariadb - security update | https://lists.debian.org/debian-security-announce/2026/msg00659.html
+- official | Debian Security Advisories | 2026-12-28 | DSA-6734-1 condor - security update | https://lists.debian.org/debian-security-announce/2026/msg00658.html
+- official | Debian Security Advisories | 2026-12-29 | DSA-6738-1 exim4 - security update | https://lists.debian.org/debian-security-announce/2026/msg00662.html
+- official | Debian Security Advisories | 2026-12-29 | DSA-6737-1 pound - security update | https://lists.debian.org/debian-security-announce/2026/msg00661.html
+- official | Debian Security Advisories | 2026-12-29 | DSA-6736-1 xen - security update | https://lists.debian.org/debian-security-announce/2026/msg00660.html
+- official | Debian Security Advisories | 2026-12-30 | DSA-6742-1 activemq - security update | https://lists.debian.org/debian-security-announce/2026/msg00666.html
+- official | Debian Security Advisories | 2026-12-30 | DSA-6741-1 imagemagick - security update | https://lists.debian.org/debian-security-announce/2026/msg00665.html
+- official | Debian Security Advisories | 2026-12-30 | DSA-6740-1 collectd - security update | https://lists.debian.org/debian-security-announce/2026/msg00664.html
+- official | Debian Security Advisories | 2026-12-30 | DSA-6739-1 linux - security update | https://lists.debian.org/debian-security-announce/2026/msg00663.html
+- blog | Objective-See | 2026-01-01 | The Mac Malware of 2025 | https://objective-see.org/blog/blog_0x84.html
+- blog | Objective-See | 2026-02-15 | ClickFix: Stopped at ⌘+V | https://objective-see.org/blog/blog_0x85.html
+- blog | Objective-See | 2026-03-27 | Building a Firewall ...via Endpoint Security!? | https://objective-see.org/blog/blog_0x86.html
+- blog | Objective-See | 2026-03-31 | No Paste for You! | https://objective-see.org/blog/blog_0x87.html
+- blog | Objective-See | 2026-04-01 | Catching macOS Stealers in the Wild | https://objective-see.org/blog/blog_0x88.html
+- blog | Objective-See | 2026-08-23 | Detecting (Evil) Dylibs | https://objective-see.org/blog/blog_0x89.html
+- blog | Objective-See | 2026-10-18 | Heartbreaker 💔 | https://objective-see.org/blog/blog_0x8A.html
+- blog | Objective-See | 2026-12-28 | Umber Finch 🐦 | https://objective-see.org/blog/blog_0x8B.html
 - news | The Hacker News | 2026-12-31 | ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks | https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 - news | The Hacker News | 2027-01-01 | ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories | https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
 - news | The Record | 2026-12-31 | France pulls the plug on state websites amid ‘unprecedented’ hacks | https://therecord.media/france-cyberattacks-website-offline
 - news | The Record | 2026-12-31 | Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand | https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom
+- official | Ubuntu Security Notices | 2026-12-30 | USN-9936-1: Graphviz vulnerabilities | https://ubuntu.com/security/notices/USN-9936-1
+- official | Ubuntu Security Notices | 2026-12-30 | USN-9938-1: Cry, Liquidsoap vulnerabilities | https://ubuntu.com/security/notices/USN-9938-1
+- official | Ubuntu Security Notices | 2026-12-30 | USN-9897-2: Linux kernel (Real-time) vulnerabilities | https://ubuntu.com/security/notices/USN-9897-2
+- official | Ubuntu Security Notices | 2026-12-30 | USN-9940-1: Linux kernel (Real-time) vulnerabilities | https://ubuntu.com/security/notices/USN-9940-1
+- official | Ubuntu Security Notices | 2026-12-30 | USN-9939-1: Linux kernel (Real-time) vulnerabilities | https://ubuntu.com/security/notices/USN-9939-1
+- official | Ubuntu Security Notices | 2026-12-31 | USN-9941-1: libtirpc vulnerabilities | https://ubuntu.com/security/notices/USN-9941-1
+- official | Ubuntu Security Notices | 2026-12-31 | USN-9942-1: SoX vulnerabilities | https://ubuntu.com/security/notices/USN-9942-1
+- official | Ubuntu Security Notices | 2026-12-31 | USN-9943-1: libbluray vulnerability | https://ubuntu.com/security/notices/USN-9943-1
+- official | Ubuntu Security Notices | 2026-12-31 | USN-9940-2: Linux kernel (Raspberry Pi) vulnerabilities | https://ubuntu.com/security/notices/USN-9940-2
+- official | Ubuntu Security Notices | 2026-12-31 | USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities | https://ubuntu.com/security/notices/USN-9944-1

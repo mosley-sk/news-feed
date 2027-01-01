@@ -1,4 +1,4 @@
-# health — 2027-01-01 (Tokyo) — 63 items
+# health — 2027-01-01 (Tokyo) — 92 items
 # kind | source | published | title | link
 
 - news | Medical Xpress | 2026-12-31 | Building your own exercise playlist is sound advice, research shows | https://medicalxpress.com/news/2026-12-playlist-advice.html
@@ -34,6 +34,35 @@
 - news | STAT News | 2026-12-31 | 3 trends to watch in trust in science | https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss
 - news | ScienceDaily top health | 2026-12-31 | A tiny chip reveals a hidden weakness in a rare kidney cancer | https://www.sciencedaily.com/releases/2026/12/261230080903.htm
 - news | ScienceDaily top health | 2026-12-31 | Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk | https://www.sciencedaily.com/releases/2026/12/261219011225.htm
+- journal | The Lancet | 2026-10-10 | [Lecture] 50 years of Ebola research and response | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01813-1/fulltext?rss=yes
+- journal | The Lancet | 2026-11-07 | [Articles] Cangrelor versus crushed ticagrelor in acute myocardial infarction complicated by cardiogenic shock (DAPT-SHOCK-AMI): a randomised, double-blind trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00976-1/fulltext?rss=yes
+- journal | The Lancet | 2026-11-13 | [Comment] Cangrelor for myocardial infarction-related cardiogenic shock | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01152-9/fulltext?rss=yes
+- journal | The Lancet | 2026-11-26 | [Comment] Treatment selection in mHSPC: lessons from the STOPCAP meta-analysis | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01702-2/fulltext?rss=yes
+- journal | The Lancet | 2026-11-26 | [Articles] Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01483-2/fulltext?rss=yes
+- journal | The Lancet | 2026-11-30 | [Comment] Treatment targets in ulcerative colitis: how far to go? | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02293-2/fulltext?rss=yes
+- journal | The Lancet | 2026-11-30 | [Articles] Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02036-2/fulltext?rss=yes
+- journal | The Lancet | 2026-12-07 | [Comment] Pathway to harm: health effects of third-country removals | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02404-9/fulltext?rss=yes
+- journal | The Lancet | 2026-12-09 | [Comment] Reforming the global health architecture for true country ownership | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02409-8/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Editorial] Cybersecurity: a dimension of patient safety | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [World Report] Medical neutrality declaration lacked health worker input | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02640-1/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [World Report] HIV in Zambia: lenacapavir roll-out slows amid shortages | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02641-3/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [World Report] Embrace: boosting mental health care in Lebanon | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02642-5/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Perspectives] Anil Lalwani: an accidental visionary | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02600-0/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Perspectives] Dynamic learning for public health | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02601-2/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Perspectives] Narrative medicine and its intersubjective aims | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02602-4/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Obituary] Death | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02603-6/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] Lula's next term: will Brazil make LGBTQ+ lives safer? | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02501-8/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] AI and the clinical research workforce | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02502-X/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] The hepatitis B paradox: rising deaths despite an effective vaccine | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02370-6/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] Clinical assessment of autism spectrum disorder | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02453-0/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02000-3/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02503-1/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] Defining the precedent for bladder–kidney transplantation | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01911-2/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Correspondence] Defining the precedent for bladder–kidney transplantation – Authors' reply | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02290-7/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02604-8/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02605-X/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Department of Error] Department of Error | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02606-1/fulltext?rss=yes
+- journal | The Lancet | 2027-01-02 | [Review] Management of lipid disorders | https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01670-3/fulltext?rss=yes
 - preprint | medRxiv (all) | 2026-12-31 | A novel homozygous STRIP1 variant is associated with in utero Holoprosencephaly Rhombencephalosynapsis Syndromes | https://www.medrxiv.org/content/10.64898/2026.12.30.26371768v1?rss=1
 - preprint | medRxiv (all) | 2026-12-31 | Molecular and clinical heterogeneity across three shared genetic dimensions of cardiovascular disease | https://www.medrxiv.org/content/10.64898/2026.12.30.26371810v1?rss=1
 - preprint | medRxiv (all) | 2026-12-31 | Use of hyperbaric oxygen therapy in patients diagnosed with surgical site infection after instrumented spinal fusion: A descriptive study using a large Japanese administrative database | https://www.medrxiv.org/content/10.64898/2026.12.31.26371817v1?rss=1

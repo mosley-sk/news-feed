@@ -1,6 +1,14 @@
-# computing — 2027-01-01 (Tokyo) — 30 items
+# computing — 2027-01-01 (Tokyo) — 38 items
 # kind | source | published | title | link
 
+- official | Android Developers Blog | 2026-12-10 | Start building audio experiences for intelligent eyewear today | https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today
+- official | Android Developers Blog | 2026-12-15 | Catching Jetpack Compose performance gotchas with your AI coding agent | https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent
+- official | Android Developers Blog | 2026-12-15 | Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills | https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling
+- official | Android Developers Blog | 2026-12-15 | Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android | https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android
+- official | Android Developers Blog | 2026-12-16 | Notes from Google Play 2026: Broader reach, smarter tools, lasting growth | https://developer.android.com/blog/posts/notes-from-google-play-2026
+- official | Android Developers Blog | 2026-12-17 | Meet the developers shaping the next wave of Android XR apps | https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026
+- official | Android Developers Blog | 2026-12-17 | How it works: time-based garbage collection triggering | https://developer.android.com/blog/posts/time-based-garbage-collection-triggering
+- official | Android Developers Blog | 2026-12-29 | Securing Android's network connections for the quantum era | https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era
 - news | INTERNET Watch | 2026-12-31 | 【注目記事】インターネットを支える「ネットワークエンジニア」の仕事を見てみよう！ 「Interop Tokyo」「Peering Asia」「Internet Week」より | https://internet.watch.impress.co.jp/docs/readitnow/2168302.html
 - news | INTERNET Watch | 2026-12-31 | Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される | https://internet.watch.impress.co.jp/docs/news/2168816.html
 - news | INTERNET Watch | 2026-12-31 | 法人向けPCメーカー各社に聞く「今年の注力テーマ」と「昨年のイチオシ」 | https://internet.watch.impress.co.jp/docs/special/2165627.html

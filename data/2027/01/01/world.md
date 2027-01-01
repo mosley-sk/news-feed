@@ -1,4 +1,4 @@
-# world — 2027-01-01 (Tokyo) — 103 items
+# world — 2027-01-01 (Tokyo) — 154 items
 # kind | source | published | title | link
 
 - news | Al Jazeera | 2026-12-31 | Why was JD Vance missing when Trump announced the Cuba strikes? | https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss
@@ -26,6 +26,28 @@
 - news | Al Jazeera | 2026-12-31 | Thai devotees embrace symbolic rebirth inside coffins for 2027 | https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss
 - news | Al Jazeera | 2026-12-31 | Cities across the world are welcoming 2027 | https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss
 - news | Al Jazeera | 2026-12-31 | Gurez avalanche in Kashmir region reported days after it struck | https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Colombian president warns of ‘intensified offensive’ after new drone attack | https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Pakistan says 23 soldiers, 45 fighters killed in two provinces | https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Lula excludes former environment minister from new cabinet | https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | UN condemns drone strike that killed Al Jazeera cameraman in Sudan | https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations | https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting | https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss
+- news | Al Jazeera | 2026-12-31 | China’s Xi urges Taiwanese to support ‘reunification’ in New Year address | https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options | https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Danes brave icy North Sea for New Year’s Eve swim | https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’ | https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | US raises tariffs on Canadian autos from 25 to 35 percent | https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Kenya aid cuts deepen refugee hunger | https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Betting on the Cuba strike: What we know | https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | European leaders address war, economic challenges in New Year messages | https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Nigeria recalls UN ambassador over Cuba remarks | https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Trump announces 15 percent tariff on copper imports to US | https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Trump triggers Cold War-era anti-communist law to target ties to Cuba | https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Gaza families live in dire conditions as world ushers in New Year | https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes | https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | California Supreme Court blocks Newsom’s bid to commute all death sentences | https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Biggest sporting events of 2027: AFCON, Cricket World Cup and more | https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss
+- news | Al Jazeera | 2027-01-01 | Tesla showcases humanoids amid growing fears over AI-related job losseds | https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss
 - news | BBC World | 2026-12-31 | Former Liberia vice-president ordered back to prison over drug charges | https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help | https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | UK woman trafficked to Epstein ranch, New Mexico investigation alleges | https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss
@@ -33,10 +55,20 @@
 - news | BBC World | 2026-12-31 | Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes | https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | Why has the US banned Chinese cars? | https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | Actor sues over Grand Theft Auto 6 character's resemblance to him | https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | 'This is no way to live': Cubans call for change after US strikes | https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss
 - news | BBC World | 2026-12-31 | At least 31 dead and dozens missing after avalanche buries Kashmir village | https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | 'The toughest year for Cubans' - BBC reports from Havana | https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | Trump says US working to get stranded Americans out of Cuba | https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2026-12-31 | Fireworks, drones and bell tolling at new year celebrations across the world | https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2027-01-01 | South Africans turn to drones to help tackle sky-high crime rate | https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2027-01-01 | Actor Kiefer Sutherland facing charges in alleged assault on Uber driver | https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2027-01-01 | At least 60 dead after avalanche buries Kashmir village | https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2027-01-01 | Tornado hits LA as powerful storm upends California New Year celebrations | https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss
+- news | BBC World | 2027-01-01 | Trump raises US auto tariffs on Canada in trade war escalation | https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss
 - news | DW World | 2026-12-31 | Ban on Czech beer? Government looks to restrict alcohol sales | https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-31 | After US airstrikes, an uneasy calm in Havana | https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf
 - news | DW World | 2026-12-31 | India's space start-ups struggle to lift off commercially | https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf
+- news | DW World | 2026-12-31 | Pakistan: Dozens killed as Baloch rebels target army post | https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf
 - news | France 24 | 2026-12-31 | Crans-Montana fire: One year on, Switzerland remembers the victims | https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims
 - news | France 24 | 2026-12-31 | Ukrainians welcome 48-hour New Year truce but fear what comes next | https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next
 - news | France 24 | 2026-12-31 | The videos and stories that made us smile in 2026 | https://www.france24.com/en/video/20261231-the-videos-and-stories-that-made-us-smile-in-2026
@@ -61,10 +93,12 @@
 - news | France 24 | 2026-12-31 | France takes down ID and passport website as a precaution after hacks | https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach
 - news | France 24 | 2026-12-31 | 🔴 Follow live: Macron delivers his final New Year's speech as French president | https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech
 - news | France 24 | 2026-12-31 | Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana | https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana
+- news | France 24 | 2026-12-31 | Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire | https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire
 - news | NPR World | 2026-12-31 | Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners | https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire
 - news | NPR World | 2026-12-31 | India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir | https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir
 - news | NPR World | 2026-12-31 | California storm disrupts New Year's plans. And, missed chances to investigate Epstein | https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker
 - news | NPR World | 2026-12-31 | In Greece, efforts grow to revive the craft of traditional wooden boat-building | https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing
+- news | NPR World | 2027-01-01 | The year ahead: What the world can expect in 2027 | https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027
 - news | New York Times World | 2026-12-31 | Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana | https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html
 - news | New York Times World | 2026-12-31 | Street Names and Numbers Are Coming to Rural Canadian Communities | https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html
 - news | New York Times World | 2026-12-31 | How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War | https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html
@@ -77,6 +111,10 @@
 - news | New York Times World | 2026-12-31 | New Year’s 2027: Celebrations Around the World | https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html
 - news | New York Times World | 2026-12-31 | Al Jazeera Journalist Killed in Strikes on Sudan Hotel | https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html
 - news | New York Times World | 2026-12-31 | Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead | https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html
+- news | New York Times World | 2026-12-31 | Islamic State Militants Behead 34 Catholics in Mozambique | https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html
+- news | New York Times World | 2026-12-31 | Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal | https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html
+- news | New York Times World | 2027-01-01 | Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones | https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html
+- news | New York Times World | 2027-01-01 | What to Know About the UK’s New Smoking Ban, And Who It Affects | https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html
 - news | The Guardian World | 2026-12-31 | Trump signs bill banning Chinese car sales in US until at least 2042 | https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill
 - news | The Guardian World | 2026-12-31 | Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican | https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump
 - news | The Guardian World | 2026-12-31 | Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says | https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says
@@ -100,7 +138,20 @@
 - news | The Guardian World | 2026-12-31 | Cuba releases dissident arrested shortly after US attack on Havana base | https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua
 - news | The Guardian World | 2026-12-31 | Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework | https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks
 - news | The Guardian World | 2026-12-31 | Trump says US working to get stranded Americans out of Cuba | https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded
+- news | The Guardian World | 2026-12-31 | Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war | https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts
+- news | The Guardian World | 2027-01-01 | New Traitors contestants include professional poker player and wrestler | https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler
+- news | The Guardian World | 2027-01-01 | Trump seeks use of 1950s anti-communist law to target supporters of Cuban government | https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law
+- news | The Guardian World | 2027-01-01 | Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit | https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb
+- news | The Guardian World | 2027-01-01 | One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart | https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb
+- news | The Guardian World | 2027-01-01 | Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website | https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website
+- news | The Guardian World | 2027-01-01 | NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts | https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts
+- news | The Guardian World | 2027-01-01 | UK bans sale of cigarettes and other tobacco products to anyone born after 2008 | https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008
+- news | The Guardian World | 2027-01-01 | Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 | https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy
+- news | The Guardian World | 2027-01-01 | Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft | https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb
+- news | The Guardian World | 2027-01-01 | Risks for economy and environment if datacentre rollout bungled, MP warns | https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins
+- news | The Guardian World | 2027-01-01 | EVs cause electricity use in Great Britain to climb for third year in a row | https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning
 - official | UN News | 2026-12-31 | Gaza and West Bank: Palestinians still facing death and violence | https://news.un.org/feed/view/en/story/2026/12/1169096
 - official | UN News | 2026-12-31 | Gaza farmers slowly return to damaged fields | https://news.un.org/feed/view/en/story/2026/12/1169094
 - official | UN News | 2026-12-31 | General Assembly adopts trimmed $3.39 billion budget for 2027 | https://news.un.org/feed/view/en/story/2026/12/1169093
 - official | UN News | 2026-12-31 | Refugee and migrant deaths at sea rise despite fewer crossings | https://news.un.org/feed/view/en/story/2026/12/1169092
+- official | UN News | 2026-12-31 | World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal | https://news.un.org/feed/view/en/story/2026/12/1169098

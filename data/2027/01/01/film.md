@@ -1,4 +1,4 @@
-# film — 2027-01-01 (Tokyo) — 26 items
+# film — 2027-01-01 (Tokyo) — 46 items
 # kind | source | published | title | link
 
 - news | IndieWire | 2026-12-31 | Only One Woman of Color Directed Three of the Top 100 Movies Each Year in the Last Two Decades: Nia DaCosta | https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/
@@ -17,6 +17,16 @@
 - news | The Hollywood Reporter | 2026-12-31 | How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online | https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/
 - news | The Hollywood Reporter | 2026-12-31 | ‘Pendulum’ Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror | https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434/
 - news | The Hollywood Reporter | 2026-12-31 | How to Watch the Times Square New Year’s Eve Celebration and 2027 Ball Drop Live | https://www.hollywoodreporter.com/tv/tv-news/watch-times-square-ball-drop-new-years-eve-2027-1236787792/
+- news | The Hollywood Reporter | 2026-12-31 | Netflix Stock Fell 33 Percent This Year as It Looks to Regain Momentum | https://www.hollywoodreporter.com/business/business-news/netflixs-spending-blitz-boost-stagnant-share-1236788004/
+- news | The Hollywood Reporter | 2026-12-31 | Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More | https://www.hollywoodreporter.com/lifestyle/shopping/parke-january-2027-fotm-core-mockneck-restock-discount-code-1236787880/
+- news | The Hollywood Reporter | 2026-12-31 | The Best Horror Movies of 2026 | https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/
+- news | The Hollywood Reporter | 2027-01-01 | Kiefer Sutherland Charged in L.A. Ride-Share Driver Altercation | https://www.hollywoodreporter.com/news/general-news/kiefer-sutherland-charged-l-a-ride-share-driver-altercation-1236788327/
+- news | The Hollywood Reporter | 2027-01-01 | ‘Real Housewives’ Star Wendy Osefo’s Husband Says Netflix Should Make a Movie About Their “Story” After Legal Battle | https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022/
+- news | The Hollywood Reporter | 2027-01-01 | Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show | https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/
+- news | The Hollywood Reporter | 2027-01-01 | With the Winter Classic, Hockey’s Ready for Its Fashion Moment | https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841/
+- news | The Hollywood Reporter | 2027-01-01 | Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend” | https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/
+- news | The Hollywood Reporter | 2027-01-01 | Alicia Keys to Return as Host of the 2027 Grammys | https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/
+- news | The Hollywood Reporter | 2027-01-01 | ‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick | https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/
 - news | Variety | 2026-12-31 | Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials | https://variety.com/2026/tv/news/netflix-his-hers-most-watched-tv-series-2026-1236986410/
 - news | Variety | 2026-12-31 | Adéla Drops New Song and Video, ‘Nasty Dirty Gross,’ to Close Out Blockbuster 2026 | https://variety.com/2026/music/news/adela-drops-new-song-video-nasty-dirty-gross-1236987057/
 - news | Variety | 2026-12-31 | Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring | https://variety.com/2026/music/news/lana-del-rey-announces-two-albums-stove-youve-got-a-friend-1236985328/
@@ -27,3 +37,13 @@
 - news | Variety | 2026-12-31 | Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE) | https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/
 - news | Variety | 2026-12-31 | What to Watch on Disney+ in January 2027 | https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/
 - news | Variety | 2026-12-31 | New Year’s Eve Streaming Guide: Where to Watch Tonight’s Best Specials and Countdowns Live Online | https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177/
+- news | Variety | 2026-12-31 | Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing | https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/
+- news | Variety | 2026-12-31 | Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show | https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/
+- news | Variety | 2027-01-01 | Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’ | https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/
+- news | Variety | 2027-01-01 | Los Lobos Co-Founder Louis Pérez Dies at 73 | https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/
+- news | Variety | 2027-01-01 | Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney | https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/
+- news | Variety | 2027-01-01 | Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE) | https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/
+- news | Variety | 2027-01-01 | Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’ | https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/
+- news | Variety | 2027-01-01 | Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’ | https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/
+- news | Variety | 2027-01-01 | Alicia Keys Set to Return as Grammys Host for First Time Since 2020 | https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/
+- news | Variety | 2027-01-01 | Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’ | https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/

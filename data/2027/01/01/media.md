@@ -1,4 +1,4 @@
-# media — 2027-01-01 (Tokyo) — 34 items
+# media — 2027-01-01 (Tokyo) — 61 items
 # kind | source | published | title | link
 
 - news | Billboard | 2026-12-31 | What Are Our Pop Star New Year’s Resolutions for 2027? (Greatest Pop Stars Podcast) | https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/
@@ -10,6 +10,16 @@
 - news | Billboard | 2026-12-31 | The K-Pop Catalog Boom’s New Phase: Stalled Beyond Music Sale & Fractional Investment Momentum | https://www.billboard.com/pro/k-pop-catalog-boom-beyond-music-stalled-sale-investment/
 - news | Billboard | 2026-12-31 | ADÉLA Surprise Drops Song She ‘Used to Hate’ Along With Beyoncé-Inspired Music Video: Watch | https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/
 - news | Billboard | 2026-12-31 | The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’ | https://www.billboard.com/music/music-news/the-5th-element-festival-canceled-puerto-rico-dance-music-1236415672/
+- news | Billboard | 2026-12-31 | Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027 | https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/
+- news | Billboard | 2026-12-31 | ‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free | https://www.billboard.com/culture/product-recommendations/new-years-eve-live-anderson-cooper-andy-cohen-watch-free-1236411932/
+- news | Billboard | 2026-12-31 | Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Language to Sing Along to Your Favorite Latin and K-Pop Hits | https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/
+- news | Billboard | 2027-01-01 | How to Watch ‘Dick Clark’s New Year’s Rockin’ Eve’ for Free Online to See Lainey Wilson, RAYE, Ne-Yo & More | https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/
+- news | Billboard | 2027-01-01 | How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ for Free Online to See Ella Langley, Keith Urban & More | https://www.billboard.com/culture/product-recommendations/how-to-watch-nashville-new-years-eve-2026-2027-free-online-1236414631/
+- news | Billboard | 2027-01-01 | Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album | https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/
+- news | Billboard | 2027-01-01 | Here’s Where to Watch ‘A Toast to 2026!’ Live Online for Free | https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/
+- news | Billboard | 2027-01-01 | Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance | https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/
+- news | Billboard | 2027-01-01 | Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73 | https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/
+- news | Billboard | 2027-01-01 | Alicia Keys Set to Host 2027 Grammys | https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/
 - news | Deadline | 2026-12-31 | Shakespeare’s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer’s “Lost” Years | https://deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587/
 - news | Deadline | 2026-12-31 | Robert Eggers’ ‘Werwulf’ Denied Certification In India | https://deadline.com/2026/12/robert-eggers-werwulf-india-certification-1237260631/
 - news | Deadline | 2026-12-31 | 2026 Was A “Bleak” Year For Female Directors, According To Annenberg Inclusion Initiative | https://deadline.com/2026/12/2026-bleak-year-female-directors-annenberg-study-1237260334/
@@ -21,6 +31,17 @@
 - news | Deadline | 2026-12-31 | A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations | https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/
 - news | Deadline | 2026-12-31 | A Look Ahead: What’s Next For Politics & Media In 2027 | https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/
 - news | Deadline | 2026-12-31 | Caroline Thompson Dies: ‘Edward Scissorhands’ & ‘The Nightmare Before Christmas’ Writer Was 70 | https://deadline.com/2026/12/caroline-thompson-dead-1237260827/
+- news | Deadline | 2026-12-31 | Disney’s Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid “Gratitude”-Filled Board Exit | https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/
+- news | Deadline | 2026-12-31 | Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty | https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/
+- news | Deadline | 2026-12-31 | Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble | https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/
+- news | Deadline | 2026-12-31 | How To Watch Saturday’s Delayed Rose Parade On TV & Streaming | https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/
+- news | Deadline | 2027-01-01 | 9 Video Games That Impressed Us In 2026 | https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/
+- news | Deadline | 2027-01-01 | Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper | https://deadline.com/2026/12/andy-cohen-details-proposal-new-years-eve-anderson-cooper-1237261151/
+- news | Deadline | 2027-01-01 | Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message | https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/
+- news | Deadline | 2027-01-01 | Andy Cohen Slams AI During CNN’s ‘New Year’s Eve Live’: “That B*tch Is Not Our Friend” | https://deadline.com/2026/12/andy-cohen-slams-ai-cnn-new-years-eve-live-1237261189/
+- news | Deadline | 2027-01-01 | Alicia Keys Returns To Host 2027 Grammys On ABC | https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/
+- news | Digiday | 2027-01-01 | From agent ads to human loyalty: Publishers make their 2027 bold calls | https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
+- news | Digiday | 2027-01-01 | Why indie agencies are handing over their operation to AI agents | https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss
 - news | Podnews | 2026-12-31 | Podcasting’s 2026 by the numbers | https://podnews.net/update/2026-by-the-numbers
 - news | The Ankler | 2026-12-31 | Our 10 Most-Read Stories of the Year | https://theankler.com/our-10-most-read-stories-of-the-year/
 - news | The Ankler | 2026-12-31 | Hollywood Is Spending Like There’s No Tomorrow. Why? | https://theankler.com/hollywood-is-spending-like-theres-no-tomorrow-why/
@@ -35,3 +56,9 @@
 - news | TheWrap | 2026-12-31 | The Weird, Wonderful, Woeful Movies That Defined 2026 | https://www.thewrap.com/creative-content/movies/movies-that-defined-2026-film-analysis/
 - news | TheWrap | 2026-12-31 | Everything New on Paramount+ in January 2027 | https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-paramount-january-2027/
 - news | TheWrap | 2026-12-31 | Bob Iger Exits Disney Board With ‘Gratitude & Optimism’ | https://www.thewrap.com/industry-news/business/bob-iger-exits-disney-board/
+- news | TheWrap | 2026-12-31 | Disneyland to Close Early as Southern California Braces for Severe Storms and Flooding | https://www.thewrap.com/culture-lifestyle/culture/disneyland-to-close-early-as-southern-california-braces-for-severe-storms-and-flooding/
+- news | TheWrap | 2026-12-31 | Kiefer Sutherland Charged With Battery in Ride-Share Altercation | https://www.thewrap.com/industry-news/public-policy-legal/kiefer-sutherland-charged-battery-uber-altercation/
+- news | TheWrap | 2026-12-31 | The 8 Best New Movies and Shows to Stream This Weekend on Netflix, HBO and More | https://www.thewrap.com/creative-content/what-to-watch/best-new-movies-shows-streaming-this-weekend-jan-1-3/
+- news | TheWrap | 2026-12-31 | John Legend Mourns the Loss of His Father Following Cancer Battle | https://www.thewrap.com/culture-lifestyle/culture/john-legends-mourns-fathers-death/
+- news | TheWrap | 2026-12-31 | Where to Watch Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest | https://www.thewrap.com/creative-content/tv-shows/how-to-watch-dick-clarks-new-years-rockin-eve-2027-ball-drop/
+- news | TheWrap | 2027-01-01 | Where to Watch New Year’s Eve Live: Nashville’s Big Bash | https://www.thewrap.com/creative-content/music/how-to-watch-nashvilles-big-bash-new-years-live/

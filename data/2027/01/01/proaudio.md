@@ -1,7 +1,33 @@
-# proaudio — 2027-01-01 (Tokyo) — 17 items
+# proaudio — 2027-01-01 (Tokyo) — 47 items
 # kind | source | published | title | link
 
+- news | AV Watch | 2026-12-31 | Netflix映画「シティーハンター2」4月10日世界独占配信。初ビジュアル「元旦アート」 | https://av.watch.impress.co.jp/docs/news/2168659.html
+- news | AV Watch | 2027-01-01 | レコード盤の反りやゆがみを矯正、外周スタビライザー&テーブルマット。サエク×由紀精密 | https://av.watch.impress.co.jp/docs/news/2168809.html
+- news | AV Watch | 2027-01-01 | FX-AUDIO-、9999円の2Wayチャンネルデバイダー。1k～6kHzを無段階調整 | https://av.watch.impress.co.jp/docs/news/2168828.html
+- news | AV Watch | 2027-01-01 | スピーカーの空き端子に接続し、ノイズを吸収するというアクセサリ「Matrix 1」。ZeroPoint Matrixから | https://av.watch.impress.co.jp/docs/news/2168808.html
+- news | AV Watch | 2027-01-01 | Kiwi Ears、1DD＋4BAのハイブリッド有線イヤフォン「Stardust」。13200円から | https://av.watch.impress.co.jp/docs/news/2168830.html
 - news | Computer Music Japan | 2026-12-31 | 【12/31まで】業界標準の音源ライブラリ、Native Instruments「Komplete 26」が50%OFF！さらに日本限定特典としてiZotopeなどのプラグインがもらえる！ | https://computermusic.jp/2026/12/komplete-26-blackfriday2026/
+- news | Computer Music Japan | 2027-01-01 | ボーカルに必要な全ての機能を一つのプラットフォームに統合したインテリジェントなボーカル・プラグインスイート、iZotope「Nectar 5」クロスグレードが29%OFF！ | https://computermusic.jp/2027/01/nectar5/
+- news | Computer Music Japan | 2027-01-01 | 【1/1昼過ぎまで】伝説のSSLコンプレッサーを本家が再現、Solid State Logic「SSL Native Bus Compressor 2」が81％OFF！ | https://computermusic.jp/2027/01/ssl-native-bus-compressor-2/
+- news | Computer Music Japan | 2027-01-01 | 【1/1夕方まで】あらゆるスタイルの伝説的ドラムキット、アーティスト・モデルを多数収録したバーチャルドラム音源、Steven Slate Drums「SSD5.5」が59%OFF！ | https://computermusic.jp/2027/01/steven-slate-drums-ssd5-2/
+- news | Computer Music Japan | 2027-01-01 | 【1/1夕方5時まで】SDX人気ランキング1位！あらゆるジャンルで成功を収める“Frank Filipetti”シグネチャー・ライブラリ、 TOONTRACK「SDX – STORIES」が20%OFF！ | https://computermusic.jp/2027/01/sdx-stories-2/
+- news | Computer Music Japan | 2027-01-01 | 「生」のボーカルを「完璧に」磨き上げる次世代のボーカルプロセッサー、iZotope「Velvet」が40%OFF！ | https://computermusic.jp/2027/01/velvet-2/
+- news | Computer Music Japan | 2027-01-01 | 【1/1夕方まで】JD-800やD-50などを同梱したデジタル・ポリフォニック・シンセサイザーバンドル、Roland「Digital Polysynth Collection」が35%OFF！ | https://computermusic.jp/2027/01/digital-polysynth-collection/
+- news | Computer Music Japan | 2027-01-01 | 【1/1まで】エッジの効いたサウンドデザインと高い汎用性を誇るRob Papen全製品が30%OFFとなる年末セール開催！ | https://computermusic.jp/2027/01/rob-papen-bf2026/
+- news | Computer Music Japan | 2027-01-01 | 【1/1まで】簡単操作で奏でる、Alhambra Luthierクラシックギター専用音源、AMPLE SOUND「AMPLE GUITAR L」が20％OFF！ | https://computermusic.jp/2027/01/ample-guitar-l-iii/
+- news | Computer Music Japan | 2027-01-01 | 無限の可能性で新世界を切り開くシンセサイザー、Spectrasonics「Omnisphere 3」が5,800円オフ！ | https://computermusic.jp/2027/01/omnisphere-3/
+- news | Computer Music Japan | 2027-01-01 | 【1/1夕方5時まで】更なる進化を遂げた史上最強のドラム音源、Toontrack「Superior Drummer 3」が25%OFF！ | https://computermusic.jp/2027/01/superior-drummer-3/
+- news | DTMステーション | 2027-01-01 | ゲーム感覚で作曲できる!?ゲームコントローラで演奏する無料の新感覚DAW「RyotaDAW」 | https://www.dtmstation.com/archives/83225.html
+- official | Drumlabooh | 2026-10-09 | Drumlabooh: 13.0.0 | https://github.com/psemiletov/drumlabooh/releases/tag/13.0.0
+- official | Drumlabooh | 2026-11-15 | Drumlabooh: 14.0.0 | https://github.com/psemiletov/drumlabooh/releases/tag/14.0.0
+- official | Drumlabooh | 2026-11-23 | Drumlabooh: 14.1.0 | https://github.com/psemiletov/drumlabooh/releases/tag/14.1.0
+- official | Drumlabooh | 2026-11-30 | Drumlabooh: 14.2.0 | https://github.com/psemiletov/drumlabooh/releases/tag/14.2.0
+- official | Drumlabooh | 2026-12-31 | Drumlabooh: 15.0.0 | https://github.com/psemiletov/drumlabooh/releases/tag/15.0.0
+- official | FAUST DSP | 2026-03-20 | FAUST DSP: Faust version 2.85.5 | https://github.com/grame-cncm/faust/releases/tag/2.85.5
+- official | FAUST DSP | 2026-07-01 | FAUST DSP: Faust version 2.85.9 | https://github.com/grame-cncm/faust/releases/tag/2.85.9
+- official | FAUST DSP | 2026-09-09 | FAUST DSP: Faust version 2.88.0 | https://github.com/grame-cncm/faust/releases/tag/2.88.0
+- official | FAUST DSP | 2026-10-19 | FAUST DSP: LLVM 23.1.3 for libfaust (llvm-23.1.3-1) | https://github.com/grame-cncm/faust/releases/tag/llvm-23.1.3-1
+- official | FAUST DSP | 2026-11-28 | FAUST DSP: Faust version 2.95.5 | https://github.com/grame-cncm/faust/releases/tag/2.95.5
 - news | FOH | 2026-12-31 | Noah Kahan | https://fohonline.com/articles/showtime/noah-kahan/
 - news | FOH | 2026-12-31 | Ed Sheeran | https://fohonline.com/articles/showtime/ed-sheeran-2/
 - news | FOH | 2026-12-31 | Lady Gaga | https://fohonline.com/articles/showtime/lady-gaga/
@@ -14,7 +40,11 @@
 - news | FOH | 2026-12-31 | BTS | https://fohonline.com/articles/showtime/bts/
 - news | ICON | 2026-12-31 | 英国のレコード・レーベルが取り組む往年の名機のイミュレーション…… Central Processing Unitのクリス・スミス氏が語る、実機の再現へのこだわり | https://icon.jp/archives/29356
 - news | Mix via Google News | 2026-12-31 | Mix’s Top 20 Articles of 2026, Part 4: 8-5 - Mixonline | https://news.google.com/rss/articles/CBMiekFVX3lxTE01VUJwbDVyeHV2MUVxdHdnTVItQlJTa2UtR1QyQ1p4WEh3c2ExUWNxRVBJbUtiR2NDQ0I2QUpFNlZCc3FiQlFYb0RwZ0h5Z1NrTTkwQTFyTGN3Z2E0ZEMtVVZUSjNubWNjUTdMVmQ3WEUyV01CNUlzczZ3?oc=5
+- news | Synthtopia | 2026-12-30 | Patch Grid Adds Visual Patch Editing For Sequential ProphetX And AS-1 | https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/
 - news | Synthtopia | 2026-12-31 | Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3 | https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/
+- news | Synthtopia | 2026-12-31 | New M-VAVE FM-1 Firmware Options Bring String Machines, Tape, Rave Sounds & More | https://www.synthtopia.com/content/2026/12/31/new-m-vave-fm-1-firmware-options-bring-string-machines-tape-rave-sounds-more/
 - news | Synthtopia | 2026-12-31 | The Monkees’ Moog Modular Synthesizer Brought Electronic Sounds To The Mainstream | https://www.synthtopia.com/content/2026/12/31/the-monkees-moog-modular-synthesizer-brought-electronic-sounds-to-the-mainstream/
 - news | Synthtopia | 2026-12-31 | Aphex Twin Authorized Biography Set For 2027 Release | https://www.synthtopia.com/content/2026/12/31/aphex-twin-authorized-biography-2027-release/
+- news | Synthtopia | 2026-12-31 | Can A $60 Synth Match The Sound Of A Classic Access Virus Indigo? | https://www.synthtopia.com/content/2026/12/31/can-a-60-synth-match-the-sound-of-a-classic-access-virus-indigo/
+- news | Synthtopia | 2026-12-31 | Faderfox Christa Packs 82 High-Resolution Knobs Into A New MIDI Controller | https://www.synthtopia.com/content/2026/12/31/faderfox-christa-82-knob-midi-controller/
 - official | sfizz | 2026-12-31 | sfizz: Nightly build 2026-12-31 | https://github.com/sfztools/sfizz/releases/tag/nightly-2026-12-31-f5ad77c

@@ -1,4 +1,4 @@
-# tech — 2027-01-01 (Tokyo) — 50 items
+# tech — 2027-01-01 (Tokyo) — 120 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-31 | Chromium, The open-source web browser Google Chrome is built from, is in F-Droid | https://f-droid.org/packages/org.chromium.chrome.fdroid/
@@ -10,10 +10,12 @@
 - news | Hacker News (200+ points) | 2026-12-31 | River-1-Base: 2.66T-parameter open-weight model | https://river.ai/river-1-base
 - news | Hacker News (200+ points) | 2026-12-31 | Every new Democrat in the House has campaign money from people at Anthropic | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
 - news | Hacker News (200+ points) | 2026-12-31 | Grok 5 | https://spacexsi.com/news/grok-5
+- news | Hacker News (200+ points) | 2026-12-31 | Ask HN: Good alternatives to Claude? | https://news.ycombinator.com/item?id=51139409
 - news | Hacker News (200+ points) | 2026-12-31 | Tattle HN: Opus 5.5 is aggressivly checking licenses | https://news.ycombinator.com/item?id=51139671
 - news | Hacker News (200+ points) | 2026-12-31 | What Do People Do All Day? | https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
 - blog | Hugging Face blog | 2026-12-30 | Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | https://huggingface.co/blog/agentic-resource-discovery
 - news | IEEE Spectrum | 2026-12-31 | Engineer Turns Basic Computer Science Into a Family Board Game | https://spectrum.ieee.org/computer-science-board-game
+- official | Ollama | 2026-12-31 | Ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162) | https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2
 - blog | Simon Willison | 2026-12-31 | Grok 5 and River-1-Base | https://simonwillison.net/2026/Dec/31/grok-5-river-1/
 - blog | Simon Willison | 2026-12-31 | unkernel | https://simonwillison.net/2026/Dec/31/unkernel/
 - blog | Simon Willison | 2027-01-01 | Quoting Ben Collins | https://simonwillison.net/2027/Jan/1/ben-collins/
@@ -39,15 +41,83 @@
 - news | Techmeme | 2026-12-31 | Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes) | https://www.techmeme.com/261231/p23#a261231p23
 - news | Techmeme | 2026-12-31 | How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg) | https://www.techmeme.com/261231/p24#a261231p24
 - news | Techmeme | 2027-01-01 | DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor) | https://www.techmeme.com/261231/p25#a261231p25
+- news | Techmeme | 2027-01-01 | Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software) | https://www.techmeme.com/261231/p26#a261231p26
+- news | Techmeme | 2027-01-01 | Anthropic's Rahul Patil apologizes for "two privacy incidents" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai) | https://www.techmeme.com/261231/p27#a261231p27
+- news | Techmeme | 2027-01-01 | Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law) | https://www.techmeme.com/270101/p1#a270101p1
+- news | Techmeme | 2027-01-01 | Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong) | https://www.techmeme.com/270101/p2#a270101p2
 - news | The Register | 2026-12-31 | Acorn A3000 finds new life in a modern desktop companion | https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
 - news | The Register | 2026-12-31 | Pushing 50, Voyager 1 returns to science operations | https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
 - news | The Register | 2026-12-31 | Ladybird browser flies onto Windows | https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719
 - news | The Register | 2026-12-31 | ManxOS steps onto the stage to honor the Isle of Man | https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738
 - news | The Register | 2026-12-31 | NSA names the crypto algos AI has weakened, ruins NYE plans everywhere | https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764
 - news | The Register | 2026-12-31 | No needle needed! Play your records with an iPhone camera and GPT instead | https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770
+- news | The Register | 2027-01-01 | Linux Mint and Deepin both turn 27 amid distro release flurry | https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731
 - news | The Verge | 2026-12-31 | What made California storms bad enough to postpone the Rose Parade | https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent | https://arxiv.org/abs/2612.49170
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation | https://arxiv.org/abs/2612.49205
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Ora: Real-Time, Long-Context Robot Intelligence | https://arxiv.org/abs/2612.49210
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elastostatic Models | https://arxiv.org/abs/2612.49235
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Predicting and Ranking Participant Ratings in Physical Human-Robot Interaction | https://arxiv.org/abs/2612.49294
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control | https://arxiv.org/abs/2612.49308
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | tenkai: Throughput-Oriented Batched Sampling-Based Motion Planning on GPUs | https://arxiv.org/abs/2612.49310
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control | https://arxiv.org/abs/2612.49425
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Design, Modeling, and Experimental Characterization of a Robotic Transcatheter Delivery System for Aortic Valve Replacement | https://arxiv.org/abs/2612.49455
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions | https://arxiv.org/abs/2612.49521
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Data-Driven Approach to Detecting Operator Distractions in VR-Based Teleoperation | https://arxiv.org/abs/2612.49546
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents | https://arxiv.org/abs/2612.49571
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Towards the Design and Modeling of a Portable Robotically Steerable Guidewire | https://arxiv.org/abs/2612.49597
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation | https://arxiv.org/abs/2612.49599
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning | https://arxiv.org/abs/2612.49636
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision | https://arxiv.org/abs/2612.49644
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | RoGE: Benchmarking Robot Adaptation in a Changing World | https://arxiv.org/abs/2612.49708
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation | https://arxiv.org/abs/2612.49752
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models | https://arxiv.org/abs/2612.49811
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Read, Act, Check: A Code-Writing Robot Agent with Task Knowledge from Human Demonstrations | https://arxiv.org/abs/2612.49828
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving | https://arxiv.org/abs/2612.49845
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | What Can a Robot Teach Itself in Simulation Between Real-World Trials? | https://arxiv.org/abs/2612.49850
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation | https://arxiv.org/abs/2612.49881
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents | https://arxiv.org/abs/2612.49914
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies | https://arxiv.org/abs/2612.49918
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent | https://arxiv.org/abs/2612.49932
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models | https://arxiv.org/abs/2612.49933
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation | https://arxiv.org/abs/2612.49958
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions | https://arxiv.org/abs/2612.49972
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation | https://arxiv.org/abs/2612.49986
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera | https://arxiv.org/abs/2612.49995
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | StickRUA: From Mind to Humanoid Motion with Stick Figures | https://arxiv.org/abs/2612.50021
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion | https://arxiv.org/abs/2612.50029
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation | https://arxiv.org/abs/2612.50035
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Metamorphic Tensegrity Robot with Large Deformation and Variable Stiffness Capabilities | https://arxiv.org/abs/2612.50044
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation | https://arxiv.org/abs/2612.50045
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula | https://arxiv.org/abs/2612.50057
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Residual Actuator-Target Reinforcement Learning for Flapping-wing Vehicle | https://arxiv.org/abs/2612.50065
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | How Close-Up Framing and Hold Time Constrain Anticipatory Motion in Robotic Endoscopy | https://arxiv.org/abs/2612.50073
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Heterogeneous Multi-Robot Air-Ground Collaborative SLAM | https://arxiv.org/abs/2612.50084
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation | https://arxiv.org/abs/2612.50100
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Learning transferable aerodynamic laws across heterogeneous flapping-wing platforms: from simulation to a dynamically scaled robotic wing | https://arxiv.org/abs/2612.50116
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | A State-Resolved Dataset for Bilateral Flapping-Wing Aerodynamics | https://arxiv.org/abs/2612.50122
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers | https://arxiv.org/abs/2612.50194
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion | https://arxiv.org/abs/2612.50214
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation | https://arxiv.org/abs/2612.50234
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | ZYT-MoBoT-0.5: A Generalist Robot Mobility System | https://arxiv.org/abs/2612.50262
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies | https://arxiv.org/abs/2612.50263
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | DUO: Doubling Dexterity with Double the DoFs | https://arxiv.org/abs/2612.50302
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots | https://arxiv.org/abs/2612.50307
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization | https://arxiv.org/abs/2612.50360
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | EdgeVPS: A Satellite-Image-Aided Edge Visual Positioning System for GNSS-Denied Flight | https://arxiv.org/abs/2612.50437
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation | https://arxiv.org/abs/2612.50474
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Where to Touch to Grasp a Partially Occluded Part: Touching Where the Grasp Success Probability Rises Most | https://arxiv.org/abs/2612.50477
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Real-Time Minimal Risk Maneuver Planning for Autonomous Driving on Embedded Hardware | https://arxiv.org/abs/2612.50522
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift | https://arxiv.org/abs/2612.50536
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches | https://arxiv.org/abs/2612.50580
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | SnakeVLA: A Vision-Language-Action Model for Snake Robots | https://arxiv.org/abs/2612.50583
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | Serving {\pi}0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes | https://arxiv.org/abs/2612.50598
+- preprint | arXiv cs.RO (robotics) | 2027-01-01 | SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions | https://arxiv.org/abs/2612.50642
 - official | llama.cpp | 2026-12-31 | llama.cpp: v1.3.0 | https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13871 | https://github.com/ggml-org/llama.cpp/releases/tag/b13871
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13874 | https://github.com/ggml-org/llama.cpp/releases/tag/b13874
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13875 | https://github.com/ggml-org/llama.cpp/releases/tag/b13875
 - official | llama.cpp | 2026-12-31 | llama.cpp: b13876 | https://github.com/ggml-org/llama.cpp/releases/tag/b13876
+- official | llama.cpp | 2027-01-01 | llama.cpp: b13877 | https://github.com/ggml-org/llama.cpp/releases/tag/b13877
+- official | llama.cpp | 2027-01-01 | llama.cpp: b13879 | https://github.com/ggml-org/llama.cpp/releases/tag/b13879
+- official | llama.cpp | 2027-01-01 | llama.cpp: b13880 | https://github.com/ggml-org/llama.cpp/releases/tag/b13880

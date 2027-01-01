@@ -1,0 +1,47 @@
+# materials — 2027-01-01 (Tokyo) — 44 items
+# kind | source | published | title | link
+
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation | https://arxiv.org/abs/2612.49177
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Vacancy relays suppress backward hopping in ion-conducting glasses | https://arxiv.org/abs/2612.49376
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Predicting failure of brittle solids under multi-axial and thermo-mechanical loading using the strength-augmented phase-field fracture model | https://arxiv.org/abs/2612.49393
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Crystallization and phase transitions of nonlocal continuous medium | https://arxiv.org/abs/2612.49396
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Microstructure polarization and the origin of the Bauschinger effect: insights from dislocation dynamics | https://arxiv.org/abs/2612.49407
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Calphad model optimization, uncertainty quantification, and experimental design from analytical Jansson derivatives | https://arxiv.org/abs/2612.49566
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Temperature-dependent Phonons and the Gr\"uneisen Parameter of Tantalum | https://arxiv.org/abs/2612.49585
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Light-induced orbital magnetization and Kerr response of metals | https://arxiv.org/abs/2612.49631
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Electrical generation of phonon angular momentum in a chiral conductor | https://arxiv.org/abs/2612.49749
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Language models infer atomic structures from multimodal characterization data | https://arxiv.org/abs/2612.49797
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Nonlinear Optical Hallmarks of Layer-Stacking in MoS$_2$ Bilayers | https://arxiv.org/abs/2612.49901
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Reliability of universal machine-learning interatomic potentials for lattice thermal conductivity calculations | https://arxiv.org/abs/2612.49902
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Relativistic dynamics of the sliding ferroelectric domain wall | https://arxiv.org/abs/2612.49917
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Harmonic control of anharmonic thermal transport in cubic boron arsenide | https://arxiv.org/abs/2612.49935
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus | https://arxiv.org/abs/2612.50202
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Direct generation of stable catalyst surfaces from target reaction energetics | https://arxiv.org/abs/2612.50338
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | On-chip electron paramagnetic resonance with radioactive ion beams at ISOLDE | https://arxiv.org/abs/2612.50354
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Manipulating magnetic phases in FeRh: Field-induced rotation of moments vs. ultrafast laser-quenching from first principles | https://arxiv.org/abs/2612.50379
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Machine Learning for Materials Property Prediction: A Critical Survey | https://arxiv.org/abs/2612.50460
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | No Training Required: Multiple Time Stepping with Field-blind Universal MLIPs for ab initio Molecular Dynamics of Electrified Interfaces | https://arxiv.org/abs/2612.50715
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Anisotropic high and low-frequency Raman polar response in group IV Metal Monochalcogenide Germanium Selenide | https://arxiv.org/abs/2612.50732
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | QPty: A high-performance software package for efficient and robust electron ptychography | https://arxiv.org/abs/2612.50740
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Intrinsic irreducible Cartesian tensor carriers for efficient equivariant machine-learning interatomic potentials | https://arxiv.org/abs/2612.50794
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | A universal model for quasiparticle electronic structure | https://arxiv.org/abs/2612.50927
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Core-Level Binding Energies, Chemical States, and Electronic Structure of Metal Sulfide Thin Films of Eu$_3$S$_4$, EuS, HfS$_2$, MoS$_2$, and ReS$_2$ Studied by Depth-Resolved XPS | https://arxiv.org/abs/2612.50969
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Flexible PVDF-BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ composites for integrated energy Storage, harvesting, and sensing | https://arxiv.org/abs/2612.51056
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | PRAYOGA: an open, reproducible web platform from density functional theory and phonons to Berry-phase and transport properties | https://arxiv.org/abs/2612.51106
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Writing ferroelastic order with light | https://arxiv.org/abs/2612.51125
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Chiral magnons in altermagnetic Co-doped FeSb$_2$ | https://arxiv.org/abs/2612.51140
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Magnetic-order control of spin and anomalous Hall transport in the layered antiferromagnet EuMn2Bi2 | https://arxiv.org/abs/2612.51151
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | A generative algorithm for atomically heterogeneous materials | https://arxiv.org/abs/2612.51200
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Electronic topology and transport in CP2K: From topological quantum chemistry to spectral localizers | https://arxiv.org/abs/2612.43977
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Disentangling Disorder and Quantum Fluctuations in a Triangular Bilayer Antiferromagnet | https://arxiv.org/abs/2612.49193
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Terahertz signatures of Non-Markovian polarization dynamics | https://arxiv.org/abs/2612.49416
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Atomic structures from composition and collision area | https://arxiv.org/abs/2612.49554
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Strong anharmonic effects of four-phonon scattering on thermal conductivity of 3R-MoS2 | https://arxiv.org/abs/2612.49634
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | A New Framework for Derivative Structure Enumeration via Translation Quotient Structures | https://arxiv.org/abs/2612.49862
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Revised crystal structure, disordered spin dynamics, and dichotomous magnetic excitations in a field-induced intermediate state of the honeycomb Kitaev magnet Na$_2$Co$_2$TeO$_6$ | https://arxiv.org/abs/2612.49970
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Magneto-Oscillations of Phonon Thermal Conductivity due to Interaction with Landau-Quantized Electrons | https://arxiv.org/abs/2612.50150
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Time-resolved core-resonant self-diffraction spectroscopy: a perspective | https://arxiv.org/abs/2612.50473
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Magnetic properties of a honeycomb lattice antiferromagnet Ba8CoTa6O24 | https://arxiv.org/abs/2612.50485
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks | https://arxiv.org/abs/2612.50677
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Interlayer coupling controls angular spectral reconstruction in twisted graphene | https://arxiv.org/abs/2612.50721
+- preprint | arXiv cond-mat.mtrl-sci | 2027-01-01 | Three-dimensional hydroelectromechanical modelling and shape optimisation of submerged piezoelectric wave energy converters | https://arxiv.org/abs/2612.50747

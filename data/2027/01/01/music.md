@@ -1,4 +1,4 @@
-# music — 2027-01-01 (Tokyo) — 23 items
+# music — 2027-01-01 (Tokyo) — 24 items
 # kind | source | published | title | link
 
 - news | Gearnews | 2026-12-31 | Best Guitar Gear 2026: My Favourites From This Year | https://www.gearnews.com/best-guitar-gear-2026-favourites-from-this-year/
@@ -22,5 +22,6 @@
 - news | KVR new plugins & apps | 2027-01-01 | Jun Murakami ZeroStrip | https://www.kvraudio.com/product/zerostrip-by-jun-murakami?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43683
 - news | KVR new plugins & apps | 2027-01-01 | Jun Murakami JmRemote Hub | https://www.kvraudio.com/product/jmremote-hub-by-jun-murakami?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43684
 - news | KVR new plugins & apps | 2027-01-01 | Synapse Kits SynapseKits Soundgreatifier | https://www.kvraudio.com/product/synapsekits-soundgreatifier-by-synapse-kits?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43685
+- news | KVR new plugins & apps | 2027-01-01 | Studio9 Plugins LA9A Levelling Compressor | https://www.kvraudio.com/product/la9a-levelling-compressor-by-studio9-plugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43686
 - news | MusicRadar | 2026-12-31 | How the Boo Radleys wrote one of the most optimistic radio hits of the ‘90s, with fresh insight from its singer | https://www.musicradar.com/artists/best-of-2026-it-was-too-successful-really-we-werent-cut-out-for-it-we-were-fish-out-of-water-how-the-boo-radleys-wrote-one-of-the-most-optimistic-radio-hits-of-the-90s-with-fresh-insight-from-its-singer-clone
 - news | Synth Anatomy | 2026-12-31 | Best hardware experimental Synthesizer releases 2026 | https://synthanatomy.com/2026/12/best-hardware-experimental-synthesizer-releases-2026.html
