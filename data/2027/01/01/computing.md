@@ -1,7 +1,11 @@
-# computing — 2027-01-01 (Tokyo) — 21 items
+# computing — 2027-01-01 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | INTERNET Watch | 2026-12-31 | 【注目記事】インターネットを支える「ネットワークエンジニア」の仕事を見てみよう！ 「Interop Tokyo」「Peering Asia」「Internet Week」より | https://internet.watch.impress.co.jp/docs/readitnow/2168302.html
+- news | INTERNET Watch | 2026-12-31 | Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される | https://internet.watch.impress.co.jp/docs/news/2168816.html
+- news | INTERNET Watch | 2026-12-31 | 法人向けPCメーカー各社に聞く「今年の注力テーマ」と「昨年のイチオシ」 | https://internet.watch.impress.co.jp/docs/special/2165627.html
+- news | INTERNET Watch | 2026-12-31 | ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」 | https://internet.watch.impress.co.jp/docs/special/2164556.html
+- news | INTERNET Watch | 2027-01-01 | 【注目記事】議論が続く「子どものスマホ・SNS規制」、親子で話し合うための信頼関係、できていますか？ 上沼紫野弁護士に聞く、「話し合い」以前の関係作りのヒント | https://internet.watch.impress.co.jp/docs/readitnow/2168310.html
 - news | MacRumors | 2026-12-31 | Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement | https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/
 - news | MacRumors | 2026-12-31 | WhatsApp to Make Lost Photos and Links Easier to Find | https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/
 - news | MacRumors | 2026-12-31 | Apple Declares the Last 15-Inch MacBook Pro Obsolete | https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/
@@ -9,7 +13,9 @@
 - news | MacRumors | 2026-12-31 | What macOS Would Look Like if Apple Had Bought Be Instead of NeXT | https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/
 - news | MacRumors | 2026-12-31 | Why You Should Update Your iPhone Software Before the New Year | https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/
 - news | MacRumors | 2026-12-31 | How to Schedule New Year's Messages for Midnight on Your iPhone | https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/
+- news | MacRumors | 2026-12-31 | Hands-On With Apple's Home Collection Accessories | https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/
 - news | MacRumors | 2026-12-31 | What's on Your Apple Wish List for 2027? | https://www.macrumors.com/guide/2027-apple-wishlist/
+- news | MacRumors | 2027-01-01 | How to Turn Your 2026 Photos Into a Movie on iPhone | https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/
 - news | Tom's Hardware | 2026-12-31 | Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279 | https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale
 - news | Tom's Hardware | 2026-12-31 | Lexar NQ780 2TB SSD review: Fast enough, but steep pricing | https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review
 - news | Tom's Hardware | 2026-12-31 | Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme | https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years
@@ -22,3 +28,6 @@
 - news | gHacks | 2026-12-31 | WhatsApp Will Stop Working From January on iPhones Running Vulnerable iOS Versions | https://www.ghacks.net/2026/12/31/whatsapp-vulnerable-ios-january-block/
 - news | gHacks | 2026-12-31 | glibc Flaw Let Local Users Get Root on Most Linux Distributions for 26 Years | https://www.ghacks.net/2026/12/31/glibc-flaw-cve-2026-136270-linux-root/
 - news | gHacks | 2026-12-31 | Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch | https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/
+- news | 窓の杜 | 2026-12-31 | 【サ終】2027年に終了するMicrosoft製品は？ 「Visual Studio 2017」などが対象に／「.NET Framework 4.6.2」「Windows Server 2016」などは1月にサポート終了に【やじうまの杜】 | https://forest.watch.impress.co.jp/docs/serial/yajiuma/2168174.html
+- news | 窓の杜 | 2026-12-31 | kindleストアの「カドカワ祭2027」で『となりの関くん』55円均一、『ウメハラ FIGHTING GAMERS！』99円均一など／『ゆうきまさみ初期作品集』『Fate/stay night HF』などもセール対象【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2168823.html
+- news | 窓の杜 | 2026-12-31 | 新年は電子書籍読み放題＆音楽聴き放題！Amazonで『Kindle＋』『Amazon Music Unlimited』のキャンペーン／『Kindle＋』3か月99円は1月4日、『Amazon Music Unlimited』3か月無料は1月11日まで【Book Watch/セール情報】 | https://forest.watch.impress.co.jp/docs/bookwatch/sale/2168824.html

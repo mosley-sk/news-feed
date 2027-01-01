@@ -1,5 +1,5 @@
 # Candidates — 2027-01-01 (Tokyo) — last 24h
-# 1508 eligible items, 1494 after mutes, 1318 distinct stories; top stories per section below.
+# 1424 eligible items, 1411 after mutes, 1252 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -48,24 +48,20 @@
   > SurgeXT Nightly Release This is the nightly release of SurgeXT. Surge nightlies are usually quite stable, but they may contain bugs or incomplete features.…
 
 ## music (63 stories)
+- 6.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | Jun Murakami JmRemote Hub | https://www.kvraudio.com/product/jmremote-hub-by-jun-murakami?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43684
+  > https://youtu.be/amGEFjrp39I Control Your Plugins from a Phone / Tablet Control my audio plugins from a phone or tablet on the same Wi-Fi. There is no app to install on the phone: it opens a page in its browser. Unlike existing MIDI control apps, the phone shows exactly the same UI as the plugin, and everything, including the meters, analyzers and all parameters, is fed back in real time. Read…
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | Jalopy Music Blood ORNG | https://www.kvraudio.com/product/blood-orng-by-jalopy-music?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43643
   > Blood ORNG is a free, open source kit for making your own audio plug-ins. You write the sound in Blood, or tell a coding agent what you want, and it builds a VST3 for Mac, Windows and Linux, and an Audio Unit on the Mac. MIT license. We're Jalopy Music. Coding agents wrote much of the kit. Read More
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | MSDplugins Razor Blaster Amplifier | https://www.kvraudio.com/product/razor-blaster-amplifier-by-msdplugins?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43663
   > Razor Blaster VST3: a free two-channel high-gain head in the style of the solid-state amps behind 90s groove metal. A fast, hard attack, lows that stay tight under palm mutes, and a top end that cuts through a full band. Channel 2 is high gain, channel 1 is clean, each with its own GAIN and MASTER, sharing BASS, MIDDLE, TREBLE, PRESENCE and REVERB. The hidden TRIM panel holds a 6-band EQ and a…
-- 4.5 | news | 2 sources: KVR Audio top stories; Rekkerd | 2026-12-28 | Bunker Samples releases three new Soundbox titles | https://www.kvraudio.com/news/bunker-samples-releases-three-new-soundbox-titles-70888?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70888
-  > Bunker Samples has released Soundbox editions of three of its Kontakt libraries: Sticks & Stones , Dan T'rung and Interlinked . All three run in Soundbox , the free customisable MPE sampler from Audiomodern. Sticks & Stones - Vietnamese Lithophone Vietnam has a long history of lithophones, tuned percussion instruments made from stone that produce a clear and resonant bell-like tone. Bunker…
-  also: https://rekkerd.org/bunker-samples-releases-soundbox-editions-of-sticks-stones-dan-trung-interlinked/
-- 4.5 | news | 2 sources: KVR new plugins & apps; KVR Audio instruments news | 2026-12-31 | Northtribe Productions updates Syllasyn to v1.3.0 - adds macOS Universal, Linux & redesigned UI | https://www.kvraudio.com/news/northtribe-productions-updates-syllasyn-to-v1-3-0---adds-macos-universal-linux-and-redesigned-ui-70923?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70923
-  > Northtribe Productions has updated Syllasyn , its offline synthesis-based singing speech synthesizer, to version 1.3.0. The v1.3.0 release expands Syllasyn into a full cross-platform instrument with native macOS Universal (Apple Silicon & Intel) and Linux x86_64 builds alongside Windows 64-bit, accompanied by a redesigned hardware-inspired user interface. New in v1.3.0: macOS Universal Support :…
-  also: https://www.kvraudio.com/product/ft2-pro-by-northtribe-productions?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43640
 - 4.0 | news | 1 sources: Synth Anatomy | 2026-12-31 | Best hardware experimental Synthesizer releases 2026 | https://synthanatomy.com/2026/12/best-hardware-experimental-synthesizer-releases-2026.html
   > Discover the best experimental hardware Synthesizer releases of 2026, including drone machines, fascinating noise boxes, and more. It is December 31st, and I am wrapping up 2026 just as I have in previous years—with my [...] The post Best hardware experimental Synthesizer releases 2026 appeared first on SYNTH ANATOMY .
 - 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-31 | Peter Semiletov updates Drumlabooh (Free Open Source VST3/LV2) to v15.0 for Windows and Linux | https://www.kvraudio.com/news/peter-semiletov-updates-drumlabooh-free-open-source-vst3-lv2-to-v15-0-for-windows-and-linux-70930?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70930
-  > Peter Semiletov has updated Drumlabooh to version 15.0. Main changes : Added a Tabla drumkit mapped for two-handed playing. Replaced the "Ignore MIDI velocity"…
+  > Peter Semiletov has updated Drumlabooh to version 15.0. Main changes : Added a Tabla drumkit mapped for two-handed playing. Replaced the "Ignore MIDI velocity" toggle with a continuous "Vel Sens" slider (far right = old default, far left = ignore velocity). Simplified loading folders of one-shots as drumkits: you can now drag and drop a drumkit folder (containing one-shots or a drumkit in a…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-31 | OT Audio updates OT DeClicker to v3.10 – Voice mode, rebuilt crackle detection, runs live in OBS Studio | https://www.kvraudio.com/news/ot-audio-updates-ot-declicker-to-v3-10-voice-mode-rebuilt-crackle-detection-runs-live-in-obs-studio-70921?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70921
   > OT Audio has released OT DeClicker 3.10.1, a free update to its vocal repair plugin that combines declick, decrackle and de-plosive in one VST3/AU/CLAP plugin…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2026-12-31 | Archivio 3003 Master Out | https://www.kvraudio.com/product/master-out-by-archivio-3003?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43676
-  > Master Out is a Max for Live audio effect for mastering dub techno in Ableton Live. It brings an eight-band EQ, bus and three-band compression, oversampled…
+- 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-31 | ChilledPunks releases CP Studio 2027 - free DAW for Windows | https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844
+  > ChilledPunks has released CP Studio 2027 , Our Brand new DAW for Windows with instruments and effects built in. It is aimed at beatmakers and producers working…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2026-12-31 | Soundtoys’ Crystallizer is so much more than crystal echoes: sound guide | https://cdm.link/soundtoys-crystallizer-sound-guide/
   > It's a pitch-shifting granular reverse echo synthesizer. Or it's the bride of classic 80s effect "Crystal Echoes" -- Terminator 2 to the Eventide H3000's…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-31 | PhotonDSP releases 3D GammaDelay & 3D WideEngine fully interactive 3D virtual audio devices | https://rekkerd.org/photondsp-releases-3d-gammadelay-3d-wideengine-fully-interactive-3d-virtual-audio-devices/
@@ -74,6 +70,8 @@
   > Luigi Favaro wrote in to share about two free effect plugins for Windows, macOS and Linux (VST3, AU and LV2). LXC-90 is a stereo reverb in the spirit of the…
 - 4.0 | news | 1 sources: Rekkerd | 2026-12-31 | AMXOS brings Ghostprint and Grave Static to Akai MPC + AMX Nimbus and Stereo Utility released | https://rekkerd.org/amxos-brings-ghostprint-and-grave-static-to-akai-mpc-amx-nimbus-and-stereo-utility-released/
   > AMXOS has released two stereo effects for standalone Akai MPC hardware and MPC 3 Desktop. Joining them on Windows and macOS are a new four-band upward expander…
+- 4.0 | news | 1 sources: KVR Audio top stories | 2026-12-31 | MIDIMood updates Kameleono to v2.5 with native Apple Silicon support | https://www.kvraudio.com/news/midimood-updates-kameleono-to-v2-5-with-native-apple-silicon-support-70915?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70915
+  > MIDIMood has updated Kameleono , its MIDI multi-effect plugin with an arpeggiator, sequencer and chord player, to version 2.5. New : Runs natively on Apple…
 
 ## audio (9 stories)
 - 4.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2026-12-31 | SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays | https://arxiv.org/abs/2612.48919
@@ -89,7 +87,7 @@
 - 1.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2026-12-31 | EvSpeech: Learning to Reconstruct Speech with an Event Camera | https://arxiv.org/abs/2612.47419
   > This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle…
 
-## tech (154 stories)
+## tech (153 stories)
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2026-12-31 | A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot | https://arxiv.org/abs/2612.47760
   > Learning-based seam tracking remains vulnerable to the sim-to-real gap, where policies that perform reliably in simulation may fail when deployed on physical robots. Observation fields, task-space actions, coordinate frames, units, timing, command freshness, and controller ownership are often specified by different software layers. We present ABBpy as a modular, auditable, executable, and…
 - 4.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-30 | IBM ends U.S. visa sponsorship for most positions in its consulting division | https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
@@ -112,29 +110,30 @@
   > Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled…
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-31 | Every new Democrat in the House has campaign money from people at Anthropic | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
   > Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL:…
+  also: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2026-12-31 | ChatGPT Desktop uploads local code with training and analytics off | https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
   > https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672…
 
-## computing (47 stories)
+## computing (55 stories)
 - 3.0 | news | 1 sources: MacRumors | 2026-12-31 | Apple Declares the Last 15-Inch MacBook Pro Obsolete | https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/
   > Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list , meaning it is generally no longer eligible for hardware service. Apple considers products to be obsolete once more than seven years have passed since it stopped distributing them for sale. Mac laptops may still be eligible for battery-only repairs for up to 10 years, subject to parts…
 - 3.0 | news | 1 sources: Tom's Hardware | 2026-12-31 | NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027 | https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027
   > In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures…
 - 3.0 | news | 1 sources: Tom's Hardware | 2026-12-31 | Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27 | https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27
   > Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the…
+- 3.0 | news | 1 sources: INTERNET Watch | 2026-12-31 | Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される | https://internet.watch.impress.co.jp/docs/news/2168816.html
+  > Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードのコピーが持ち出されたと発表した。
 - 3.0 | news | 1 sources: MacRumors | 2026-12-31 | ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac | https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps/
   > ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac. When OpenAI brought Codex to the ChatGPT app in May, iPhone users could pick up a coding session running on a paired Mac. The live previews that OpenAI announced on December 28 use Codex Cloud, which runs coding tasks on the company's own computers. To get started, iPhone users…
 - 3.0 | news | 1 sources: Tom's Hardware | 2026-12-31 | Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers | https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers
-  > A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.
+  > A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked…
 - 1.5 | news | 2 sources: Tom's Hardware; MacRumors | 2026-12-30 | Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur | https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/
   > Meta's chief AI officer Alexandr Wang apologized for disparaging comments about human intelligence that also included a slur. In a 45-minute discussion with…
   also: https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio
 - 1.0 | news | 1 sources: gHacks | 2026-12-31 | Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch | https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/
   > Intel Computing Improvement Program, an optional data collection app from Intel, wrote 11.5GB to a laptop's SSD in one day, according to measurements by the…
-- 1.0 | news | 1 sources: gHacks | 2026-12-31 | glibc Flaw Let Local Users Get Root on Most Linux Distributions for 26 Years | https://www.ghacks.net/2026/12/31/glibc-flaw-cve-2026-136270-linux-root/
-  > A glibc flaw tracked as CVE-2026-136270 lets a local user without admin rights get root on default installs of Debian, Ubuntu Desktop, Fedora, RHEL, Amazon…
 
-## security (39 stories)
+## security (40 stories)
 - 6.0 | official | 1 sources: Microsoft Security Update Guide | 2026-12-29 | CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability | https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560
   > Updated an acknowledgement. This is an informational change only.
   also: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898
@@ -219,7 +218,7 @@
   > Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches three security issues, including a _payload.json leak. Vue ^3.5.46 is now required. By Daniel Curtis
 - 3.0 | official | 1 sources: Node.js | 2026-12-30 | Node.js 27.0.0-alpha.0.6.0 (Alpha) | https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0
 
-## world (169 stories)
+## world (148 stories)
 - 5.5 | news | 4 sources: New York Times World; France 24; Japan Today; CNBC Top News | 2026-12-31 | Iran 'loaded, locked' as Trump reportedly mulls new strikes | https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes
   > Iran's top diplomat on Thursday warned Tehran was "loaded and locked" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missiles at America's Gulf allies in the early weeks of the war, would respond to any new strikes. FRANCE 24's International Affairs Editor…
   also: https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html https://japantoday.com/category/world/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes3
@@ -230,7 +229,7 @@
   > Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.
   also: https://japantoday.com/category/world/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners
 
-## japan (282 stories)
+## japan (235 stories)
 - 6.0 | news | 1 sources: The Japan Times | 2026-12-31 | Bank of Japan might be forced to tighten in 2027 more than forecast | https://www.japantimes.co.jp/business/2026/12/31/markets/yearedner-boj-monetary/
   > Inflation and a weak yen mean that two increases might not be enough and that rates might not pause at 2%.
 - 4.0 | news | 3 sources: NPR World; The Japan Times; Japan Today | 2026-12-31 | At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades | https://japantoday.com/category/world/at-least-65-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades
@@ -238,11 +237,11 @@
   also: https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/
 - 4.0 | news | 1 sources: Nikkei Asia |  | Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency | https://asia.nikkei.com/business/markets/currencies/yen-ends-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency
 
-## markets (49 stories)
-- 4.0 | news | 1 sources: WSJ Markets | 2026-12-30 | Opinion | Delaware May Give Companies Another Reason to Flee | https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main
-  > Draft legislation would give public pension funds more power to force left-wing shareholder votes.
+## markets (43 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2026-12-31 | Copper prices jump the most since July 2025 after Trump’s 15% tariff | https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html
   > Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.
+- 3.0 | news | 1 sources: CNBC Top News | 2026-12-31 | Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more | https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html
+  > Follow along as CNBC highlights the biggest moves of the day.
 
 ## science (21 stories)
 - 4.0 | institute | 1 sources: MIT News (research) | 2026-12-31 | AI-powered approach could unlock more powerful magnets for fusion energy | https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231

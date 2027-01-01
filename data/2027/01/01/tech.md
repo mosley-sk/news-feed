@@ -1,4 +1,4 @@
-# tech — 2027-01-01 (Tokyo) — 39 items
+# tech — 2027-01-01 (Tokyo) — 50 items
 # kind | source | published | title | link
 
 - news | Hacker News (200+ points) | 2026-12-31 | Chromium, The open-source web browser Google Chrome is built from, is in F-Droid | https://f-droid.org/packages/org.chromium.chrome.fdroid/
@@ -9,13 +9,20 @@
 - news | Hacker News (200+ points) | 2026-12-31 | Most frontier labs are tracking you, and you cannot stop them | https://awfulaitools.com/blog
 - news | Hacker News (200+ points) | 2026-12-31 | River-1-Base: 2.66T-parameter open-weight model | https://river.ai/river-1-base
 - news | Hacker News (200+ points) | 2026-12-31 | Every new Democrat in the House has campaign money from people at Anthropic | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic
+- news | Hacker News (200+ points) | 2026-12-31 | Grok 5 | https://spacexsi.com/news/grok-5
+- news | Hacker News (200+ points) | 2026-12-31 | Tattle HN: Opus 5.5 is aggressivly checking licenses | https://news.ycombinator.com/item?id=51139671
+- news | Hacker News (200+ points) | 2026-12-31 | What Do People Do All Day? | https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
 - blog | Hugging Face blog | 2026-12-30 | Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data | https://huggingface.co/blog/agentic-resource-discovery
 - news | IEEE Spectrum | 2026-12-31 | Engineer Turns Basic Computer Science Into a Family Board Game | https://spectrum.ieee.org/computer-science-board-game
+- blog | Simon Willison | 2026-12-31 | Grok 5 and River-1-Base | https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+- blog | Simon Willison | 2026-12-31 | unkernel | https://simonwillison.net/2026/Dec/31/unkernel/
+- blog | Simon Willison | 2027-01-01 | Quoting Ben Collins | https://simonwillison.net/2027/Jan/1/ben-collins/
 - news | TechCrunch | 2026-12-31 | Nearly 190 new unicorns were minted in 2026 — here they are | https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
 - news | TechCrunch | 2026-12-31 | The next wave of fusion power startups promise to do it cheaper and faster | https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
 - news | TechCrunch | 2026-12-31 | Elizabeth Holmes heads into 2027 still fighting her conviction | https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/
 - news | TechCrunch | 2026-12-31 | The AI graveyard: a running list of projects and startups that didn’t make it | https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
 - news | TechCrunch | 2026-12-31 | AI is coming up with math that even experts find strange | https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+- news | TechCrunch | 2027-01-01 | The government squeezes in one more startup stake before 2027 | https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/
 - news | Techmeme | 2026-12-31 | Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters) | https://www.techmeme.com/261231/p10#a261231p10
 - news | Techmeme | 2026-12-31 | France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg) | https://www.techmeme.com/261231/p11#a261231p11
 - news | Techmeme | 2026-12-31 | Ethereum researcher Justin Drake urges users to "safely" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin) | https://www.techmeme.com/261231/p12#a261231p12
@@ -28,6 +35,10 @@
 - news | Techmeme | 2026-12-31 | The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg) | https://www.techmeme.com/261231/p19#a261231p19
 - news | Techmeme | 2026-12-31 | SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence) | https://www.techmeme.com/261231/p20#a261231p20
 - news | Techmeme | 2026-12-31 | Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac) | https://www.techmeme.com/261231/p21#a261231p21
+- news | Techmeme | 2026-12-31 | Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis) | https://www.techmeme.com/261231/p22#a261231p22
+- news | Techmeme | 2026-12-31 | Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes) | https://www.techmeme.com/261231/p23#a261231p23
+- news | Techmeme | 2026-12-31 | How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg) | https://www.techmeme.com/261231/p24#a261231p24
+- news | Techmeme | 2027-01-01 | DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor) | https://www.techmeme.com/261231/p25#a261231p25
 - news | The Register | 2026-12-31 | Acorn A3000 finds new life in a modern desktop companion | https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
 - news | The Register | 2026-12-31 | Pushing 50, Voyager 1 returns to science operations | https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
 - news | The Register | 2026-12-31 | Ladybird browser flies onto Windows | https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719
