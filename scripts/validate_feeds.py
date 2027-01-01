@@ -11,7 +11,8 @@ REQUIRED = ("nhk-main", "nhk-science", "nhk-politics", "nhk-economy",
             "moj-info", "moj-exams", "moj-news", "who-news-gn")
 REVIEW = ("mw-pulse", "mw-top", "kym-news", "kym-editorial", "kym-entries", "who-news",
           "nature", "biogerontology")
-STUDIO_PROBES = ('surge-xt', 'shortcircuit-xt', 'cardinal', 'dexed', 'carla', 'lsp-plugins', 'chow-dsp', 'clap', 'juce', 'supercollider', 'pure-data', 'ardour', 'libre-arts', 'linux-audio', 'audacity', 'sonic-pi', 'plugdata', 'tonejs', 'sfizz', 'sonobus', 'project-zero', 'trailofbits', 'hackernews-security', 'veracrypt', 'cryptomator', 'keepassxc', 'bitwarden', 'restic', 'borgbackup', 'frigate', 'llama-cpp', 'ollama', 'mlx', 'mlx-lm', 'open-webui', 'whispercpp', 'ultimate-vr', 'apple-ml', 'windows-blog', 'synology-advisories', 'msrc-sug', 'japan-icon', 'japan-cmusic', 'mozilla-blog')
+STUDIO_PROBES = ('surge-xt', 'shortcircuit-xt', 'cardinal', 'dexed', 'carla', 'lsp-plugins', 'chow-dsp', 'clap', 'juce', 'supercollider', 'pure-data', 'ardour', 'libre-arts', 'linux-audio', 'audacity', 'sonic-pi', 'plugdata', 'tonejs', 'sfizz', 'sonobus', 'project-zero', 'trailofbits', 'hackernews-security', 'veracrypt', 'cryptomator', 'keepassxc', 'bitwarden', 'restic', 'borgbackup', 'frigate', 'llama-cpp', 'ollama', 'mlx', 'mlx-lm', 'open-webui', 'whispercpp', 'ultimate-vr', 'apple-ml', 'windows-blog', 'synology-advisories', 'msrc-sug', 'japan-icon', 'japan-cmusic', 'mozilla-blog',
+                 'ubuntu-usn', 'debian-dsa', 'objective-see', 'android-dev', 'drumlabooh', 'faust-dsp', 'jasm', 'immich', 'codex-releases')
 ORIGINAL_JIJI = "https://news.google.com/rss/search?q=site%3Ajiji.com%20when%3A1d&hl=ja&gl=JP&ceid=JP%3Aja"
 
 def main():

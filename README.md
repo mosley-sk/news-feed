@@ -112,3 +112,14 @@ collection; version-only release titles include the project name. Source parse s
 is not independent verification, nor does a nightly or release candidate establish a
 stable release. The collector is still deterministic and requires no AI. No existing
 source IDs, archive paths, schedule triggers or previous published data were removed.
+
+## 2027-01-01 priority source expansion
+
+Nine source-review targets added: Ubuntu and Debian security notices, Objective-See,
+Android Developers Blog, Drumlabooh, FAUST DSP, Journal on Audio, Speech, and Music
+Processing, Immich and OpenAI Codex releases. They are explicitly full-cycle (`core: false`),
+with bounded caps and source-specific freshness limits. Release feeds use project title
+prefixes and existing release-channel labeling. New sources are included in the read-only
+studio validation probes. Existing source IDs, archive data, rankings and schedules are
+unchanged. Initial feed backfill is not new reporting; assess editorial contribution and
+freshness across subsequent weeks before considering additional sources or faster cadence.

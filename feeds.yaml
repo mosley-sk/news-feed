@@ -481,3 +481,14 @@ feeds:
   - {"id": "japan-icon", "name": "ICON", "section": "proaudio", "kind": "news", "url": "https://icon.jp/feed", "lang": "ja", "max": 12}
   - {"id": "japan-cmusic", "name": "Computer Music Japan", "section": "proaudio", "kind": "news", "url": "https://computermusic.jp/feed/", "lang": "ja", "max": 12}
   - {"id": "mozilla-blog", "name": "Mozilla Hacks", "section": "computing", "kind": "blog", "url": "https://hacks.mozilla.org/feed/", "max": 12, "stale_after_days": 180, "core": false}
+
+  # ── 2027-01-01 priority source-review additions — full collection only ──
+  - {"id":"ubuntu-usn","name":"Ubuntu Security Notices","section":"security","kind":"official","url":"https://ubuntu.com/security/notices/rss.xml","max":10,"stale_after_days":30,"core":false}
+  - {"id":"debian-dsa","name":"Debian Security Advisories","section":"security","kind":"official","url":"https://www.debian.org/security/dsa","max":15,"stale_after_days":30,"core":false}
+  - {"id":"objective-see","name":"Objective-See","section":"security","kind":"blog","url":"https://objective-see.org/rss.xml","max":8,"stale_after_days":120,"core":false}
+  - {"id":"android-dev","name":"Android Developers Blog","section":"computing","kind":"official","url":"https://android-developers.googleblog.com/feeds/posts/default","max":8,"stale_after_days":90,"core":false}
+  - {"id":"drumlabooh","name":"Drumlabooh","section":"proaudio","kind":"official","url":"https://github.com/psemiletov/drumlabooh/releases.atom","max":5,"stale_after_days":365,"core":false,"title_prefix":true}
+  - {"id":"faust-dsp","name":"FAUST DSP","section":"proaudio","kind":"official","url":"https://github.com/grame-cncm/faust/releases.atom","max":5,"stale_after_days":365,"core":false,"title_prefix":true}
+  - {"id":"jasm","name":"Journal on Audio, Speech, and Music Processing","section":"audio","kind":"journal","url":"https://link.springer.com/search.rss?facet-journal-id=13636&sortOrder=newestFirst","max":12,"stale_after_days":120,"core":false}
+  - {"id":"immich","name":"Immich","section":"infrastructure","kind":"official","url":"https://github.com/immich-app/immich/releases.atom","max":5,"stale_after_days":120,"core":false,"title_prefix":true}
+  - {"id":"codex-releases","name":"OpenAI Codex","section":"development","kind":"official","url":"https://github.com/openai/codex/releases.atom","max":8,"stale_after_days":60,"core":false,"title_prefix":true}
