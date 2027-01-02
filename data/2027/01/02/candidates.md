@@ -1,5 +1,5 @@
 # Candidates — 2027-01-02 (Tokyo) — last 24h
-# 1136 eligible items, 1131 after mutes, 978 distinct stories; top stories per section below.
+# 1139 eligible items, 1134 after mutes, 984 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -45,7 +45,7 @@
 - 1.0 | news | 1 sources: Sound On Sound | 2027-01-01 | Fryette launch the ZMACS 8X8 | https://www.soundonsound.com/news/fryette-launch-zmacs-8x8
   > The ZMACS 8X8 doubles up on the capacity of the existing ZMACS 4X4, providing enough connectivity to hook up eight amps and eight cabinets.
 
-## music (49 stories)
+## music (54 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | makrofon Voice-Mini: ANONYMOUS | https://www.kvraudio.com/product/voice-mini-anonymous-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43716
   > Anonymous: everyone hears you. Nobody knows who . Audio dry/wet demos on www.makrofon.org ! A real-time disguised voice: you sound like the witness on TV who must not be recognised, deep, heavy and clearly changed. You know it from every crime documentary: a face in the dark and a voice that has clearly been changed. Talk normally and you sound like the silhouette in the interview. There are no…
   also: https://www.kvraudio.com/product/voice-mini-behind-you-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43718 https://www.kvraudio.com/product/voice-mini-creepy-doll-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43717
@@ -60,18 +60,18 @@
   > Sydalesis has updated Sydrev (1.3) and Sydalesis (6.5) with a new look as well as ODX16 8.0 with a complete redesign. Sydrev 1.3 (macOS, Windows) New interface. Every surface is redrawn: brushed-metal panels, recessed fields, raised buttons, and one glass display with glowing traces and LED meters. New machined-metal knobs with a fluted grip, a polished edge and a spun cap. They stay sharp at any…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2027-01-01 | Dreeemwave New Year Sale: save up to 41% on Snipper, Bassliner advanced pattern generators | https://www.kvraudio.com/news/dreeemwave-new-year-sale-save-up-to-41-on-snipper-bassliner-advanced-pattern-generators-70944?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70944
   > Dreeemwave has launched its New Year sale , offering discounts of up to 41% on its bassline, harmony and sample slicing generator plugins. After January 10,…
+- 4.0 | news | 1 sources: Synth Anatomy | 2027-01-01 | Happy New Year 2027: a recap, I didn’t build a plugin and a look into the future | https://synthanatomy.com/2027/01/happy-new-year-2027-a-recap-i-didnt-build-a-plugin-and-a-look-into-the-future.html
+  > I wish you a happy New Year 2027: a recap, I didn’t build a plugin, and a look into the future of Synth Anatomy. 2026 is now history; the first day of 2027 has…
+- 4.0 | news | 1 sources: CDM (Create Digital Music) | 2027-01-02 | Sound code skill-up: a sprawling new free Csound website | https://cdm.link/new-free-csound-website/
+  > No tool is interwoven with the history of computer music and DSP like Csound and its predecessor MUSIC by Max Mathews. Dr. B's Csound Instrument Library brings…
+- 4.0 | news | 1 sources: KVR Audio top stories | 2027-01-01 | FMJ-Software releases Awave Studio v13.0 | https://www.kvraudio.com/news/fmj-software-releases-awave-studio-v13-0-70951?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70951
+  > FMJ-Software has updated Awave Studio , their editor and format converter for sampled instruments and all types of audio files. Version 13.0 is a major update,…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2026-12-31 | ChilledPunks releases CP Studio 2027 - free DAW for Windows | https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844
   > ChilledPunks has released CP Studio 2027 , Our Brand new DAW for Windows with instruments and effects built in. It is aimed at beatmakers and producers working…
 - 1.0 | news | 1 sources: MusicRadar | 2027-01-01 | Singer-songwriter Eloise talks voice notes, vocal harmonies and learning guitar by watching YouTube | https://www.musicradar.com/artists/best-of-2026-i-dont-know-any-of-the-chord-names-i-would-describe-my-guitar-playing-style-as-nothing-technical-its-technically-bad-actually-but-it-feels-correct-singer-songwriter-eloise-talks-voice-notes-vocal-harmonies-and-learning-guitar-by-watching-youtube-clone
   > “I don't write any lyrics down, because I've always had this rule, which is if it's a good song and you have got your feelings right, you will remember it the…
 - 1.0 | news | 1 sources: MusicRadar | 2027-01-01 | "The record company went berserk”: How Pat Benatar and Neil Giraldo had to fight to release Love Is A Battlefield | https://www.musicradar.com/artists/singles-albums/best-of-2026-they-refused-it-and-told-me-either-change-the-beat-change-the-tempo-take-the-talking-out-take-the-whistling-out-or-we-wont-release-it-how-pat-benatar-and-neil-giraldo-had-to-fight-to-release-their-1983-classic-clone
   > Love Is a Battlefield introduced the Linn Drum into mainstream rock
-- 1.0 | news | 1 sources: Gearnews | 2027-01-01 | How to Learn Guitar More Effectively in 2027 | https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/
-  > Understanding how to learn guitar more effectively is vital for making progress. Here's how to push past the beginner barrier. The post How to Learn Guitar…
-- 1.0 | news | 1 sources: Gearnews | 2027-01-01 | Happy New Year 2027: Gearnews Wishes You a Music-Filled Year | https://www.gearnews.com/happy-new-year-2027-gearnews/
-  > Ready for a happy New Year 2027? We look forward to the year ahead and ask the big question of the day: what’s your musical New Year’s resolution? The post…
-- 1.0 | news | 1 sources: Rekkerd | 2027-01-01 | Happy New Year! | https://rekkerd.org/happy-new-year-2027/
-  > Hey there, I hope you’ve had a good start to 2027! First of all, I want to thank all my regular visitors, contributors and supporters! I started this place 20+…
 
 ## audio (13 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.SD (sound) | 2027-01-01 | From Signals to Evidence: Interpretable Underwater Acoustic Target Sensing with Large Language Model - Part III: Cooperative Sensing via Semantic Fusion | https://arxiv.org/abs/2612.50604
@@ -87,7 +87,7 @@
 - 1.5 | preprint | 1 sources: arXiv eess.AS (audio & speech) | 2027-01-01 | Robust Streaming ASR with Decoupled Separation and Recognition | https://arxiv.org/abs/2612.49410
   > Real-time speech transcription that is robust to background noise, room reverberation, and interfering speakers is critical for many real-world automatic…
 
-## tech (122 stories)
+## tech (124 stories)
 - 5.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2027-01-01 | Serving {\pi}0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes | https://arxiv.org/abs/2612.50598
   > Vision-language-action (VLA) policies such as {\pi}0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve {\pi}0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16)…
 - 4.5 | preprint | 1 sources: arXiv cs.RO (robotics) | 2027-01-01 | Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation | https://arxiv.org/abs/2612.49881
@@ -98,8 +98,8 @@
   > Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it […]
 - 3.0 | news | 1 sources: Techmeme | 2027-01-01 | Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support) | https://www.techmeme.com/270101/p10#a270101p10
   > Claude Support : Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases — We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud.
-- 3.0 | news | 1 sources: Hacker News (200+ points) | 2027-01-01 | What if the bottleneck is software demand, not supply? | https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
-  > Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL:…
+- 3.0 | news | 1 sources: Hacker News (200+ points) | 2027-01-01 | Newer Claude seems more willing to implement user tracking | https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+  > Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL:…
   also: https://microsoft.github.io/TRELLIS.3/ https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
 - 3.0 | news | 1 sources: Hacker News (200+ points) | 2027-01-01 | Tell HN: You can't ever change your Anthropic email | https://news.ycombinator.com/item?id=51145835
   > I am sure this "isn't news" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot…
@@ -114,7 +114,7 @@
 - 3.0 | official | 1 sources: llama.cpp | 2027-01-01 | llama.cpp: b13888 | https://github.com/ggml-org/llama.cpp/releases/tag/b13888
   > jinja : count characters instead of bytes in string length, index, slice and loops ( #36396 ) jinja : count characters instead of bytes in string length,…
 
-## computing (41 stories)
+## computing (42 stories)
 - 3.0 | news | 1 sources: gHacks | 2027-01-01 | NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly | https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/
   > The NSA cryptography warning published with four other US agencies on December 30 names the algorithms to replace on an accelerated timeline. Thank you for being a Ghacks reader. The post NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly appeared first on gHacks .
 - 3.0 | news | 1 sources: Tom's Hardware | 2027-01-01 | China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers | https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers
@@ -132,12 +132,12 @@
 - 1.0 | news | 1 sources: gHacks | 2027-01-01 | Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content | https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/
   > The Ladybird browser is now available for Windows as an alpha, starting with version 2026.53.0. Andreas Kling announced the Windows build on December 30, and a…
 
-## security (19 stories)
+## security (18 stories)
 - 3.0 | news | 1 sources: The Hacker News | 2027-01-01 | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates | https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
   > ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and
 - 3.0 | official | 1 sources: Debian Security Advisories | 2027-01-02 | DSA-6744-1 libimage-exiftool-perl - security update | https://lists.debian.org/debian-security-announce/2027/msg00001.html
   > https://security-tracker.debian.org/tracker/DSA-6744-1
-  also: https://lists.debian.org/debian-security-announce/2026/msg00666.html https://lists.debian.org/debian-security-announce/2026/msg00665.html
+  also: https://lists.debian.org/debian-security-announce/2027/msg00000.html
 - 3.0 | official | 1 sources: Ubuntu Security Notices | 2026-12-31 | USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities | https://ubuntu.com/security/notices/USN-9944-1
   > Duoming Zhou discovered that the Chelsio T4/T5/T6 Ethernet driver in the Linux kernel did not properly handle device removal, leading to a use- after-free vulnerability. A privileged local attacker could use this to cause a denial of service (system crash). (CVE-2023-4133) It was discovered that the ACPI subsystem in the Linux kernel did not properly manage locking when taking physical device…
   also: https://ubuntu.com/security/notices/USN-9940-2
@@ -231,7 +231,7 @@
 - 3.0 | news | 1 sources: CNBC Top News | 2027-01-01 | Cuba, Nicaragua depending on China for drone systems, US intelligence says | https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html
   > Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's "offensive drone and missile program."
 
-## science (46 stories)
+## science (45 stories)
 - 4.5 | journal | 1 sources: Science Advances | 2027-01-01 | Thirteen years later, fault deformation and persistent low stress in the maximum slip area of the 2011 Mw 9.1 Tohoku-Oki earthquake | https://www.science.org/doi/abs/10.1126/sciadv.aeh4793?af=R
   > Science Advances, Volume 13, Issue 1, January 2027.
 - 4.5 | journal | 1 sources: Science Advances | 2027-01-01 | A mechanical theory for the formation of short association fibers in the brain | https://www.science.org/doi/abs/10.1126/sciadv.aef8487?af=R

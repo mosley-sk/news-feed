@@ -1,4 +1,4 @@
-# tech — 2027-01-02 (Tokyo) — 42 items
+# tech — 2027-01-02 (Tokyo) — 49 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2027-01-01 | Our favorite moments of 2026 | https://www.404media.co/our-favorite-moments-of-2026/
@@ -13,11 +13,15 @@
 - news | Hacker News (200+ points) | 2027-01-01 | Tell HN: You can't ever change your Anthropic email | https://news.ycombinator.com/item?id=51145835
 - news | Hacker News (200+ points) | 2027-01-01 | localhost has automatic subdomains | https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
 - news | Hacker News (200+ points) | 2027-01-01 | Ask HN: What career will you switch to when AI replaces developers? | https://news.ycombinator.com/item?id=51146328
+- news | Hacker News (200+ points) | 2027-01-01 | Ask HN: What tools are you using to avoid AI lock in? | https://news.ycombinator.com/item?id=51147014
 - news | Hacker News (200+ points) | 2027-01-01 | Silicon Valley's obsession with AI looks a lot like religion (2024) | https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
 - news | Hacker News (200+ points) | 2027-01-01 | The frustrations of Show HN in the AI age | https://timjansen.id/p/feed/post/21
 - news | Hacker News (200+ points) | 2027-01-01 | What if the bottleneck is software demand, not supply? | https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
+- news | Hacker News (200+ points) | 2027-01-01 | Chongqing on Cyberpunk 35mm | https://shellzine.net/chongqing-on-cyberpunk-35mm/
+- news | Hacker News (200+ points) | 2027-01-01 | Newer Claude seems more willing to implement user tracking | https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
 - news | Hacker News (200+ points) | 2027-01-01 | TRELLIS.3 | https://microsoft.github.io/TRELLIS.3/
 - news | Hacker News (200+ points) | 2027-01-01 | OoOpsie: A new project from Matt Godbolt | https://ooopsie.dev/#program=sum-array
+- news | Hacker News (200+ points) | 2027-01-01 | Tell HN: Travis CI shutting down by July 2027 | https://news.ycombinator.com/item?id=51150413
 - official | Ollama | 2027-01-01 | Ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183) | https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3
 - news | TechCrunch | 2027-01-01 | SPACs are back, and robot makers are lining up to use them | https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
 - news | TechCrunch | 2027-01-01 | How to regain control of your feed if you’re sticking with social media | https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
@@ -29,12 +33,15 @@
 - news | Techmeme | 2027-01-01 | AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget) | https://www.techmeme.com/270101/p11#a270101p11
 - news | Techmeme | 2027-01-01 | A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge) | https://www.techmeme.com/270101/p12#a270101p12
 - news | Techmeme | 2027-01-01 | US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI) | https://www.techmeme.com/270101/p13#a270101p13
+- news | Techmeme | 2027-01-01 | PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire) | https://www.techmeme.com/270101/p14#a270101p14
+- news | Techmeme | 2027-01-01 | China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian) | https://www.techmeme.com/270101/p15#a270101p15
 - news | The Register | 2027-01-01 | Meet Blood, an agent-first programming language coders actually enjoy | https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776
 - news | The Verge | 2027-01-01 | Meet the new tech laws of 2027 | https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
 - news | The Verge | 2027-01-01 | What to expect at CES 2027 | https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
 - news | The Verge | 2027-01-01 | Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain | https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein
 - news | The Verge | 2027-01-01 | Anthropic says it ‘unintentionally’ sent chat and location data to a third party | https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
 - news | The Verge | 2027-01-01 | Google raises Pixel 11 prices by up to $350 | https://www.theverge.com/tech/1063999/google-pixel-11-price-hike
+- news | The Verge | 2027-01-01 | Plaud says a hacker may have accessed your private recordings and conversations | https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
 - news | Wired | 2027-01-01 | Best Portable Blenders of 2027: Ninja, Nutribullet | https://www.wired.com/story/best-portable-blenders-2027/
 - news | Wired | 2027-01-01 | Best Humidifier for Home, Travel & More (2026) | https://www.wired.com/story/best-humidifiers/
 - news | Wired | 2027-01-01 | Hyte Y50 Review: A PC Case With Endless Aura | https://www.wired.com/review/hyte-y50/
