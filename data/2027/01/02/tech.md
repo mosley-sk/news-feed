@@ -1,4 +1,4 @@
-# tech — 2027-01-02 (Tokyo) — 49 items
+# tech — 2027-01-02 (Tokyo) — 70 items
 # kind | source | published | title | link
 
 - news | 404 Media | 2027-01-01 | Our favorite moments of 2026 | https://www.404media.co/our-favorite-moments-of-2026/
@@ -8,11 +8,13 @@
 - news | Ars Technica | 2027-01-01 | Meet the NSA's top secret hidden figures: the Queens of Code | https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/
 - news | Ars Technica | 2027-01-01 | Bacterial debris can reset cells' internal clocks | https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
 - news | Ars Technica | 2027-01-01 | Exotic quantum vortexes can be modeled with soap bubbles | https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
+- news | Hacker News (200+ points) | 2026-12-28 | Vim flaw allows Linux, macOS command execution when opening files | https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
 - news | Hacker News (200+ points) | 2027-01-01 | Dow dumped record amount of likely cancer-causing toxin into Mississippi River | https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/
 - news | Hacker News (200+ points) | 2027-01-01 | A toy phone sold on Amazon had a hidden program in it to check in and send texts | https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
 - news | Hacker News (200+ points) | 2027-01-01 | Tell HN: You can't ever change your Anthropic email | https://news.ycombinator.com/item?id=51145835
 - news | Hacker News (200+ points) | 2027-01-01 | localhost has automatic subdomains | https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
 - news | Hacker News (200+ points) | 2027-01-01 | Ask HN: What career will you switch to when AI replaces developers? | https://news.ycombinator.com/item?id=51146328
+- news | Hacker News (200+ points) | 2027-01-01 | Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer | https://ooopsie.dev/
 - news | Hacker News (200+ points) | 2027-01-01 | Ask HN: What tools are you using to avoid AI lock in? | https://news.ycombinator.com/item?id=51147014
 - news | Hacker News (200+ points) | 2027-01-01 | Silicon Valley's obsession with AI looks a lot like religion (2024) | https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
 - news | Hacker News (200+ points) | 2027-01-01 | The frustrations of Show HN in the AI age | https://timjansen.id/p/feed/post/21
@@ -22,7 +24,12 @@
 - news | Hacker News (200+ points) | 2027-01-01 | TRELLIS.3 | https://microsoft.github.io/TRELLIS.3/
 - news | Hacker News (200+ points) | 2027-01-01 | OoOpsie: A new project from Matt Godbolt | https://ooopsie.dev/#program=sum-array
 - news | Hacker News (200+ points) | 2027-01-01 | Tell HN: Travis CI shutting down by July 2027 | https://news.ycombinator.com/item?id=51150413
+- news | Hacker News (200+ points) | 2027-01-01 | The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader | https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/
+- news | Hacker News (200+ points) | 2027-01-02 | 174 new Polymarket accounts bet 18.6x normal before the Iran strike | https://www.petervijeh.com/projects/iran-strike
+- news | Hacker News (200+ points) | 2027-01-02 | Stewart Brand has died | https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
+- news | IEEE Spectrum | 2027-01-01 | The Trillion-Dollar Dead Heat in R&D Spending | https://spectrum.ieee.org/rd-spending
 - official | Ollama | 2027-01-01 | Ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183) | https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3
+- blog | Simon Willison | 2027-01-01 | 2026 in LLMs: The year of tools in a loop | https://simonwillison.net/2027/Jan/1/2026-in-llms/
 - news | TechCrunch | 2027-01-01 | SPACs are back, and robot makers are lining up to use them | https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/
 - news | TechCrunch | 2027-01-01 | How to regain control of your feed if you’re sticking with social media | https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/
 - news | Techmeme | 2027-01-01 | A draft for China's new AI law says "critical AI", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press) | https://www.techmeme.com/270101/p6#a270101p6
@@ -35,6 +42,13 @@
 - news | Techmeme | 2027-01-01 | US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI) | https://www.techmeme.com/270101/p13#a270101p13
 - news | Techmeme | 2027-01-01 | PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire) | https://www.techmeme.com/270101/p14#a270101p14
 - news | Techmeme | 2027-01-01 | China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian) | https://www.techmeme.com/270101/p15#a270101p15
+- news | Techmeme | 2027-01-02 | How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press) | https://www.techmeme.com/270101/p16#a270101p16
+- news | Techmeme | 2027-01-02 | Tech analyst Dan Wang reflects on becoming "illegible" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang) | https://www.techmeme.com/270101/p17#a270101p17
+- news | Techmeme | 2027-01-02 | Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times) | https://www.techmeme.com/270101/p18#a270101p18
+- news | Techmeme | 2027-01-02 | The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint) | https://www.techmeme.com/270102/p1#a270102p1
+- news | Techmeme | 2027-01-02 | EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times) | https://www.techmeme.com/270102/p2#a270102p2
+- news | Techmeme | 2027-01-02 | A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post) | https://www.techmeme.com/270102/p3#a270102p3
+- news | Techmeme | 2027-01-02 | Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times) | https://www.techmeme.com/270102/p4#a270102p4
 - news | The Register | 2027-01-01 | Meet Blood, an agent-first programming language coders actually enjoy | https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776
 - news | The Verge | 2027-01-01 | Meet the new tech laws of 2027 | https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
 - news | The Verge | 2027-01-01 | What to expect at CES 2027 | https://www.theverge.com/tech/1063871/ces-2027-what-to-expect
@@ -45,8 +59,15 @@
 - news | Wired | 2027-01-01 | Best Portable Blenders of 2027: Ninja, Nutribullet | https://www.wired.com/story/best-portable-blenders-2027/
 - news | Wired | 2027-01-01 | Best Humidifier for Home, Travel & More (2026) | https://www.wired.com/story/best-humidifiers/
 - news | Wired | 2027-01-01 | Hyte Y50 Review: A PC Case With Endless Aura | https://www.wired.com/review/hyte-y50/
+- news | Wired | 2027-01-02 | Nomad Goods Promo Codes: Get 25% Off in January 2027 | https://www.wired.com/story/nomad-discount-code/
+- news | Wired | 2027-01-02 | Hoka Coupon Codes: 30% Off in January 2027 | https://www.wired.com/story/hoka-coupon-code/
+- news | Wired | 2027-01-02 | 20% Off Brooks Promo Code | January 2027 | https://www.wired.com/story/brooks-promo-code/
+- news | Wired | 2027-01-02 | Lenovo Coupon Codes: 15% Off in January 2027 | https://www.wired.com/story/lenovo-coupon-code/
+- news | Wired | 2027-01-02 | Verizon Promo Codes: $200 Verizon Gift Cards | January 2027 | https://www.wired.com/story/verizon-promo-code/
 - official | llama.cpp | 2027-01-01 | llama.cpp: b13886 | https://github.com/ggml-org/llama.cpp/releases/tag/b13886
 - official | llama.cpp | 2027-01-01 | llama.cpp: b13887 | https://github.com/ggml-org/llama.cpp/releases/tag/b13887
 - official | llama.cpp | 2027-01-01 | llama.cpp: b13888 | https://github.com/ggml-org/llama.cpp/releases/tag/b13888
 - official | llama.cpp | 2027-01-01 | llama.cpp: b13893 | https://github.com/ggml-org/llama.cpp/releases/tag/b13893
 - official | llama.cpp | 2027-01-01 | llama.cpp: b13894: CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172) | https://github.com/ggml-org/llama.cpp/releases/tag/b13894
+- official | llama.cpp | 2027-01-01 | llama.cpp: b13895 | https://github.com/ggml-org/llama.cpp/releases/tag/b13895
+- official | llama.cpp | 2027-01-01 | llama.cpp: b13897 | https://github.com/ggml-org/llama.cpp/releases/tag/b13897

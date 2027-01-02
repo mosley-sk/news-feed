@@ -1,4 +1,4 @@
-# culture — 2027-01-02 (Tokyo) — 29 items
+# culture — 2027-01-02 (Tokyo) — 44 items
 # kind | source | published | title | link
 
 - news | Mashable | 2027-01-01 | Get 6 Apple Find My-compatible trackers for less than $11 each | https://mashable.com/tech/jan-1-keysmart-smartcard-works-with-apple-find-my-wireless-charging-6-pack
@@ -12,6 +12,11 @@
 - news | Mashable | 2027-01-01 | Californias new social media law takes effect today. Heres what it means for teens. | https://mashable.com/tech/california-social-media-law-what-it-bans
 - news | Mashable | 2027-01-01 | Watch Teslas new humanoid robots play a soccer match | https://mashable.com/tech/tesla-robots-play-soccer-unitree-robots-dance
 - news | Mashable | 2027-01-01 | Public Domain Day 2027 list: Dracula, Frankensteins monster, Babar, and more classics | https://mashable.com/life/public-domain-2027-list-dracula-frankenstein-pluto
+- news | Mashable | 2027-01-02 | NYT Strands hints, answers for January 2, 2027 | https://mashable.com/entertainment/strands-nyt-hint-january-2-2027
+- news | Mashable | 2027-01-02 | Wordle today: Answer, hints for January 2, 2027 | https://mashable.com/entertainment/wordle-today-answer-january-2-2027
+- news | Mashable | 2027-01-02 | Hurdle hints and answers for January 2, 2027 | https://mashable.com/entertainment/hurdle-hints-answers-january-2-2027
+- news | Mashable | 2027-01-02 | Moon phase today: What the Moon will look like on January 2, 2027 | https://mashable.com/science/moon-phase-today-jan-2-2027
+- news | Mashable | 2027-01-02 | How to watch Oklahoma vs. Wisconsin online for free | https://mashable.com/entertainment/oklahoma-wisconsin-college-football-2027-live-stream-for-free
 - news | Polygon | 2027-01-01 | 37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions | https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/
 - news | Polygon | 2027-01-01 | The 50 Most Anticipated Games of 2027 | https://www.polygon.com/most-anticipated-games-2027/
 - news | Polygon | 2027-01-01 | BG3's Romances Finally Get a Fan-Demanded Update After 3 Years | https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/
@@ -20,6 +25,16 @@
 - news | Polygon | 2027-01-01 | 10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked | https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/
 - news | Polygon | 2027-01-01 | ‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027 | https://www.polygon.com/public-domain-list-2027/
 - news | Polygon | 2027-01-01 | 3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces | https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/
+- news | Polygon | 2027-01-01 | Every Free Game on Steam Right Now (Jan. 1-7) | https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/
+- news | Polygon | 2027-01-01 | 10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3) | https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/
+- news | Polygon | 2027-01-02 | Pokémon Go Treecko Community Day Classic guide | https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset/
+- news | Polygon | 2027-01-02 | New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox | https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/
+- news | Polygon | 2027-01-02 | Zelda: Breath of the Wild Officially Saved Nintendo's Franchise | https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/
+- news | Polygon | 2027-01-02 | A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics | https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/
+- news | Polygon | 2027-01-02 | 10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream | https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/
+- news | Polygon | 2027-01-02 | 5 Classic Nintendo Games That Are So Good They Never Need a Remake | https://www.polygon.com/classic-nintendo-games-no-remakes/
+- news | Polygon | 2027-01-02 | Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix | https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/
+- news | Polygon | 2027-01-02 | James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock | https://www.polygon.com/aliens-james-cameron-peacock-streaming/
 - news | Rolling Stone | 2027-01-01 | Hilary Duff Closes Comeback Year With ‘What Dreams Are Made Of’ on ‘New Year’s Rockin’ Eve’ | https://www.rollingstone.com/music/music-news/hilary-duff-new-years-rockin-eve-performance-1235685296/
 - news | Rolling Stone | 2027-01-01 | Watch the Smashing Pumpkins Perform ‘1979’ on New Year’s Eve in Chicago | https://www.rollingstone.com/music/music-news/smashing-pumpkins-perform-new-years-eve-chicago-1235685443/
 - news | Rolling Stone | 2027-01-01 | Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73 | https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/

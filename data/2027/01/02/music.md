@@ -1,8 +1,9 @@
-# music — 2027-01-02 (Tokyo) — 36 items
+# music — 2027-01-02 (Tokyo) — 38 items
 # kind | source | published | title | link
 
 - news | CDM (Create Digital Music) | 2027-01-02 | Sound code skill-up: a sprawling new free Csound website | https://cdm.link/new-free-csound-website/
 - news | Gearnews | 2027-01-01 | How to Learn Guitar More Effectively in 2027 | https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/
+- news | Gearnews | 2027-01-02 | The Best-Selling Studio Headphones of 2026 | https://www.gearnews.com/best-selling-studio-headphones/
 - news | KVR Audio effects news | 2026-12-28 | Matari Audio Releases Korrelate Spectral Correlation Correction Plugin (AU, VST3, CLAP) - Free Through January 9 | https://www.kvraudio.com/news/matari-audio-releases-korrelate-spectral-correlation-correction-plugin-au-vst3-clap---free-through-january-9-70877?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70877
 - news | KVR Audio effects news | 2027-01-01 | Dreeemwave New Year Sale: save up to 41% on Snipper, Bassliner advanced pattern generators | https://www.kvraudio.com/news/dreeemwave-new-year-sale-save-up-to-41-on-snipper-bassliner-advanced-pattern-generators-70944?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70944
 - news | KVR Audio effects news | 2027-01-01 | Sydalesis updates Sydrev, ODX16 and Sydalesis (AU, CLAP & VST3) | https://www.kvraudio.com/news/sydalesis-updates-sydrev-odx16-and-sydalesis-au-clap-and-vst3-70940?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70940
@@ -34,6 +35,7 @@
 - news | KVR new plugins & apps | 2027-01-01 | Ramblin Raven Records Figment | https://www.kvraudio.com/product/figment-by-ramblin-raven-records?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43727
 - news | KVR new plugins & apps | 2027-01-01 | MagoryNET Magnetic Saxophones | https://www.kvraudio.com/product/magnetic-saxophones-by-magorynet?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43728
 - news | KVR new plugins & apps | 2027-01-01 | Quasi Audio Provocator – VCA bus compressor (AU / VST3) | https://www.kvraudio.com/product/provocator-vca-bus-compressor-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43729
+- news | KVR new plugins & apps | 2027-01-02 | Quasi Audio MISTAKE 019 – Reverb (AU / VST3) | https://www.kvraudio.com/product/mistake-019-reverb-au-vst3-by-quasi-audio?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43730
 - news | MusicRadar | 2027-01-01 | "The record company went berserk”: How Pat Benatar and Neil Giraldo had to fight to release Love Is A Battlefield | https://www.musicradar.com/artists/singles-albums/best-of-2026-they-refused-it-and-told-me-either-change-the-beat-change-the-tempo-take-the-talking-out-take-the-whistling-out-or-we-wont-release-it-how-pat-benatar-and-neil-giraldo-had-to-fight-to-release-their-1983-classic-clone
 - news | MusicRadar | 2027-01-01 | Singer-songwriter Eloise talks voice notes, vocal harmonies and learning guitar by watching YouTube | https://www.musicradar.com/artists/best-of-2026-i-dont-know-any-of-the-chord-names-i-would-describe-my-guitar-playing-style-as-nothing-technical-its-technically-bad-actually-but-it-feels-correct-singer-songwriter-eloise-talks-voice-notes-vocal-harmonies-and-learning-guitar-by-watching-youtube-clone
 - news | Synth Anatomy | 2027-01-01 | Happy New Year 2027: a recap, I didn’t build a plugin and a look into the future | https://synthanatomy.com/2027/01/happy-new-year-2027-a-recap-i-didnt-build-a-plugin-and-a-look-into-the-future.html

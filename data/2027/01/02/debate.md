@@ -1,4 +1,4 @@
-# debate — 2027-01-02 (Tokyo) — 31 items
+# debate — 2027-01-02 (Tokyo) — 45 items
 # kind | source | published | title | link
 
 - news | Compact | 2027-01-01 | AI Execs Are Trying to End Capitalism | https://www.compactmag.com/article/ai-execs-are-trying-to-destroy-capitalism/
@@ -20,15 +20,29 @@
 - news | Reason | 2027-01-01 | Gavin Newsom's Legacy: Lots of Talk, Not Much Action | https://reason.com/2027/01/01/gavin-newsoms-legacy-lots-of-talk-not-much-action/
 - news | Reason | 2027-01-01 | Happy Prime New Year! | https://reason.com/volokh/2027/01/01/happy-prime-new-year/
 - news | Reason | 2027-01-01 | Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal | https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/
+- news | Reason | 2027-01-01 | Trump's New 35% Tariffs on Canadian Auto Imports | https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/
+- news | Reason | 2027-01-02 | Open Thread | https://reason.com/volokh/2027/01/02/open-thread-437/
 - news | Spiked | 2027-01-01 | 2026: a new Springtime of Nations? | https://www.spiked-online.com/2027/01/01/2026-a-new-springtime-of-nations/
+- news | Spiked | 2027-01-02 | The year of the reparations grift | https://www.spiked-online.com/2027/01/02/the-year-of-the-reparations-grift/
+- news | The Advocate | 2027-01-01 | Ted Cruz asks SCOTUS to force Maine to fund anti-LGBTQ+ religious schools | https://www.advocate.com/news/religion/ted-cruz-maine-lgbtq-discrimination
 - news | The Dispatch | 2027-01-01 | The Limits of Coalition Politics | https://thedispatch.com/newsletter/gfile/post-trump-right-coalition-politics/
+- news | The Dispatch | 2027-01-02 | Harry Potter Is Back—and Better | https://thedispatch.com/article/harry-potter-hbo-rowling/
+- news | The Dispatch | 2027-01-02 | The Apoplectic Suburbs of Dallas, Texas | https://thedispatch.com/article/dallas-texas-suburbs-expansion/
+- news | The Dispatch | 2027-01-02 | Trump in the Gaps | Ruminant | https://thedispatch.com/podcast/remnant/trump-in-the-gaps-ruminant/
 - news | The Free Press | 2027-01-01 | Trump’s Plan for Gaza | https://www.thefp.com/p/trumps-plan-for-gaza
 - news | The Free Press | 2027-01-01 | TGIF: Not the Pope’s Personal Pet | https://www.thefp.com/p/tgif-not-the-popes-personal-pet
 - news | The Free Press | 2027-01-01 | The Rise and Fall of the American Girl Doll | https://www.thefp.com/p/the-rise-and-fall-of-the-american-girl-doll
 - news | The Free Press | 2027-01-01 | Think of Your New Year’s Resolution as a Nuclear Reactor | https://www.thefp.com/p/new-year-resolution-nuclear-reactor-rebbe
 - news | The Free Press | 2027-01-01 | I Spent Five Years in a Cuban Prison. Now I Dream of Going Home. | https://www.thefp.com/p/cuba-dissident-united-states-strike-freedom
 - news | The Free Press | 2027-01-01 | Nobody Said Motherhood Was Easy | https://www.thefp.com/p/nobody-said-motherhood-was-easy
+- news | The Free Press | 2027-01-01 | How Free Pressers Get It Done | https://www.thefp.com/p/how-free-pressers-get-it-done
+- news | The Free Press | 2027-01-01 | What’s Behind the Iran Escalation | https://www.thefp.com/p/why-iran-is-escalating
+- news | The Free Press | 2027-01-02 | Why Trump Struck Iran Now | https://www.thefp.com/p/why-trump-struck-iran-now
 - news | The Nation | 2027-01-01 | Make 2027 the Year of Renewed and Emboldened American Anti-Imperialism | https://www.thenation.com/article/politics/anti-imperialism-marco-rubio/
 - news | The Nation | 2027-01-01 | Happy Blue Year! | https://www.thenation.com/article/politics/happy-blue-year/
+- news | The Nation | 2027-01-01 | Burning Men Festivals | https://www.thenation.com/article/politics/burning-men-festivals/
+- news | UnHerd | 2027-01-02 | Why wokeness will ride triumphant in 2027 | https://unherd.com/2027/01/why-wokeness-will-ride-triumphant-in/?edition=us
+- news | UnHerd | 2027-01-02 | Why the American Right is obsessed with Cuba | https://unherd.com/2027/01/why-the-american-right-is-obsessed-with-cuba/?edition=us
+- news | UnHerd | 2027-01-02 | A modest proposal for a united Ireland | https://unherd.com/2027/01/a-modest-proposal-for-a-united-ireland/?edition=us
 - news | Vox | 2027-01-01 | How to live a more analog life in 2027 | https://www.vox.com/advice/515464/screen-time-digital-detox-tips
 - news | Vox | 2027-01-01 | Hate Pap smears? Your insurance now has to pay for an alternative. | https://www.vox.com/future-perfect/515462/cervical-cancer-screening-insurance-updates

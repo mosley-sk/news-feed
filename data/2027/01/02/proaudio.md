@@ -1,9 +1,36 @@
-# proaudio — 2027-01-02 (Tokyo) — 13 items
+# proaudio — 2027-01-02 (Tokyo) — 46 items
 # kind | source | published | title | link
 
+- news | AV Watch | 2027-01-02 | アップル初売りスタート。1月5日まで。対象製品購入で最大48000円分Apple Gift Card | https://av.watch.impress.co.jp/docs/news/2168847.html
+- news | AV Watch | 2027-01-02 | 9900円のステージモニタリングイヤフォン、NF ACOUS「NM10」 | https://av.watch.impress.co.jp/docs/news/2168848.html
+- news | AV Watch | 2027-01-02 | VERTERE、カンチレバーとジェネレータの固定方法が進化したMCカートリッジ「MYSTIC II MC」 | https://av.watch.impress.co.jp/docs/news/2168849.html
+- news | AV Watch | 2027-01-02 | KEF、ワイヤレススピーカーとサブウーファーのセットなど福袋1月4日発売。135000円から | https://av.watch.impress.co.jp/docs/news/2168838.html
+- news | AV Watch | 2027-01-02 | 箱根駅伝、運営管理車の車種とドライバーは誰!? 駅伝を支えるクルマと人の舞台裏。トヨタYouTube公開 | https://av.watch.impress.co.jp/docs/news/2168851.html
+- news | AV Watch | 2027-01-02 | Nothing、直販サイトの初売りで「Ear」40% OFF、Headphone (1)は29800円。福袋3種も | https://av.watch.impress.co.jp/docs/news/2168837.html
 - news | Computer Music Japan | 2027-01-01 | Omnisphere 3用の音色を1,700種類拡張するサウンドパック、Audiority「Omnisphere Total Bundle」が50％OFF！ | https://computermusic.jp/2027/01/omnisphere-total-bundle/
 - news | Computer Music Japan | 2027-01-01 | 【1/2まで】テレキャスターのサウンドを忠実に再現、 IMPACT SOUNDWORKS「SHREDDAGE 3 TELOS」が31%OFF！ | https://computermusic.jp/2027/01/shreddage-3-telos/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】日本が誇るストリングス・サウンドに、「ソロ」の息吹を。Impact Soundworks「Tokyo Scoring Solo Strings」が40%OFF！ | https://computermusic.jp/2027/01/tsss/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】TriviumのドラマーAlex Bentの卓越したパフォーマンスをこの手で鳴らすドラム音源、 BOGREN DIGITAL「TRIVIUM DRUMS」が55%OFF！ | https://computermusic.jp/2027/01/trivium-drums/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】あらゆるジャンルに適した3PU搭載ギター音源、 IMPACT SOUNDWORKS「SHREDDAGE 3 STRATUS」が46%OFF！ | https://computermusic.jp/2027/01/shreddage-3-stratus/
+- news | Computer Music Japan | 2027-01-02 | 【1/2夕方まで】ありふれたオーディオを唯一無二の忘れられないサウンドへと変貌させるバンドル、Solid State Logic「SSL Smash & Thrash Bundle」が79％OFF！ | https://computermusic.jp/2027/01/solid-state-logic-ssl-smash-thrash-bundle/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】”あの頃”の記憶が蘇る、30年分のレトロゲーム・サウンドを収録したソフト音源、Impact Soundworks「Super Audio Cart 2」が30%OFF！ | https://computermusic.jp/2027/01/super-audio-cart-2-2/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】Jens Bogrenがプロデュースしたメタル専用ドラム、Bogren Digital「Krimh Drums」が55%OFF！ | https://computermusic.jp/2027/01/jens-bogren-krimh-drums/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】low E ドロップチューニングの8弦ギター音源、IMPACT SOUNDWORKS「SHREDDAGE 3 HYDRA」が40％OFF！ | https://computermusic.jp/2027/01/shreddage-3-hydra/
+- news | Computer Music Japan | 2027-01-02 | 【1/2夕方まで】SSLの高級コンソールの精度、トーン、ワークフローをDAWにもたらすバンドル、Solid State Logic「SSL Greatest Hits Bundle」が87%OFF！ | https://computermusic.jp/2027/01/ssl-greatest-hits-bundle/
+- news | Computer Music Japan | 2027-01-02 | 【1/3まで】オーディオ修復をもっと手軽に。iZotope「RX 12 Elements」が50%OFF！ | https://computermusic.jp/2027/01/rx-12-elements/
+- news | Computer Music Japan | 2027-01-02 | 【1/2まで】理想的なジャパニーズ・ドラム・サウンド、IMPACT SOUNDWORKS「TOKYO SCORING DRUM KITS」が50%OFF！ | https://computermusic.jp/2027/01/tokyo-scoring-drum-kits-2/
+- news | FOH | 2027-01-02 | ‘Galileo’ and the Art of Balance | https://fohonline.com/articles/theater-sound/galileo-and-the-art-of-balance/
+- news | FOH | 2027-01-02 | ‘Love Me:’ How Access Technology Propels a One-Man Show | https://fohonline.com/articles/theater-sound/love-me-how-access-technology-propels-a-one-man-show/
+- news | FOH | 2027-01-02 | THE Conference: Live at Lititz | https://fohonline.com/archives/january-2027/the-conference-live-at-lititz-2/
+- news | FOH | 2027-01-02 | Parnelli NextGen Class of 2026 | https://fohonline.com/articles/parnelli-nexgen/parnelli-nextgen-class-of-2026/
+- news | FOH | 2027-01-02 | Parnelli ‘IT’ Awards: The Audio Finalists | https://fohonline.com/articles/parnelli-awards/parnelli-it-awards-the-audio-finalists/
+- news | FOH | 2027-01-02 | Lifetime Achievement Honoree Bernie Boyle | https://fohonline.com/articles/parnelli-awards/lifetime-achievement-honoree-bernie-boyle/
+- news | FOH | 2027-01-02 | Doja Cat’s ‘Tour Ma Vie’ World Tour | https://fohonline.com/articles/production-profile/doja-cats-tour-ma-vie-world-tour/
+- news | FOH | 2027-01-02 | 5 Seconds of Summer | https://fohonline.com/articles/tour-focus/5-seconds-of-summer/
+- news | FOH | 2027-01-02 | Must-See Products at NAMM 2027 | https://fohonline.com/articles/show-preview/must-see-products-at-namm-2027/
+- news | FOH | 2027-01-02 | NAMM-tastic! (Good Signs, Good Times) | https://fohonline.com/articles/editors-note/namm-tastic-good-signs-good-times/
 - news | ICON | 2027-01-01 | ’80s〜’90sの宅録サウンドが得られる500 Seriesモジュール、ZON Audio CREQ & PEBX…… Mackie CRやPortastudio、BOSS BXにインスパイア | https://icon.jp/archives/29368
+- news | Sound On Sound | 2027-01-02 | VSL release Vienna Lyrics Choir Tenors | https://www.soundonsound.com/news/vsl-release-vienna-lyrics-choir-tenors
 - news | Synthtopia | 2027-01-01 | TAPES Brings Steve Reich-Inspired Phasing to the M-VAVE FM-1 | https://www.synthtopia.com/content/2027/01/01/tapes-steve-reich-inspired-phasing-m-vave-fm-1/
 - news | Synthtopia | 2027-01-01 | New Modules From Hell Look Awesome & Sound Massive | https://www.synthtopia.com/content/2027/01/01/new-modules-from-hell-look-awesome-sound-massive/
 - news | Synthtopia | 2027-01-01 | How 1950s Science Fiction Imagined The Future Of Synthesizers | https://www.synthtopia.com/content/2027/01/01/how-1950s-science-fiction-imagined-the-future-of-synthesizers/
@@ -13,4 +40,10 @@
 - news | Synthtopia | 2027-01-01 | The 10 Best New Hardware Synthesizers Of 2026 | https://www.synthtopia.com/content/2027/01/01/the-10-best-new-hardware-synthesizers-of-2026/
 - news | Synthtopia | 2027-01-01 | 2026 – The Year of Open-Source Synthesizers | https://www.synthtopia.com/content/2027/01/01/2026-the-year-of-open-source-synthesizers/
 - news | Synthtopia | 2027-01-01 | Reverb’s Bestselling Electronic Music Gear of 2026: SP-404MKII Leads the Pack | https://www.synthtopia.com/content/2027/01/01/reverb-bestselling-electronic-music-gear-2026/
+- news | Synthtopia | 2027-01-01 | Low Hiss Previews eSPi Mini SP-1200-Style Sampler Prototype | https://www.synthtopia.com/content/2027/01/01/first-espi-mini-prototype-analog-filter-effects/
+- news | Synthtopia | 2027-01-01 | Gnomad 2.0 Turns The M-VAVE FM-1 Into A Kid-Friendly Synth | https://www.synthtopia.com/content/2027/01/01/gnomad-2-0-turns-the-m-vave-fm-1-into-a-kid-friendly-synth/
+- news | Synthtopia | 2027-01-01 | NoriSynth Offers 124 Free Synthesizers And Audio Tools In Your Web Browser | https://www.synthtopia.com/content/2027/01/01/norisynth-offers-124-free-synthesizers-and-audio-tools-in-your-web-browser/
+- news | Synthtopia | 2027-01-02 | Fig Sequencer Is An Eight-Track MIDI Performance Sequencer For iOS | https://www.synthtopia.com/content/2027/01/01/fig-sequencer-is-an-eight-track-midi-performance-sequencer-for-ios/
+- news | Synthtopia | 2027-01-02 | MiniXpander Puts Five Classic Synths In A USB-C Stick | https://www.synthtopia.com/content/2027/01/01/minixpander-five-synths-usb-c-stick/
+- news | Synthtopia | 2027-01-02 | midiphy LoopA v3 Combines MIDI, MPE And Polyphonic CV Sequencing | https://www.synthtopia.com/content/2027/01/01/midiphy-loopa-v3-combines-midi-mpe-and-polyphonic-cv-sequencing/
 - official | sfizz | 2027-01-01 | sfizz: Nightly build 2027-01-01 | https://github.com/sfztools/sfizz/releases/tag/nightly-2027-01-01-3dc133f

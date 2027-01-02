@@ -1,4 +1,4 @@
-# media — 2027-01-02 (Tokyo) — 23 items
+# media — 2027-01-02 (Tokyo) — 30 items
 # kind | source | published | title | link
 
 - news | Billboard | 2027-01-01 | 27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More | https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/
@@ -7,6 +7,8 @@
 - news | Billboard | 2027-01-01 | JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’ | https://www.billboard.com/music/music-news/jojo-engaged-jazz-pianist-emmet-cohen-fiance-1236415913/
 - news | Billboard | 2027-01-01 | Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’ | https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/
 - news | Billboard | 2027-01-01 | Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration | https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/
+- news | Billboard | 2027-01-01 | First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives | https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/
+- news | Billboard | 2027-01-01 | Looking Ahead: A Release Calendar of Upcoming Albums in 2027 | https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/
 - news | Deadline | 2027-01-01 | Christina Ricci Says Her “Lack Of Shame” Made People “Uncomfortable” During Topless ‘Yellowjackets’ Scene | https://deadline.com/2027/01/christina-ricci-uncomfortable-topless-yellowjackets-scene-1237261037/
 - news | Deadline | 2027-01-01 | European Film & TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right | https://deadline.com/2027/01/european-film-tv-biz-2027-elections-1237260054/
 - news | Deadline | 2027-01-01 | ‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable” | https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/
@@ -17,6 +19,10 @@
 - news | Deadline | 2027-01-01 | Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O. | https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/
 - news | Deadline | 2027-01-01 | Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain | https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/
 - news | Deadline | 2027-01-01 | 2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B | https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/
+- news | Deadline | 2027-01-01 | ‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal | https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/
+- news | Deadline | 2027-01-01 | Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’ | https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/
+- news | Deadline | 2027-01-02 | ‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand | https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/
+- news | Deadline | 2027-01-02 | Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon | https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/
 - news | TheWrap | 2027-01-01 | How Entertainment Stocks Performed in 2026 | Analysis | https://www.thewrap.com/industry-news/business/netflix-disney-skydance-fox-comcast-lionsgate-stock-performance-2026/
 - news | TheWrap | 2027-01-01 | The 40 Most Anticipated TV Shows of 2027 | https://www.thewrap.com/creative-content/tv-shows/most-anticipated-2027-tv-shows-list/
 - news | TheWrap | 2027-01-01 | Dave Chappelle Shocks Andy Cohen With Homophobic Engagement Joke: ‘I Thought You Was a Wife!’ | https://www.thewrap.com/media-platforms/tv/dave-chapelle-andy-cohen-engagement-joke-new-years-eve-live-cnn-interview/
@@ -24,3 +30,4 @@
 - news | TheWrap | 2027-01-01 | MS NOW’s Ali Velshi Rips Trump for New Year’s Golfing During ‘One and Possibly 2 Wars’ | https://www.thewrap.com/media-platforms/journalism/ms-nows-ali-velshi-rips-trump-golfing-cuba-iran-war/
 - news | TheWrap | 2027-01-01 | Rose Bowl Game Postponed for First Time in 125-Year History Due to Rainstorm | https://www.thewrap.com/culture-lifestyle/sports/rose-bowl-postponed-rainstorm/
 - news | TheWrap | 2027-01-01 | Everything New on Streaming in January 2027 | https://www.thewrap.com/creative-content/what-to-watch/everything-new-on-streaming-january-2027/
+- news | TheWrap | 2027-01-02 | Brendan Dassey, Subject of Netflix’s ‘Making a Murderer,’ Gets Life Prison Sentence Commuted | https://www.thewrap.com/industry-news/public-policy-legal/brendan-dassey-making-a-murderer-life-sentence-commuted/
