@@ -1,4 +1,4 @@
-# computing — 2027-01-02 (Tokyo) — 34 items
+# computing — 2027-01-02 (Tokyo) — 35 items
 # kind | source | published | title | link
 
 - news | MacRumors | 2027-01-01 | CarPlay Ultra's Rollout Stalled Completely in 2026 | https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/
@@ -10,6 +10,7 @@
 - news | MacRumors | 2027-01-02 | Your iPhone Can Show You Where You Went in 2026 | https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/
 - blog | The Eclectic Light Company | 2027-01-01 | This year in paintings: William Holman Hunt, Arcimboldo, Gainsborough, William Blake, et al. | https://eclecticlight.co/2027/01/01/this-year-in-paintings-william-holman-hunt-arcimboldo-gainsborough-william-blake-et-al/
 - blog | The Eclectic Light Company | 2027-01-02 | Set your preferred text size in LogUI version 1.4 | https://eclecticlight.co/2027/01/02/set-your-preferred-text-size-in-logui-version-1-4/
+- blog | The Eclectic Light Company | 2027-01-02 | Saturday Mac riddles 393 | https://eclecticlight.co/2027/01/02/saturday-mac-riddles-393/
 - news | Tom's Hardware | 2027-01-01 | Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline | https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb
 - news | Tom's Hardware | 2027-01-01 | $2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans | https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added
 - news | Tom's Hardware | 2027-01-01 | Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue | https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price

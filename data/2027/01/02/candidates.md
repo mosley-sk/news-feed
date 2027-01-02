@@ -1,5 +1,5 @@
 # Candidates — 2027-01-02 (Tokyo) — last 24h
-# 968 eligible items, 957 after mutes, 798 distinct stories; top stories per section below.
+# 881 eligible items, 871 after mutes, 728 distinct stories; top stories per section below.
 # Line: score | kinds | n sources: names | published | title | link
 # '>' lines are the feed's own summary, trimmed (longer for each section's top 5); 'also:' are other outlets' links.
 # Full summaries (up to 600 chars) are in the same folder's items.jsonl: grep it for the link.
@@ -14,7 +14,7 @@
 - 4.0 | blog | 1 sources: Cockos — REAPER themes and icons | 2027-01-01 | TK THEME ARC (v0.10.0 01.01.2027) | https://forum.cockos.com/showthread.php?t=313810&goto=newpost
   > Image: https://raw.githubusercontent.com/TouristKiller/TK-Scripts/master/TK%20Theme%20Arc/images/banner.png *Dark theme for Reaper 7 with the meters on top in the mixer. * *Is it for you?* Arc is *NOT for everyone*, and it doesn't try to be 😋 * *The mixer likes room.* It is designed to fill...
 
-## proaudio (44 stories)
+## proaudio (41 stories)
 - 4.0 | news | 1 sources: Synthtopia | 2027-01-01 | Reverb’s Bestselling Electronic Music Gear of 2026: SP-404MKII Leads the Pack | https://www.synthtopia.com/content/2027/01/01/reverb-bestselling-electronic-music-gear-2026/
   > Reverb’s 2026 electronic gear bestseller list is led by the Roland SP-404MKII, with Ableton, Elektron and Teenage Engineering close behind. The report also highlights the rise of community-developed custom firmware.… Read More Reverb’s Bestselling Electronic Music Gear of 2026: SP-404MKII Leads the Pack
 - 4.0 | news | 1 sources: Synthtopia | 2027-01-01 | OpenLab Firmware For Arturia MiniLab 3 Gets Browser-Based Emulator | https://www.synthtopia.com/content/2027/01/01/openlab-firmware-for-arturia-minilab-3-gets-browser-based-emulator/
@@ -45,21 +45,22 @@
 - 1.0 | news | 1 sources: FOH | 2027-01-02 | Must-See Products at NAMM 2027 | https://fohonline.com/articles/show-preview/must-see-products-at-namm-2027/
   > Everybody’s favorite convention returns to Anaheim this month, and we preview some of the hottest new live sound products to check out at the show.
 
-## music (50 stories)
+## music (48 stories)
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | makrofon Voice-Mini: ANONYMOUS | https://www.kvraudio.com/product/voice-mini-anonymous-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43716
   > Anonymous: everyone hears you. Nobody knows who . Audio dry/wet demos on www.makrofon.org ! A real-time disguised voice: you sound like the witness on TV who must not be recognised, deep, heavy and clearly changed. You know it from every crime documentary: a face in the dark and a voice that has clearly been changed. Talk normally and you sound like the silhouette in the interview. There are no…
   also: https://www.kvraudio.com/product/voice-mini-behind-you-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43718 https://www.kvraudio.com/product/voice-mini-creepy-doll-by-makrofon?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43717
 - 6.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | Krakli YAVA 3 | https://www.kvraudio.com/product/yava-3-by-krakli?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43711
   > A 64-bit version of the 2013 original. YAVA 3 has two unison oscillators, a 16-harmonic spectral oscillator, noise and ring modulation, with two stereo filters, four LFOs, modulation matrices, an ensemble, a phaser, echo and reverb. Read More
   also: https://www.kvraudio.com/product/effem-by-krakli?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43710 https://www.kvraudio.com/product/k1ks-by-krakli?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43709
+- 4.5 | news | 2 sources: KVR new plugins & apps; KVR Audio top stories | 2027-01-01 | Dystopian Waves Ledger MIDI — MIDI Library Browser | https://www.kvraudio.com/product/ledger-midi-midi-library-browser-by-dystopian-waves?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43721
+  > Ledger MIDI — MIDI Library Browser By Dystopian Waves Stop digging through nested folders or dragging MIDI clips onto empty tracks just to hear what they sound like. Ledger MIDI is a fast, modern MIDI library browser, harmonic analyzer, and real-time audition plugin built for producers with large collections of loops, chords, melodies, basslines, and drum grooves. Point it at your folders once —…
+  also: https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70952
 - 4.0 | news | 1 sources: KVR Audio top stories | 2027-01-01 | discoDSP updates Discovery Pro to 9.12 and OB-Xd to 4.5 | https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938
   > discoDSP has released Discovery Pro 9.12 , with two new synth engines that replicate the Nord Lead 1 and Nord Lead 2, and OB-Xd 4.5 , with three new waveforms on both oscillators. Discovery Pro 9.12 (macOS, Windows, Linux) Nordic 1 and Nordic 2 engines : They replicate the Nord Lead 1 and Nord Lead 2 hardware units 1:1 with native code, and play Nord Lead 1, 2 and 2X programs. There is no…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2027-01-01 | Sydalesis updates Sydrev, ODX16 and Sydalesis (AU, CLAP & VST3) | https://www.kvraudio.com/news/sydalesis-updates-sydrev-odx16-and-sydalesis-au-clap-and-vst3-70940?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70940
   > Sydalesis has updated Sydrev (1.3) and Sydalesis (6.5) with a new look as well as ODX16 8.0 with a complete redesign. Sydrev 1.3 (macOS, Windows) New interface. Every surface is redrawn: brushed-metal panels, recessed fields, raised buttons, and one glass display with glowing traces and LED meters. New machined-metal knobs with a fluted grip, a polished edge and a spun cap. They stay sharp at any…
 - 4.0 | news | 1 sources: KVR Audio effects news | 2027-01-01 | Dreeemwave New Year Sale: save up to 41% on Snipper, Bassliner advanced pattern generators | https://www.kvraudio.com/news/dreeemwave-new-year-sale-save-up-to-41-on-snipper-bassliner-advanced-pattern-generators-70944?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70944
-  > Dreeemwave has launched its New Year sale , offering discounts of up to 41% on its bassline, harmony and sample slicing generator plugins. After January 10, the regular prices apply again. The Snipper + Bassliner bundle is €39 instead of €63, or producers can pick up Snipper at its €23 launch price or Bassliner for €19. Bassliner is a bassline and harmony / countermelody MIDI generator, designed…
-- 4.0 | news | 1 sources: KVR new plugins & apps | 2027-01-01 | Creative Audio Tools Minimal Simple Tune | https://www.kvraudio.com/product/minimal-simple-tune-by-creative-audio-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43726
-  > Minimal Simple Tune is a vocal pitch correction plugin by Creative Audio Tools. It is designed to get a vocal in tune quickly, with a clear interface and only…
+  > Dreeemwave has launched its New Year sale , offering discounts of up to 41% on its bassline, harmony and sample slicing generator plugins. After January 10,…
 - 4.0 | news | 1 sources: Synth Anatomy | 2027-01-01 | Happy New Year 2027: a recap, I didn’t build a plugin and a look into the future | https://synthanatomy.com/2027/01/happy-new-year-2027-a-recap-i-didnt-build-a-plugin-and-a-look-into-the-future.html
   > I wish you a happy New Year 2027: a recap, I didn’t build a plugin, and a look into the future of Synth Anatomy. 2026 is now history; the first day of 2027 has…
 - 4.0 | news | 1 sources: CDM (Create Digital Music) | 2027-01-02 | Sound code skill-up: a sprawling new free Csound website | https://cdm.link/new-free-csound-website/
@@ -73,7 +74,7 @@
 - 1.0 | news | 1 sources: Gearnews | 2027-01-01 | How to Learn Guitar More Effectively in 2027 | https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/
   > Understanding how to learn guitar more effectively is vital for making progress. Here's how to push past the beginner barrier. The post How to Learn Guitar…
 
-## tech (61 stories)
+## tech (59 stories)
 - 3.0 | news | 1 sources: The Verge | 2027-01-01 | Anthropic says it ‘unintentionally’ sent chat and location data to a third party | https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
   > Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that "Sift doesn't need all this data, and we shouldn't have sent it," as reported earlier by Axios and Business Insider. Sift's website says it […]
 - 3.0 | news | 1 sources: Techmeme | 2027-01-01 | Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support) | https://www.techmeme.com/270101/p10#a270101p10
@@ -100,7 +101,7 @@
 - 3.0 | blog | 1 sources: Simon Willison | 2027-01-01 | 2026 in LLMs: The year of tools in a loop | https://simonwillison.net/2027/Jan/1/2026-in-llms/
   > 2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of…
 
-## computing (36 stories)
+## computing (35 stories)
 - 3.0 | news | 1 sources: gHacks | 2027-01-01 | NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly | https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/
   > The NSA cryptography warning published with four other US agencies on December 30 names the algorithms to replace on an accelerated timeline. Thank you for being a Ghacks reader. The post NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly appeared first on gHacks .
 - 3.0 | news | 1 sources: Tom's Hardware | 2027-01-01 | China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers | https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers
@@ -118,12 +119,11 @@
 - 1.0 | news | 1 sources: MacRumors | 2027-01-01 | Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales | https://www.macrumors.com/2027/01/01/apples-new-year-blowout/
   > It's 2027, and we're kicking off the New Year with all of the best Apple-related discounts you can find online this week. Many of these are matching (or…
 
-## security (11 stories)
+## security (8 stories)
 - 3.0 | news | 1 sources: The Hacker News | 2027-01-01 | ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates | https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
   > ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own "Hugging Face moment" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and
 - 3.0 | official | 1 sources: Debian Security Advisories | 2027-01-02 | DSA-6744-1 libimage-exiftool-perl - security update | https://lists.debian.org/debian-security-announce/2027/msg00001.html
   > https://security-tracker.debian.org/tracker/DSA-6744-1
-  also: https://lists.debian.org/debian-security-announce/2027/msg00000.html
 - 3.0 | news | 1 sources: The Hacker News | 2027-01-01 | Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years | https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
   > Anthropic has confirmed that it "unintentionally" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud," the artificial
 - 2.0 | institute | 1 sources: SANS Internet Storm Center | 2027-01-01 | Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st) | https://isc.sans.edu/diary/rss/33666
@@ -151,7 +151,7 @@
 - 1.0 | blog | 1 sources: Schneier on Security | 2027-01-01 | Friday Squid Blogging: New Information on Prehistoric Squid Ancestors | https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html
   > Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.
 
-## opensource (13 stories)
+## opensource (11 stories)
 - 1.0 | news | 1 sources: LWN.net | 2027-01-01 | Security updates for Friday | https://lwn.net/Articles/1117214/
   > Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), SUSE…
 - 1.0 | news | 1 sources: OMG! Ubuntu! | 2027-01-01 | Proton Drive’s Linux client is in testing (for a lucky few) | https://www.omgubuntu.co.uk/2027/01/proton-drive-linux-app-in-testing
@@ -166,8 +166,6 @@
   > MocaccinoOS 27.01 distribution is now available for download with Linux kernel 6.18.71 LTS, improved language support, Cinnamon 6.8.7, Mesa 26.3.2, and more.…
 - 1.0 | blog | 1 sources: KDE Blogs | 2027-01-02 | This Fortnight in Plasma: Many Performance and UI Improvements | https://blogs.kde.org/2027/01/02/this-fortnight-in-plasma-many-performance-and-ui-improvements/
   > Welcome to a new issue of This Week Fortnight in Plasma! Happy new years, everyone! Your editors were relaxing over the holiday period, so this issue will…
-- 1.0 | news | 1 sources: 9to5Linux | 2027-01-01 | Calibre 9.22 Open-Source E-Book Manager Adds Support for Vivlio Light E-Reader | https://9to5linux.com/calibre-9-22-open-source-e-book-manager-adds-support-for-vivlio-light-e-reader
-  > Calibre 9.22 open-source e-book manager is now available for download with various new features, improvements, and numerous bug fixes. Here's what's new! The…
 
 ## infrastructure (2 stories)
 - 1.0 | news | 1 sources: selfh.st | 2027-01-01 | Self-Host Weekly (1 January 2027) | https://selfh.st/weekly/2027-01-01/
@@ -175,19 +173,17 @@
 - 1.0 | news | 1 sources: ServeTheHome | 2027-01-01 | JetKVM Mini Wired Quick Look | https://www.servethehome.com/jetkvm-mini-wired-quick-look/
   > We take a quick look at the JetKVM Mini, a small, $39, remote KVM device that is super useful, especially at that price The post JetKVM Mini Wired Quick Look appeared first on ServeTheHome .
 
-## development (5 stories)
+## development (4 stories)
 - 3.0 | news | 1 sources: The New Stack | 2027-01-01 | A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer | https://thenewstack.io/openai-codex-analytics-bug/
   > OpenAI has started to delete over six months’ worth of local code changes that its Codex desktop application mistakenly collected The post A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer appeared first on The New Stack .
 - 3.0 | news | 1 sources: InfoQ | 2027-01-01 | Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications | https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
   > Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications. Drawing from scaling Phoenix, she details how to design representative datasets, align LLM-as-judge prompts with human annotators, enforce custom guardrails, and close the feedback loop between development and production via canary releases and trace observability. By Clara Matos
-- 3.0 | news | 1 sources: InfoQ | 2027-01-01 | LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills | https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
-  > JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain. Users should check skill folders and rotate credentials. By Olimpiu Pop
 - 1.0 | blog | 1 sources: Stack Overflow | 2027-01-01 | No Dumb Questions: What is an MCP server and why do I care? | https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/
   > Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.
 - 1.0 | news | 1 sources: InfoQ | 2027-01-02 | Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program | https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
   > Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3. Its terminal performs comparably to Alacritty and Ghostty in vtebench tests. Extensions use a gRPC API. An optional contributor revenue-share program exists, but its terms are unfinished. Only Go and Python have first-class language support so far. By Olimpiu Pop
 
-## world (172 stories)
+## world (155 stories)
 - 4.5 | news | 2 sources: The Guardian World; France 24 | 2027-01-02 | US and Israel launch airstrikes against Iran as Trump reignites conflict | https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump
   > US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old conflict and prompting reprisal attacks launched by Tehran at Israel and America’s gulf allies. Donald Trump confirmed…
   also: https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles
@@ -197,15 +193,16 @@
 - 3.0 | news | 1 sources: The Guardian World | 2027-01-01 | DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups | https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups
   > Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the…
 
-## japan (249 stories)
-- 6.0 | news | 1 sources: Japan Today | 2027-01-01 | Takaichi renews pledge to fight inflation in 2027 with consumption tax cut | https://japantoday.com/category/politics/update2-japan-pm-renews-pledge-to-fight-inflation-in-2027-with-consumption-tax-cut
-  > Japanese Prime Minister Sanae Takaichi pledged in her New Year's statement on Friday to continue taking "seamless measures to counter rising prices," including a planned temporary reduction in…
+## japan (212 stories)
 - 4.0 | official | 1 sources: 出入国在留管理庁 via Google News | 2027-01-01 | 預貯金口座を御利用の 外国人のみなさまへ - 法務省 | https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mbVlEcEt1ODJuRTkyZmFZaFBvVDVDMDR1Y2o3TW1LQXZoaWo3dnh1TkhNUjJnNDI3V0dQcmplc1VzdWRPeGxBYWc0dkd6Z21WcWgwMHZqV1dQSXc?oc=5
   > 預貯金口座を御利用の 外国人のみなさまへ 法務省
 - 4.0 | news | 1 sources: Japan Today | 2027-01-02 | 2 men rob jewelry store in Tokyo's Shibuya district | https://japantoday.com/category/crime/2-men-rob-jewelry-store-in-Tokyo%27s-Shibuya-district
   > Two men robbed a jewelry store in Tokyo’s Shibuya district on Friday night and stole gold necklaces and other times with an estimated value of 10 million yen.…
+- 4.0 | news | 3 sources: NHK ニュース 科学・文化; 共同通信; 時事通信 via Google News | 2027-01-02 | 綾瀬さんとジェシーさんが結婚 「日常の機微を大切に」 | https://news.jp/i/1511945855489573368
+  > 綾瀬さんとジェシーさんが結婚 俳優の綾瀬はるかさん（41）とアイドルグループ「SixTONES（ストーンズ）」のジェシーさん（30...
+  also: https://news.web.nhk/newsweb/na/nd-20270102de00408 https://news.jp/i/1511945605130715528
 
-## markets (15 stories)
+## markets (13 stories)
 - 3.0 | news | 1 sources: CNBC Top News | 2027-01-01 | OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 | https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
   > The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.
 - 3.0 | news | 1 sources: CNBC Top News | 2027-01-01 | Cuba, Nicaragua depending on China for drone systems, US intelligence says | https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html

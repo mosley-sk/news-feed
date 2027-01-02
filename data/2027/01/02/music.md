@@ -1,4 +1,4 @@
-# music — 2027-01-02 (Tokyo) — 38 items
+# music — 2027-01-02 (Tokyo) — 39 items
 # kind | source | published | title | link
 
 - news | CDM (Create Digital Music) | 2027-01-02 | Sound code skill-up: a sprawling new free Csound website | https://cdm.link/new-free-csound-website/
@@ -9,6 +9,7 @@
 - news | KVR Audio effects news | 2027-01-01 | Sydalesis updates Sydrev, ODX16 and Sydalesis (AU, CLAP & VST3) | https://www.kvraudio.com/news/sydalesis-updates-sydrev-odx16-and-sydalesis-au-clap-and-vst3-70940?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70940
 - news | KVR Audio top stories | 2027-01-01 | discoDSP updates Discovery Pro to 9.12 and OB-Xd to 4.5 | https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938
 - news | KVR Audio top stories | 2027-01-01 | FMJ-Software releases Awave Studio v13.0 | https://www.kvraudio.com/news/fmj-software-releases-awave-studio-v13-0-70951?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70951
+- news | KVR Audio top stories | 2027-01-01 | Dystopian Waves releases Ledger MIDI | https://www.kvraudio.com/news/dystopian-waves-releases-ledger-midi-70952?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70952
 - news | KVR new plugins & apps | 2027-01-01 | ACAS Tools UNDERTOW | https://www.kvraudio.com/product/undertow-by-acas-tools?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43703
 - news | KVR new plugins & apps | 2027-01-01 | Krakli Arminator26 | https://www.kvraudio.com/product/arminator26-by-krakli?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43704
 - news | KVR new plugins & apps | 2027-01-01 | Krakli KXtra | https://www.kvraudio.com/product/kxtra-by-krakli?utm_source=kvrnewindbfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=43705
